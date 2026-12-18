@@ -1,652 +1,1167 @@
 {
- "version": 1,
+ "version": 2,
  "note": "아나그램 크로니클 인물 표 — tools/build.py 가 짓는다(손으로 고치지 않는다). 규칙은 docs/RULES.md, 검사는 node tools/check.cjs",
- "suffixes": {
-  "shu": [
-   "ion",
-   "dor",
-   "iel",
-   "riel"
-  ],
-  "wei": [
-   "is",
-   "an",
-   "ek",
-   "us",
-   "k"
-  ],
-  "wu": [
-   "on",
-   "ynth",
-   "or"
-  ],
-  "west": [
-   "gar",
-   "grim",
-   "rak"
-  ],
-  "han": [
-   "ius",
-   "ian",
-   "ia"
-  ],
-  "turban": [
-   "ath",
-   "iel",
-   "oth"
-  ]
- },
+ "families": [
+  {
+   "key": "liu",
+   "hanzi": "劉",
+   "rule": 1,
+   "split": "劉 = 金 + 刀 (+ 卯)",
+   "parts": [
+    "ORE",
+    "BLADE"
+   ],
+   "name": "Aldebore",
+   "ko": "알데보어"
+  },
+  {
+   "key": "guan",
+   "hanzi": "關",
+   "rule": 1,
+   "split": "關 = 門 안의 빗장 + 그것을 꿰는 줄",
+   "parts": [
+    "ROD",
+    "WIRE"
+   ],
+   "name": "Dorwier",
+   "ko": "도르위어"
+  },
+  {
+   "key": "zhang_zhuo",
+   "hanzi": "張",
+   "rule": 1,
+   "split": "張 = 弓 + 長(길다)",
+   "parts": [
+    "ARC",
+    "LONG"
+   ],
+   "name": "Glancor",
+   "ko": "글란코르"
+  },
+  {
+   "key": "zhang_yanmen",
+   "hanzi": "張",
+   "rule": 1,
+   "split": "張 = 弓 + 長(어른)",
+   "parts": [
+    "BOW",
+    "ELDER"
+   ],
+   "name": "Belwedor",
+   "ko": "벨웨도르"
+  },
+  {
+   "key": "zhang_pengcheng",
+   "hanzi": "張",
+   "rule": 1,
+   "split": "張 = 弓 + 長(우두머리)",
+   "parts": [
+    "ARC",
+    "HEAD"
+   ],
+   "name": "Cadhare",
+   "ko": "카드하레"
+  },
+  {
+   "key": "zhang_julu",
+   "hanzi": "張",
+   "rule": 1,
+   "split": "張 = 弓 + 長(어른)",
+   "parts": [
+    "ARC",
+    "ELDER"
+   ],
+   "name": "Celdrear",
+   "ko": "셀드레아르"
+  },
+  {
+   "key": "zhuge",
+   "hanzi": "諸葛",
+   "rule": 1,
+   "split": "諸(모두) + 葛(칡덩굴)",
+   "parts": [
+    "VINE",
+    "ALL"
+   ],
+   "name": "Lavelin",
+   "ko": "라벨린"
+  },
+  {
+   "key": "zhao",
+   "hanzi": "趙",
+   "rule": 1,
+   "split": "趙 = 走 + 肖(닮다)",
+   "parts": [
+    "RUN",
+    "LIKE"
+   ],
+   "name": "Kerulin",
+   "ko": "케룰린"
+  },
+  {
+   "key": "ma",
+   "hanzi": "馬",
+   "rule": 2,
+   "split": "馬 = 말 · 갈기",
+   "parts": [
+    "STEED",
+    "MANE"
+   ],
+   "name": "Demestean",
+   "ko": "데메스테안"
+  },
+  {
+   "key": "huang",
+   "hanzi": "黃",
+   "rule": 2,
+   "split": "黃 = 누른빛",
+   "parts": [
+    "AMBER"
+   ],
+   "name": "Embar",
+   "ko": "엠바르"
+  },
+  {
+   "key": "jiang",
+   "hanzi": "姜",
+   "rule": 1,
+   "split": "姜 = 羊 + 女",
+   "parts": [
+    "EWE",
+    "LADY"
+   ],
+   "name": "Wyedale",
+   "ko": "와이데일"
+  },
+  {
+   "key": "pang",
+   "hanzi": "龐",
+   "rule": 1,
+   "split": "龐 = 广(굴 · 집) + 龍",
+   "parts": [
+    "DEN",
+    "DRAKE"
+   ],
+   "name": "Kedrande",
+   "ko": "케드란데"
+  },
+  {
+   "key": "fa",
+   "hanzi": "法",
+   "rule": 1,
+   "split": "法 = 氵 + 去",
+   "parts": [
+    "WATER",
+    "GO"
+   ],
+   "name": "Gowaret",
+   "ko": "고와렛"
+  },
+  {
+   "key": "cao",
+   "hanzi": "曹",
+   "rule": 1,
+   "split": "曹 = 東 + 曰",
+   "parts": [
+    "EAST",
+    "WORD"
+   ],
+   "name": "Astrowed",
+   "ko": "아스트로웨드"
+  },
+  {
+   "key": "sima",
+   "hanzi": "司馬",
+   "rule": 1,
+   "split": "司(맡다) + 馬",
+   "parts": [
+    "TEND",
+    "MARE"
+   ],
+   "name": "Mardente",
+   "ko": "마르덴테"
+  },
+  {
+   "key": "xiahou",
+   "hanzi": "夏侯",
+   "rule": 1,
+   "split": "夏(여름) + 侯(제후)",
+   "parts": [
+    "SUMMER",
+    "EARL"
+   ],
+   "name": "Marselmure",
+   "ko": "마르셀뮈어"
+  },
+  {
+   "key": "xun",
+   "hanzi": "荀",
+   "rule": 1,
+   "split": "荀 = 艹 + 旬(열흘)",
+   "parts": [
+    "HERB",
+    "TEN"
+   ],
+   "name": "Benther",
+   "ko": "벤터"
+  },
+  {
+   "key": "guo",
+   "hanzi": "郭",
+   "rule": 1,
+   "split": "郭 = 享 + 阝(고을)",
+   "parts": [
+    "FEAST",
+    "TOWN"
+   ],
+   "name": "Stanfowet",
+   "ko": "스탄포웻"
+  },
+  {
+   "key": "xu_xu",
+   "hanzi": "許",
+   "rule": 1,
+   "split": "許 = 言 + 午",
+   "parts": [
+    "WORD",
+    "NOON"
+   ],
+   "name": "Nordowon",
+   "ko": "노르도원"
+  },
+  {
+   "key": "dian",
+   "hanzi": "典",
+   "rule": 1,
+   "split": "典 = 冊 + 丌(받침대)",
+   "parts": [
+    "TOME",
+    "DESK"
+   ],
+   "name": "Medostek",
+   "ko": "메도스텍"
+  },
+  {
+   "key": "xu",
+   "hanzi": "徐",
+   "rule": 1,
+   "split": "徐 = 彳 + 余(남다 · 쉬다)",
+   "parts": [
+    "WALK",
+    "REST"
+   ],
+   "name": "Stalwerk",
+   "ko": "스탈웨르크"
+  },
+  {
+   "key": "sun",
+   "hanzi": "孫",
+   "rule": 1,
+   "split": "孫 = 子 + 系(잇는 줄)",
+   "parts": [
+    "SON",
+    "LINE"
+   ],
+   "name": "Selinon",
+   "ko": "셀리논"
+  },
+  {
+   "key": "zhou",
+   "hanzi": "周",
+   "rule": 2,
+   "split": "周 = 두루 · 둘레",
+   "parts": [
+    "AROUND"
+   ],
+   "name": "Raudon",
+   "ko": "라우돈"
+  },
+  {
+   "key": "lu",
+   "hanzi": "陸",
+   "rule": 1,
+   "split": "陸 = 阝(언덕) + 坴(솟은 땅)",
+   "parts": [
+    "LAND",
+    "RISE"
+   ],
+   "name": "Serildan",
+   "ko": "세릴단"
+  },
+  {
+   "key": "lv_runan",
+   "hanzi": "呂",
+   "rule": 1,
+   "split": "呂 = 口 + 口",
+   "parts": [
+    "TWIN",
+    "SAY"
+   ],
+   "name": "Wystain",
+   "ko": "위스테인"
+  },
+  {
+   "key": "lv_wuyuan",
+   "hanzi": "呂",
+   "rule": 1,
+   "split": "呂 = 口 + 口",
+   "parts": [
+    "DUAL",
+    "ROAR"
+   ],
+   "name": "Laroudar",
+   "ko": "라루다르"
+  },
+  {
+   "key": "gan",
+   "hanzi": "甘",
+   "rule": 2,
+   "split": "甘 = 달다",
+   "parts": [
+    "NECTAR"
+   ],
+   "name": "Trecan",
+   "ko": "트레칸"
+  },
+  {
+   "key": "taishi",
+   "hanzi": "太史",
+   "rule": 1,
+   "split": "太(크다) + 史(붓을 든 이)",
+   "parts": [
+    "GREAT",
+    "PEN"
+   ],
+   "name": "Gepranet",
+   "ko": "게프라넷"
+  },
+  {
+   "key": "dong",
+   "hanzi": "董",
+   "rule": 1,
+   "split": "董 = 艹(갈대) + 重(무거운 짐)",
+   "parts": [
+    "REED",
+    "LOAD"
+   ],
+   "name": "Dreadole",
+   "ko": "드레돌"
+  },
+  {
+   "key": "yuan",
+   "hanzi": "袁",
+   "rule": 2,
+   "split": "袁 = 긴 옷",
+   "parts": [
+    "ROBE",
+    "LONG"
+   ],
+   "name": "Belgoron",
+   "ko": "벨고론"
+  },
+  {
+   "key": "diao",
+   "hanzi": "貂",
+   "rule": 2,
+   "split": "貂 = 담비",
+   "parts": [
+    "MARTEN"
+   ],
+   "name": "Tarmen",
+   "ko": "타르멘"
+  },
+  {
+   "key": "hua",
+   "hanzi": "華",
+   "rule": 2,
+   "split": "華 = 꽃",
+   "parts": [
+    "FLOWER"
+   ],
+   "name": "Wolfer",
+   "ko": "울페르"
+  }
+ ],
  "characters": [
   {
    "source": "유비",
    "hanzi": "劉備",
    "courtesy": "玄德",
    "faction": "shu",
+   "family": "liu",
    "rule": 2,
    "split": "備 = 갖추다 · 모두",
    "parts": [
     "READY",
     "ALL"
    ],
-   "root": "Layadrel",
-   "suffix": "ion",
-   "fantasy": "Layadrelion",
-   "fantasy_ko": "라야드렐리온",
-   "mecha": "Dellarya",
-   "mecha_ko": "델라리아"
+   "given": "Layadrel",
+   "given_ko": "라야드렐",
+   "fantasy": "Layadrel Aldebore",
+   "fantasy_ko": "라야드렐 알데보어",
+   "mecha": "DELLARY-A",
+   "mecha_ko": "델라리 A",
+   "mecha_parts": [
+    "READY",
+    "ALL"
+   ]
   },
   {
    "source": "관우",
    "hanzi": "關羽",
    "courtesy": "雲長",
    "faction": "shu",
+   "family": "guan",
    "rule": 2,
-   "split": "羽 = 깃",
+   "split": "羽 = 날개 · 깃",
    "parts": [
-    "FEATHER"
+    "WING"
    ],
-   "root": "Faereth",
-   "suffix": "iel",
-   "fantasy": "Faerethiel",
-   "fantasy_ko": "파에레시엘",
-   "mecha": "Hetfaer",
-   "mecha_ko": "헷파에르"
+   "given": "Gwin",
+   "given_ko": "그윈",
+   "fantasy": "Gwin Dorwier",
+   "fantasy_ko": "그윈 도르위어",
+   "mecha": "AETHER-F",
+   "mecha_ko": "에테르 F",
+   "mecha_parts": [
+    "FEATHER"
+   ]
   },
   {
    "source": "장비",
    "hanzi": "張飛",
    "courtesy": "益德",
    "faction": "shu",
+   "family": "zhang_zhuo",
    "rule": 2,
    "split": "飛 = 날다 · 솟다",
    "parts": [
     "FLY",
     "SOAR"
    ],
-   "root": "Falyros",
-   "suffix": "dor",
-   "fantasy": "Falyrosdor",
-   "fantasy_ko": "팔리로스도르",
-   "mecha": "Sarfloy",
-   "mecha_ko": "사르플로이"
+   "given": "Falyros",
+   "given_ko": "팔리로스",
+   "fantasy": "Falyros Glancor",
+   "fantasy_ko": "팔리로스 글란코르",
+   "mecha": "SOLFAR-Y",
+   "mecha_ko": "솔파르 Y",
+   "mecha_parts": [
+    "FLY",
+    "SOAR"
+   ]
   },
   {
    "source": "제갈량",
    "hanzi": "諸葛亮",
    "courtesy": "孔明",
    "faction": "shu",
+   "family": "zhuge",
    "rule": 1,
    "split": "亮 = 高(높은 누각) + 儿(사람)",
    "parts": [
     "TOWER",
     "MAN"
    ],
-   "root": "Wentamor",
-   "suffix": "iel",
-   "fantasy": "Wentamoriel",
-   "fantasy_ko": "웬타모리엘",
-   "mecha": "Morwenta",
-   "mecha_ko": "모르웬타"
+   "given": "Morwenta",
+   "given_ko": "모르웬타",
+   "fantasy": "Morwenta Lavelin",
+   "fantasy_ko": "모르웬타 라벨린",
+   "mecha": "WARMONT-E",
+   "mecha_ko": "워몬트 E",
+   "mecha_parts": [
+    "TOWER",
+    "MAN"
+   ]
   },
   {
    "source": "조운",
    "hanzi": "趙雲",
    "courtesy": "子龍",
    "faction": "shu",
+   "family": "zhao",
    "rule": 1,
    "split": "雲 = 雨 + 云",
    "parts": [
     "RAIN",
     "SAY"
    ],
-   "root": "Arsiyan",
-   "suffix": "dor",
-   "fantasy": "Arsiyandor",
-   "fantasy_ko": "아르시안도르",
-   "mecha": "Sairyan",
-   "mecha_ko": "사이리안"
+   "given": "Arsiyan",
+   "given_ko": "아르시안",
+   "fantasy": "Arsiyan Kerulin",
+   "fantasy_ko": "아르시안 케룰린",
+   "mecha": "RAYSIA-N",
+   "mecha_ko": "레이시아 N",
+   "mecha_parts": [
+    "RAIN",
+    "SAY"
+   ]
   },
   {
    "source": "마초",
    "hanzi": "馬超",
    "courtesy": "孟起",
    "faction": "shu",
+   "family": "ma",
    "rule": 1,
    "split": "超 = 走 + 召",
    "parts": [
     "RUN",
     "CALL"
    ],
-   "root": "Cullarn",
-   "suffix": "ion",
-   "fantasy": "Cullarnion",
-   "fantasy_ko": "쿨라르니온",
-   "mecha": "Luncarl",
-   "mecha_ko": "룬칼"
+   "given": "Cullarn",
+   "given_ko": "쿨라른",
+   "fantasy": "Cullarn Demestean",
+   "fantasy_ko": "쿨라른 데메스테안",
+   "mecha": "CULLAN-R",
+   "mecha_ko": "컬란 R",
+   "mecha_parts": [
+    "RUN",
+    "CALL"
+   ]
   },
   {
    "source": "황충",
    "hanzi": "黃忠",
    "courtesy": "漢升",
    "faction": "shu",
+   "family": "huang",
    "rule": 1,
    "split": "忠 = 中 + 心",
    "parts": [
     "MID",
     "HEART"
    ],
-   "root": "Mithraed",
-   "suffix": "ion",
-   "fantasy": "Mithraedion",
-   "fantasy_ko": "미스라에디온",
-   "mecha": "Redmitha",
-   "mecha_ko": "레드미타"
+   "given": "Mithraed",
+   "given_ko": "미스라에드",
+   "fantasy": "Mithraed Embar",
+   "fantasy_ko": "미스라에드 엠바르",
+   "mecha": "MITHRA-ED",
+   "mecha_ko": "미스라 ED",
+   "mecha_parts": [
+    "MID",
+    "HEART"
+   ]
   },
   {
    "source": "강유",
    "hanzi": "姜維",
    "courtesy": "伯約",
    "faction": "shu",
+   "family": "jiang",
    "rule": 1,
    "split": "維 = 糸(묶는 실) + 隹",
    "parts": [
     "TIE",
     "BIRD"
    ],
-   "root": "Tiberid",
-   "suffix": "ion",
-   "fantasy": "Tiberidion",
-   "fantasy_ko": "티베리디온",
-   "mecha": "Dibrite",
-   "mecha_ko": "디브라이트"
+   "given": "Tiberid",
+   "given_ko": "티베리드",
+   "fantasy": "Tiberid Wyedale",
+   "fantasy_ko": "티베리드 와이데일",
+   "mecha": "TIBIRE-D",
+   "mecha_ko": "티비레 D",
+   "mecha_parts": [
+    "TIE",
+    "BIRD"
+   ]
   },
   {
    "source": "방통",
    "hanzi": "龐統",
    "courtesy": "士元",
    "faction": "shu",
+   "family": "pang",
    "rule": 1,
    "split": "統 = 糸(묶는 실) + 充",
    "parts": [
     "TIE",
     "FULL"
    ],
-   "root": "Lutfiel",
-   "suffix": "dor",
-   "fantasy": "Lutfieldor",
-   "fantasy_ko": "루트필도르",
-   "mecha": "Telfuil",
-   "mecha_ko": "텔푸일"
+   "given": "Lutfiel",
+   "given_ko": "루트필",
+   "fantasy": "Lutfiel Kedrande",
+   "fantasy_ko": "루트필 케드란데",
+   "mecha": "FLUITE-L",
+   "mecha_ko": "플루이트 L",
+   "mecha_parts": [
+    "TIE",
+    "FULL"
+   ]
   },
   {
    "source": "법정",
    "hanzi": "法正",
    "courtesy": "孝直",
    "faction": "shu",
+   "family": "fa",
    "rule": 1,
    "split": "正 = 一 + 止",
    "parts": [
     "ONE",
     "STOP"
    ],
-   "root": "Posento",
-   "suffix": "dor",
-   "fantasy": "Posentodor",
-   "fantasy_ko": "포센토도르",
-   "mecha": "Tensopo",
-   "mecha_ko": "텐소포"
+   "given": "Posento",
+   "given_ko": "포센토",
+   "fantasy": "Posento Gowaret",
+   "fantasy_ko": "포센토 고와렛",
+   "mecha": "PONTES-O",
+   "mecha_ko": "폰테스 O",
+   "mecha_parts": [
+    "ONE",
+    "STOP"
+   ]
   },
   {
    "source": "조조",
    "hanzi": "曹操",
    "courtesy": "孟德",
    "faction": "wei",
+   "family": "cao",
    "rule": 1,
    "split": "操 = 扌 + 喿(나무 위 새 떼의 울음)",
    "parts": [
     "HAND",
     "CRY"
    ],
-   "root": "Dachryn",
-   "suffix": "is",
-   "fantasy": "Dachrynis",
-   "fantasy_ko": "다크리니스",
-   "mecha": "Drychan",
-   "mecha_ko": "드라이칸"
+   "given": "Dachryn",
+   "given_ko": "다크린",
+   "fantasy": "Dachryn Astrowed",
+   "fantasy_ko": "다크린 아스트로웨드",
+   "mecha": "DRYCAN-H",
+   "mecha_ko": "드라이칸 H",
+   "mecha_parts": [
+    "HAND",
+    "CRY"
+   ]
   },
   {
    "source": "사마의",
    "hanzi": "司馬懿",
    "courtesy": "仲達",
    "faction": "wei",
+   "family": "sima",
    "rule": 1,
    "split": "懿 = 壹(오직 하나) + 心",
    "parts": [
     "SOLE",
     "MIND"
    ],
-   "root": "Mendosil",
-   "suffix": "an",
-   "fantasy": "Mendosilan",
-   "fantasy_ko": "멘도실란",
-   "mecha": "Soldemin",
-   "mecha_ko": "솔데민"
+   "given": "Mendosil",
+   "given_ko": "멘도실",
+   "fantasy": "Mendosil Mardente",
+   "fantasy_ko": "멘도실 마르덴테",
+   "mecha": "MELODIN-S",
+   "mecha_ko": "멜로딘 S",
+   "mecha_parts": [
+    "SOLE",
+    "MIND"
+   ]
   },
   {
    "source": "하후돈",
    "hanzi": "夏侯惇",
    "courtesy": "元讓",
    "faction": "wei",
+   "family": "xiahou",
    "rule": 1,
    "split": "惇 = 忄 + 享",
    "parts": [
     "SOUL",
     "FEAST"
    ],
-   "root": "Faustoles",
-   "suffix": "an",
-   "fantasy": "Faustolesan",
-   "fantasy_ko": "파우스톨레산",
-   "mecha": "Solufaest",
-   "mecha_ko": "솔루파에스트"
+   "given": "Faustoles",
+   "given_ko": "파우스톨레스",
+   "fantasy": "Faustoles Marselmure",
+   "fantasy_ko": "파우스톨레스 마르셀뮈어",
+   "mecha": "FAUSTEL-OS",
+   "mecha_ko": "파우스텔 OS",
+   "mecha_parts": [
+    "SOUL",
+    "FEAST"
+   ]
   },
   {
    "source": "장료",
    "hanzi": "張遼",
    "courtesy": "文遠",
    "faction": "wei",
+   "family": "zhang_yanmen",
    "rule": 1,
    "split": "遼 = 辶 + 尞(횃불)",
    "parts": [
     "ROAD",
     "FIRE"
    ],
-   "root": "Faredior",
-   "suffix": "is",
-   "fantasy": "Faredioris",
-   "fantasy_ko": "파레디오리스",
-   "mecha": "Diorfare",
-   "mecha_ko": "디오르파레"
+   "given": "Faredior",
+   "given_ko": "파레디오르",
+   "fantasy": "Faredior Belwedor",
+   "fantasy_ko": "파레디오르 벨웨도르",
+   "mecha": "FEDORIA-R",
+   "mecha_ko": "페도리아 R",
+   "mecha_parts": [
+    "ROAD",
+    "FIRE"
+   ]
   },
   {
    "source": "순욱",
    "hanzi": "荀彧",
    "courtesy": "文若",
    "faction": "wei",
+   "family": "xun",
    "rule": 1,
    "split": "彧 = 或 + 彡(가닥)",
    "parts": [
     "OR",
     "STRAND"
    ],
-   "root": "Dorstran",
-   "suffix": "is",
-   "fantasy": "Dorstranis",
-   "fantasy_ko": "도르스트라니스",
-   "mecha": "Standror",
-   "mecha_ko": "스탄드로르"
+   "given": "Dorstran",
+   "given_ko": "도르스트란",
+   "fantasy": "Dorstran Benther",
+   "fantasy_ko": "도르스트란 벤터",
+   "mecha": "DORNAST-R",
+   "mecha_ko": "도르나스트 R",
+   "mecha_parts": [
+    "OR",
+    "STRAND"
+   ]
   },
   {
    "source": "곽가",
    "hanzi": "郭嘉",
    "courtesy": "奉孝",
    "faction": "wei",
+   "family": "guo",
    "rule": 1,
    "split": "嘉 = 壴(북) + 加",
    "parts": [
     "DRUM",
     "MORE"
    ],
-   "root": "Mordumer",
-   "suffix": "ek",
-   "fantasy": "Mordumerek",
-   "fantasy_ko": "모르두메렉",
-   "mecha": "Murdorem",
-   "mecha_ko": "무르도렘"
+   "given": "Mordumer",
+   "given_ko": "모르두메르",
+   "fantasy": "Mordumer Stanfowet",
+   "fantasy_ko": "모르두메르 스탄포웻",
+   "mecha": "MURDORE-M",
+   "mecha_ko": "무르도레 M",
+   "mecha_parts": [
+    "DRUM",
+    "MORE"
+   ]
   },
   {
    "source": "허저",
    "hanzi": "許褚",
    "courtesy": "仲康",
    "faction": "wei",
+   "family": "xu_xu",
    "rule": 1,
    "split": "褚 = 衤 + 者",
    "parts": [
     "CLOTH",
     "ONE"
    ],
-   "root": "Colethon",
-   "suffix": "us",
-   "fantasy": "Colethonus",
-   "fantasy_ko": "콜레토누스",
-   "mecha": "Thelonoc",
-   "mecha_ko": "텔로녹"
+   "given": "Colethon",
+   "given_ko": "콜레톤",
+   "fantasy": "Colethon Nordowon",
+   "fantasy_ko": "콜레톤 노르도원",
+   "mecha": "COLTHEN-O",
+   "mecha_ko": "콜텐 O",
+   "mecha_parts": [
+    "CLOTH",
+    "ONE"
+   ]
   },
   {
    "source": "전위",
    "hanzi": "典韋",
    "courtesy": null,
    "faction": "wei",
+   "family": "dian",
    "rule": 2,
    "split": "韋 = 무두질한 가죽",
    "parts": [
     "HIDE",
     "TAN"
    ],
-   "root": "Thaiden",
-   "suffix": "us",
-   "fantasy": "Thaidenus",
-   "fantasy_ko": "타이데누스",
-   "mecha": "Danithe",
-   "mecha_ko": "다니테"
+   "given": "Thaiden",
+   "given_ko": "타이덴",
+   "fantasy": "Thaiden Medostek",
+   "fantasy_ko": "타이덴 메도스텍",
+   "mecha": "THADEN-I",
+   "mecha_ko": "타덴 I",
+   "mecha_parts": [
+    "HIDE",
+    "TAN"
+   ]
   },
   {
    "source": "조인",
    "hanzi": "曹仁",
    "courtesy": "子孝",
    "faction": "wei",
+   "family": "cao",
    "rule": 1,
    "split": "仁 = 人 + 二",
    "parts": [
     "MAN",
     "TWO"
    ],
-   "root": "Montaw",
-   "suffix": "is",
-   "fantasy": "Montawis",
-   "fantasy_ko": "몬타위스",
-   "mecha": "Wontam",
-   "mecha_ko": "원탐"
+   "given": "Montaw",
+   "given_ko": "몬타우",
+   "fantasy": "Montaw Astrowed",
+   "fantasy_ko": "몬타우 아스트로웨드",
+   "mecha": "WONTA-M",
+   "mecha_ko": "원타 M",
+   "mecha_parts": [
+    "MAN",
+    "TWO"
+   ]
   },
   {
    "source": "서황",
    "hanzi": "徐晃",
    "courtesy": "公明",
    "faction": "wei",
+   "family": "xu",
    "rule": 1,
    "split": "晃 = 日 + 光",
    "parts": [
     "SUN",
     "LIGHT"
    ],
-   "root": "Gilsunth",
-   "suffix": "an",
-   "fantasy": "Gilsunthan",
-   "fantasy_ko": "길순탄",
-   "mecha": "Sulnight",
-   "mecha_ko": "술나이트"
+   "given": "Gilsunth",
+   "given_ko": "길순스",
+   "fantasy": "Gilsunth Stalwerk",
+   "fantasy_ko": "길순스 스탈웨르크",
+   "mecha": "LUSTHIN-G",
+   "mecha_ko": "러스틴 G",
+   "mecha_parts": [
+    "SUN",
+    "LIGHT"
+   ]
   },
   {
    "source": "손권",
    "hanzi": "孫權",
    "courtesy": "仲謀",
    "faction": "wu",
+   "family": "sun",
    "rule": 1,
    "split": "權 = 木 + 雚(황새)",
    "parts": [
     "TREE",
     "STORK"
    ],
-   "root": "Torkester",
-   "suffix": "on",
-   "fantasy": "Torkesteron",
-   "fantasy_ko": "토르케스테론",
-   "mecha": "Kestorter",
-   "mecha_ko": "케스토르테르"
+   "given": "Torkester",
+   "given_ko": "토르케스테르",
+   "fantasy": "Torkester Selinon",
+   "fantasy_ko": "토르케스테르 셀리논",
+   "mecha": "KESTRO-TER",
+   "mecha_ko": "케스트로 TER",
+   "mecha_parts": [
+    "TREE",
+    "STORK"
+   ]
   },
   {
    "source": "손책",
    "hanzi": "孫策",
    "courtesy": "伯符",
    "faction": "wu",
+   "family": "sun",
    "rule": 1,
    "split": "策 = 竹 + 朿(가시)",
    "parts": [
     "CANE",
     "THORN"
    ],
-   "root": "Canthoren",
-   "suffix": "or",
-   "fantasy": "Canthorenor",
-   "fantasy_ko": "칸토레노르",
-   "mecha": "Nachtoren",
-   "mecha_ko": "나흐토렌"
+   "given": "Canthoren",
+   "given_ko": "칸토렌",
+   "fantasy": "Canthoren Selinon",
+   "fantasy_ko": "칸토렌 셀리논",
+   "mecha": "NORTHAC-EN",
+   "mecha_ko": "노르탁 EN",
+   "mecha_parts": [
+    "CANE",
+    "THORN"
+   ]
   },
   {
    "source": "주유",
    "hanzi": "周瑜",
    "courtesy": "公瑾",
    "faction": "wu",
+   "family": "zhou",
    "rule": 1,
    "split": "瑜 = 玉 + 兪(끄덕여 그렇다 하다)",
    "parts": [
     "GEM",
     "NOD"
    ],
-   "root": "Mondeg",
-   "suffix": "ynth",
-   "fantasy": "Mondegynth",
-   "fantasy_ko": "몬데긴스",
-   "mecha": "Domgen",
-   "mecha_ko": "돔겐"
+   "given": "Mondeg",
+   "given_ko": "몬데그",
+   "fantasy": "Mondeg Raudon",
+   "fantasy_ko": "몬데그 라우돈",
+   "mecha": "MONDE-G",
+   "mecha_ko": "몬데 G",
+   "mecha_parts": [
+    "GEM",
+    "NOD"
+   ]
   },
   {
    "source": "육손",
    "hanzi": "陸遜",
    "courtesy": "伯言",
    "faction": "wu",
+   "family": "lu",
    "rule": 1,
    "split": "遜 = 辶 + 孫(뒤를 잇는 이)",
    "parts": [
     "WALK",
     "HEIR"
    ],
-   "root": "Kelwahir",
-   "suffix": "on",
-   "fantasy": "Kelwahiron",
-   "fantasy_ko": "켈와히론",
-   "mecha": "Whalkeir",
-   "mecha_ko": "왈케이르"
+   "given": "Kelwahir",
+   "given_ko": "켈와히르",
+   "fantasy": "Kelwahir Serildan",
+   "fantasy_ko": "켈와히르 세릴단",
+   "mecha": "WHEILAR-K",
+   "mecha_ko": "웨일라르 K",
+   "mecha_parts": [
+    "WALK",
+    "HEIR"
+   ]
   },
   {
    "source": "여몽",
    "hanzi": "呂蒙",
    "courtesy": "子明",
    "faction": "wu",
+   "family": "lv_runan",
    "rule": 1,
    "split": "蒙 = 艹 + 冡(덮다)",
    "parts": [
     "HERB",
     "VEIL"
    ],
-   "root": "Belhevir",
-   "suffix": "on",
-   "fantasy": "Belheviron",
-   "fantasy_ko": "벨헤비론",
-   "mecha": "Verbheil",
-   "mecha_ko": "베르브헤일"
+   "given": "Belhevir",
+   "given_ko": "벨헤비르",
+   "fantasy": "Belhevir Wystain",
+   "fantasy_ko": "벨헤비르 위스테인",
+   "mecha": "BELHIVE-R",
+   "mecha_ko": "벨하이브 R",
+   "mecha_parts": [
+    "HERB",
+    "VEIL"
+   ]
   },
   {
    "source": "감녕",
    "hanzi": "甘寧",
    "courtesy": "興霸",
    "faction": "wu",
+   "family": "gan",
    "rule": 1,
    "split": "寧 = 宀 + 心 (+ 皿 · 丁)",
    "parts": [
     "ROOF",
     "MIND"
    ],
-   "root": "Dominfor",
-   "suffix": "on",
-   "fantasy": "Dominforon",
-   "fantasy_ko": "도민포론",
-   "mecha": "Dofromin",
-   "mecha_ko": "도프로민"
+   "given": "Dominfor",
+   "given_ko": "도민포르",
+   "fantasy": "Dominfor Trecan",
+   "fantasy_ko": "도민포르 트레칸",
+   "mecha": "DOMINO-FR",
+   "mecha_ko": "도미노 FR",
+   "mecha_parts": [
+    "ROOF",
+    "MIND"
+   ]
   },
   {
    "source": "태사자",
    "hanzi": "太史慈",
    "courtesy": "子義",
    "faction": "wu",
+   "family": "taishi",
    "rule": 1,
    "split": "慈 = 玆(검다) + 心",
    "parts": [
     "DARK",
     "HEART"
    ],
-   "root": "Thardrake",
-   "suffix": "on",
-   "fantasy": "Thardrakeon",
-   "fantasy_ko": "타르드라케온",
-   "mecha": "Thrakedar",
-   "mecha_ko": "트라케다르"
+   "given": "Thardrake",
+   "given_ko": "타르드라케",
+   "fantasy": "Thardrake Gepranet",
+   "fantasy_ko": "타르드라케 게프라넷",
+   "mecha": "THARKAD-ER",
+   "mecha_ko": "타르카드 ER",
+   "mecha_parts": [
+    "DARK",
+    "HEART"
+   ]
   },
   {
    "source": "장소",
    "hanzi": "張昭",
    "courtesy": "子布",
    "faction": "wu",
+   "family": "zhang_pengcheng",
    "rule": 1,
    "split": "昭 = 日 + 召(소리쳐 부르다)",
    "parts": [
     "SUN",
     "HAIL"
    ],
-   "root": "Sulhain",
-   "suffix": "or",
-   "fantasy": "Sulhainor",
-   "fantasy_ko": "술하이노르",
-   "mecha": "Hulsain",
-   "mecha_ko": "훌사인"
+   "given": "Sulhain",
+   "given_ko": "술하인",
+   "fantasy": "Sulhain Cadhare",
+   "fantasy_ko": "술하인 카드하레",
+   "mecha": "SULIHA-N",
+   "mecha_ko": "술리하 N",
+   "mecha_parts": [
+    "SUN",
+    "HAIL"
+   ]
   },
   {
    "source": "여포",
    "hanzi": "呂布",
    "courtesy": "奉先",
    "faction": "west",
+   "family": "lv_wuyuan",
    "rule": 1,
    "split": "布 = 𠂇(손) + 巾",
    "parts": [
     "HAND",
     "CLOTH"
    ],
-   "root": "Dolchanth",
-   "suffix": "rak",
-   "fantasy": "Dolchanthrak",
-   "fantasy_ko": "돌칸스락",
-   "mecha": "Chaldonth",
-   "mecha_ko": "칼돈스"
+   "given": "Dolchanth",
+   "given_ko": "돌칸스",
+   "fantasy": "Dolchanth Laroudar",
+   "fantasy_ko": "돌칸스 라루다르",
+   "mecha": "CHALDON-TH",
+   "mecha_ko": "칼돈 TH",
+   "mecha_parts": [
+    "HAND",
+    "CLOTH"
+   ]
   },
   {
    "source": "동탁",
    "hanzi": "董卓",
    "courtesy": "仲穎",
    "faction": "west",
+   "family": "dong",
    "rule": 1,
    "split": "卓 = 卜(점) + 早(이른 아침)",
    "parts": [
     "OMEN",
     "DAWN"
    ],
-   "root": "Mondawen",
-   "suffix": "rak",
-   "fantasy": "Mondawenrak",
-   "fantasy_ko": "몬다웬락",
-   "mecha": "Wendoman",
-   "mecha_ko": "웬도만"
+   "given": "Mondawen",
+   "given_ko": "몬다웬",
+   "fantasy": "Mondawen Dreadole",
+   "fantasy_ko": "몬다웬 드레돌",
+   "mecha": "WENDOMA-N",
+   "mecha_ko": "웬도마 N",
+   "mecha_parts": [
+    "OMEN",
+    "DAWN"
+   ]
   },
   {
    "source": "원소",
    "hanzi": "袁紹",
    "courtesy": "本初",
    "faction": "han",
+   "family": "yuan",
    "rule": 1,
    "split": "紹 = 糸(끈) + 召(소리쳐 부르다)",
    "parts": [
     "CORD",
     "HAIL"
    ],
-   "root": "Chalidor",
-   "suffix": "ia",
-   "fantasy": "Chalidoria",
-   "fantasy_ko": "칼리도리아",
-   "mecha": "Raldoich",
-   "mecha_ko": "랄도이크"
+   "given": "Chalidor",
+   "given_ko": "칼리도르",
+   "fantasy": "Chalidor Belgoron",
+   "fantasy_ko": "칼리도르 벨고론",
+   "mecha": "CHALDOR-I",
+   "mecha_ko": "칼도르 I",
+   "mecha_parts": [
+    "CORD",
+    "HAIL"
+   ]
   },
   {
    "source": "초선",
    "hanzi": "貂蟬",
    "courtesy": null,
    "faction": "han",
+   "family": "diao",
    "rule": 1,
    "split": "蟬 = 虫 + 單",
    "parts": [
     "WORM",
     "LONE"
    ],
-   "root": "Morlowen",
-   "suffix": "ia",
-   "fantasy": "Morlowenia",
-   "fantasy_ko": "모를로웨니아",
-   "mecha": "Lowermon",
-   "mecha_ko": "로웨르몬"
+   "given": "Morlowen",
+   "given_ko": "모를로웬",
+   "fantasy": "Morlowen Tarmen",
+   "fantasy_ko": "모를로웬 타르멘",
+   "mecha": "MORWEN-LO",
+   "mecha_ko": "모르웬 LO",
+   "mecha_parts": [
+    "WORM",
+    "LONE"
+   ]
   },
   {
    "source": "장각",
    "hanzi": "張角",
    "courtesy": null,
    "faction": "turban",
+   "family": "zhang_julu",
    "rule": 2,
    "split": "角 = 뿔 · 모서리",
    "parts": [
     "HORN",
     "EDGE"
    ],
-   "root": "Gedhoren",
-   "suffix": "ath",
-   "fantasy": "Gedhorenath",
-   "fantasy_ko": "게드호레나스",
-   "mecha": "Rhodegen",
-   "mecha_ko": "로데겐"
+   "given": "Gedhoren",
+   "given_ko": "게드호렌",
+   "fantasy": "Gedhoren Celdrear",
+   "fantasy_ko": "게드호렌 셀드레아르",
+   "mecha": "RHODEN-GE",
+   "mecha_ko": "로덴 GE",
+   "mecha_parts": [
+    "HORN",
+    "EDGE"
+   ]
   },
   {
    "source": "화타",
    "hanzi": "華佗",
    "courtesy": "元化",
    "faction": "han",
+   "family": "hua",
    "rule": 1,
    "split": "佗 = 亻 + 它(뱀)",
    "parts": [
     "HUMAN",
     "ASP"
    ],
-   "root": "Shumapan",
-   "suffix": "ia",
-   "fantasy": "Shumapania",
-   "fantasy_ko": "슈마파니아",
-   "mecha": "Sumphana",
-   "mecha_ko": "숨파나"
+   "given": "Shumapan",
+   "given_ko": "슈마판",
+   "fantasy": "Shumapan Wolfer",
+   "fantasy_ko": "슈마판 울페르",
+   "mecha": "SUMPHA-NA",
+   "mecha_ko": "숨파 NA",
+   "mecha_parts": [
+    "HUMAN",
+    "ASP"
+   ]
   }
  ]
 }
