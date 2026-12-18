@@ -192,10 +192,10 @@
    "split": "趙 = 走 + 肖(닮다)",
    "parts": [
     "RUN",
-    "LIKE"
+    "SIMILAR"
    ],
-   "name": "Kerulin",
-   "ko": "케룰린",
+   "name": "Luminarris",
+   "ko": "루미나리스",
    "motto": "Curre Ut Maiores.",
    "motto_ko": "선조를 닮아 달려라."
   },
@@ -791,9 +791,9 @@
    ],
    "given": "Arsiyan",
    "given_ko": "아르시안",
-   "fantasy": "Arsiyan Kerulin",
-   "fantasy_ko": "아르시안 케룰린",
-   "initials": "A.K.",
+   "fantasy": "Arsiyan Luminarris",
+   "fantasy_ko": "아르시안 루미나리스",
+   "initials": "A.L.",
    "class": "은빛 용기사 · 창술사",
    "weapon": "morrhin",
    "mecha": "RAYSIA-N",

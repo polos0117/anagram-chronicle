@@ -9,7 +9,7 @@ FAMILIES = """
 張|zhang_pengcheng|張 = 弓 + 長(우두머리)|1|ARC+HEAD|Cadhare|카드하레
 張|zhang_julu|張 = 弓 + 長(어른)|1|ARC+ELDER|Celdrear|셀드레아르
 諸葛|zhuge|諸(모두) + 葛(칡덩굴)|1|ALL+VINE|Avellin|아벨린
-趙|zhao|趙 = 走 + 肖(닮다)|1|RUN+LIKE|Kerulin|케룰린
+趙|zhao|趙 = 走 + 肖(닮다)|1|RUN+SIMILAR|Luminarris|루미나리스
 馬|ma|馬 = 갈기와 꼬리를 그린 글자|2|MANE+TAIL|Talamein|탈라메인
 黃|huang|黃 = 누른빛|2|AMBER|Embar|엠바르
 姜|jiang|姜 = 羊 + 女|1|EWE+LADY|Wyedale|와이데일

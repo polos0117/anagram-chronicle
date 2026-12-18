@@ -37,11 +37,11 @@
 - **가문 모토:** *Vitis Omnia Tenet.* — 덩굴은 모든 것을 붙든다.
 - **무기:** Fenwaith · 펜웨이스 (흰 깃 부채 · 원본 白羽扇) — 白 + 扇 → `WHITE + FAN`
 
-### Arsiyan Kerulin · 아르시안 케룰린
-- **원본:** 조운 (趙雲 · 자 子龍) | **인장:** `A.K.` | **메카 호출명:** RAYSIA-N (레이시아 N)
+### Arsiyan Luminarris · 아르시안 루미나리스
+- **원본:** 조운 (趙雲 · 자 子龍) | **인장:** `A.L.` | **메카 호출명:** RAYSIA-N (레이시아 N)
 - **클래스:** 은빛 용기사 · 창술사
 - **이름 `Arsiyan`:** 雲 = 雨 + 云 → `RAIN + SAY`
-- **성 `Kerulin`:** 趙 = 走 + 肖(닮다) → `RUN + LIKE`
+- **성 `Luminarris`:** 趙 = 走 + 肖(닮다) → `RUN + SIMILAR`
 - **가문 모토:** *Curre Ut Maiores.* — 선조를 닮아 달려라.
 - **무기:** Morrhin · 모르힌 (창 · 원본 涯角槍) — 涯(가장자리) + 角 → `RIM + HORN`
 
@@ -277,7 +277,7 @@
 | 메이로웨 | **Gwin Dorwier** | 그윈 도르위어 | `G.D.` | AETHER-F | 관우 (關羽) | `WING` / `ROD+WIRE` |
 | 메이로웨 | **Falyros Glancor** | 팔리로스 글란코르 | `F.G.` | SOLFAR-Y | 장비 (張飛) | `FLY+SOAR` / `ARC+LONG` |
 | 메이로웨 | **Shien Avellin** | 시엔 아벨린 | `S.A.` | RIANDA-T | 제갈량 (諸葛亮) | `SHINE` / `ALL+VINE` |
-| 메이로웨 | **Arsiyan Kerulin** | 아르시안 케룰린 | `A.K.` | RAYSIA-N | 조운 (趙雲) | `RAIN+SAY` / `RUN+LIKE` |
+| 메이로웨 | **Arsiyan Luminarris** | 아르시안 루미나리스 | `A.L.` | RAYSIA-N | 조운 (趙雲) | `RAIN+SAY` / `RUN+SIMILAR` |
 | 메이로웨 | **Cullarn Talamein** | 쿨라른 탈라메인 | `C.T.` | CULLAN-R | 마초 (馬超) | `RUN+CALL` / `MANE+TAIL` |
 | 메이로웨 | **Mithraed Embar** | 미스라에드 엠바르 | `M.E.` | MITHRA-ED | 황충 (黃忠) | `MID+HEART` / `AMBER` |
 | 메이로웨 | **Tiberid Wyedale** | 티베리드 와이데일 | `T.W.` | TIBIRE-D | 강유 (姜維) | `TIE+BIRD` / `EWE+LADY` |
