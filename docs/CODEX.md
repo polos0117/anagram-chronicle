@@ -73,10 +73,10 @@
 - **성 `Kedrande`:** 龐 = 广(굴 · 집) + 龍 → `DEN + DRAKE`
 - **가문 모토:** *In Antro Draco Vigilat.* — 굴 속에서 용은 깨어 있다.
 
-### Athelon Weavertale · 아텔론 위버테일
-- **원본:** 법정 (法正 · 자 孝直) | **인장:** `A.W.` | **메카 호출명:** LETHAN-O (레탄 O)
+### Thelona Weavertale · 텔로나 위버테일
+- **원본:** 법정 (法正 · 자 孝直) | **인장:** `T.W.` | **메카 호출명:** LETHAN-O (레탄 O)
 - **클래스:** 율법 마도사 · 냉혹한 책사
-- **이름 `Athelon`:** 正 = 一 + 止(멈추다) → `ONE + HALT`
+- **이름 `Thelona`:** 正 = 一 + 止(멈추다) → `ONE + HALT`
 - **성 `Weavertale`:** 法 = 氵 + 去(떠나다) → `WATER + LEAVE`
 - **가문 모토:** *Aqua It, Lex Manet.* — 물은 가고, 법은 남는다.
 
@@ -282,7 +282,7 @@
 | 메이로웨 | **Mithraed Embar** | 미스라에드 엠바르 | `M.E.` | MITHRA-ED | 황충 (黃忠) | `MID+HEART` / `AMBER` |
 | 메이로웨 | **Tiberid Wyedale** | 티베리드 와이데일 | `T.W.` | TIBIRE-D | 강유 (姜維) | `TIE+BIRD` / `EWE+LADY` |
 | 메이로웨 | **Lutfiel Kedrande** | 루트필 케드란데 | `L.K.` | FLUITE-L | 방통 (龐統) | `TIE+FULL` / `DEN+DRAKE` |
-| 메이로웨 | **Athelon Weavertale** | 아텔론 위버테일 | `A.W.` | LETHAN-O | 법정 (法正) | `ONE+HALT` / `WATER+LEAVE` |
+| 메이로웨 | **Thelona Weavertale** | 텔로나 위버테일 | `T.W.` | LETHAN-O | 법정 (法正) | `ONE+HALT` / `WATER+LEAVE` |
 | 윈터고 | **Dachryn Draeg** | 다크린 드레그 | `D.D.` | DRYCAN-H | 조조 (曹操) | `HAND+CRY` / `GRADE` |
 | 윈터고 | **Mendosil Aurelmer** | 멘도실 아우렐메르 | `M.A.` | MELODIN-S | 사마의 (司馬懿) | `SOLE+MIND` / `RULE+MARE` |
 | 윈터고 | **Faustoles Marselmure** | 파우스톨레스 마르셀뮈어 | `F.M.` | FAUSTEL-OS | 하후돈 (夏侯惇) | `SOUL+FEAST` / `SUMMER+EARL` |
