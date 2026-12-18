@@ -152,8 +152,8 @@
     "ARC",
     "HEAD"
    ],
-   "name": "Cadhare",
-   "ko": "카드하레",
+   "name": "Chardea",
+   "ko": "카르데아",
    "motto": "Caput Arcum Regit.",
    "motto_ko": "머리가 활을 다스린다."
   },
@@ -277,7 +277,7 @@
     "GRADE"
    ],
    "name": "Draeg",
-   "ko": "드래그",
+   "ko": "드레그",
    "motto": "Gradatim Ad Summum.",
    "motto_ko": "한 단씩, 꼭대기까지."
   },
@@ -946,7 +946,7 @@
    "given": "Dachryn",
    "given_ko": "다크린",
    "fantasy": "Dachryn Draeg",
-   "fantasy_ko": "다크린 드래그",
+   "fantasy_ko": "다크린 드레그",
    "initials": "D.D.",
    "class": "제국의 여제 · 암흑 성기사",
    "weapon": "kelsyan",
@@ -1154,7 +1154,7 @@
    "given": "Tamwon",
    "given_ko": "탐원",
    "fantasy": "Tamwon Draeg",
-   "fantasy_ko": "탐원 드래그",
+   "fantasy_ko": "탐원 드레그",
    "initials": "T.D.",
    "class": "철벽의 방패 기사",
    "weapon": null,
@@ -1387,8 +1387,8 @@
    ],
    "given": "Sulhain",
    "given_ko": "술하인",
-   "fantasy": "Sulhain Cadhare",
-   "fantasy_ko": "술하인 카드하레",
+   "fantasy": "Sulhain Chardea",
+   "fantasy_ko": "술하인 카르데아",
    "initials": "S.C.",
    "class": "군도의 원로 · 내정 대신",
    "weapon": null,

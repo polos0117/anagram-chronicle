@@ -25,6 +25,7 @@
 - **조각 낱말이 그대로 보이면 안 된다**(「Chandry」 속 HAND).
 - **짧은 낱말로.** 조각 글자를 더해 이름은 네~아홉 자가 좋다. J · Q · X · Z 는 피한다.
 - 이름마다 **한글로 읽는 법**을 같이 적는다(`given_ko` · `fantasy_ko` · `mecha_ko`). 읽는 법이 어색하면 다시 배열한다.
+- **영어 낱말 둘로 읽히는 성도 좋다**(사용자 2026-12-18 「브론즈비어드나 윈드러너 같아서 이런 성씨도 괜찮은데」) — Weavertale(WATER + LEAVE) · Everose(OVERSEE). 보이는 낱말이 **조각 낱말만 아니면** 된다.
 - 낱말 고르기가 이름을 크게 바꾼다(羽 — WING 이냐 FEATHER 냐). 마음에 안 들면 배열보다 **낱말부터** 바꿔 본다.
 
 ### 파자가 안 될 때 — 둘째 규칙
@@ -37,7 +38,7 @@
 나라 이름도 같은 차례로 짓는다(`tools/build.py` 의 `FACTIONS`) — 蜀 = 目 + 虫 → EYE + WORM → Meyrowe(메이로웨 맹약). 어미 표는 없다.
 
 ## 3. 가문명(성)
-성씨 표는 `tools/build.py` 의 `FAMILIES`. **성이 같아도 다른 가문이면 파자를 달리 읽어 다른 성을 준다** — 張 넷: 탁군 장비 ARC + LONG → Glancor, 안문 장료 BOW + ELDER → Belwedor, 팽성 장소 ARC + HEAD → Cadhare, 거록 장각 ARC + ELDER → Celdrear. 실제 친족(조조 · 조인, 손책 · 손권)은 같은 성을 쓴다. 본적 · 종족은 세계 편에서 잇는다.
+성씨 표는 `tools/build.py` 의 `FAMILIES`. **성이 같아도 다른 가문이면 파자를 달리 읽어 다른 성을 준다** — 張 넷: 탁군 장비 ARC + LONG → Glancor, 안문 장료 BOW + ELDER → Belwedor, 팽성 장소 ARC + HEAD → Chardea, 거록 장각 ARC + ELDER → Celdrear. 실제 친족(조조 · 조인, 손책 · 손권)은 같은 성을 쓴다. 본적 · 종족은 세계 편에서 잇는다.
 
 ## 3-1. 도감 한 장의 틀(사용자 2026-12-18 「추천방향으로」)
 인물 한 장 = 판타지 이름 · 읽는 법 · **인장**(이름과 성의 첫 글자 — G.D.) · 메카 호출명 · 클래스 · 이름과 성의 비밀 · **가문 모토** · 무기. 사람이 읽는 판은 [CODEX.md](CODEX.md)(`tools/build.py` 가 짓는다).

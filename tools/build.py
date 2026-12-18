@@ -6,7 +6,7 @@ FAMILIES = """
 關|guan|關 = 門 안의 빗장 + 그것을 꿰는 줄|1|ROD+WIRE|Dorwier|도르위어
 張|zhang_zhuo|張 = 弓 + 長(길다)|1|ARC+LONG|Glancor|글란코르
 張|zhang_yanmen|張 = 弓 + 長(어른)|1|BOW+ELDER|Belwedor|벨웨도르
-張|zhang_pengcheng|張 = 弓 + 長(우두머리)|1|ARC+HEAD|Cadhare|카드하레
+張|zhang_pengcheng|張 = 弓 + 長(우두머리)|1|ARC+HEAD|Chardea|카르데아
 張|zhang_julu|張 = 弓 + 長(어른)|1|ARC+ELDER|Celdrear|셀드레아르
 諸葛|zhuge|諸(모두) + 葛(칡덩굴)|1|ALL+VINE|Avellin|아벨린
 趙|zhao|趙 = 走 + 肖(닮다)|1|RUN+SIMILAR|Luminarris|루미나리스
@@ -15,7 +15,7 @@ FAMILIES = """
 姜|jiang|姜 = 羊 + 女|1|EWE+LADY|Wyedale|와이데일
 龐|pang|龐 = 广(굴 · 집) + 龍|1|DEN+DRAKE|Kedrande|케드란데
 法|fa|法 = 氵 + 去(떠나다)|1|WATER+LEAVE|Weavertale|위버테일
-曹|cao|曹 = 무리 · 벼슬의 등급|2|GRADE|Draeg|드래그
+曹|cao|曹 = 무리 · 벼슬의 등급|2|GRADE|Draeg|드레그
 司馬|sima|司(맡아 다스리다) + 馬|1|RULE+MARE|Aurelmer|아우렐메르
 夏侯|xiahou|夏(여름) + 侯(제후)|1|SUMMER+EARL|Marselmure|마르셀뮈어
 荀|xun|荀 = 艹 + 旬(열흘)|1|HERB+TEN|Benther|벤터
