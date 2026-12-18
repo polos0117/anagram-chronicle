@@ -19,9 +19,9 @@ FAMILIES = """
 司馬|sima|司(맡아 다스리다) + 馬|1|RULE+MARE|Aurelmer|아우렐메르
 夏侯|xiahou|夏(여름) + 侯(제후)|1|SUMMER+EARL|Marselmure|마르셀뮈어
 荀|xun|荀 = 艹 + 旬(열흘)|1|HERB+TEN|Benther|벤터
-郭|guo|郭 = 享 + 阝(고을)|1|FEAST+TOWN|Stanfowet|스탄포웻
+郭|guo|郭 = 享 + 阝(고을)|1|FEAST+TOWN|Stonewaft|스톤와프트
 許|xu_xu|許 = 言 + 午|1|TALK+NOON|Kantolon|칸톨론
-典|dian|典 = 冊 + 丌(받침대)|1|TOME+DESK|Medostek|메도스텍
+典|dian|典 = 冊 + 丌(받쳐 올리는 단)|1|TOME+DAIS|Modestia|모데스티아
 徐|xu|徐 = 彳 + 余(남다 · 쉬다)|1|WALK+REST|Stalwerk|스탈웨르크
 孫|sun|孫 = 子 + 系(잇는 줄)|1|SON+LINE|Selinon|셀리논
 周|zhou|周 = 두루 · 둘레|2|AROUND|Raudon|라우돈
@@ -29,7 +29,7 @@ FAMILIES = """
 呂|lv_runan|呂 = 口 + 口|1|TWIN+SAY|Wystain|위스테인
 呂|lv_wuyuan|呂 = 口 + 口|1|DUAL+ROAR|Laroudar|라루다르
 甘|gan|甘 = 달다|2|NECTAR|Trecan|트레칸
-太史|taishi|太(크다) + 史(붓을 든 이)|1|GREAT+PEN|Gepranet|게프라넷
+太史|taishi|太(크다) + 史(전해 온 기록)|1|VAST+LORE|Valestor|발레스토르
 董|dong|董 = 감독하다 · 살피다|2|OVERSEE|Everose|에버로즈
 袁|yuan|袁 = 긴 옷|2|ROBE+LONG|Belgoron|벨고론
 貂|diao|貂 = 담비|2|MARTEN|Tarmen|타르멘
@@ -116,7 +116,7 @@ xiahou|Aestas Nobis Servit.|여름은 우리를 섬긴다.
 xun|Decem Dies, Una Herba.|열흘에 풀 한 포기.
 guo|Intra Muros Epulae.|성벽 안에 잔치가 있다.
 xu_xu|Verbum Meridie Datum.|한낮에 준 말.
-dian|Liber Apertus, Manus Parata.|책은 펼쳐져 있고, 손은 준비되어 있다.
+dian|Liber In Alto Positus.|책은 높은 단에 놓인다.
 xu|Lente Gradere, Tuto Quiesce.|천천히 걷고, 편히 쉰다.
 sun|Linea Non Rumpitur.|핏줄은 끊기지 않는다.
 zhou|Circum Omnia, Intra Nos.|모든 것을 두르고, 우리는 그 안에.
@@ -124,7 +124,7 @@ lu|Terra Surgit.|땅은 솟는다.
 lv_runan|Duo Ora, Una Vox.|입은 둘, 목소리는 하나.
 lv_wuyuan|Bis Rugimus.|우리는 두 번 포효한다.
 gan|Dulce Post Procellam.|폭풍 뒤의 단맛.
-taishi|Calamus Magna Scribit.|붓은 큰 일을 적는다.
+taishi|Vasta Est Memoria Nostra.|우리의 기억은 넓다.
 dong|Nihil Nos Fugit.|아무것도 우리 눈을 벗어나지 못한다.
 yuan|Vestis Longa, Umbra Longior.|옷자락은 길고, 그림자는 더 길다.
 diao|Parva Bestia, Acuti Dentes.|작은 짐승, 날카로운 이빨.

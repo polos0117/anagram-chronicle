@@ -119,11 +119,11 @@
 - **성 `Benther`:** 荀 = 艹 + 旬(열흘) → `HERB + TEN`
 - **가문 모토:** *Decem Dies, Una Herba.* — 열흘에 풀 한 포기.
 
-### Grimaund Stanfowet · 그리마운드 스탄포웻
+### Grimaund Stonewaft · 그리마운드 스톤와프트
 - **원본:** 곽가 (郭嘉 · 자 奉孝) | **인장:** `G.S.` | **메카 호출명:** MARDUIN-G (마르두인 G)
 - **클래스:** 요절한 천재 · 점성 책사
 - **이름 `Grimaund`:** 嘉 = 壴(북) + 加(더하다) → `DRUM + GAIN`
-- **성 `Stanfowet`:** 郭 = 享 + 阝(고을) → `FEAST + TOWN`
+- **성 `Stonewaft`:** 郭 = 享 + 阝(고을) → `FEAST + TOWN`
 - **가문 모토:** *Intra Muros Epulae.* — 성벽 안에 잔치가 있다.
 
 ### Colethon Kantolon · 콜레톤 칸톨론
@@ -133,12 +133,12 @@
 - **성 `Kantolon`:** 許 = 言 + 午 → `TALK + NOON`
 - **가문 모토:** *Verbum Meridie Datum.* — 한낮에 준 말.
 
-### Thaiden Medostek · 타이덴 메도스텍
+### Thaiden Modestia · 타이덴 모데스티아
 - **원본:** 전위 (典韋) | **인장:** `T.M.` | **메카 호출명:** THADEN-I (타덴 I)
 - **클래스:** 쌍극의 호위 · 문지기
 - **이름 `Thaiden`:** 韋 = 무두질한 가죽 → `HIDE + TAN`
-- **성 `Medostek`:** 典 = 冊 + 丌(받침대) → `TOME + DESK`
-- **가문 모토:** *Liber Apertus, Manus Parata.* — 책은 펼쳐져 있고, 손은 준비되어 있다.
+- **성 `Modestia`:** 典 = 冊 + 丌(받쳐 올리는 단) → `TOME + DAIS`
+- **가문 모토:** *Liber In Alto Positus.* — 책은 높은 단에 놓인다.
 - **무기:** Ardoulin · 아르둘린 (한 쌍의 쇠 미늘창 · 원본 雙鐵戟) — 雙 + 鐵 → `DUAL + IRON`
 
 ### Tamwon Draeg · 탐원 드레그
@@ -201,12 +201,12 @@
 - **가문 모토:** *Dulce Post Procellam.* — 폭풍 뒤의 단맛.
 - **무기:** Lourgeld · 루르겔드 (방울 · 원본 鈴) — 鈴 = 金 + 令 → `GOLD + RULE`
 
-### Kaldorus Gepranet · 칼도루스 게프라넷
-- **원본:** 태사자 (太史慈 · 자 子義) | **인장:** `K.G.` | **메카 호출명:** SKALDOR-U (스칼도르 U)
+### Kaldorus Valestor · 칼도루스 발레스토르
+- **원본:** 태사자 (太史慈 · 자 子義) | **인장:** `K.V.` | **메카 호출명:** SKALDOR-U (스칼도르 U)
 - **클래스:** 쌍극의 궁기사 · 약속의 수호자
 - **이름 `Kaldorus`:** 慈 = 玆(검다) + 心 → `DARK + SOUL`
-- **성 `Gepranet`:** 太(크다) + 史(붓을 든 이) → `GREAT + PEN`
-- **가문 모토:** *Calamus Magna Scribit.* — 붓은 큰 일을 적는다.
+- **성 `Valestor`:** 太(크다) + 史(전해 온 기록) → `VAST + LORE`
+- **가문 모토:** *Vasta Est Memoria Nostra.* — 우리의 기억은 넓다.
 
 ### Sulhain Chardea · 술하인 카르데아
 - **원본:** 장소 (張昭 · 자 子布) | **인장:** `S.C.` | **메카 호출명:** SULIHA-N (술리하 N)
@@ -288,9 +288,9 @@
 | 윈터고 | **Faustoles Marselmure** | 파우스톨레스 마르셀뮈어 | `F.M.` | FAUSTEL-OS | 하후돈 (夏侯惇) | `SOUL+FEAST` / `SUMMER+EARL` |
 | 윈터고 | **Faredior Belwedor** | 파레디오르 벨웨도르 | `F.B.` | FEDORIA-R | 장료 (張遼) | `ROAD+FIRE` / `BOW+ELDER` |
 | 윈터고 | **Dorstran Benther** | 도르스트란 벤터 | `D.B.` | DORNAST-R | 순욱 (荀彧) | `OR+STRAND` / `HERB+TEN` |
-| 윈터고 | **Grimaund Stanfowet** | 그리마운드 스탄포웻 | `G.S.` | MARDUIN-G | 곽가 (郭嘉) | `DRUM+GAIN` / `FEAST+TOWN` |
+| 윈터고 | **Grimaund Stonewaft** | 그리마운드 스톤와프트 | `G.S.` | MARDUIN-G | 곽가 (郭嘉) | `DRUM+GAIN` / `FEAST+TOWN` |
 | 윈터고 | **Colethon Kantolon** | 콜레톤 칸톨론 | `C.K.` | COLTHEN-O | 허저 (許褚) | `CLOTH+ONE` / `TALK+NOON` |
-| 윈터고 | **Thaiden Medostek** | 타이덴 메도스텍 | `T.M.` | THADEN-I | 전위 (典韋) | `HIDE+TAN` / `TOME+DESK` |
+| 윈터고 | **Thaiden Modestia** | 타이덴 모데스티아 | `T.M.` | THADEN-I | 전위 (典韋) | `HIDE+TAN` / `TOME+DAIS` |
 | 윈터고 | **Tamwon Draeg** | 탐원 드레그 | `T.D.` | WONTA-M | 조인 (曹仁) | `MAN+TWO` / `GRADE` |
 | 윈터고 | **Hulsting Stalwerk** | 훌스팅 스탈웨르크 | `H.S.` | LUSTHIN-G | 서황 (徐晃) | `SUN+LIGHT` / `WALK+REST` |
 | 리쿠르드 | **Torkester Selinon** | 토르케스테르 셀리논 | `T.S.` | KESTRO-TER | 손권 (孫權) | `TREE+STORK` / `SON+LINE` |
@@ -299,7 +299,7 @@
 | 리쿠르드 | **Kelwahir Serildan** | 켈와히르 세릴단 | `K.S.` | WHEILAR-K | 육손 (陸遜) | `WALK+HEIR` / `LAND+RISE` |
 | 리쿠르드 | **Belhevir Wystain** | 벨헤비르 위스테인 | `B.W.` | BELHIVE-R | 여몽 (呂蒙) | `HERB+VEIL` / `TWIN+SAY` |
 | 리쿠르드 | **Dominfor Trecan** | 도민포르 트레칸 | `D.T.` | DOMINO-FR | 감녕 (甘寧) | `ROOF+MIND` / `NECTAR` |
-| 리쿠르드 | **Kaldorus Gepranet** | 칼도루스 게프라넷 | `K.G.` | SKALDOR-U | 태사자 (太史慈) | `DARK+SOUL` / `GREAT+PEN` |
+| 리쿠르드 | **Kaldorus Valestor** | 칼도루스 발레스토르 | `K.V.` | SKALDOR-U | 태사자 (太史慈) | `DARK+SOUL` / `VAST+LORE` |
 | 리쿠르드 | **Sulhain Chardea** | 술하인 카르데아 | `S.C.` | SULIHA-N | 장소 (張昭) | `SUN+HAIL` / `ARC+HEAD` |
 | 코스트월 | **Martloch Laroudar** | 마르틀로크 라루다르 | `M.L.` | TORCHAL-M | 여포 (呂布) | `ARM+CLOTH` / `DUAL+ROAR` |
 | 코스트월 | **Domnawen Everose** | 돔나웬 에버로즈 | `D.E.` | WENDOMA-N | 동탁 (董卓) | `OMEN+DAWN` / `OVERSEE` |

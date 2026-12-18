@@ -332,8 +332,8 @@
     "FEAST",
     "TOWN"
    ],
-   "name": "Stanfowet",
-   "ko": "스탄포웻",
+   "name": "Stonewaft",
+   "ko": "스톤와프트",
    "motto": "Intra Muros Epulae.",
    "motto_ko": "성벽 안에 잔치가 있다."
   },
@@ -355,15 +355,15 @@
    "key": "dian",
    "hanzi": "典",
    "rule": 1,
-   "split": "典 = 冊 + 丌(받침대)",
+   "split": "典 = 冊 + 丌(받쳐 올리는 단)",
    "parts": [
     "TOME",
-    "DESK"
+    "DAIS"
    ],
-   "name": "Medostek",
-   "ko": "메도스텍",
-   "motto": "Liber Apertus, Manus Parata.",
-   "motto_ko": "책은 펼쳐져 있고, 손은 준비되어 있다."
+   "name": "Modestia",
+   "ko": "모데스티아",
+   "motto": "Liber In Alto Positus.",
+   "motto_ko": "책은 높은 단에 놓인다."
   },
   {
    "key": "xu",
@@ -465,15 +465,15 @@
    "key": "taishi",
    "hanzi": "太史",
    "rule": 1,
-   "split": "太(크다) + 史(붓을 든 이)",
+   "split": "太(크다) + 史(전해 온 기록)",
    "parts": [
-    "GREAT",
-    "PEN"
+    "VAST",
+    "LORE"
    ],
-   "name": "Gepranet",
-   "ko": "게프라넷",
-   "motto": "Calamus Magna Scribit.",
-   "motto_ko": "붓은 큰 일을 적는다."
+   "name": "Valestor",
+   "ko": "발레스토르",
+   "motto": "Vasta Est Memoria Nostra.",
+   "motto_ko": "우리의 기억은 넓다."
   },
   {
    "key": "dong",
@@ -1075,8 +1075,8 @@
    ],
    "given": "Grimaund",
    "given_ko": "그리마운드",
-   "fantasy": "Grimaund Stanfowet",
-   "fantasy_ko": "그리마운드 스탄포웻",
+   "fantasy": "Grimaund Stonewaft",
+   "fantasy_ko": "그리마운드 스톤와프트",
    "initials": "G.S.",
    "class": "요절한 천재 · 점성 책사",
    "weapon": null,
@@ -1127,8 +1127,8 @@
    ],
    "given": "Thaiden",
    "given_ko": "타이덴",
-   "fantasy": "Thaiden Medostek",
-   "fantasy_ko": "타이덴 메도스텍",
+   "fantasy": "Thaiden Modestia",
+   "fantasy_ko": "타이덴 모데스티아",
    "initials": "T.M.",
    "class": "쌍극의 호위 · 문지기",
    "weapon": "ardoulin",
@@ -1361,9 +1361,9 @@
    ],
    "given": "Kaldorus",
    "given_ko": "칼도루스",
-   "fantasy": "Kaldorus Gepranet",
-   "fantasy_ko": "칼도루스 게프라넷",
-   "initials": "K.G.",
+   "fantasy": "Kaldorus Valestor",
+   "fantasy_ko": "칼도루스 발레스토르",
+   "initials": "K.V.",
    "class": "쌍극의 궁기사 · 약속의 수호자",
    "weapon": null,
    "mecha": "SKALDOR-U",
