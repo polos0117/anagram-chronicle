@@ -32,7 +32,7 @@ for (const c of D.characters) {
 }
 const ini = {};
 for (const c of D.characters) { (ini[c.initials] = ini[c.initials] || []).push(c.source); if (!c.class) err.push(c.source + ' 클래스가 없다'); if (c.weapon && !D.weapons.some(w => w.key === c.weapon)) err.push(c.source + ' 무기 열쇠 ' + c.weapon + ' 가 무기 표에 없다'); }
-for (const k in ini) if (ini[k].length > 1) warn.push('인장 ' + k + ' 가 겹친다(' + ini[k].join(' · ') + ')');
+/* 인장은 겹쳐도 된다(사용자 2026-12-18 「인장은 그냥 겹쳐도 무시하게」) */
 for (const f of D.families) if (!f.motto || !f.motto_ko) err.push('가문 ' + f.hanzi + '(' + f.key + ') 모토가 없다');
 for (const [what, list] of [['세력', D.factions], ['무기', D.weapons]]) for (const x of list) {
   const at = what + ' ' + (x.hanzi || x.source);
