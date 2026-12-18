@@ -1,0 +1,584 @@
+{
+ "version": 1,
+ "note": "아나그램 크로니클 인물 표 — tools/build.py 가 짓는다(손으로 고치지 않는다). 규칙은 docs/RULES.md, 검사는 node tools/check.cjs",
+ "suffixes": {
+  "shu": [
+   "ion",
+   "dor",
+   "iel",
+   "riel"
+  ],
+  "wei": [
+   "is",
+   "an",
+   "ek",
+   "us",
+   "k"
+  ],
+  "wu": [
+   "on",
+   "ynth",
+   "or"
+  ],
+  "west": [
+   "gar",
+   "grim",
+   "rak"
+  ],
+  "han": [
+   "ius",
+   "ian",
+   "ia"
+  ],
+  "turban": [
+   "ath",
+   "iel",
+   "oth"
+  ]
+ },
+ "characters": [
+  {
+   "source": "유비",
+   "hanzi": "劉備",
+   "courtesy": "玄德",
+   "faction": "shu",
+   "rule": 2,
+   "split": "備 = 갖추다 · 모두",
+   "parts": [
+    "READY",
+    "ALL"
+   ],
+   "root": "Layadrel",
+   "suffix": "ion",
+   "fantasy": "Layadrelion",
+   "mecha": "Dellarya"
+  },
+  {
+   "source": "관우",
+   "hanzi": "關羽",
+   "courtesy": "雲長",
+   "faction": "shu",
+   "rule": 2,
+   "split": "羽 = 깃",
+   "parts": [
+    "FEATHER"
+   ],
+   "root": "Faereth",
+   "suffix": "iel",
+   "fantasy": "Faerethiel",
+   "mecha": "Hetfaer"
+  },
+  {
+   "source": "장비",
+   "hanzi": "張飛",
+   "courtesy": "益德",
+   "faction": "shu",
+   "rule": 2,
+   "split": "飛 = 날다 · 솟다",
+   "parts": [
+    "FLY",
+    "SOAR"
+   ],
+   "root": "Falyros",
+   "suffix": "dor",
+   "fantasy": "Falyrosdor",
+   "mecha": "Sarfloy"
+  },
+  {
+   "source": "제갈량",
+   "hanzi": "諸葛亮",
+   "courtesy": "孔明",
+   "faction": "shu",
+   "rule": 1,
+   "split": "亮 = 高(높은 누각) + 儿(사람)",
+   "parts": [
+    "TOWER",
+    "MAN"
+   ],
+   "root": "Morwenta",
+   "suffix": "iel",
+   "fantasy": "Morwentaiel",
+   "mecha": "Wantmore"
+  },
+  {
+   "source": "조운",
+   "hanzi": "趙雲",
+   "courtesy": "子龍",
+   "faction": "shu",
+   "rule": 1,
+   "split": "雲 = 雨 + 云",
+   "parts": [
+    "RAIN",
+    "SAY"
+   ],
+   "root": "Arsiyan",
+   "suffix": "dor",
+   "fantasy": "Arsiyandor",
+   "mecha": "Sairyan"
+  },
+  {
+   "source": "마초",
+   "hanzi": "馬超",
+   "courtesy": "孟起",
+   "faction": "shu",
+   "rule": 1,
+   "split": "超 = 走 + 召",
+   "parts": [
+    "RUN",
+    "CALL"
+   ],
+   "root": "Cullarn",
+   "suffix": "ion",
+   "fantasy": "Cullarnion",
+   "mecha": "Luncarl"
+  },
+  {
+   "source": "황충",
+   "hanzi": "黃忠",
+   "courtesy": "漢升",
+   "faction": "shu",
+   "rule": 1,
+   "split": "忠 = 中 + 心",
+   "parts": [
+    "MID",
+    "HEART"
+   ],
+   "root": "Mithraed",
+   "suffix": "ion",
+   "fantasy": "Mithraedion",
+   "mecha": "Redmitha"
+  },
+  {
+   "source": "강유",
+   "hanzi": "姜維",
+   "courtesy": "伯約",
+   "faction": "shu",
+   "rule": 1,
+   "split": "維 = 糸 + 隹",
+   "parts": [
+    "THREAD",
+    "BIRD"
+   ],
+   "root": "Bardrideth",
+   "suffix": "iel",
+   "fantasy": "Bardridethiel",
+   "mecha": "Dribthader"
+  },
+  {
+   "source": "방통",
+   "hanzi": "龐統",
+   "courtesy": "士元",
+   "faction": "shu",
+   "rule": 1,
+   "split": "統 = 糸 + 充",
+   "parts": [
+    "THREAD",
+    "FULL"
+   ],
+   "root": "Dalfruleth",
+   "suffix": "ion",
+   "fantasy": "Dalfrulethion",
+   "mecha": "Fulldearth"
+  },
+  {
+   "source": "법정",
+   "hanzi": "法正",
+   "courtesy": "孝直",
+   "faction": "shu",
+   "rule": 1,
+   "split": "正 = 一 + 止",
+   "parts": [
+    "ONE",
+    "STOP"
+   ],
+   "root": "Posento",
+   "suffix": "dor",
+   "fantasy": "Posentodor",
+   "mecha": "Tensopo"
+  },
+  {
+   "source": "조조",
+   "hanzi": "曹操",
+   "courtesy": "孟德",
+   "faction": "wei",
+   "rule": 1,
+   "split": "操 = 扌 + 喿(나무 위 새 떼의 울음)",
+   "parts": [
+    "HAND",
+    "CRY"
+   ],
+   "root": "Dachryn",
+   "suffix": "is",
+   "fantasy": "Dachrynis",
+   "mecha": "Chandry"
+  },
+  {
+   "source": "사마의",
+   "hanzi": "司馬懿",
+   "courtesy": "仲達",
+   "faction": "wei",
+   "rule": 1,
+   "split": "懿 = 壹 + 心",
+   "parts": [
+    "ONE",
+    "HEART"
+   ],
+   "root": "Theronae",
+   "suffix": "is",
+   "fantasy": "Theronaeis",
+   "mecha": "Neathore"
+  },
+  {
+   "source": "하후돈",
+   "hanzi": "夏侯惇",
+   "courtesy": "元讓",
+   "faction": "wei",
+   "rule": 1,
+   "split": "惇 = 忄 + 享",
+   "parts": [
+    "SOUL",
+    "FEAST"
+   ],
+   "root": "Faustoles",
+   "suffix": "an",
+   "fantasy": "Faustolesan",
+   "mecha": "Solufaest"
+  },
+  {
+   "source": "장료",
+   "hanzi": "張遼",
+   "courtesy": "文遠",
+   "faction": "wei",
+   "rule": 1,
+   "split": "遼 = 辶 + 尞(횃불)",
+   "parts": [
+    "ROAD",
+    "FIRE"
+   ],
+   "root": "Faridore",
+   "suffix": "k",
+   "fantasy": "Faridorek",
+   "mecha": "Rodafire"
+  },
+  {
+   "source": "순욱",
+   "hanzi": "荀彧",
+   "courtesy": "文若",
+   "faction": "wei",
+   "rule": 1,
+   "split": "彧 = 或 + 彡(가닥)",
+   "parts": [
+    "OR",
+    "STRAND"
+   ],
+   "root": "Dorstran",
+   "suffix": "is",
+   "fantasy": "Dorstranis",
+   "mecha": "Standror"
+  },
+  {
+   "source": "곽가",
+   "hanzi": "郭嘉",
+   "courtesy": "奉孝",
+   "faction": "wei",
+   "rule": 1,
+   "split": "嘉 = 壴(북) + 加",
+   "parts": [
+    "DRUM",
+    "MORE"
+   ],
+   "root": "Mordumer",
+   "suffix": "ek",
+   "fantasy": "Mordumerek",
+   "mecha": "Drummore"
+  },
+  {
+   "source": "허저",
+   "hanzi": "許褚",
+   "courtesy": "仲康",
+   "faction": "wei",
+   "rule": 1,
+   "split": "褚 = 衤 + 者",
+   "parts": [
+    "CLOTH",
+    "ONE"
+   ],
+   "root": "Colethon",
+   "suffix": "us",
+   "fantasy": "Colethonus",
+   "mecha": "Thelonoc"
+  },
+  {
+   "source": "전위",
+   "hanzi": "典韋",
+   "courtesy": null,
+   "faction": "wei",
+   "rule": 2,
+   "split": "韋 = 무두질한 가죽",
+   "parts": [
+    "HIDE",
+    "TAN"
+   ],
+   "root": "Danithe",
+   "suffix": "k",
+   "fantasy": "Danithek",
+   "mecha": "Thadine"
+  },
+  {
+   "source": "조인",
+   "hanzi": "曹仁",
+   "courtesy": "子孝",
+   "faction": "wei",
+   "rule": 1,
+   "split": "仁 = 人 + 二",
+   "parts": [
+    "MAN",
+    "TWO"
+   ],
+   "root": "Montaw",
+   "suffix": "is",
+   "fantasy": "Montawis",
+   "mecha": "Wontam"
+  },
+  {
+   "source": "서황",
+   "hanzi": "徐晃",
+   "courtesy": "公明",
+   "faction": "wei",
+   "rule": 1,
+   "split": "晃 = 日 + 光",
+   "parts": [
+    "SUN",
+    "LIGHT"
+   ],
+   "root": "Gilsunth",
+   "suffix": "an",
+   "fantasy": "Gilsunthan",
+   "mecha": "Sulnight"
+  },
+  {
+   "source": "손권",
+   "hanzi": "孫權",
+   "courtesy": "仲謀",
+   "faction": "wu",
+   "rule": 1,
+   "split": "權 = 木 + 雚(황새)",
+   "parts": [
+    "TREE",
+    "STORK"
+   ],
+   "root": "Torkester",
+   "suffix": "on",
+   "fantasy": "Torkesteron",
+   "mecha": "Kestorter"
+  },
+  {
+   "source": "손책",
+   "hanzi": "孫策",
+   "courtesy": "伯符",
+   "faction": "wu",
+   "rule": 1,
+   "split": "策 = 竹 + 朿(가시)",
+   "parts": [
+    "CANE",
+    "THORN"
+   ],
+   "root": "Canthoren",
+   "suffix": "or",
+   "fantasy": "Canthorenor",
+   "mecha": "Thornecan"
+  },
+  {
+   "source": "주유",
+   "hanzi": "周瑜",
+   "courtesy": "公瑾",
+   "faction": "wu",
+   "rule": 1,
+   "split": "瑜 = 玉 + 兪(그렇다)",
+   "parts": [
+    "JADE",
+    "YES"
+   ],
+   "root": "Jaseyde",
+   "suffix": "on",
+   "fantasy": "Jaseydeon",
+   "mecha": "Sadejey"
+  },
+  {
+   "source": "육손",
+   "hanzi": "陸遜",
+   "courtesy": "伯言",
+   "faction": "wu",
+   "rule": 1,
+   "split": "遜 = 辶 + 孫(뒤를 잇는 이)",
+   "parts": [
+    "ROAD",
+    "HEIR"
+   ],
+   "root": "Hadriore",
+   "suffix": "ynth",
+   "fantasy": "Hadrioreynth",
+   "mecha": "Rhoadire"
+  },
+  {
+   "source": "여몽",
+   "hanzi": "呂蒙",
+   "courtesy": "子明",
+   "faction": "wu",
+   "rule": 1,
+   "split": "蒙 = 艹 + 冡(덮다)",
+   "parts": [
+    "HERB",
+    "VEIL"
+   ],
+   "root": "Belhevir",
+   "suffix": "on",
+   "fantasy": "Belheviron",
+   "mecha": "Verbheil"
+  },
+  {
+   "source": "감녕",
+   "hanzi": "甘寧",
+   "courtesy": "興霸",
+   "faction": "wu",
+   "rule": 1,
+   "split": "寧 = 宀 + 心 (+ 皿 · 丁)",
+   "parts": [
+    "ROOF",
+    "HEART"
+   ],
+   "root": "Rothefora",
+   "suffix": "or",
+   "fantasy": "Rotheforaor",
+   "mecha": "Fortheroa"
+  },
+  {
+   "source": "태사자",
+   "hanzi": "太史慈",
+   "courtesy": "子義",
+   "faction": "wu",
+   "rule": 1,
+   "split": "慈 = 玆(검다) + 心",
+   "parts": [
+    "DARK",
+    "HEART"
+   ],
+   "root": "Thardrake",
+   "suffix": "on",
+   "fantasy": "Thardrakeon",
+   "mecha": "Kradheart"
+  },
+  {
+   "source": "장소",
+   "hanzi": "張昭",
+   "courtesy": "子布",
+   "faction": "wu",
+   "rule": 1,
+   "split": "昭 = 日 + 召",
+   "parts": [
+    "SUN",
+    "CALL"
+   ],
+   "root": "Scullan",
+   "suffix": "or",
+   "fantasy": "Scullanor",
+   "mecha": "Luncals"
+  },
+  {
+   "source": "여포",
+   "hanzi": "呂布",
+   "courtesy": "奉先",
+   "faction": "west",
+   "rule": 1,
+   "split": "布 = 𠂇(손) + 巾",
+   "parts": [
+    "HAND",
+    "CLOTH"
+   ],
+   "root": "Chandloth",
+   "suffix": "gar",
+   "fantasy": "Chandlothgar",
+   "mecha": "Dolthanch"
+  },
+  {
+   "source": "동탁",
+   "hanzi": "董卓",
+   "courtesy": "仲穎",
+   "faction": "west",
+   "rule": 1,
+   "split": "卓 = 卜(점) + 早(이른 아침)",
+   "parts": [
+    "OMEN",
+    "DAWN"
+   ],
+   "root": "Mondawen",
+   "suffix": "rak",
+   "fantasy": "Mondawenrak",
+   "mecha": "Wendoman"
+  },
+  {
+   "source": "원소",
+   "hanzi": "袁紹",
+   "courtesy": "本初",
+   "faction": "han",
+   "rule": 1,
+   "split": "紹 = 糸 + 召",
+   "parts": [
+    "YARN",
+    "CALL"
+   ],
+   "root": "Calrynal",
+   "suffix": "ia",
+   "fantasy": "Calrynalia",
+   "mecha": "Ralcylan"
+  },
+  {
+   "source": "초선",
+   "hanzi": "貂蟬",
+   "courtesy": null,
+   "faction": "han",
+   "rule": 1,
+   "split": "蟬 = 虫 + 單",
+   "parts": [
+    "WORM",
+    "LONE"
+   ],
+   "root": "Morlowen",
+   "suffix": "ia",
+   "fantasy": "Morlowenia",
+   "mecha": "Lowermon"
+  },
+  {
+   "source": "장각",
+   "hanzi": "張角",
+   "courtesy": null,
+   "faction": "turban",
+   "rule": 2,
+   "split": "角 = 뿔 · 모서리",
+   "parts": [
+    "HORN",
+    "EDGE"
+   ],
+   "root": "Gedhoren",
+   "suffix": "ath",
+   "fantasy": "Gedhorenath",
+   "mecha": "Hedgeron"
+  },
+  {
+   "source": "화타",
+   "hanzi": "華佗",
+   "courtesy": "元化",
+   "faction": "han",
+   "rule": 1,
+   "split": "佗 = 亻 + 它(뱀)",
+   "parts": [
+    "MAN",
+    "SNAKE"
+   ],
+   "root": "Kasmanen",
+   "suffix": "ia",
+   "fantasy": "Kasmanenia",
+   "mecha": "Samnaken"
+  }
+ ]
+}
