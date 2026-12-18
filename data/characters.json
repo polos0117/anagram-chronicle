@@ -271,16 +271,15 @@
   {
    "key": "cao",
    "hanzi": "曹",
-   "rule": 1,
-   "split": "曹 = 東 + 曰",
+   "rule": 2,
+   "split": "曹 = 무리 · 벼슬의 등급",
    "parts": [
-    "EAST",
-    "WORD"
+    "GRADE"
    ],
-   "name": "Astrowed",
-   "ko": "아스트로웨드",
-   "motto": "Ab Oriente Verbum.",
-   "motto_ko": "말은 동쪽에서 온다."
+   "name": "Draeg",
+   "ko": "드래그",
+   "motto": "Gradatim Ad Summum.",
+   "motto_ko": "한 단씩, 꼭대기까지."
   },
   {
    "key": "sima",
@@ -947,9 +946,9 @@
    ],
    "given": "Dachryn",
    "given_ko": "다크린",
-   "fantasy": "Dachryn Astrowed",
-   "fantasy_ko": "다크린 아스트로웨드",
-   "initials": "D.A.",
+   "fantasy": "Dachryn Draeg",
+   "fantasy_ko": "다크린 드래그",
+   "initials": "D.D.",
    "class": "제국의 여제 · 암흑 성기사",
    "weapon": "kelsyan",
    "mecha": "DRYCAN-H",
@@ -1155,9 +1154,9 @@
    ],
    "given": "Tamwon",
    "given_ko": "탐원",
-   "fantasy": "Tamwon Astrowed",
-   "fantasy_ko": "탐원 아스트로웨드",
-   "initials": "T.A.",
+   "fantasy": "Tamwon Draeg",
+   "fantasy_ko": "탐원 드래그",
+   "initials": "T.D.",
    "class": "철벽의 방패 기사",
    "weapon": null,
    "mecha": "WONTA-M",

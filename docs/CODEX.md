@@ -83,12 +83,12 @@
 ## 윈터고 제국 (The Empire of Wintergo)
 *규율과 지략으로 대륙을 하나로 묶으려는 제국* — 이름의 비밀: 魏 · 魏 = 높고 크다 → `TOWERING` → Wintergo
 
-### Dachryn Astrowed · 다크린 아스트로웨드
-- **원본:** 조조 (曹操 · 자 孟德) | **인장:** `D.A.` | **메카 호출명:** DRYCAN-H (드라이칸 H)
+### Dachryn Draeg · 다크린 드래그
+- **원본:** 조조 (曹操 · 자 孟德) | **인장:** `D.D.` | **메카 호출명:** DRYCAN-H (드라이칸 H)
 - **클래스:** 제국의 여제 · 암흑 성기사
 - **이름 `Dachryn`:** 操 = 扌 + 喿(나무 위 새 떼의 울음) → `HAND + CRY`
-- **성 `Astrowed`:** 曹 = 東 + 曰 → `EAST + WORD`
-- **가문 모토:** *Ab Oriente Verbum.* — 말은 동쪽에서 온다.
+- **성 `Draeg`:** 曹 = 무리 · 벼슬의 등급 → `GRADE`
+- **가문 모토:** *Gradatim Ad Summum.* — 한 단씩, 꼭대기까지.
 - **무기:** Kelsyan · 켈시안 (장검 · 원본 倚天劍) — 倚(기대다) + 天 → `LEAN + SKY`
 
 ### Mendosil Mardente · 멘도실 마르덴테
@@ -141,12 +141,12 @@
 - **가문 모토:** *Liber Apertus, Manus Parata.* — 책은 펼쳐져 있고, 손은 준비되어 있다.
 - **무기:** Ardoulin · 아르둘린 (한 쌍의 쇠 미늘창 · 원본 雙鐵戟) — 雙 + 鐵 → `DUAL + IRON`
 
-### Tamwon Astrowed · 탐원 아스트로웨드
-- **원본:** 조인 (曹仁 · 자 子孝) | **인장:** `T.A.` | **메카 호출명:** WONTA-M (원타 M)
+### Tamwon Draeg · 탐원 드래그
+- **원본:** 조인 (曹仁 · 자 子孝) | **인장:** `T.D.` | **메카 호출명:** WONTA-M (원타 M)
 - **클래스:** 철벽의 방패 기사
 - **이름 `Tamwon`:** 仁 = 人 + 二 → `MAN + TWO`
-- **성 `Astrowed`:** 曹 = 東 + 曰 → `EAST + WORD`
-- **가문 모토:** *Ab Oriente Verbum.* — 말은 동쪽에서 온다.
+- **성 `Draeg`:** 曹 = 무리 · 벼슬의 등급 → `GRADE`
+- **가문 모토:** *Gradatim Ad Summum.* — 한 단씩, 꼭대기까지.
 
 ### Hulsting Stalwerk · 훌스팅 스탈웨르크
 - **원본:** 서황 (徐晃 · 자 公明) | **인장:** `H.S.` | **메카 호출명:** LUSTHIN-G (러스틴 G)
@@ -283,7 +283,7 @@
 | 메이로웨 | **Tiberid Wyedale** | 티베리드 와이데일 | `T.W.` | TIBIRE-D | 강유 (姜維) | `TIE+BIRD` / `EWE+LADY` |
 | 메이로웨 | **Lutfiel Kedrande** | 루트필 케드란데 | `L.K.` | FLUITE-L | 방통 (龐統) | `TIE+FULL` / `DEN+DRAKE` |
 | 메이로웨 | **Athelon Weavertale** | 아텔론 위버테일 | `A.W.` | LETHAN-O | 법정 (法正) | `ONE+HALT` / `WATER+LEAVE` |
-| 윈터고 | **Dachryn Astrowed** | 다크린 아스트로웨드 | `D.A.` | DRYCAN-H | 조조 (曹操) | `HAND+CRY` / `EAST+WORD` |
+| 윈터고 | **Dachryn Draeg** | 다크린 드래그 | `D.D.` | DRYCAN-H | 조조 (曹操) | `HAND+CRY` / `GRADE` |
 | 윈터고 | **Mendosil Mardente** | 멘도실 마르덴테 | `M.M.` | MELODIN-S | 사마의 (司馬懿) | `SOLE+MIND` / `TEND+MARE` |
 | 윈터고 | **Faustoles Marselmure** | 파우스톨레스 마르셀뮈어 | `F.M.` | FAUSTEL-OS | 하후돈 (夏侯惇) | `SOUL+FEAST` / `SUMMER+EARL` |
 | 윈터고 | **Faredior Belwedor** | 파레디오르 벨웨도르 | `F.B.` | FEDORIA-R | 장료 (張遼) | `ROAD+FIRE` / `BOW+ELDER` |
@@ -291,7 +291,7 @@
 | 윈터고 | **Grimaund Stanfowet** | 그리마운드 스탄포웻 | `G.S.` | MARDUIN-G | 곽가 (郭嘉) | `DRUM+GAIN` / `FEAST+TOWN` |
 | 윈터고 | **Colethon Kantolon** | 콜레톤 칸톨론 | `C.K.` | COLTHEN-O | 허저 (許褚) | `CLOTH+ONE` / `TALK+NOON` |
 | 윈터고 | **Thaiden Medostek** | 타이덴 메도스텍 | `T.M.` | THADEN-I | 전위 (典韋) | `HIDE+TAN` / `TOME+DESK` |
-| 윈터고 | **Tamwon Astrowed** | 탐원 아스트로웨드 | `T.A.` | WONTA-M | 조인 (曹仁) | `MAN+TWO` / `EAST+WORD` |
+| 윈터고 | **Tamwon Draeg** | 탐원 드래그 | `T.D.` | WONTA-M | 조인 (曹仁) | `MAN+TWO` / `GRADE` |
 | 윈터고 | **Hulsting Stalwerk** | 훌스팅 스탈웨르크 | `H.S.` | LUSTHIN-G | 서황 (徐晃) | `SUN+LIGHT` / `WALK+REST` |
 | 리쿠르드 | **Torkester Selinon** | 토르케스테르 셀리논 | `T.S.` | KESTRO-TER | 손권 (孫權) | `TREE+STORK` / `SON+LINE` |
 | 리쿠르드 | **Canthoren Selinon** | 칸토렌 셀리논 | `C.S.` | NORTHAC-EN | 손책 (孫策) | `CANE+THORN` / `SON+LINE` |
