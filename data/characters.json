@@ -175,15 +175,15 @@
    "key": "zhuge",
    "hanzi": "諸葛",
    "rule": 1,
-   "split": "諸의 言(말) + 葛(칡덩굴)",
+   "split": "諸(모두) + 葛(칡덩굴)",
    "parts": [
-    "WORD",
+    "ALL",
     "VINE"
    ],
-   "name": "Vordwine",
-   "ko": "보르드와인",
-   "motto": "Verbum Ut Vitis Crescit.",
-   "motto_ko": "말은 덩굴처럼 자란다."
+   "name": "Avellin",
+   "ko": "아벨린",
+   "motto": "Vitis Omnia Tenet.",
+   "motto_ko": "덩굴은 모든 것을 붙든다."
   },
   {
    "key": "zhao",
@@ -759,24 +759,22 @@
    "courtesy": "孔明",
    "faction": "shu",
    "family": "zhuge",
-   "rule": 1,
-   "split": "亮 = 高(높은 누각) + 儿(사람)",
+   "rule": 2,
+   "split": "亮 = 밝다 · 빛나다",
    "parts": [
-    "TOWER",
-    "MAN"
+    "SHINE"
    ],
-   "given": "Wentamor",
-   "given_ko": "웬타모르",
-   "fantasy": "Wentamor Vordwine",
-   "fantasy_ko": "웬타모르 보르드와인",
-   "initials": "W.V.",
+   "given": "Shien",
+   "given_ko": "시엔",
+   "fantasy": "Shien Avellin",
+   "fantasy_ko": "시엔 아벨린",
+   "initials": "S.A.",
    "class": "천체 대마법사 · 예언자",
    "weapon": "fenwaith",
-   "mecha": "WARMONT-E",
-   "mecha_ko": "워몬트 E",
+   "mecha": "RIANDA-T",
+   "mecha_ko": "리안다 T",
    "mecha_parts": [
-    "TOWER",
-    "MAN"
+    "RADIANT"
    ]
   },
   {

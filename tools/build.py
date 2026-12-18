@@ -8,7 +8,7 @@ FAMILIES = """
 張|zhang_yanmen|張 = 弓 + 長(어른)|1|BOW+ELDER|Belwedor|벨웨도르
 張|zhang_pengcheng|張 = 弓 + 長(우두머리)|1|ARC+HEAD|Cadhare|카드하레
 張|zhang_julu|張 = 弓 + 長(어른)|1|ARC+ELDER|Celdrear|셀드레아르
-諸葛|zhuge|諸의 言(말) + 葛(칡덩굴)|1|WORD+VINE|Vordwine|보르드와인
+諸葛|zhuge|諸(모두) + 葛(칡덩굴)|1|ALL+VINE|Avellin|아벨린
 趙|zhao|趙 = 走 + 肖(닮다)|1|RUN+LIKE|Kerulin|케룰린
 馬|ma|馬 = 갈기와 꼬리를 그린 글자|2|MANE+TAIL|Talamein|탈라메인
 黃|huang|黃 = 누른빛|2|AMBER|Embar|엠바르
@@ -40,7 +40,7 @@ ROWS = """
 유비|劉備|玄德|shu|liu|2|備 = 갖추다 · 모두|READY+ALL|Layadrel|라야드렐|DELLARY-A|델라리 A|
 관우|關羽|雲長|shu|guan|2|羽 = 날개 · 깃|WING|Gwin|그윈|AETHER-F|에테르 F|FEATHER
 장비|張飛|益德|shu|zhang_zhuo|2|飛 = 날다 · 솟다|FLY+SOAR|Falyros|팔리로스|SOLFAR-Y|솔파르 Y|
-제갈량|諸葛亮|孔明|shu|zhuge|1|亮 = 高(높은 누각) + 儿(사람)|TOWER+MAN|Wentamor|웬타모르|WARMONT-E|워몬트 E|
+제갈량|諸葛亮|孔明|shu|zhuge|2|亮 = 밝다 · 빛나다|SHINE|Shien|시엔|RIANDA-T|리안다 T|RADIANT
 조운|趙雲|子龍|shu|zhao|1|雲 = 雨 + 云|RAIN+SAY|Arsiyan|아르시안|RAYSIA-N|레이시아 N|
 마초|馬超|孟起|shu|ma|1|超 = 走 + 召|RUN+CALL|Cullarn|쿨라른|CULLAN-R|컬란 R|
 황충|黃忠|漢升|shu|huang|1|忠 = 中 + 心|MID+HEART|Mithraed|미스라에드|MITHRA-ED|미스라 ED|
@@ -103,7 +103,7 @@ zhang_zhuo|Arcus Longe Ferit.|활은 멀리 친다.
 zhang_yanmen|Arcus Maiorum Tenditur.|선조의 활은 아직 당겨져 있다.
 zhang_pengcheng|Caput Arcum Regit.|머리가 활을 다스린다.
 zhang_julu|Arcus Senis Non Frangitur.|늙은 활은 부러지지 않는다.
-zhuge|Verbum Ut Vitis Crescit.|말은 덩굴처럼 자란다.
+zhuge|Vitis Omnia Tenet.|덩굴은 모든 것을 붙든다.
 zhao|Curre Ut Maiores.|선조를 닮아 달려라.
 ma|A Iuba Ad Caudam, Ventus.|갈기에서 꼬리까지, 바람.
 huang|Sucinum Tempus Servat.|호박은 시간을 가둔다.

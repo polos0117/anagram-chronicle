@@ -29,12 +29,12 @@
 - **가문 모토:** *Arcus Longe Ferit.* — 활은 멀리 친다.
 - **무기:** Radelcande · 라델칸데 (갈라진 날의 긴 창 · 원본 丈八蛇矛) — 蛇 + 矛 → `ADDER + LANCE`
 
-### Wentamor Vordwine · 웬타모르 보르드와인
-- **원본:** 제갈량 (諸葛亮 · 자 孔明) | **인장:** `W.V.` | **메카 호출명:** WARMONT-E (워몬트 E)
+### Shien Avellin · 시엔 아벨린
+- **원본:** 제갈량 (諸葛亮 · 자 孔明) | **인장:** `S.A.` | **메카 호출명:** RIANDA-T (리안다 T)
 - **클래스:** 천체 대마법사 · 예언자
-- **이름 `Wentamor`:** 亮 = 高(높은 누각) + 儿(사람) → `TOWER + MAN`
-- **성 `Vordwine`:** 諸의 言(말) + 葛(칡덩굴) → `WORD + VINE`
-- **가문 모토:** *Verbum Ut Vitis Crescit.* — 말은 덩굴처럼 자란다.
+- **이름 `Shien`:** 亮 = 밝다 · 빛나다 → `SHINE` (메카는 `RADIANT`)
+- **성 `Avellin`:** 諸(모두) + 葛(칡덩굴) → `ALL + VINE`
+- **가문 모토:** *Vitis Omnia Tenet.* — 덩굴은 모든 것을 붙든다.
 - **무기:** Fenwaith · 펜웨이스 (흰 깃 부채 · 원본 白羽扇) — 白 + 扇 → `WHITE + FAN`
 
 ### Arsiyan Kerulin · 아르시안 케룰린
@@ -276,7 +276,7 @@
 | 메이로웨 | **Layadrel Aldebore** | 라야드렐 알데보어 | `L.A.` | DELLARY-A | 유비 (劉備) | `READY+ALL` / `ORE+BLADE` |
 | 메이로웨 | **Gwin Dorwier** | 그윈 도르위어 | `G.D.` | AETHER-F | 관우 (關羽) | `WING` / `ROD+WIRE` |
 | 메이로웨 | **Falyros Glancor** | 팔리로스 글란코르 | `F.G.` | SOLFAR-Y | 장비 (張飛) | `FLY+SOAR` / `ARC+LONG` |
-| 메이로웨 | **Wentamor Vordwine** | 웬타모르 보르드와인 | `W.V.` | WARMONT-E | 제갈량 (諸葛亮) | `TOWER+MAN` / `WORD+VINE` |
+| 메이로웨 | **Shien Avellin** | 시엔 아벨린 | `S.A.` | RIANDA-T | 제갈량 (諸葛亮) | `SHINE` / `ALL+VINE` |
 | 메이로웨 | **Arsiyan Kerulin** | 아르시안 케룰린 | `A.K.` | RAYSIA-N | 조운 (趙雲) | `RAIN+SAY` / `RUN+LIKE` |
 | 메이로웨 | **Cullarn Talamein** | 쿨라른 탈라메인 | `C.T.` | CULLAN-R | 마초 (馬超) | `RUN+CALL` / `MANE+TAIL` |
 | 메이로웨 | **Mithraed Embar** | 미스라에드 엠바르 | `M.E.` | MITHRA-ED | 황충 (黃忠) | `MID+HEART` / `AMBER` |
