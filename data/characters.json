@@ -95,10 +95,10 @@
     "TOWER",
     "MAN"
    ],
-   "root": "Morwenta",
+   "root": "Wentamor",
    "suffix": "iel",
-   "fantasy": "Morwentaiel",
-   "mecha": "Wantmore"
+   "fantasy": "Wentamoriel",
+   "mecha": "Morwenta"
   },
   {
    "source": "조운",
@@ -154,15 +154,15 @@
    "courtesy": "伯約",
    "faction": "shu",
    "rule": 1,
-   "split": "維 = 糸 + 隹",
+   "split": "維 = 糸(묶는 실) + 隹",
    "parts": [
-    "THREAD",
+    "TIE",
     "BIRD"
    ],
-   "root": "Bardrideth",
-   "suffix": "iel",
-   "fantasy": "Bardridethiel",
-   "mecha": "Dribthader"
+   "root": "Tiberid",
+   "suffix": "ion",
+   "fantasy": "Tiberidion",
+   "mecha": "Dibrite"
   },
   {
    "source": "방통",
@@ -170,15 +170,15 @@
    "courtesy": "士元",
    "faction": "shu",
    "rule": 1,
-   "split": "統 = 糸 + 充",
+   "split": "統 = 糸(묶는 실) + 充",
    "parts": [
-    "THREAD",
+    "TIE",
     "FULL"
    ],
-   "root": "Dalfruleth",
-   "suffix": "ion",
-   "fantasy": "Dalfrulethion",
-   "mecha": "Fulldearth"
+   "root": "Lutfiel",
+   "suffix": "dor",
+   "fantasy": "Lutfieldor",
+   "mecha": "Telfuil"
   },
   {
    "source": "법정",
@@ -210,7 +210,7 @@
    "root": "Dachryn",
    "suffix": "is",
    "fantasy": "Dachrynis",
-   "mecha": "Chandry"
+   "mecha": "Drychan"
   },
   {
    "source": "사마의",
@@ -218,15 +218,15 @@
    "courtesy": "仲達",
    "faction": "wei",
    "rule": 1,
-   "split": "懿 = 壹 + 心",
+   "split": "懿 = 壹(오직 하나) + 心",
    "parts": [
-    "ONE",
-    "HEART"
+    "SOLE",
+    "MIND"
    ],
-   "root": "Theronae",
-   "suffix": "is",
-   "fantasy": "Theronaeis",
-   "mecha": "Neathore"
+   "root": "Mendosil",
+   "suffix": "an",
+   "fantasy": "Mendosilan",
+   "mecha": "Soldemin"
   },
   {
    "source": "하후돈",
@@ -255,10 +255,10 @@
     "ROAD",
     "FIRE"
    ],
-   "root": "Faridore",
-   "suffix": "k",
-   "fantasy": "Faridorek",
-   "mecha": "Rodafire"
+   "root": "Faredior",
+   "suffix": "is",
+   "fantasy": "Faredioris",
+   "mecha": "Diorfare"
   },
   {
    "source": "순욱",
@@ -290,7 +290,7 @@
    "root": "Mordumer",
    "suffix": "ek",
    "fantasy": "Mordumerek",
-   "mecha": "Drummore"
+   "mecha": "Murdorem"
   },
   {
    "source": "허저",
@@ -319,10 +319,10 @@
     "HIDE",
     "TAN"
    ],
-   "root": "Danithe",
-   "suffix": "k",
-   "fantasy": "Danithek",
-   "mecha": "Thadine"
+   "root": "Thaiden",
+   "suffix": "us",
+   "fantasy": "Thaidenus",
+   "mecha": "Danithe"
   },
   {
    "source": "조인",
@@ -386,7 +386,7 @@
    "root": "Canthoren",
    "suffix": "or",
    "fantasy": "Canthorenor",
-   "mecha": "Thornecan"
+   "mecha": "Nachtoren"
   },
   {
    "source": "주유",
@@ -394,15 +394,15 @@
    "courtesy": "公瑾",
    "faction": "wu",
    "rule": 1,
-   "split": "瑜 = 玉 + 兪(그렇다)",
+   "split": "瑜 = 玉 + 兪(끄덕여 그렇다 하다)",
    "parts": [
-    "JADE",
-    "YES"
+    "GEM",
+    "NOD"
    ],
-   "root": "Jaseyde",
-   "suffix": "on",
-   "fantasy": "Jaseydeon",
-   "mecha": "Sadejey"
+   "root": "Mondeg",
+   "suffix": "ynth",
+   "fantasy": "Mondegynth",
+   "mecha": "Domgen"
   },
   {
    "source": "육손",
@@ -412,13 +412,13 @@
    "rule": 1,
    "split": "遜 = 辶 + 孫(뒤를 잇는 이)",
    "parts": [
-    "ROAD",
+    "WALK",
     "HEIR"
    ],
-   "root": "Hadriore",
-   "suffix": "ynth",
-   "fantasy": "Hadrioreynth",
-   "mecha": "Rhoadire"
+   "root": "Kelwahir",
+   "suffix": "on",
+   "fantasy": "Kelwahiron",
+   "mecha": "Whalkeir"
   },
   {
    "source": "여몽",
@@ -445,12 +445,12 @@
    "split": "寧 = 宀 + 心 (+ 皿 · 丁)",
    "parts": [
     "ROOF",
-    "HEART"
+    "MIND"
    ],
-   "root": "Rothefora",
-   "suffix": "or",
-   "fantasy": "Rotheforaor",
-   "mecha": "Fortheroa"
+   "root": "Dominfor",
+   "suffix": "on",
+   "fantasy": "Dominforon",
+   "mecha": "Dofromin"
   },
   {
    "source": "태사자",
@@ -466,7 +466,7 @@
    "root": "Thardrake",
    "suffix": "on",
    "fantasy": "Thardrakeon",
-   "mecha": "Kradheart"
+   "mecha": "Thrakedar"
   },
   {
    "source": "장소",
@@ -474,15 +474,15 @@
    "courtesy": "子布",
    "faction": "wu",
    "rule": 1,
-   "split": "昭 = 日 + 召",
+   "split": "昭 = 日 + 召(소리쳐 부르다)",
    "parts": [
     "SUN",
-    "CALL"
+    "HAIL"
    ],
-   "root": "Scullan",
+   "root": "Sulhain",
    "suffix": "or",
-   "fantasy": "Scullanor",
-   "mecha": "Luncals"
+   "fantasy": "Sulhainor",
+   "mecha": "Hulsain"
   },
   {
    "source": "여포",
@@ -495,10 +495,10 @@
     "HAND",
     "CLOTH"
    ],
-   "root": "Chandloth",
-   "suffix": "gar",
-   "fantasy": "Chandlothgar",
-   "mecha": "Dolthanch"
+   "root": "Dolchanth",
+   "suffix": "rak",
+   "fantasy": "Dolchanthrak",
+   "mecha": "Chaldonth"
   },
   {
    "source": "동탁",
@@ -522,15 +522,15 @@
    "courtesy": "本初",
    "faction": "han",
    "rule": 1,
-   "split": "紹 = 糸 + 召",
+   "split": "紹 = 糸(끈) + 召(소리쳐 부르다)",
    "parts": [
-    "YARN",
-    "CALL"
+    "CORD",
+    "HAIL"
    ],
-   "root": "Calrynal",
+   "root": "Chalidor",
    "suffix": "ia",
-   "fantasy": "Calrynalia",
-   "mecha": "Ralcylan"
+   "fantasy": "Chalidoria",
+   "mecha": "Raldoich"
   },
   {
    "source": "초선",
@@ -562,7 +562,7 @@
    "root": "Gedhoren",
    "suffix": "ath",
    "fantasy": "Gedhorenath",
-   "mecha": "Hedgeron"
+   "mecha": "Rhodegen"
   },
   {
    "source": "화타",
@@ -572,13 +572,13 @@
    "rule": 1,
    "split": "佗 = 亻 + 它(뱀)",
    "parts": [
-    "MAN",
-    "SNAKE"
+    "HUMAN",
+    "ASP"
    ],
-   "root": "Kasmanen",
+   "root": "Shumapan",
    "suffix": "ia",
-   "fantasy": "Kasmanenia",
-   "mecha": "Samnaken"
+   "fantasy": "Shumapania",
+   "mecha": "Sumphana"
   }
  ]
 }
