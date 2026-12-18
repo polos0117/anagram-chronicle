@@ -51,7 +51,9 @@
    "root": "Layadrel",
    "suffix": "ion",
    "fantasy": "Layadrelion",
-   "mecha": "Dellarya"
+   "fantasy_ko": "라야드렐리온",
+   "mecha": "Dellarya",
+   "mecha_ko": "델라리아"
   },
   {
    "source": "관우",
@@ -66,7 +68,9 @@
    "root": "Faereth",
    "suffix": "iel",
    "fantasy": "Faerethiel",
-   "mecha": "Hetfaer"
+   "fantasy_ko": "파에레시엘",
+   "mecha": "Hetfaer",
+   "mecha_ko": "헷파에르"
   },
   {
    "source": "장비",
@@ -82,7 +86,9 @@
    "root": "Falyros",
    "suffix": "dor",
    "fantasy": "Falyrosdor",
-   "mecha": "Sarfloy"
+   "fantasy_ko": "팔리로스도르",
+   "mecha": "Sarfloy",
+   "mecha_ko": "사르플로이"
   },
   {
    "source": "제갈량",
@@ -98,7 +104,9 @@
    "root": "Wentamor",
    "suffix": "iel",
    "fantasy": "Wentamoriel",
-   "mecha": "Morwenta"
+   "fantasy_ko": "웬타모리엘",
+   "mecha": "Morwenta",
+   "mecha_ko": "모르웬타"
   },
   {
    "source": "조운",
@@ -114,7 +122,9 @@
    "root": "Arsiyan",
    "suffix": "dor",
    "fantasy": "Arsiyandor",
-   "mecha": "Sairyan"
+   "fantasy_ko": "아르시안도르",
+   "mecha": "Sairyan",
+   "mecha_ko": "사이리안"
   },
   {
    "source": "마초",
@@ -130,7 +140,9 @@
    "root": "Cullarn",
    "suffix": "ion",
    "fantasy": "Cullarnion",
-   "mecha": "Luncarl"
+   "fantasy_ko": "쿨라르니온",
+   "mecha": "Luncarl",
+   "mecha_ko": "룬칼"
   },
   {
    "source": "황충",
@@ -146,7 +158,9 @@
    "root": "Mithraed",
    "suffix": "ion",
    "fantasy": "Mithraedion",
-   "mecha": "Redmitha"
+   "fantasy_ko": "미스라에디온",
+   "mecha": "Redmitha",
+   "mecha_ko": "레드미타"
   },
   {
    "source": "강유",
@@ -162,7 +176,9 @@
    "root": "Tiberid",
    "suffix": "ion",
    "fantasy": "Tiberidion",
-   "mecha": "Dibrite"
+   "fantasy_ko": "티베리디온",
+   "mecha": "Dibrite",
+   "mecha_ko": "디브라이트"
   },
   {
    "source": "방통",
@@ -178,7 +194,9 @@
    "root": "Lutfiel",
    "suffix": "dor",
    "fantasy": "Lutfieldor",
-   "mecha": "Telfuil"
+   "fantasy_ko": "루트필도르",
+   "mecha": "Telfuil",
+   "mecha_ko": "텔푸일"
   },
   {
    "source": "법정",
@@ -194,7 +212,9 @@
    "root": "Posento",
    "suffix": "dor",
    "fantasy": "Posentodor",
-   "mecha": "Tensopo"
+   "fantasy_ko": "포센토도르",
+   "mecha": "Tensopo",
+   "mecha_ko": "텐소포"
   },
   {
    "source": "조조",
@@ -210,7 +230,9 @@
    "root": "Dachryn",
    "suffix": "is",
    "fantasy": "Dachrynis",
-   "mecha": "Drychan"
+   "fantasy_ko": "다크리니스",
+   "mecha": "Drychan",
+   "mecha_ko": "드라이칸"
   },
   {
    "source": "사마의",
@@ -226,7 +248,9 @@
    "root": "Mendosil",
    "suffix": "an",
    "fantasy": "Mendosilan",
-   "mecha": "Soldemin"
+   "fantasy_ko": "멘도실란",
+   "mecha": "Soldemin",
+   "mecha_ko": "솔데민"
   },
   {
    "source": "하후돈",
@@ -242,7 +266,9 @@
    "root": "Faustoles",
    "suffix": "an",
    "fantasy": "Faustolesan",
-   "mecha": "Solufaest"
+   "fantasy_ko": "파우스톨레산",
+   "mecha": "Solufaest",
+   "mecha_ko": "솔루파에스트"
   },
   {
    "source": "장료",
@@ -258,7 +284,9 @@
    "root": "Faredior",
    "suffix": "is",
    "fantasy": "Faredioris",
-   "mecha": "Diorfare"
+   "fantasy_ko": "파레디오리스",
+   "mecha": "Diorfare",
+   "mecha_ko": "디오르파레"
   },
   {
    "source": "순욱",
@@ -274,7 +302,9 @@
    "root": "Dorstran",
    "suffix": "is",
    "fantasy": "Dorstranis",
-   "mecha": "Standror"
+   "fantasy_ko": "도르스트라니스",
+   "mecha": "Standror",
+   "mecha_ko": "스탄드로르"
   },
   {
    "source": "곽가",
@@ -290,7 +320,9 @@
    "root": "Mordumer",
    "suffix": "ek",
    "fantasy": "Mordumerek",
-   "mecha": "Murdorem"
+   "fantasy_ko": "모르두메렉",
+   "mecha": "Murdorem",
+   "mecha_ko": "무르도렘"
   },
   {
    "source": "허저",
@@ -306,7 +338,9 @@
    "root": "Colethon",
    "suffix": "us",
    "fantasy": "Colethonus",
-   "mecha": "Thelonoc"
+   "fantasy_ko": "콜레토누스",
+   "mecha": "Thelonoc",
+   "mecha_ko": "텔로녹"
   },
   {
    "source": "전위",
@@ -322,7 +356,9 @@
    "root": "Thaiden",
    "suffix": "us",
    "fantasy": "Thaidenus",
-   "mecha": "Danithe"
+   "fantasy_ko": "타이데누스",
+   "mecha": "Danithe",
+   "mecha_ko": "다니테"
   },
   {
    "source": "조인",
@@ -338,7 +374,9 @@
    "root": "Montaw",
    "suffix": "is",
    "fantasy": "Montawis",
-   "mecha": "Wontam"
+   "fantasy_ko": "몬타위스",
+   "mecha": "Wontam",
+   "mecha_ko": "원탐"
   },
   {
    "source": "서황",
@@ -354,7 +392,9 @@
    "root": "Gilsunth",
    "suffix": "an",
    "fantasy": "Gilsunthan",
-   "mecha": "Sulnight"
+   "fantasy_ko": "길순탄",
+   "mecha": "Sulnight",
+   "mecha_ko": "술나이트"
   },
   {
    "source": "손권",
@@ -370,7 +410,9 @@
    "root": "Torkester",
    "suffix": "on",
    "fantasy": "Torkesteron",
-   "mecha": "Kestorter"
+   "fantasy_ko": "토르케스테론",
+   "mecha": "Kestorter",
+   "mecha_ko": "케스토르테르"
   },
   {
    "source": "손책",
@@ -386,7 +428,9 @@
    "root": "Canthoren",
    "suffix": "or",
    "fantasy": "Canthorenor",
-   "mecha": "Nachtoren"
+   "fantasy_ko": "칸토레노르",
+   "mecha": "Nachtoren",
+   "mecha_ko": "나흐토렌"
   },
   {
    "source": "주유",
@@ -402,7 +446,9 @@
    "root": "Mondeg",
    "suffix": "ynth",
    "fantasy": "Mondegynth",
-   "mecha": "Domgen"
+   "fantasy_ko": "몬데긴스",
+   "mecha": "Domgen",
+   "mecha_ko": "돔겐"
   },
   {
    "source": "육손",
@@ -418,7 +464,9 @@
    "root": "Kelwahir",
    "suffix": "on",
    "fantasy": "Kelwahiron",
-   "mecha": "Whalkeir"
+   "fantasy_ko": "켈와히론",
+   "mecha": "Whalkeir",
+   "mecha_ko": "왈케이르"
   },
   {
    "source": "여몽",
@@ -434,7 +482,9 @@
    "root": "Belhevir",
    "suffix": "on",
    "fantasy": "Belheviron",
-   "mecha": "Verbheil"
+   "fantasy_ko": "벨헤비론",
+   "mecha": "Verbheil",
+   "mecha_ko": "베르브헤일"
   },
   {
    "source": "감녕",
@@ -450,7 +500,9 @@
    "root": "Dominfor",
    "suffix": "on",
    "fantasy": "Dominforon",
-   "mecha": "Dofromin"
+   "fantasy_ko": "도민포론",
+   "mecha": "Dofromin",
+   "mecha_ko": "도프로민"
   },
   {
    "source": "태사자",
@@ -466,7 +518,9 @@
    "root": "Thardrake",
    "suffix": "on",
    "fantasy": "Thardrakeon",
-   "mecha": "Thrakedar"
+   "fantasy_ko": "타르드라케온",
+   "mecha": "Thrakedar",
+   "mecha_ko": "트라케다르"
   },
   {
    "source": "장소",
@@ -482,7 +536,9 @@
    "root": "Sulhain",
    "suffix": "or",
    "fantasy": "Sulhainor",
-   "mecha": "Hulsain"
+   "fantasy_ko": "술하이노르",
+   "mecha": "Hulsain",
+   "mecha_ko": "훌사인"
   },
   {
    "source": "여포",
@@ -498,7 +554,9 @@
    "root": "Dolchanth",
    "suffix": "rak",
    "fantasy": "Dolchanthrak",
-   "mecha": "Chaldonth"
+   "fantasy_ko": "돌칸스락",
+   "mecha": "Chaldonth",
+   "mecha_ko": "칼돈스"
   },
   {
    "source": "동탁",
@@ -514,7 +572,9 @@
    "root": "Mondawen",
    "suffix": "rak",
    "fantasy": "Mondawenrak",
-   "mecha": "Wendoman"
+   "fantasy_ko": "몬다웬락",
+   "mecha": "Wendoman",
+   "mecha_ko": "웬도만"
   },
   {
    "source": "원소",
@@ -530,7 +590,9 @@
    "root": "Chalidor",
    "suffix": "ia",
    "fantasy": "Chalidoria",
-   "mecha": "Raldoich"
+   "fantasy_ko": "칼리도리아",
+   "mecha": "Raldoich",
+   "mecha_ko": "랄도이크"
   },
   {
    "source": "초선",
@@ -546,7 +608,9 @@
    "root": "Morlowen",
    "suffix": "ia",
    "fantasy": "Morlowenia",
-   "mecha": "Lowermon"
+   "fantasy_ko": "모를로웨니아",
+   "mecha": "Lowermon",
+   "mecha_ko": "로웨르몬"
   },
   {
    "source": "장각",
@@ -562,7 +626,9 @@
    "root": "Gedhoren",
    "suffix": "ath",
    "fantasy": "Gedhorenath",
-   "mecha": "Rhodegen"
+   "fantasy_ko": "게드호레나스",
+   "mecha": "Rhodegen",
+   "mecha_ko": "로데겐"
   },
   {
    "source": "화타",
@@ -578,7 +644,9 @@
    "root": "Shumapan",
    "suffix": "ia",
    "fantasy": "Shumapania",
-   "mecha": "Sumphana"
+   "fantasy_ko": "슈마파니아",
+   "mecha": "Sumphana",
+   "mecha_ko": "숨파나"
   }
  ]
 }

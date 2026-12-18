@@ -14,6 +14,7 @@ for (const c of D.characters) {
   if (sort(c.root) !== want) err.push(at + ' 어근 ' + c.root + ' ≠ ' + c.parts.join(' + ') + ' — 글자가 안 맞는다');
   if (sort(c.mecha) !== want) err.push(at + ' 메카 이름 ' + c.mecha + ' ≠ ' + c.parts.join(' + '));
   if (!(D.suffixes[c.faction] || []).includes(c.suffix)) err.push(at + ' 어미 -' + c.suffix + ' 가 ' + c.faction + ' 어미 표에 없다');
+  for (const f of ['fantasy_ko', 'mecha_ko']) if (!/^[가-힣]+$/.test(c[f] || '')) err.push(at + ' ' + f + ' — 한글로 읽는 법이 없다');
   if (c.fantasy !== c.root + c.suffix) err.push(at + ' 판타지 이름은 어근 + 어미');
   if (c.root.toLowerCase() === c.mecha.toLowerCase()) warn.push(at + ' 메카 이름이 어근과 같다');
   if (c.parts.some(p => c.root.toLowerCase().includes(p.toLowerCase()) && p.length > 3)) warn.push(at + ' 어근 ' + c.root + ' 에 조각 낱말이 그대로 보인다');
