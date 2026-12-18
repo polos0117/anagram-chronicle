@@ -285,15 +285,15 @@
    "key": "sima",
    "hanzi": "司馬",
    "rule": 1,
-   "split": "司(맡다) + 馬",
+   "split": "司(맡아 다스리다) + 馬",
    "parts": [
-    "TEND",
+    "RULE",
     "MARE"
    ],
-   "name": "Mardente",
-   "ko": "마르덴테",
-   "motto": "Qui Equas Curat, Viam Tenet.",
-   "motto_ko": "말을 돌보는 이가 길을 쥔다."
+   "name": "Aurelmer",
+   "ko": "아우렐메르",
+   "motto": "Qui Equas Regit, Viam Tenet.",
+   "motto_ko": "말을 다스리는 이가 길을 쥔다."
   },
   {
    "key": "xiahou",
@@ -972,9 +972,9 @@
    ],
    "given": "Mendosil",
    "given_ko": "멘도실",
-   "fantasy": "Mendosil Mardente",
-   "fantasy_ko": "멘도실 마르덴테",
-   "initials": "M.M.",
+   "fantasy": "Mendosil Aurelmer",
+   "fantasy_ko": "멘도실 아우렐메르",
+   "initials": "M.A.",
    "class": "그림자 재상 · 암흑 주술사",
    "weapon": null,
    "mecha": "MELODIN-S",

@@ -91,12 +91,12 @@
 - **가문 모토:** *Gradatim Ad Summum.* — 한 단씩, 꼭대기까지.
 - **무기:** Kelsyan · 켈시안 (장검 · 원본 倚天劍) — 倚(기대다) + 天 → `LEAN + SKY`
 
-### Mendosil Mardente · 멘도실 마르덴테
-- **원본:** 사마의 (司馬懿 · 자 仲達) | **인장:** `M.M.` | **메카 호출명:** MELODIN-S (멜로딘 S)
+### Mendosil Aurelmer · 멘도실 아우렐메르
+- **원본:** 사마의 (司馬懿 · 자 仲達) | **인장:** `M.A.` | **메카 호출명:** MELODIN-S (멜로딘 S)
 - **클래스:** 그림자 재상 · 암흑 주술사
 - **이름 `Mendosil`:** 懿 = 壹(오직 하나) + 心 → `SOLE + MIND`
-- **성 `Mardente`:** 司(맡다) + 馬 → `TEND + MARE`
-- **가문 모토:** *Qui Equas Curat, Viam Tenet.* — 말을 돌보는 이가 길을 쥔다.
+- **성 `Aurelmer`:** 司(맡아 다스리다) + 馬 → `RULE + MARE`
+- **가문 모토:** *Qui Equas Regit, Viam Tenet.* — 말을 다스리는 이가 길을 쥔다.
 
 ### Faustoles Marselmure · 파우스톨레스 마르셀뮈어
 - **원본:** 하후돈 (夏侯惇 · 자 元讓) | **인장:** `F.M.` | **메카 호출명:** FAUSTEL-OS (파우스텔 OS)
@@ -284,7 +284,7 @@
 | 메이로웨 | **Lutfiel Kedrande** | 루트필 케드란데 | `L.K.` | FLUITE-L | 방통 (龐統) | `TIE+FULL` / `DEN+DRAKE` |
 | 메이로웨 | **Athelon Weavertale** | 아텔론 위버테일 | `A.W.` | LETHAN-O | 법정 (法正) | `ONE+HALT` / `WATER+LEAVE` |
 | 윈터고 | **Dachryn Draeg** | 다크린 드래그 | `D.D.` | DRYCAN-H | 조조 (曹操) | `HAND+CRY` / `GRADE` |
-| 윈터고 | **Mendosil Mardente** | 멘도실 마르덴테 | `M.M.` | MELODIN-S | 사마의 (司馬懿) | `SOLE+MIND` / `TEND+MARE` |
+| 윈터고 | **Mendosil Aurelmer** | 멘도실 아우렐메르 | `M.A.` | MELODIN-S | 사마의 (司馬懿) | `SOLE+MIND` / `RULE+MARE` |
 | 윈터고 | **Faustoles Marselmure** | 파우스톨레스 마르셀뮈어 | `F.M.` | FAUSTEL-OS | 하후돈 (夏侯惇) | `SOUL+FEAST` / `SUMMER+EARL` |
 | 윈터고 | **Faredior Belwedor** | 파레디오르 벨웨도르 | `F.B.` | FEDORIA-R | 장료 (張遼) | `ROAD+FIRE` / `BOW+ELDER` |
 | 윈터고 | **Dorstran Benther** | 도르스트란 벤터 | `D.B.` | DORNAST-R | 순욱 (荀彧) | `OR+STRAND` / `HERB+TEN` |

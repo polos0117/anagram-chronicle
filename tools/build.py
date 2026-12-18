@@ -16,7 +16,7 @@ FAMILIES = """
 龐|pang|龐 = 广(굴 · 집) + 龍|1|DEN+DRAKE|Kedrande|케드란데
 法|fa|法 = 氵 + 去(떠나다)|1|WATER+LEAVE|Weavertale|위버테일
 曹|cao|曹 = 무리 · 벼슬의 등급|2|GRADE|Draeg|드래그
-司馬|sima|司(맡다) + 馬|1|TEND+MARE|Mardente|마르덴테
+司馬|sima|司(맡아 다스리다) + 馬|1|RULE+MARE|Aurelmer|아우렐메르
 夏侯|xiahou|夏(여름) + 侯(제후)|1|SUMMER+EARL|Marselmure|마르셀뮈어
 荀|xun|荀 = 艹 + 旬(열흘)|1|HERB+TEN|Benther|벤터
 郭|guo|郭 = 享 + 阝(고을)|1|FEAST+TOWN|Stanfowet|스탄포웻
@@ -111,7 +111,7 @@ jiang|Domina Gregem Custodit.|여주인이 양 떼를 지킨다.
 pang|In Antro Draco Vigilat.|굴 속에서 용은 깨어 있다.
 fa|Aqua It, Lex Manet.|물은 가고, 법은 남는다.
 cao|Gradatim Ad Summum.|한 단씩, 꼭대기까지.
-sima|Qui Equas Curat, Viam Tenet.|말을 돌보는 이가 길을 쥔다.
+sima|Qui Equas Regit, Viam Tenet.|말을 다스리는 이가 길을 쥔다.
 xiahou|Aestas Nobis Servit.|여름은 우리를 섬긴다.
 xun|Decem Dies, Una Herba.|열흘에 풀 한 포기.
 guo|Intra Muros Epulae.|성벽 안에 잔치가 있다.
