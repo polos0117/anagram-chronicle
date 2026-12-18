@@ -8,9 +8,9 @@ FAMILIES = """
 張|zhang_yanmen|張 = 弓 + 長(어른)|1|BOW+ELDER|Belwedor|벨웨도르
 張|zhang_pengcheng|張 = 弓 + 長(우두머리)|1|ARC+HEAD|Cadhare|카드하레
 張|zhang_julu|張 = 弓 + 長(어른)|1|ARC+ELDER|Celdrear|셀드레아르
-諸葛|zhuge|諸(모두) + 葛(칡덩굴)|1|VINE+ALL|Lavelin|라벨린
+諸葛|zhuge|諸의 言(말) + 葛(칡덩굴)|1|WORD+VINE|Vordwine|보르드와인
 趙|zhao|趙 = 走 + 肖(닮다)|1|RUN+LIKE|Kerulin|케룰린
-馬|ma|馬 = 말 · 갈기|2|STEED+MANE|Demestean|데메스테안
+馬|ma|馬 = 갈기와 꼬리를 그린 글자|2|MANE+TAIL|Talamein|탈라메인
 黃|huang|黃 = 누른빛|2|AMBER|Embar|엠바르
 姜|jiang|姜 = 羊 + 女|1|EWE+LADY|Wyedale|와이데일
 龐|pang|龐 = 广(굴 · 집) + 龍|1|DEN+DRAKE|Kedrande|케드란데
@@ -20,7 +20,7 @@ FAMILIES = """
 夏侯|xiahou|夏(여름) + 侯(제후)|1|SUMMER+EARL|Marselmure|마르셀뮈어
 荀|xun|荀 = 艹 + 旬(열흘)|1|HERB+TEN|Benther|벤터
 郭|guo|郭 = 享 + 阝(고을)|1|FEAST+TOWN|Stanfowet|스탄포웻
-許|xu_xu|許 = 言 + 午|1|WORD+NOON|Nordowon|노르도원
+許|xu_xu|許 = 言 + 午|1|TALK+NOON|Kantolon|칸톨론
 典|dian|典 = 冊 + 丌(받침대)|1|TOME+DESK|Medostek|메도스텍
 徐|xu|徐 = 彳 + 余(남다 · 쉬다)|1|WALK+REST|Stalwerk|스탈웨르크
 孫|sun|孫 = 子 + 系(잇는 줄)|1|SON+LINE|Selinon|셀리논
@@ -40,51 +40,179 @@ ROWS = """
 유비|劉備|玄德|shu|liu|2|備 = 갖추다 · 모두|READY+ALL|Layadrel|라야드렐|DELLARY-A|델라리 A|
 관우|關羽|雲長|shu|guan|2|羽 = 날개 · 깃|WING|Gwin|그윈|AETHER-F|에테르 F|FEATHER
 장비|張飛|益德|shu|zhang_zhuo|2|飛 = 날다 · 솟다|FLY+SOAR|Falyros|팔리로스|SOLFAR-Y|솔파르 Y|
-제갈량|諸葛亮|孔明|shu|zhuge|1|亮 = 高(높은 누각) + 儿(사람)|TOWER+MAN|Morwenta|모르웬타|WARMONT-E|워몬트 E|
+제갈량|諸葛亮|孔明|shu|zhuge|1|亮 = 高(높은 누각) + 儿(사람)|TOWER+MAN|Wentamor|웬타모르|WARMONT-E|워몬트 E|
 조운|趙雲|子龍|shu|zhao|1|雲 = 雨 + 云|RAIN+SAY|Arsiyan|아르시안|RAYSIA-N|레이시아 N|
 마초|馬超|孟起|shu|ma|1|超 = 走 + 召|RUN+CALL|Cullarn|쿨라른|CULLAN-R|컬란 R|
 황충|黃忠|漢升|shu|huang|1|忠 = 中 + 心|MID+HEART|Mithraed|미스라에드|MITHRA-ED|미스라 ED|
 강유|姜維|伯約|shu|jiang|1|維 = 糸(묶는 실) + 隹|TIE+BIRD|Tiberid|티베리드|TIBIRE-D|티비레 D|
 방통|龐統|士元|shu|pang|1|統 = 糸(묶는 실) + 充|TIE+FULL|Lutfiel|루트필|FLUITE-L|플루이트 L|
-법정|法正|孝直|shu|fa|1|正 = 一 + 止|ONE+STOP|Posento|포센토|PONTES-O|폰테스 O|
+법정|法正|孝直|shu|fa|1|正 = 一 + 止(멈추다)|ONE+HALT|Athelon|아텔론|LETHAN-O|레탄 O|
 조조|曹操|孟德|wei|cao|1|操 = 扌 + 喿(나무 위 새 떼의 울음)|HAND+CRY|Dachryn|다크린|DRYCAN-H|드라이칸 H|
 사마의|司馬懿|仲達|wei|sima|1|懿 = 壹(오직 하나) + 心|SOLE+MIND|Mendosil|멘도실|MELODIN-S|멜로딘 S|
 하후돈|夏侯惇|元讓|wei|xiahou|1|惇 = 忄 + 享|SOUL+FEAST|Faustoles|파우스톨레스|FAUSTEL-OS|파우스텔 OS|
 장료|張遼|文遠|wei|zhang_yanmen|1|遼 = 辶 + 尞(횃불)|ROAD+FIRE|Faredior|파레디오르|FEDORIA-R|페도리아 R|
 순욱|荀彧|文若|wei|xun|1|彧 = 或 + 彡(가닥)|OR+STRAND|Dorstran|도르스트란|DORNAST-R|도르나스트 R|
-곽가|郭嘉|奉孝|wei|guo|1|嘉 = 壴(북) + 加|DRUM+MORE|Mordumer|모르두메르|MURDORE-M|무르도레 M|
+곽가|郭嘉|奉孝|wei|guo|1|嘉 = 壴(북) + 加(더하다)|DRUM+GAIN|Grimaund|그리마운드|MARDUIN-G|마르두인 G|
 허저|許褚|仲康|wei|xu_xu|1|褚 = 衤 + 者|CLOTH+ONE|Colethon|콜레톤|COLTHEN-O|콜텐 O|
 전위|典韋|—|wei|dian|2|韋 = 무두질한 가죽|HIDE+TAN|Thaiden|타이덴|THADEN-I|타덴 I|
-조인|曹仁|子孝|wei|cao|1|仁 = 人 + 二|MAN+TWO|Montaw|몬타우|WONTA-M|원타 M|
-서황|徐晃|公明|wei|xu|1|晃 = 日 + 光|SUN+LIGHT|Gilsunth|길순스|LUSTHIN-G|러스틴 G|
+조인|曹仁|子孝|wei|cao|1|仁 = 人 + 二|MAN+TWO|Tamwon|탐원|WONTA-M|원타 M|
+서황|徐晃|公明|wei|xu|1|晃 = 日 + 光|SUN+LIGHT|Hulsting|훌스팅|LUSTHIN-G|러스틴 G|
 손권|孫權|仲謀|wu|sun|1|權 = 木 + 雚(황새)|TREE+STORK|Torkester|토르케스테르|KESTRO-TER|케스트로 TER|
 손책|孫策|伯符|wu|sun|1|策 = 竹 + 朿(가시)|CANE+THORN|Canthoren|칸토렌|NORTHAC-EN|노르탁 EN|
 주유|周瑜|公瑾|wu|zhou|1|瑜 = 玉 + 兪(끄덕여 그렇다 하다)|GEM+NOD|Mondeg|몬데그|MONDE-G|몬데 G|
 육손|陸遜|伯言|wu|lu|1|遜 = 辶 + 孫(뒤를 잇는 이)|WALK+HEIR|Kelwahir|켈와히르|WHEILAR-K|웨일라르 K|
 여몽|呂蒙|子明|wu|lv_runan|1|蒙 = 艹 + 冡(덮다)|HERB+VEIL|Belhevir|벨헤비르|BELHIVE-R|벨하이브 R|
 감녕|甘寧|興霸|wu|gan|1|寧 = 宀 + 心 (+ 皿 · 丁)|ROOF+MIND|Dominfor|도민포르|DOMINO-FR|도미노 FR|
-태사자|太史慈|子義|wu|taishi|1|慈 = 玆(검다) + 心|DARK+HEART|Thardrake|타르드라케|THARKAD-ER|타르카드 ER|
+태사자|太史慈|子義|wu|taishi|1|慈 = 玆(검다) + 心|DARK+SOUL|Kaldorus|칼도루스|SKALDOR-U|스칼도르 U|
 장소|張昭|子布|wu|zhang_pengcheng|1|昭 = 日 + 召(소리쳐 부르다)|SUN+HAIL|Sulhain|술하인|SULIHA-N|술리하 N|
-여포|呂布|奉先|west|lv_wuyuan|1|布 = 𠂇(손) + 巾|HAND+CLOTH|Dolchanth|돌칸스|CHALDON-TH|칼돈 TH|
-동탁|董卓|仲穎|west|dong|1|卓 = 卜(점) + 早(이른 아침)|OMEN+DAWN|Mondawen|몬다웬|WENDOMA-N|웬도마 N|
+여포|呂布|奉先|west|lv_wuyuan|1|布 = 𠂇(손 · 팔) + 巾|ARM+CLOTH|Martloch|마르틀로크|TORCHAL-M|토르칼 M|
+동탁|董卓|仲穎|west|dong|1|卓 = 卜(점) + 早(이른 아침)|OMEN+DAWN|Domnawen|돔나웬|WENDOMA-N|웬도마 N|
 원소|袁紹|本初|han|yuan|1|紹 = 糸(끈) + 召(소리쳐 부르다)|CORD+HAIL|Chalidor|칼리도르|CHALDOR-I|칼도르 I|
-초선|貂蟬|—|han|diao|1|蟬 = 虫 + 單|WORM+LONE|Morlowen|모를로웬|MORWEN-LO|모르웬 LO|
+초선|貂蟬|—|han|diao|1|蟬 = 虫 + 單|WORM+LONE|Wolmeron|울메론|MELROW-ON|멜로우 ON|
 장각|張角|—|turban|zhang_julu|2|角 = 뿔 · 모서리|HORN+EDGE|Gedhoren|게드호렌|RHODEN-GE|로덴 GE|
 화타|華佗|元化|han|hua|1|佗 = 亻 + 它(뱀)|HUMAN+ASP|Shumapan|슈마판|SUMPHA-NA|숨파 NA|
 """
+# 세력: 열쇠 | 원본 | 풀이 | 규칙 | 영어 조각 | 이름 | 한글 | 부르는 말 | 한 줄
+FACTIONS = """
+shu|蜀|蜀 = 目 + 虫|1|EYE+WORM|Meyrowe|메이로웨|메이로웨 맹약 (The Covenant of Meyrowe)|신의로 묶인 기사들의 맹약
+wei|魏|魏 = 높고 크다|2|TOWERING|Wintergo|윈터고|윈터고 제국 (The Empire of Wintergo)|규율과 지략으로 대륙을 하나로 묶으려는 제국
+wu|吳|吳 = 口 + 夨(큰 소리로 말하다)|1|LOUD+CRY|Lycourd|리쿠르드|리쿠르드 군도 (The Isles of Lycourd)|해류와 불을 다루는 바다의 나라
+west|西涼|西 + 涼(서늘하다)|2|WEST+COOL|Costwole|코스트월|코스트월 변경 (The Marches of Costwole)|어느 나라에도 묶이지 않는 변경의 무리
+han|漢|漢 = 氵(강) + 堇(진흙)|1|RIVER+CLAY|Valricery|발리세리|발리세리 옛 황실 (The Old Court of Valricery)|기울어 가는 옛 황실과 그 귀족들
+turban|黃巾|黃 + 巾(머리띠)|2|YELLOW+BAND|Dalwynbole|달윈볼|달윈볼 교단 (The Order of Dalwynbole)|계시를 따라 일어선 교단
+"""
+# 무기: 열쇠 | 임자 | 원본 | 풀이 | 영어 조각 | 이름 | 한글 | 갈래
+WEAPONS = """
+mersaide|유비|雌雄一對劍|雌 + 雄(암 · 수)|DAME+SIRE|Mersaide|메르사이드|쌍검
+karmodeon|관우|靑龍偃月刀|龍 + 月|DRAKE+MOON|Karmodeon|카르모데온|초승달 대도
+radelcande|장비|丈八蛇矛|蛇 + 矛|ADDER+LANCE|Radelcande|라델칸데|갈라진 날의 긴 창
+fenwaith|제갈량|白羽扇|白 + 扇|WHITE+FAN|Fenwaith|펜웨이스|흰 깃 부채
+morrhin|조운|涯角槍|涯(가장자리) + 角|RIM+HORN|Morrhin|모르힌|창
+kelsyan|조조|倚天劍|倚(기대다) + 天|LEAN+SKY|Kelsyan|켈시안|장검
+wyrdask|여포|方天畫戟|天 + 畫(그리다)|SKY+DRAW|Wyrdask|위르다스크|미늘창
+ardoulin|전위|雙鐵戟|雙 + 鐵|DUAL+IRON|Ardoulin|아르둘린|한 쌍의 쇠 미늘창
+lourgeld|감녕|鈴|鈴 = 金 + 令|GOLD+RULE|Lourgeld|루르겔드|방울
+malgarect|장각|太平要術|太 + 平|GREAT+CALM|Malgarect|말가렉트|계시의 책
+kelbusca|화타|靑囊書|靑 + 囊|BLUE+SACK|Kelbusca|켈부스카|푸른 주머니의 의서
+"""
+# 가문 모토: 열쇠 | 라틴 | 뜻 — 성의 조각에서만 짓는다(인물의 생애는 넣지 않는다)
+MOTTOS = """
+liu|Ex Metallo Gladius.|쇠에서 칼이 난다.
+guan|Sera Clausa, Filum Integrum.|빗장은 닫히고, 줄은 끊기지 않는다.
+zhang_zhuo|Arcus Longe Ferit.|활은 멀리 친다.
+zhang_yanmen|Arcus Maiorum Tenditur.|선조의 활은 아직 당겨져 있다.
+zhang_pengcheng|Caput Arcum Regit.|머리가 활을 다스린다.
+zhang_julu|Arcus Senis Non Frangitur.|늙은 활은 부러지지 않는다.
+zhuge|Verbum Ut Vitis Crescit.|말은 덩굴처럼 자란다.
+zhao|Curre Ut Maiores.|선조를 닮아 달려라.
+ma|A Iuba Ad Caudam, Ventus.|갈기에서 꼬리까지, 바람.
+huang|Sucinum Tempus Servat.|호박은 시간을 가둔다.
+jiang|Domina Gregem Custodit.|여주인이 양 떼를 지킨다.
+pang|In Antro Draco Vigilat.|굴 속에서 용은 깨어 있다.
+fa|Aqua It, Lex Manet.|물은 가고, 법은 남는다.
+cao|Ab Oriente Verbum.|말은 동쪽에서 온다.
+sima|Qui Equas Curat, Viam Tenet.|말을 돌보는 이가 길을 쥔다.
+xiahou|Aestas Nobis Servit.|여름은 우리를 섬긴다.
+xun|Decem Dies, Una Herba.|열흘에 풀 한 포기.
+guo|Intra Muros Epulae.|성벽 안에 잔치가 있다.
+xu_xu|Verbum Meridie Datum.|한낮에 준 말.
+dian|Liber Apertus, Manus Parata.|책은 펼쳐져 있고, 손은 준비되어 있다.
+xu|Lente Gradere, Tuto Quiesce.|천천히 걷고, 편히 쉰다.
+sun|Linea Non Rumpitur.|핏줄은 끊기지 않는다.
+zhou|Circum Omnia, Intra Nos.|모든 것을 두르고, 우리는 그 안에.
+lu|Terra Surgit.|땅은 솟는다.
+lv_runan|Duo Ora, Una Vox.|입은 둘, 목소리는 하나.
+lv_wuyuan|Bis Rugimus.|우리는 두 번 포효한다.
+gan|Dulce Post Procellam.|폭풍 뒤의 단맛.
+taishi|Calamus Magna Scribit.|붓은 큰 일을 적는다.
+dong|Harundo Onus Fert.|갈대가 짐을 진다.
+yuan|Vestis Longa, Umbra Longior.|옷자락은 길고, 그림자는 더 길다.
+diao|Parva Bestia, Acuti Dentes.|작은 짐승, 날카로운 이빨.
+hua|Flos Sanat.|꽃은 고친다.
+"""
+CLASS = dict(x.split('|') for x in """
+유비|맹약의 수호자 · 쌍검 성기사
+관우|성기사단장 · 대도의 수호자
+장비|폭풍의 선봉 · 광전사
+제갈량|천체 대마법사 · 예언자
+조운|은빛 용기사 · 창술사
+마초|초원의 기병대장 · 창기사
+황충|호박빛 신궁 · 노장 명사수
+강유|계승자 · 창술 마법사
+방통|봉황의 책사 · 사슬 주술사
+법정|율법 마도사 · 냉혹한 책사
+조조|제국의 여제 · 암흑 성기사
+사마의|그림자 재상 · 암흑 주술사
+하후돈|외눈의 군단장 · 심연 기사
+장료|돌격 기병대장 · 쌍월 기사
+순욱|제국의 설계자 · 왕좌의 조언자
+곽가|요절한 천재 · 점성 책사
+허저|여제의 호위 · 괴력 투사
+전위|쌍극의 호위 · 문지기
+조인|철벽의 방패 기사
+서황|도끼 기사 · 규율의 장수
+손권|군도의 여제 · 폭풍술사
+손책|작은 패왕 · 돌격 창기사
+주유|화염 마도사 · 전장의 선율사
+육손|숲불꽃 마도사 · 젊은 지략가
+여몽|학구의 장수 · 기습 전술가
+감녕|방울의 해적 · 기습 암살자
+태사자|쌍극의 궁기사 · 약속의 수호자
+장소|군도의 원로 · 내정 대신
+여포|신살의 광전사 · 전쟁군주
+동탁|폭압의 마왕 · 요새의 군주
+원소|황금 관의 대귀족
+초선|환영의 무희 · 황혼의 암살자
+장각|계시의 대현자 · 뇌전 주술사
+화타|떠돌이 신의 · 치유 연금술사
+""".strip().split('\n'))
+motto = {l.split('|')[0]: l.split('|')[1:] for l in MOTTOS.strip().split('\n')}
 fam = {}
 for line in FAMILIES.strip().split('\n'):
     han, key, split, rule, parts, name, ko = line.split('|')
-    fam[key] = {'key': key, 'hanzi': han, 'rule': int(rule), 'split': split, 'parts': parts.split('+'), 'name': name, 'ko': ko}
+    fam[key] = {'key': key, 'hanzi': han, 'rule': int(rule), 'split': split, 'parts': parts.split('+'), 'name': name, 'ko': ko,
+                'motto': motto[key][0], 'motto_ko': motto[key][1]}
+fac = []
+for line in FACTIONS.strip().split('\n'):
+    key, han, split, rule, parts, name, ko, title, note = line.split('|')
+    fac.append({'key': key, 'hanzi': han, 'rule': int(rule), 'split': split, 'parts': parts.split('+'), 'name': name, 'ko': ko, 'title': title, 'note': note})
+wp, owner = [], {}
+for line in WEAPONS.strip().split('\n'):
+    key, who, src, split, parts, name, ko, kind = line.split('|')
+    wp.append({'key': key, 'owner': who, 'source': src, 'split': split, 'parts': parts.split('+'), 'name': name, 'ko': ko, 'kind': kind}); owner[who] = key
 out = []
 for line in ROWS.strip().split('\n'):
-    src, han, zi, fac, fk, rule, split, parts, given, gko, mecha, mko, mparts = line.split('|')
+    src, han, zi, fc, fk, rule, split, parts, given, gko, mecha, mko, mparts = line.split('|')
     F = fam[fk]
-    out.append({'source': src, 'hanzi': han, 'courtesy': None if zi == '—' else zi, 'faction': fac, 'family': fk, 'rule': int(rule), 'split': split,
+    out.append({'source': src, 'hanzi': han, 'courtesy': None if zi == '—' else zi, 'faction': fc, 'family': fk, 'rule': int(rule), 'split': split,
                 'parts': parts.split('+'), 'given': given, 'given_ko': gko, 'fantasy': given + ' ' + F['name'], 'fantasy_ko': gko + ' ' + F['ko'],
+                'initials': given[0] + '.' + F['name'][0] + '.', 'class': CLASS[src], 'weapon': owner.get(src),
                 'mecha': mecha, 'mecha_ko': mko, 'mecha_parts': (mparts or parts).split('+')})
-D = {'version': 2, 'note': '아나그램 크로니클 인물 표 — tools/build.py 가 짓는다(손으로 고치지 않는다). 규칙은 docs/RULES.md, 검사는 node tools/check.cjs',
-     'families': list(fam.values()), 'characters': out}
+D = {'version': 3, 'note': '아나그램 크로니클 설정 표 — tools/build.py 가 짓는다(손으로 고치지 않는다). 규칙은 docs/RULES.md, 검사는 node tools/check.cjs',
+     'factions': fac, 'families': list(fam.values()), 'weapons': wp, 'characters': out}
 json.dump(D, open('data/characters.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 open('data/characters.json', 'a').write('\n')
-print('가문', len(fam), '· 인물', len(out))
+# 도감 — 사람이 읽는 판
+W = {w['key']: w for w in wp}
+L = ['# 아나그램 크로니클 — 도감', '', '> `tools/build.py` 가 짓는다(손으로 고치지 않는다). 이름은 조각 낱말의 글자를 하나도 더하거나 빼지 않고 재배열한 것 — 규칙은 [RULES.md](RULES.md).', '']
+for f in fac:
+    L += ['## ' + f['title'], '*' + f['note'] + '* — 이름의 비밀: ' + f['hanzi'] + ' · ' + f['split'] + ' → `' + ' + '.join(f['parts']) + '` → ' + f['name'], '']
+    for c in [c for c in out if c['faction'] == f['key']]:
+        F = fam[c['family']]
+        L += ['### ' + c['fantasy'] + ' · ' + c['fantasy_ko'],
+              '- **원본:** ' + c['source'] + ' (' + c['hanzi'] + (' · 자 ' + c['courtesy'] if c['courtesy'] else '') + ') | **인장:** `' + c['initials'] + '` | **메카 호출명:** ' + c['mecha'] + ' (' + c['mecha_ko'] + ')',
+              '- **클래스:** ' + c['class'],
+              '- **이름 `' + c['given'] + '`:** ' + c['split'] + ' → `' + ' + '.join(c['parts']) + '`' + ('' if c['mecha_parts'] == c['parts'] else ' (메카는 `' + ' + '.join(c['mecha_parts']) + '`)'),
+              '- **성 `' + F['name'] + '`:** ' + F['split'] + ' → `' + ' + '.join(F['parts']) + '`',
+              '- **가문 모토:** *' + F['motto'] + '* — ' + F['motto_ko']]
+        if c['weapon']:
+            w = W[c['weapon']]
+            L.append('- **무기:** ' + w['name'] + ' · ' + w['ko'] + ' (' + w['kind'] + ' · 원본 ' + w['source'] + ') — ' + w['split'] + ' → `' + ' + '.join(w['parts']) + '`')
+        L.append('')
+L += ['## 한눈에', '', '| 세력 | 판타지 | 읽는 법 | 인장 | 메카 | 원본 | 이름 / 성 조각 |', '|---|---|---|---|---|---|---|']
+fk = {f['key']: f['ko'] for f in fac}
+for c in out:
+    L.append('| ' + ' | '.join([fk[c['faction']], '**' + c['fantasy'] + '**', c['fantasy_ko'], '`' + c['initials'] + '`', c['mecha'], c['source'] + ' (' + c['hanzi'] + ')',
+                               '`' + '+'.join(c['parts']) + '` / `' + '+'.join(fam[c['family']]['parts']) + '`']) + ' |')
+open('docs/CODEX.md', 'w', encoding='utf-8').write('\n'.join(L) + '\n')
+print('세력', len(fac), '· 가문', len(fam), '· 무기', len(wp), '· 인물', len(out))

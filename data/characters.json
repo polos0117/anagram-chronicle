@@ -1,6 +1,91 @@
 {
- "version": 2,
- "note": "아나그램 크로니클 인물 표 — tools/build.py 가 짓는다(손으로 고치지 않는다). 규칙은 docs/RULES.md, 검사는 node tools/check.cjs",
+ "version": 3,
+ "note": "아나그램 크로니클 설정 표 — tools/build.py 가 짓는다(손으로 고치지 않는다). 규칙은 docs/RULES.md, 검사는 node tools/check.cjs",
+ "factions": [
+  {
+   "key": "shu",
+   "hanzi": "蜀",
+   "rule": 1,
+   "split": "蜀 = 目 + 虫",
+   "parts": [
+    "EYE",
+    "WORM"
+   ],
+   "name": "Meyrowe",
+   "ko": "메이로웨",
+   "title": "메이로웨 맹약 (The Covenant of Meyrowe)",
+   "note": "신의로 묶인 기사들의 맹약"
+  },
+  {
+   "key": "wei",
+   "hanzi": "魏",
+   "rule": 2,
+   "split": "魏 = 높고 크다",
+   "parts": [
+    "TOWERING"
+   ],
+   "name": "Wintergo",
+   "ko": "윈터고",
+   "title": "윈터고 제국 (The Empire of Wintergo)",
+   "note": "규율과 지략으로 대륙을 하나로 묶으려는 제국"
+  },
+  {
+   "key": "wu",
+   "hanzi": "吳",
+   "rule": 1,
+   "split": "吳 = 口 + 夨(큰 소리로 말하다)",
+   "parts": [
+    "LOUD",
+    "CRY"
+   ],
+   "name": "Lycourd",
+   "ko": "리쿠르드",
+   "title": "리쿠르드 군도 (The Isles of Lycourd)",
+   "note": "해류와 불을 다루는 바다의 나라"
+  },
+  {
+   "key": "west",
+   "hanzi": "西涼",
+   "rule": 2,
+   "split": "西 + 涼(서늘하다)",
+   "parts": [
+    "WEST",
+    "COOL"
+   ],
+   "name": "Costwole",
+   "ko": "코스트월",
+   "title": "코스트월 변경 (The Marches of Costwole)",
+   "note": "어느 나라에도 묶이지 않는 변경의 무리"
+  },
+  {
+   "key": "han",
+   "hanzi": "漢",
+   "rule": 1,
+   "split": "漢 = 氵(강) + 堇(진흙)",
+   "parts": [
+    "RIVER",
+    "CLAY"
+   ],
+   "name": "Valricery",
+   "ko": "발리세리",
+   "title": "발리세리 옛 황실 (The Old Court of Valricery)",
+   "note": "기울어 가는 옛 황실과 그 귀족들"
+  },
+  {
+   "key": "turban",
+   "hanzi": "黃巾",
+   "rule": 2,
+   "split": "黃 + 巾(머리띠)",
+   "parts": [
+    "YELLOW",
+    "BAND"
+   ],
+   "name": "Dalwynbole",
+   "ko": "달윈볼",
+   "title": "달윈볼 교단 (The Order of Dalwynbole)",
+   "note": "계시를 따라 일어선 교단"
+  }
+ ],
  "families": [
   {
    "key": "liu",
@@ -12,7 +97,9 @@
     "BLADE"
    ],
    "name": "Aldebore",
-   "ko": "알데보어"
+   "ko": "알데보어",
+   "motto": "Ex Metallo Gladius.",
+   "motto_ko": "쇠에서 칼이 난다."
   },
   {
    "key": "guan",
@@ -24,7 +111,9 @@
     "WIRE"
    ],
    "name": "Dorwier",
-   "ko": "도르위어"
+   "ko": "도르위어",
+   "motto": "Sera Clausa, Filum Integrum.",
+   "motto_ko": "빗장은 닫히고, 줄은 끊기지 않는다."
   },
   {
    "key": "zhang_zhuo",
@@ -36,7 +125,9 @@
     "LONG"
    ],
    "name": "Glancor",
-   "ko": "글란코르"
+   "ko": "글란코르",
+   "motto": "Arcus Longe Ferit.",
+   "motto_ko": "활은 멀리 친다."
   },
   {
    "key": "zhang_yanmen",
@@ -48,7 +139,9 @@
     "ELDER"
    ],
    "name": "Belwedor",
-   "ko": "벨웨도르"
+   "ko": "벨웨도르",
+   "motto": "Arcus Maiorum Tenditur.",
+   "motto_ko": "선조의 활은 아직 당겨져 있다."
   },
   {
    "key": "zhang_pengcheng",
@@ -60,7 +153,9 @@
     "HEAD"
    ],
    "name": "Cadhare",
-   "ko": "카드하레"
+   "ko": "카드하레",
+   "motto": "Caput Arcum Regit.",
+   "motto_ko": "머리가 활을 다스린다."
   },
   {
    "key": "zhang_julu",
@@ -72,19 +167,23 @@
     "ELDER"
    ],
    "name": "Celdrear",
-   "ko": "셀드레아르"
+   "ko": "셀드레아르",
+   "motto": "Arcus Senis Non Frangitur.",
+   "motto_ko": "늙은 활은 부러지지 않는다."
   },
   {
    "key": "zhuge",
    "hanzi": "諸葛",
    "rule": 1,
-   "split": "諸(모두) + 葛(칡덩굴)",
+   "split": "諸의 言(말) + 葛(칡덩굴)",
    "parts": [
-    "VINE",
-    "ALL"
+    "WORD",
+    "VINE"
    ],
-   "name": "Lavelin",
-   "ko": "라벨린"
+   "name": "Vordwine",
+   "ko": "보르드와인",
+   "motto": "Verbum Ut Vitis Crescit.",
+   "motto_ko": "말은 덩굴처럼 자란다."
   },
   {
    "key": "zhao",
@@ -96,19 +195,23 @@
     "LIKE"
    ],
    "name": "Kerulin",
-   "ko": "케룰린"
+   "ko": "케룰린",
+   "motto": "Curre Ut Maiores.",
+   "motto_ko": "선조를 닮아 달려라."
   },
   {
    "key": "ma",
    "hanzi": "馬",
    "rule": 2,
-   "split": "馬 = 말 · 갈기",
+   "split": "馬 = 갈기와 꼬리를 그린 글자",
    "parts": [
-    "STEED",
-    "MANE"
+    "MANE",
+    "TAIL"
    ],
-   "name": "Demestean",
-   "ko": "데메스테안"
+   "name": "Talamein",
+   "ko": "탈라메인",
+   "motto": "A Iuba Ad Caudam, Ventus.",
+   "motto_ko": "갈기에서 꼬리까지, 바람."
   },
   {
    "key": "huang",
@@ -119,7 +222,9 @@
     "AMBER"
    ],
    "name": "Embar",
-   "ko": "엠바르"
+   "ko": "엠바르",
+   "motto": "Sucinum Tempus Servat.",
+   "motto_ko": "호박은 시간을 가둔다."
   },
   {
    "key": "jiang",
@@ -131,7 +236,9 @@
     "LADY"
    ],
    "name": "Wyedale",
-   "ko": "와이데일"
+   "ko": "와이데일",
+   "motto": "Domina Gregem Custodit.",
+   "motto_ko": "여주인이 양 떼를 지킨다."
   },
   {
    "key": "pang",
@@ -143,7 +250,9 @@
     "DRAKE"
    ],
    "name": "Kedrande",
-   "ko": "케드란데"
+   "ko": "케드란데",
+   "motto": "In Antro Draco Vigilat.",
+   "motto_ko": "굴 속에서 용은 깨어 있다."
   },
   {
    "key": "fa",
@@ -155,7 +264,9 @@
     "GO"
    ],
    "name": "Gowaret",
-   "ko": "고와렛"
+   "ko": "고와렛",
+   "motto": "Aqua It, Lex Manet.",
+   "motto_ko": "물은 가고, 법은 남는다."
   },
   {
    "key": "cao",
@@ -167,7 +278,9 @@
     "WORD"
    ],
    "name": "Astrowed",
-   "ko": "아스트로웨드"
+   "ko": "아스트로웨드",
+   "motto": "Ab Oriente Verbum.",
+   "motto_ko": "말은 동쪽에서 온다."
   },
   {
    "key": "sima",
@@ -179,7 +292,9 @@
     "MARE"
    ],
    "name": "Mardente",
-   "ko": "마르덴테"
+   "ko": "마르덴테",
+   "motto": "Qui Equas Curat, Viam Tenet.",
+   "motto_ko": "말을 돌보는 이가 길을 쥔다."
   },
   {
    "key": "xiahou",
@@ -191,7 +306,9 @@
     "EARL"
    ],
    "name": "Marselmure",
-   "ko": "마르셀뮈어"
+   "ko": "마르셀뮈어",
+   "motto": "Aestas Nobis Servit.",
+   "motto_ko": "여름은 우리를 섬긴다."
   },
   {
    "key": "xun",
@@ -203,7 +320,9 @@
     "TEN"
    ],
    "name": "Benther",
-   "ko": "벤터"
+   "ko": "벤터",
+   "motto": "Decem Dies, Una Herba.",
+   "motto_ko": "열흘에 풀 한 포기."
   },
   {
    "key": "guo",
@@ -215,7 +334,9 @@
     "TOWN"
    ],
    "name": "Stanfowet",
-   "ko": "스탄포웻"
+   "ko": "스탄포웻",
+   "motto": "Intra Muros Epulae.",
+   "motto_ko": "성벽 안에 잔치가 있다."
   },
   {
    "key": "xu_xu",
@@ -223,11 +344,13 @@
    "rule": 1,
    "split": "許 = 言 + 午",
    "parts": [
-    "WORD",
+    "TALK",
     "NOON"
    ],
-   "name": "Nordowon",
-   "ko": "노르도원"
+   "name": "Kantolon",
+   "ko": "칸톨론",
+   "motto": "Verbum Meridie Datum.",
+   "motto_ko": "한낮에 준 말."
   },
   {
    "key": "dian",
@@ -239,7 +362,9 @@
     "DESK"
    ],
    "name": "Medostek",
-   "ko": "메도스텍"
+   "ko": "메도스텍",
+   "motto": "Liber Apertus, Manus Parata.",
+   "motto_ko": "책은 펼쳐져 있고, 손은 준비되어 있다."
   },
   {
    "key": "xu",
@@ -251,7 +376,9 @@
     "REST"
    ],
    "name": "Stalwerk",
-   "ko": "스탈웨르크"
+   "ko": "스탈웨르크",
+   "motto": "Lente Gradere, Tuto Quiesce.",
+   "motto_ko": "천천히 걷고, 편히 쉰다."
   },
   {
    "key": "sun",
@@ -263,7 +390,9 @@
     "LINE"
    ],
    "name": "Selinon",
-   "ko": "셀리논"
+   "ko": "셀리논",
+   "motto": "Linea Non Rumpitur.",
+   "motto_ko": "핏줄은 끊기지 않는다."
   },
   {
    "key": "zhou",
@@ -274,7 +403,9 @@
     "AROUND"
    ],
    "name": "Raudon",
-   "ko": "라우돈"
+   "ko": "라우돈",
+   "motto": "Circum Omnia, Intra Nos.",
+   "motto_ko": "모든 것을 두르고, 우리는 그 안에."
   },
   {
    "key": "lu",
@@ -286,7 +417,9 @@
     "RISE"
    ],
    "name": "Serildan",
-   "ko": "세릴단"
+   "ko": "세릴단",
+   "motto": "Terra Surgit.",
+   "motto_ko": "땅은 솟는다."
   },
   {
    "key": "lv_runan",
@@ -298,7 +431,9 @@
     "SAY"
    ],
    "name": "Wystain",
-   "ko": "위스테인"
+   "ko": "위스테인",
+   "motto": "Duo Ora, Una Vox.",
+   "motto_ko": "입은 둘, 목소리는 하나."
   },
   {
    "key": "lv_wuyuan",
@@ -310,7 +445,9 @@
     "ROAR"
    ],
    "name": "Laroudar",
-   "ko": "라루다르"
+   "ko": "라루다르",
+   "motto": "Bis Rugimus.",
+   "motto_ko": "우리는 두 번 포효한다."
   },
   {
    "key": "gan",
@@ -321,7 +458,9 @@
     "NECTAR"
    ],
    "name": "Trecan",
-   "ko": "트레칸"
+   "ko": "트레칸",
+   "motto": "Dulce Post Procellam.",
+   "motto_ko": "폭풍 뒤의 단맛."
   },
   {
    "key": "taishi",
@@ -333,7 +472,9 @@
     "PEN"
    ],
    "name": "Gepranet",
-   "ko": "게프라넷"
+   "ko": "게프라넷",
+   "motto": "Calamus Magna Scribit.",
+   "motto_ko": "붓은 큰 일을 적는다."
   },
   {
    "key": "dong",
@@ -345,7 +486,9 @@
     "LOAD"
    ],
    "name": "Dreadole",
-   "ko": "드레돌"
+   "ko": "드레돌",
+   "motto": "Harundo Onus Fert.",
+   "motto_ko": "갈대가 짐을 진다."
   },
   {
    "key": "yuan",
@@ -357,7 +500,9 @@
     "LONG"
    ],
    "name": "Belgoron",
-   "ko": "벨고론"
+   "ko": "벨고론",
+   "motto": "Vestis Longa, Umbra Longior.",
+   "motto_ko": "옷자락은 길고, 그림자는 더 길다."
   },
   {
    "key": "diao",
@@ -368,7 +513,9 @@
     "MARTEN"
    ],
    "name": "Tarmen",
-   "ko": "타르멘"
+   "ko": "타르멘",
+   "motto": "Parva Bestia, Acuti Dentes.",
+   "motto_ko": "작은 짐승, 날카로운 이빨."
   },
   {
    "key": "hua",
@@ -379,7 +526,154 @@
     "FLOWER"
    ],
    "name": "Wolfer",
-   "ko": "울페르"
+   "ko": "울페르",
+   "motto": "Flos Sanat.",
+   "motto_ko": "꽃은 고친다."
+  }
+ ],
+ "weapons": [
+  {
+   "key": "mersaide",
+   "owner": "유비",
+   "source": "雌雄一對劍",
+   "split": "雌 + 雄(암 · 수)",
+   "parts": [
+    "DAME",
+    "SIRE"
+   ],
+   "name": "Mersaide",
+   "ko": "메르사이드",
+   "kind": "쌍검"
+  },
+  {
+   "key": "karmodeon",
+   "owner": "관우",
+   "source": "靑龍偃月刀",
+   "split": "龍 + 月",
+   "parts": [
+    "DRAKE",
+    "MOON"
+   ],
+   "name": "Karmodeon",
+   "ko": "카르모데온",
+   "kind": "초승달 대도"
+  },
+  {
+   "key": "radelcande",
+   "owner": "장비",
+   "source": "丈八蛇矛",
+   "split": "蛇 + 矛",
+   "parts": [
+    "ADDER",
+    "LANCE"
+   ],
+   "name": "Radelcande",
+   "ko": "라델칸데",
+   "kind": "갈라진 날의 긴 창"
+  },
+  {
+   "key": "fenwaith",
+   "owner": "제갈량",
+   "source": "白羽扇",
+   "split": "白 + 扇",
+   "parts": [
+    "WHITE",
+    "FAN"
+   ],
+   "name": "Fenwaith",
+   "ko": "펜웨이스",
+   "kind": "흰 깃 부채"
+  },
+  {
+   "key": "morrhin",
+   "owner": "조운",
+   "source": "涯角槍",
+   "split": "涯(가장자리) + 角",
+   "parts": [
+    "RIM",
+    "HORN"
+   ],
+   "name": "Morrhin",
+   "ko": "모르힌",
+   "kind": "창"
+  },
+  {
+   "key": "kelsyan",
+   "owner": "조조",
+   "source": "倚天劍",
+   "split": "倚(기대다) + 天",
+   "parts": [
+    "LEAN",
+    "SKY"
+   ],
+   "name": "Kelsyan",
+   "ko": "켈시안",
+   "kind": "장검"
+  },
+  {
+   "key": "wyrdask",
+   "owner": "여포",
+   "source": "方天畫戟",
+   "split": "天 + 畫(그리다)",
+   "parts": [
+    "SKY",
+    "DRAW"
+   ],
+   "name": "Wyrdask",
+   "ko": "위르다스크",
+   "kind": "미늘창"
+  },
+  {
+   "key": "ardoulin",
+   "owner": "전위",
+   "source": "雙鐵戟",
+   "split": "雙 + 鐵",
+   "parts": [
+    "DUAL",
+    "IRON"
+   ],
+   "name": "Ardoulin",
+   "ko": "아르둘린",
+   "kind": "한 쌍의 쇠 미늘창"
+  },
+  {
+   "key": "lourgeld",
+   "owner": "감녕",
+   "source": "鈴",
+   "split": "鈴 = 金 + 令",
+   "parts": [
+    "GOLD",
+    "RULE"
+   ],
+   "name": "Lourgeld",
+   "ko": "루르겔드",
+   "kind": "방울"
+  },
+  {
+   "key": "malgarect",
+   "owner": "장각",
+   "source": "太平要術",
+   "split": "太 + 平",
+   "parts": [
+    "GREAT",
+    "CALM"
+   ],
+   "name": "Malgarect",
+   "ko": "말가렉트",
+   "kind": "계시의 책"
+  },
+  {
+   "key": "kelbusca",
+   "owner": "화타",
+   "source": "靑囊書",
+   "split": "靑 + 囊",
+   "parts": [
+    "BLUE",
+    "SACK"
+   ],
+   "name": "Kelbusca",
+   "ko": "켈부스카",
+   "kind": "푸른 주머니의 의서"
   }
  ],
  "characters": [
@@ -399,6 +693,9 @@
    "given_ko": "라야드렐",
    "fantasy": "Layadrel Aldebore",
    "fantasy_ko": "라야드렐 알데보어",
+   "initials": "L.A.",
+   "class": "맹약의 수호자 · 쌍검 성기사",
+   "weapon": "mersaide",
    "mecha": "DELLARY-A",
    "mecha_ko": "델라리 A",
    "mecha_parts": [
@@ -421,6 +718,9 @@
    "given_ko": "그윈",
    "fantasy": "Gwin Dorwier",
    "fantasy_ko": "그윈 도르위어",
+   "initials": "G.D.",
+   "class": "성기사단장 · 대도의 수호자",
+   "weapon": "karmodeon",
    "mecha": "AETHER-F",
    "mecha_ko": "에테르 F",
    "mecha_parts": [
@@ -443,6 +743,9 @@
    "given_ko": "팔리로스",
    "fantasy": "Falyros Glancor",
    "fantasy_ko": "팔리로스 글란코르",
+   "initials": "F.G.",
+   "class": "폭풍의 선봉 · 광전사",
+   "weapon": "radelcande",
    "mecha": "SOLFAR-Y",
    "mecha_ko": "솔파르 Y",
    "mecha_parts": [
@@ -462,10 +765,13 @@
     "TOWER",
     "MAN"
    ],
-   "given": "Morwenta",
-   "given_ko": "모르웬타",
-   "fantasy": "Morwenta Lavelin",
-   "fantasy_ko": "모르웬타 라벨린",
+   "given": "Wentamor",
+   "given_ko": "웬타모르",
+   "fantasy": "Wentamor Vordwine",
+   "fantasy_ko": "웬타모르 보르드와인",
+   "initials": "W.V.",
+   "class": "천체 대마법사 · 예언자",
+   "weapon": "fenwaith",
    "mecha": "WARMONT-E",
    "mecha_ko": "워몬트 E",
    "mecha_parts": [
@@ -489,6 +795,9 @@
    "given_ko": "아르시안",
    "fantasy": "Arsiyan Kerulin",
    "fantasy_ko": "아르시안 케룰린",
+   "initials": "A.K.",
+   "class": "은빛 용기사 · 창술사",
+   "weapon": "morrhin",
    "mecha": "RAYSIA-N",
    "mecha_ko": "레이시아 N",
    "mecha_parts": [
@@ -510,8 +819,11 @@
    ],
    "given": "Cullarn",
    "given_ko": "쿨라른",
-   "fantasy": "Cullarn Demestean",
-   "fantasy_ko": "쿨라른 데메스테안",
+   "fantasy": "Cullarn Talamein",
+   "fantasy_ko": "쿨라른 탈라메인",
+   "initials": "C.T.",
+   "class": "초원의 기병대장 · 창기사",
+   "weapon": null,
    "mecha": "CULLAN-R",
    "mecha_ko": "컬란 R",
    "mecha_parts": [
@@ -535,6 +847,9 @@
    "given_ko": "미스라에드",
    "fantasy": "Mithraed Embar",
    "fantasy_ko": "미스라에드 엠바르",
+   "initials": "M.E.",
+   "class": "호박빛 신궁 · 노장 명사수",
+   "weapon": null,
    "mecha": "MITHRA-ED",
    "mecha_ko": "미스라 ED",
    "mecha_parts": [
@@ -558,6 +873,9 @@
    "given_ko": "티베리드",
    "fantasy": "Tiberid Wyedale",
    "fantasy_ko": "티베리드 와이데일",
+   "initials": "T.W.",
+   "class": "계승자 · 창술 마법사",
+   "weapon": null,
    "mecha": "TIBIRE-D",
    "mecha_ko": "티비레 D",
    "mecha_parts": [
@@ -581,6 +899,9 @@
    "given_ko": "루트필",
    "fantasy": "Lutfiel Kedrande",
    "fantasy_ko": "루트필 케드란데",
+   "initials": "L.K.",
+   "class": "봉황의 책사 · 사슬 주술사",
+   "weapon": null,
    "mecha": "FLUITE-L",
    "mecha_ko": "플루이트 L",
    "mecha_parts": [
@@ -595,20 +916,23 @@
    "faction": "shu",
    "family": "fa",
    "rule": 1,
-   "split": "正 = 一 + 止",
+   "split": "正 = 一 + 止(멈추다)",
    "parts": [
     "ONE",
-    "STOP"
+    "HALT"
    ],
-   "given": "Posento",
-   "given_ko": "포센토",
-   "fantasy": "Posento Gowaret",
-   "fantasy_ko": "포센토 고와렛",
-   "mecha": "PONTES-O",
-   "mecha_ko": "폰테스 O",
+   "given": "Athelon",
+   "given_ko": "아텔론",
+   "fantasy": "Athelon Gowaret",
+   "fantasy_ko": "아텔론 고와렛",
+   "initials": "A.G.",
+   "class": "율법 마도사 · 냉혹한 책사",
+   "weapon": null,
+   "mecha": "LETHAN-O",
+   "mecha_ko": "레탄 O",
    "mecha_parts": [
     "ONE",
-    "STOP"
+    "HALT"
    ]
   },
   {
@@ -627,6 +951,9 @@
    "given_ko": "다크린",
    "fantasy": "Dachryn Astrowed",
    "fantasy_ko": "다크린 아스트로웨드",
+   "initials": "D.A.",
+   "class": "제국의 여제 · 암흑 성기사",
+   "weapon": "kelsyan",
    "mecha": "DRYCAN-H",
    "mecha_ko": "드라이칸 H",
    "mecha_parts": [
@@ -650,6 +977,9 @@
    "given_ko": "멘도실",
    "fantasy": "Mendosil Mardente",
    "fantasy_ko": "멘도실 마르덴테",
+   "initials": "M.M.",
+   "class": "그림자 재상 · 암흑 주술사",
+   "weapon": null,
    "mecha": "MELODIN-S",
    "mecha_ko": "멜로딘 S",
    "mecha_parts": [
@@ -673,6 +1003,9 @@
    "given_ko": "파우스톨레스",
    "fantasy": "Faustoles Marselmure",
    "fantasy_ko": "파우스톨레스 마르셀뮈어",
+   "initials": "F.M.",
+   "class": "외눈의 군단장 · 심연 기사",
+   "weapon": null,
    "mecha": "FAUSTEL-OS",
    "mecha_ko": "파우스텔 OS",
    "mecha_parts": [
@@ -696,6 +1029,9 @@
    "given_ko": "파레디오르",
    "fantasy": "Faredior Belwedor",
    "fantasy_ko": "파레디오르 벨웨도르",
+   "initials": "F.B.",
+   "class": "돌격 기병대장 · 쌍월 기사",
+   "weapon": null,
    "mecha": "FEDORIA-R",
    "mecha_ko": "페도리아 R",
    "mecha_parts": [
@@ -719,6 +1055,9 @@
    "given_ko": "도르스트란",
    "fantasy": "Dorstran Benther",
    "fantasy_ko": "도르스트란 벤터",
+   "initials": "D.B.",
+   "class": "제국의 설계자 · 왕좌의 조언자",
+   "weapon": null,
    "mecha": "DORNAST-R",
    "mecha_ko": "도르나스트 R",
    "mecha_parts": [
@@ -733,20 +1072,23 @@
    "faction": "wei",
    "family": "guo",
    "rule": 1,
-   "split": "嘉 = 壴(북) + 加",
+   "split": "嘉 = 壴(북) + 加(더하다)",
    "parts": [
     "DRUM",
-    "MORE"
+    "GAIN"
    ],
-   "given": "Mordumer",
-   "given_ko": "모르두메르",
-   "fantasy": "Mordumer Stanfowet",
-   "fantasy_ko": "모르두메르 스탄포웻",
-   "mecha": "MURDORE-M",
-   "mecha_ko": "무르도레 M",
+   "given": "Grimaund",
+   "given_ko": "그리마운드",
+   "fantasy": "Grimaund Stanfowet",
+   "fantasy_ko": "그리마운드 스탄포웻",
+   "initials": "G.S.",
+   "class": "요절한 천재 · 점성 책사",
+   "weapon": null,
+   "mecha": "MARDUIN-G",
+   "mecha_ko": "마르두인 G",
    "mecha_parts": [
     "DRUM",
-    "MORE"
+    "GAIN"
    ]
   },
   {
@@ -763,8 +1105,11 @@
    ],
    "given": "Colethon",
    "given_ko": "콜레톤",
-   "fantasy": "Colethon Nordowon",
-   "fantasy_ko": "콜레톤 노르도원",
+   "fantasy": "Colethon Kantolon",
+   "fantasy_ko": "콜레톤 칸톨론",
+   "initials": "C.K.",
+   "class": "여제의 호위 · 괴력 투사",
+   "weapon": null,
    "mecha": "COLTHEN-O",
    "mecha_ko": "콜텐 O",
    "mecha_parts": [
@@ -788,6 +1133,9 @@
    "given_ko": "타이덴",
    "fantasy": "Thaiden Medostek",
    "fantasy_ko": "타이덴 메도스텍",
+   "initials": "T.M.",
+   "class": "쌍극의 호위 · 문지기",
+   "weapon": "ardoulin",
    "mecha": "THADEN-I",
    "mecha_ko": "타덴 I",
    "mecha_parts": [
@@ -807,10 +1155,13 @@
     "MAN",
     "TWO"
    ],
-   "given": "Montaw",
-   "given_ko": "몬타우",
-   "fantasy": "Montaw Astrowed",
-   "fantasy_ko": "몬타우 아스트로웨드",
+   "given": "Tamwon",
+   "given_ko": "탐원",
+   "fantasy": "Tamwon Astrowed",
+   "fantasy_ko": "탐원 아스트로웨드",
+   "initials": "T.A.",
+   "class": "철벽의 방패 기사",
+   "weapon": null,
    "mecha": "WONTA-M",
    "mecha_ko": "원타 M",
    "mecha_parts": [
@@ -830,10 +1181,13 @@
     "SUN",
     "LIGHT"
    ],
-   "given": "Gilsunth",
-   "given_ko": "길순스",
-   "fantasy": "Gilsunth Stalwerk",
-   "fantasy_ko": "길순스 스탈웨르크",
+   "given": "Hulsting",
+   "given_ko": "훌스팅",
+   "fantasy": "Hulsting Stalwerk",
+   "fantasy_ko": "훌스팅 스탈웨르크",
+   "initials": "H.S.",
+   "class": "도끼 기사 · 규율의 장수",
+   "weapon": null,
    "mecha": "LUSTHIN-G",
    "mecha_ko": "러스틴 G",
    "mecha_parts": [
@@ -857,6 +1211,9 @@
    "given_ko": "토르케스테르",
    "fantasy": "Torkester Selinon",
    "fantasy_ko": "토르케스테르 셀리논",
+   "initials": "T.S.",
+   "class": "군도의 여제 · 폭풍술사",
+   "weapon": null,
    "mecha": "KESTRO-TER",
    "mecha_ko": "케스트로 TER",
    "mecha_parts": [
@@ -880,6 +1237,9 @@
    "given_ko": "칸토렌",
    "fantasy": "Canthoren Selinon",
    "fantasy_ko": "칸토렌 셀리논",
+   "initials": "C.S.",
+   "class": "작은 패왕 · 돌격 창기사",
+   "weapon": null,
    "mecha": "NORTHAC-EN",
    "mecha_ko": "노르탁 EN",
    "mecha_parts": [
@@ -903,6 +1263,9 @@
    "given_ko": "몬데그",
    "fantasy": "Mondeg Raudon",
    "fantasy_ko": "몬데그 라우돈",
+   "initials": "M.R.",
+   "class": "화염 마도사 · 전장의 선율사",
+   "weapon": null,
    "mecha": "MONDE-G",
    "mecha_ko": "몬데 G",
    "mecha_parts": [
@@ -926,6 +1289,9 @@
    "given_ko": "켈와히르",
    "fantasy": "Kelwahir Serildan",
    "fantasy_ko": "켈와히르 세릴단",
+   "initials": "K.S.",
+   "class": "숲불꽃 마도사 · 젊은 지략가",
+   "weapon": null,
    "mecha": "WHEILAR-K",
    "mecha_ko": "웨일라르 K",
    "mecha_parts": [
@@ -949,6 +1315,9 @@
    "given_ko": "벨헤비르",
    "fantasy": "Belhevir Wystain",
    "fantasy_ko": "벨헤비르 위스테인",
+   "initials": "B.W.",
+   "class": "학구의 장수 · 기습 전술가",
+   "weapon": null,
    "mecha": "BELHIVE-R",
    "mecha_ko": "벨하이브 R",
    "mecha_parts": [
@@ -972,6 +1341,9 @@
    "given_ko": "도민포르",
    "fantasy": "Dominfor Trecan",
    "fantasy_ko": "도민포르 트레칸",
+   "initials": "D.T.",
+   "class": "방울의 해적 · 기습 암살자",
+   "weapon": "lourgeld",
    "mecha": "DOMINO-FR",
    "mecha_ko": "도미노 FR",
    "mecha_parts": [
@@ -989,17 +1361,20 @@
    "split": "慈 = 玆(검다) + 心",
    "parts": [
     "DARK",
-    "HEART"
+    "SOUL"
    ],
-   "given": "Thardrake",
-   "given_ko": "타르드라케",
-   "fantasy": "Thardrake Gepranet",
-   "fantasy_ko": "타르드라케 게프라넷",
-   "mecha": "THARKAD-ER",
-   "mecha_ko": "타르카드 ER",
+   "given": "Kaldorus",
+   "given_ko": "칼도루스",
+   "fantasy": "Kaldorus Gepranet",
+   "fantasy_ko": "칼도루스 게프라넷",
+   "initials": "K.G.",
+   "class": "쌍극의 궁기사 · 약속의 수호자",
+   "weapon": null,
+   "mecha": "SKALDOR-U",
+   "mecha_ko": "스칼도르 U",
    "mecha_parts": [
     "DARK",
-    "HEART"
+    "SOUL"
    ]
   },
   {
@@ -1018,6 +1393,9 @@
    "given_ko": "술하인",
    "fantasy": "Sulhain Cadhare",
    "fantasy_ko": "술하인 카드하레",
+   "initials": "S.C.",
+   "class": "군도의 원로 · 내정 대신",
+   "weapon": null,
    "mecha": "SULIHA-N",
    "mecha_ko": "술리하 N",
    "mecha_parts": [
@@ -1032,19 +1410,22 @@
    "faction": "west",
    "family": "lv_wuyuan",
    "rule": 1,
-   "split": "布 = 𠂇(손) + 巾",
+   "split": "布 = 𠂇(손 · 팔) + 巾",
    "parts": [
-    "HAND",
+    "ARM",
     "CLOTH"
    ],
-   "given": "Dolchanth",
-   "given_ko": "돌칸스",
-   "fantasy": "Dolchanth Laroudar",
-   "fantasy_ko": "돌칸스 라루다르",
-   "mecha": "CHALDON-TH",
-   "mecha_ko": "칼돈 TH",
+   "given": "Martloch",
+   "given_ko": "마르틀로크",
+   "fantasy": "Martloch Laroudar",
+   "fantasy_ko": "마르틀로크 라루다르",
+   "initials": "M.L.",
+   "class": "신살의 광전사 · 전쟁군주",
+   "weapon": "wyrdask",
+   "mecha": "TORCHAL-M",
+   "mecha_ko": "토르칼 M",
    "mecha_parts": [
-    "HAND",
+    "ARM",
     "CLOTH"
    ]
   },
@@ -1060,10 +1441,13 @@
     "OMEN",
     "DAWN"
    ],
-   "given": "Mondawen",
-   "given_ko": "몬다웬",
-   "fantasy": "Mondawen Dreadole",
-   "fantasy_ko": "몬다웬 드레돌",
+   "given": "Domnawen",
+   "given_ko": "돔나웬",
+   "fantasy": "Domnawen Dreadole",
+   "fantasy_ko": "돔나웬 드레돌",
+   "initials": "D.D.",
+   "class": "폭압의 마왕 · 요새의 군주",
+   "weapon": null,
    "mecha": "WENDOMA-N",
    "mecha_ko": "웬도마 N",
    "mecha_parts": [
@@ -1087,6 +1471,9 @@
    "given_ko": "칼리도르",
    "fantasy": "Chalidor Belgoron",
    "fantasy_ko": "칼리도르 벨고론",
+   "initials": "C.B.",
+   "class": "황금 관의 대귀족",
+   "weapon": null,
    "mecha": "CHALDOR-I",
    "mecha_ko": "칼도르 I",
    "mecha_parts": [
@@ -1106,12 +1493,15 @@
     "WORM",
     "LONE"
    ],
-   "given": "Morlowen",
-   "given_ko": "모를로웬",
-   "fantasy": "Morlowen Tarmen",
-   "fantasy_ko": "모를로웬 타르멘",
-   "mecha": "MORWEN-LO",
-   "mecha_ko": "모르웬 LO",
+   "given": "Wolmeron",
+   "given_ko": "울메론",
+   "fantasy": "Wolmeron Tarmen",
+   "fantasy_ko": "울메론 타르멘",
+   "initials": "W.T.",
+   "class": "환영의 무희 · 황혼의 암살자",
+   "weapon": null,
+   "mecha": "MELROW-ON",
+   "mecha_ko": "멜로우 ON",
    "mecha_parts": [
     "WORM",
     "LONE"
@@ -1133,6 +1523,9 @@
    "given_ko": "게드호렌",
    "fantasy": "Gedhoren Celdrear",
    "fantasy_ko": "게드호렌 셀드레아르",
+   "initials": "G.C.",
+   "class": "계시의 대현자 · 뇌전 주술사",
+   "weapon": "malgarect",
    "mecha": "RHODEN-GE",
    "mecha_ko": "로덴 GE",
    "mecha_parts": [
@@ -1156,6 +1549,9 @@
    "given_ko": "슈마판",
    "fantasy": "Shumapan Wolfer",
    "fantasy_ko": "슈마판 울페르",
+   "initials": "S.W.",
+   "class": "떠돌이 신의 · 치유 연금술사",
+   "weapon": "kelbusca",
    "mecha": "SUMPHA-NA",
    "mecha_ko": "숨파 NA",
    "mecha_parts": [
