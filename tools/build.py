@@ -30,7 +30,7 @@ FAMILIES = """
 呂|lv_wuyuan|呂 = 口 + 口|1|DUAL+ROAR|Laroudar|라루다르
 甘|gan|甘 = 달다|2|NECTAR|Trecan|트레칸
 太史|taishi|太(크다) + 史(붓을 든 이)|1|GREAT+PEN|Gepranet|게프라넷
-董|dong|董 = 艹(갈대) + 重(무거운 짐)|1|REED+LOAD|Dreadole|드레돌
+董|dong|董 = 감독하다 · 살피다|2|OVERSEE|Everose|에버로즈
 袁|yuan|袁 = 긴 옷|2|ROBE+LONG|Belgoron|벨고론
 貂|diao|貂 = 담비|2|MARTEN|Tarmen|타르멘
 華|hua|華 = 꽃|2|FLOWER|Wolfer|울페르
@@ -125,7 +125,7 @@ lv_runan|Duo Ora, Una Vox.|입은 둘, 목소리는 하나.
 lv_wuyuan|Bis Rugimus.|우리는 두 번 포효한다.
 gan|Dulce Post Procellam.|폭풍 뒤의 단맛.
 taishi|Calamus Magna Scribit.|붓은 큰 일을 적는다.
-dong|Harundo Onus Fert.|갈대가 짐을 진다.
+dong|Nihil Nos Fugit.|아무것도 우리 눈을 벗어나지 못한다.
 yuan|Vestis Longa, Umbra Longior.|옷자락은 길고, 그림자는 더 길다.
 diao|Parva Bestia, Acuti Dentes.|작은 짐승, 날카로운 이빨.
 hua|Flos Sanat.|꽃은 고친다.

@@ -478,16 +478,15 @@
   {
    "key": "dong",
    "hanzi": "董",
-   "rule": 1,
-   "split": "董 = 艹(갈대) + 重(무거운 짐)",
+   "rule": 2,
+   "split": "董 = 감독하다 · 살피다",
    "parts": [
-    "REED",
-    "LOAD"
+    "OVERSEE"
    ],
-   "name": "Dreadole",
-   "ko": "드레돌",
-   "motto": "Harundo Onus Fert.",
-   "motto_ko": "갈대가 짐을 진다."
+   "name": "Everose",
+   "ko": "에버로즈",
+   "motto": "Nihil Nos Fugit.",
+   "motto_ko": "아무것도 우리 눈을 벗어나지 못한다."
   },
   {
    "key": "yuan",
@@ -1440,9 +1439,9 @@
    ],
    "given": "Domnawen",
    "given_ko": "돔나웬",
-   "fantasy": "Domnawen Dreadole",
-   "fantasy_ko": "돔나웬 드레돌",
-   "initials": "D.D.",
+   "fantasy": "Domnawen Everose",
+   "fantasy_ko": "돔나웬 에버로즈",
+   "initials": "D.E.",
    "class": "폭압의 마왕 · 요새의 군주",
    "weapon": null,
    "mecha": "WENDOMA-N",

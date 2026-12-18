@@ -226,12 +226,12 @@
 - **가문 모토:** *Bis Rugimus.* — 우리는 두 번 포효한다.
 - **무기:** Wyrdask · 위르다스크 (미늘창 · 원본 方天畫戟) — 天 + 畫(그리다) → `SKY + DRAW`
 
-### Domnawen Dreadole · 돔나웬 드레돌
-- **원본:** 동탁 (董卓 · 자 仲穎) | **인장:** `D.D.` | **메카 호출명:** WENDOMA-N (웬도마 N)
+### Domnawen Everose · 돔나웬 에버로즈
+- **원본:** 동탁 (董卓 · 자 仲穎) | **인장:** `D.E.` | **메카 호출명:** WENDOMA-N (웬도마 N)
 - **클래스:** 폭압의 마왕 · 요새의 군주
 - **이름 `Domnawen`:** 卓 = 卜(점) + 早(이른 아침) → `OMEN + DAWN`
-- **성 `Dreadole`:** 董 = 艹(갈대) + 重(무거운 짐) → `REED + LOAD`
-- **가문 모토:** *Harundo Onus Fert.* — 갈대가 짐을 진다.
+- **성 `Everose`:** 董 = 감독하다 · 살피다 → `OVERSEE`
+- **가문 모토:** *Nihil Nos Fugit.* — 아무것도 우리 눈을 벗어나지 못한다.
 
 ## 발리세리 옛 황실 (The Old Court of Valricery)
 *기울어 가는 옛 황실과 그 귀족들* — 이름의 비밀: 漢 · 漢 = 氵(강) + 堇(진흙) → `RIVER + CLAY` → Valricery
@@ -302,7 +302,7 @@
 | 리쿠르드 | **Kaldorus Gepranet** | 칼도루스 게프라넷 | `K.G.` | SKALDOR-U | 태사자 (太史慈) | `DARK+SOUL` / `GREAT+PEN` |
 | 리쿠르드 | **Sulhain Cadhare** | 술하인 카드하레 | `S.C.` | SULIHA-N | 장소 (張昭) | `SUN+HAIL` / `ARC+HEAD` |
 | 코스트월 | **Martloch Laroudar** | 마르틀로크 라루다르 | `M.L.` | TORCHAL-M | 여포 (呂布) | `ARM+CLOTH` / `DUAL+ROAR` |
-| 코스트월 | **Domnawen Dreadole** | 돔나웬 드레돌 | `D.D.` | WENDOMA-N | 동탁 (董卓) | `OMEN+DAWN` / `REED+LOAD` |
+| 코스트월 | **Domnawen Everose** | 돔나웬 에버로즈 | `D.E.` | WENDOMA-N | 동탁 (董卓) | `OMEN+DAWN` / `OVERSEE` |
 | 발리세리 | **Chalidor Belgoron** | 칼리도르 벨고론 | `C.B.` | CHALDOR-I | 원소 (袁紹) | `CORD+HAIL` / `ROBE+LONG` |
 | 발리세리 | **Wolmeron Tarmen** | 울메론 타르멘 | `W.T.` | MELROW-ON | 초선 (貂蟬) | `WORM+LONE` / `MARTEN` |
 | 달윈볼 | **Gedhoren Celdrear** | 게드호렌 셀드레아르 | `G.C.` | RHODEN-GE | 장각 (張角) | `HORN+EDGE` / `ARC+ELDER` |
