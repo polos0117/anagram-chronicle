@@ -258,13 +258,13 @@
    "key": "fa",
    "hanzi": "法",
    "rule": 1,
-   "split": "法 = 氵 + 去",
+   "split": "法 = 氵 + 去(떠나다)",
    "parts": [
     "WATER",
-    "GO"
+    "LEAVE"
    ],
-   "name": "Gowaret",
-   "ko": "고와렛",
+   "name": "Weavertale",
+   "ko": "위버테일",
    "motto": "Aqua It, Lex Manet.",
    "motto_ko": "물은 가고, 법은 남는다."
   },
@@ -921,9 +921,9 @@
    ],
    "given": "Athelon",
    "given_ko": "아텔론",
-   "fantasy": "Athelon Gowaret",
-   "fantasy_ko": "아텔론 고와렛",
-   "initials": "A.G.",
+   "fantasy": "Athelon Weavertale",
+   "fantasy_ko": "아텔론 위버테일",
+   "initials": "A.W.",
    "class": "율법 마도사 · 냉혹한 책사",
    "weapon": null,
    "mecha": "LETHAN-O",

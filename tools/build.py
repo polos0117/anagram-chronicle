@@ -14,7 +14,7 @@ FAMILIES = """
 黃|huang|黃 = 누른빛|2|AMBER|Embar|엠바르
 姜|jiang|姜 = 羊 + 女|1|EWE+LADY|Wyedale|와이데일
 龐|pang|龐 = 广(굴 · 집) + 龍|1|DEN+DRAKE|Kedrande|케드란데
-法|fa|法 = 氵 + 去|1|WATER+GO|Gowaret|고와렛
+法|fa|法 = 氵 + 去(떠나다)|1|WATER+LEAVE|Weavertale|위버테일
 曹|cao|曹 = 東 + 曰|1|EAST+WORD|Astrowed|아스트로웨드
 司馬|sima|司(맡다) + 馬|1|TEND+MARE|Mardente|마르덴테
 夏侯|xiahou|夏(여름) + 侯(제후)|1|SUMMER+EARL|Marselmure|마르셀뮈어
