@@ -1,5 +1,20 @@
 {
  "version": 1,
  "note": "그림 등록부 — tools/register.py 가 쓴다(손으로 고치지 않는다). img[인물 열쇠][세계][화풍 열쇠][컷] = 그림 저장소 img/ 의 파일 이름. 그림은 anagram-chronicle-img.",
- "img": {}
+ "img": {
+  "layadrel": {
+   "fantasy": {
+    "kr_game_gloss": {
+     "main": "layadrel_fantasy_kr_game_gloss_main.webp",
+     "ability": "layadrel_fantasy_kr_game_gloss_ability.webp",
+     "ultimate": "layadrel_fantasy_kr_game_gloss_ultimate.webp"
+    },
+    "kr_game_gloss_25": {
+     "main": "layadrel_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "layadrel_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "layadrel_fantasy_kr_game_gloss_25_ultimate.webp"
+    }
+   }
+  }
+ }
 }
