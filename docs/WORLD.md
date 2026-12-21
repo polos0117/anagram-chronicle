@@ -43,20 +43,20 @@
 
 ## 3. 결(속성)
 
-인물의 결은 **이름의 조각**에서 나온다 — 첫 조각이 주, 둘째 조각이 부(雲 = RAIN + SAY → 물 · 소리). 판타지에서는 마법, 메카에서는 핵심 기술이다.
+인물의 결은 **이름의 조각**에서 나온다 — 첫 조각이 주, 둘째 조각이 부(雲 = RAIN + SAY → 물 · 소리). 다만 둘째 조각의 결이 훨씬 드물면(쓰임이 절반이 안 되면) 그쪽이 주가 된다(備 = READY + ALL → 쇠 · 마음). 판타지에서는 마법, 메카에서는 핵심 기술이다.
 
 | 결 | 판타지 | 메카 | 조각 낱말 | 주로 가진 인물 |
 |---|---|---|---|---|
 | **불빛** | 불과 빛, 새벽 | 열 · 광학 병기 | SHINE FIRE SUN RAY DAWN | Shien · Rysuna · Sulhain |
-| **물** | 비와 물길 | 유체 제어 · 냉각 | RAIN | Arsiyan |
+| **물** | 비와 물길, 차오름과 잔 | 유체 제어 · 냉각 | RAIN FULL FEAST | Arsiyan · Lutfiel · Faustoles |
 | **바람** | 날개와 질주 | 비행 · 추진 | WING FLY SOAR BIRD RUN | Gwin · Falyros · Cullarn |
-| **땅** | 길과 지붕, 가득 채움 | 장갑 · 지형 제어 | MID ROAD HALT ROOF FULL READY | Layadrel · Mithraed · Faredior · Rhiadore · Dominfor |
+| **땅** | 길과 지붕, 한가운데 | 장갑 · 지형 제어 | MID ROAD HALT ROOF | Mithraed · Faredior · Rhiadore · Dominfor |
 | **나무** | 풀과 가시 | 생체 · 재생 | CANE BARB HERB | Brabance · Belhevir |
-| **쇠** | 날과 보석 | 합금 · 실체탄 | GEM EDGE | Mondeg |
+| **쇠** | 날과 보석, 갖춘 무구 | 합금 · 실체탄 | GEM EDGE READY | Layadrel · Mondeg · Gedhoren |
 | **소리** | 말과 부름, 명령 | 음파 · 통신 · 전자전 | SAY CALL CRY HAIL NOD ADMIRE MANDATE | Medira · Tamenda |
-| **마음** | 넋과 뜻 | 신경 링크 · 인공 지능 | HEART MIND SOUL SOLE FEAST ALL ONE | Thelona · Mendosil · Faustoles |
-| **짐승** | 뿔과 가죽, 비늘 | 야수형 프레임 | WORM ADDER HORN HIDE TAN | Thaiden · Lowenamor · Gedhoren |
-| **인연** | 실과 손, 사람과 사람 | 와이어 · 편대 링크 | TIE CORD CLOTH LINES MAN PAIR HEIR HAND ARM | Tiberid · Lutfiel · Dachryn · Colethon · Parmina · Martloch · Chalidor · Madrenda |
+| **마음** | 넋과 뜻 | 신경 링크 · 인공 지능 | HEART MIND SOUL SOLE ALL ONE | Thelona · Mendosil |
+| **짐승** | 뿔과 가죽, 손과 팔의 힘 | 야수형 프레임 | WORM ADDER HORN HIDE TAN HAND ARM | Dachryn · Thaiden · Martloch · Lowenamor |
+| **인연** | 실과 손, 사람과 사람 | 와이어 · 편대 링크 | TIE CORD CLOTH LINES MAN PAIR HEIR | Tiberid · Colethon · Parmina · Chalidor · Madrenda |
 | **그림자** | 어둠과 징조, 가림 | 은폐 · 교란 | DARK OMEN VEIL ALONE OR | Sorelin · Kaldorus · Domnawen |
 
 ## 4. 직업 갈래

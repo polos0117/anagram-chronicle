@@ -194,23 +194,23 @@ drakin|용인|작은 뿔과 눈가 · 손등의 비늘 — 산과 불의 사람|
 # 결(속성): 열쇠 | 이름 | 판타지의 마법 | 메카의 핵심 기술
 ELEMENTS = """
 fire|불빛|불과 빛, 새벽|열 · 광학 병기
-water|물|비와 물길|유체 제어 · 냉각
+water|물|비와 물길, 차오름과 잔|유체 제어 · 냉각
 wind|바람|날개와 질주|비행 · 추진
-earth|땅|길과 지붕, 가득 채움|장갑 · 지형 제어
+earth|땅|길과 지붕, 한가운데|장갑 · 지형 제어
 wood|나무|풀과 가시|생체 · 재생
-metal|쇠|날과 보석|합금 · 실체탄
+metal|쇠|날과 보석, 갖춘 무구|합금 · 실체탄
 voice|소리|말과 부름, 명령|음파 · 통신 · 전자전
 mind|마음|넋과 뜻|신경 링크 · 인공 지능
-beast|짐승|뿔과 가죽, 비늘|야수형 프레임
+beast|짐승|뿔과 가죽, 손과 팔의 힘|야수형 프레임
 thread|인연|실과 손, 사람과 사람|와이어 · 편대 링크
 shadow|그림자|어둠과 징조, 가림|은폐 · 교란
 """
 # 조각 낱말 → 결. 이름의 조각에서 그 인물의 결이 나온다(첫 조각이 주, 둘째가 부)
 PART_ELEMENT = {k: e for e, ks in {
- 'fire': 'SHINE FIRE SUN RAY DAWN', 'water': 'RAIN', 'wind': 'WING FLY SOAR BIRD RUN',
- 'earth': 'MID ROAD HALT ROOF FULL READY', 'wood': 'CANE BARB HERB', 'metal': 'GEM EDGE',
- 'voice': 'SAY CALL CRY HAIL NOD ADMIRE MANDATE', 'mind': 'HEART MIND SOUL SOLE FEAST ALL ONE',
- 'beast': 'WORM ADDER HORN HIDE TAN', 'thread': 'TIE CORD CLOTH LINES MAN PAIR HEIR HAND ARM',
+ 'fire': 'SHINE FIRE SUN RAY DAWN', 'water': 'RAIN FULL FEAST', 'wind': 'WING FLY SOAR BIRD RUN',
+ 'earth': 'MID ROAD HALT ROOF', 'wood': 'CANE BARB HERB', 'metal': 'GEM EDGE READY',
+ 'voice': 'SAY CALL CRY HAIL NOD ADMIRE MANDATE', 'mind': 'HEART MIND SOUL SOLE ALL ONE',
+ 'beast': 'WORM ADDER HORN HIDE TAN HAND ARM', 'thread': 'TIE CORD CLOTH LINES MAN PAIR HEIR',
  'shadow': 'DARK OMEN VEIL ALONE OR'}.items() for k in ks.split()}
 # 직업 갈래: 열쇠 | 판타지 | 메카 병과 | 한 줄
 ROLES = """
@@ -293,11 +293,15 @@ home = {src: (rg, rl, rec) for src, rg, rl, rec in T(HOMES)}
 forms = {k: (f, m) for k, f, m in T(FACTION_FORMS)}
 for f in fac: f['fantasy'], f['mecha'] = forms[f['key']]
 RG = {r['key']: r for r in regions}
+import collections as _c
+EFREQ = _c.Counter(PART_ELEMENT[p] for l in ROWS.strip().split('\n') for p in l.split('|')[7].split('+') if p in PART_ELEMENT)
 def elems(parts):
+    """첫 조각이 주. 다만 둘째 조각의 결이 훨씬 드물면(쓰임이 절반이 안 되면) 그쪽이 주 — 흔한 결로 쏠리지 않게(2026-12-21 사용자 「결 쏠림 좀 고르게」)"""
     e = []
     for p in parts:
         x = PART_ELEMENT.get(p)
         if x and x not in e: e.append(x)
+    if len(e) == 2 and EFREQ[e[1]] * 2 < EFREQ[e[0]]: e.reverse()
     return e
 out = []
 for line in ROWS.strip().split('\n'):
@@ -349,7 +353,7 @@ for r in regions:
     Wd.append('| **' + r['name'] + '** | ' + r['ko'] + ' | ' + r['hanzi'] + ' | ' + r['split'] + ' → `' + ' + '.join(r['parts']) + '` | ' + RC[r['race']]['ko'] + ' | ' + r['note'] + ' | ' + ' · '.join(who) + ' |')
 Wd += ['', '| 종족 | 판타지의 표지 | 메카의 대응 | 인물 수 |', '|---|---|---|---|']
 for r in races: Wd.append('| **' + r['ko'] + '** | ' + r['fantasy'] + ' | ' + r['mecha'] + ' | ' + str(sum(1 for c in out if c['race'] == r['key'])) + ' |')
-Wd += ['', '## 3. 결(속성)', '', '인물의 결은 **이름의 조각**에서 나온다 — 첫 조각이 주, 둘째 조각이 부(雲 = RAIN + SAY → 물 · 소리). 판타지에서는 마법, 메카에서는 핵심 기술이다.', '',
+Wd += ['', '## 3. 결(속성)', '', '인물의 결은 **이름의 조각**에서 나온다 — 첫 조각이 주, 둘째 조각이 부(雲 = RAIN + SAY → 물 · 소리). 다만 둘째 조각의 결이 훨씬 드물면(쓰임이 절반이 안 되면) 그쪽이 주가 된다(備 = READY + ALL → 쇠 · 마음). 판타지에서는 마법, 메카에서는 핵심 기술이다.', '',
        '| 결 | 판타지 | 메카 | 조각 낱말 | 주로 가진 인물 |', '|---|---|---|---|---|']
 for e in elements:
     ks = [k for k, v in PART_ELEMENT.items() if v == e['key']]

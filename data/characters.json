@@ -306,7 +306,7 @@
   {
    "key": "water",
    "ko": "물",
-   "fantasy": "비와 물길",
+   "fantasy": "비와 물길, 차오름과 잔",
    "mecha": "유체 제어 · 냉각"
   },
   {
@@ -318,7 +318,7 @@
   {
    "key": "earth",
    "ko": "땅",
-   "fantasy": "길과 지붕, 가득 채움",
+   "fantasy": "길과 지붕, 한가운데",
    "mecha": "장갑 · 지형 제어"
   },
   {
@@ -330,7 +330,7 @@
   {
    "key": "metal",
    "ko": "쇠",
-   "fantasy": "날과 보석",
+   "fantasy": "날과 보석, 갖춘 무구",
    "mecha": "합금 · 실체탄"
   },
   {
@@ -348,7 +348,7 @@
   {
    "key": "beast",
    "ko": "짐승",
-   "fantasy": "뿔과 가죽, 비늘",
+   "fantasy": "뿔과 가죽, 손과 팔의 힘",
    "mecha": "야수형 프레임"
   },
   {
@@ -371,6 +371,8 @@
   "RAY": "fire",
   "DAWN": "fire",
   "RAIN": "water",
+  "FULL": "water",
+  "FEAST": "water",
   "WING": "wind",
   "FLY": "wind",
   "SOAR": "wind",
@@ -380,13 +382,12 @@
   "ROAD": "earth",
   "HALT": "earth",
   "ROOF": "earth",
-  "FULL": "earth",
-  "READY": "earth",
   "CANE": "wood",
   "BARB": "wood",
   "HERB": "wood",
   "GEM": "metal",
   "EDGE": "metal",
+  "READY": "metal",
   "SAY": "voice",
   "CALL": "voice",
   "CRY": "voice",
@@ -398,7 +399,6 @@
   "MIND": "mind",
   "SOUL": "mind",
   "SOLE": "mind",
-  "FEAST": "mind",
   "ALL": "mind",
   "ONE": "mind",
   "WORM": "beast",
@@ -406,6 +406,8 @@
   "HORN": "beast",
   "HIDE": "beast",
   "TAN": "beast",
+  "HAND": "beast",
+  "ARM": "beast",
   "TIE": "thread",
   "CORD": "thread",
   "CLOTH": "thread",
@@ -413,8 +415,6 @@
   "MAN": "thread",
   "PAIR": "thread",
   "HEIR": "thread",
-  "HAND": "thread",
-  "ARM": "thread",
   "DARK": "shadow",
   "OMEN": "shadow",
   "VEIL": "shadow",
@@ -1089,7 +1089,7 @@
    "race": "beastkin",
    "role": "guardian",
    "elements": [
-    "earth",
+    "metal",
     "mind"
    ],
    "mecha": "DELLARY-A",
@@ -1353,8 +1353,8 @@
    "race": "sylvan",
    "role": "strategist",
    "elements": [
-    "thread",
-    "earth"
+    "water",
+    "thread"
    ],
    "mecha": "FLUITE-L",
    "mecha_ko": "플루이트 L",
@@ -1421,7 +1421,7 @@
    "race": "human",
    "role": "sovereign",
    "elements": [
-    "thread",
+    "beast",
     "voice"
    ],
    "mecha": "HYDRAN-C",
@@ -1488,6 +1488,7 @@
    "race": "human",
    "role": "vanguard",
    "elements": [
+    "water",
     "mind"
    ],
    "mecha": "ASTREN-E",
@@ -2019,6 +2020,7 @@
    "race": "beastkin",
    "role": "vanguard",
    "elements": [
+    "beast",
     "thread"
    ],
    "mecha": "TORCHAL-M",
@@ -2154,8 +2156,8 @@
    "race": "beastkin",
    "role": "mystic",
    "elements": [
-    "beast",
-    "metal"
+    "metal",
+    "beast"
    ],
    "mecha": "ANGEL-S",
    "mecha_ko": "에인절 S",
