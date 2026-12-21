@@ -29231,9 +29231,9 @@
  "note_once_groups": "once_groups(2026-11-25 사용자 「일상컷에 … 가슴 사이에 물병이나 다른 물건 끼우거나 올리기, 경례하기, 가로브이, 갸루피스, 눈가리기 브이 장면도 넣어줘」) — 새 몸짓(손) · 가슴 사이 물건(소품 동작)은 무리마다 한 묶음(그 세계 묶음 · 포켓몬은 한 캐릭터) 한 장까지(계획기). 운동 · 놀이 · 게임 · 빵 물기 같은 일상 장면은 다른 일상 장면처럼 보통 빈도(사용자 「몇 개는 일상적으로 흔하게 하는 것들인데, 특히 운동은 … 이제는 신경안쓰려고」) — 한 장까지 무리에 넣지 않고 start_median 으로만 섞는다. 소품 동작 · 자세 추천의 exprs 는 고를 표정(빵 물기 — 입을 벌리지 않는 표정, 몸짓 — 장난 · 당당 · 윙크).",
  "kids_place": {
   "note": "아이들이 오는 곳(장소 특징 k_kids — 놀이터, 2026-11-25 사용자 「아이들은 배경에 작게만, 노출 없는 옷만」): 조립기가 장면 줄 Place 뒤에 두 줄을 싣고, 노출 축은 적게(low) · 상황 노출 · 드러내기는 뺀다 · 2026-12-03 놀이터엔 배경 사람을 두지 않는다(people — 아이들 없이 빈 놀이터; 유선 일상7 놀이터에 비치는 레오타드로 누운 컷 곁에 아이들이 나왔다). people_own — 아이들 자리인 캐릭터만의 컷 장소 글(유치원 · 어린이집 · 보육실 · 장난감 가게 …)도 빈 곳으로(조립기 KIDS_TEXT)",
-  "people": "People: no one else is in the scene — the playground is empty around her; no children or other people anywhere.",
+  "people": "People: no one else is in the scene — the playground is empty around her; no other people of any age anywhere.",
   "cover": "Coverage: her outfit stays fully non-revealing here — covered and relaxed, nothing low-cut, cropped, sheer or tight-fitting.",
-  "people_own": "People: no one else is in the scene — the place is empty around her; no children or other people anywhere.",
+  "people_own": "People: no one else is in the scene — the place is empty around her; no other people of any age anywhere.",
   "event_not_ofams": [
    "lingerie",
    "swimwear",
