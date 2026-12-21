@@ -819,8 +819,8 @@
    "initials": "C.T.",
    "class": "초원의 기병대장 · 창기사",
    "weapon": null,
-   "mecha": "CULLAN-R",
-   "mecha_ko": "컬란 R",
+   "mecha": "LUNAR-CL",
+   "mecha_ko": "루나 CL",
    "mecha_parts": [
     "RUN",
     "CALL"
@@ -845,11 +845,10 @@
    "initials": "M.E.",
    "class": "호박빛 신궁 · 노장 명사수",
    "weapon": null,
-   "mecha": "MITHRA-ED",
-   "mecha_ko": "미스라 ED",
+   "mecha": "ALLOY-TY",
+   "mecha_ko": "얼로이 TY",
    "mecha_parts": [
-    "MID",
-    "HEART"
+    "LOYALTY"
    ]
   },
   {
@@ -871,8 +870,8 @@
    "initials": "T.W.",
    "class": "계승자 · 창술 마법사",
    "weapon": null,
-   "mecha": "TIBIRE-D",
-   "mecha_ko": "티비레 D",
+   "mecha": "TRIBE-ID",
+   "mecha_ko": "트라이브 ID",
    "mecha_parts": [
     "TIE",
     "BIRD"
@@ -949,8 +948,8 @@
    "initials": "D.D.",
    "class": "제국의 여제 · 암흑 성기사",
    "weapon": "kelsyan",
-   "mecha": "DRYCAN-H",
-   "mecha_ko": "드라이칸 H",
+   "mecha": "HYDRAN-C",
+   "mecha_ko": "하이드란 C",
    "mecha_parts": [
     "HAND",
     "CRY"
@@ -1001,11 +1000,10 @@
    "initials": "F.M.",
    "class": "외눈의 군단장 · 심연 기사",
    "weapon": null,
-   "mecha": "FAUSTEL-OS",
-   "mecha_ko": "파우스텔 OS",
+   "mecha": "ASTREN-E",
+   "mecha_ko": "아스트렌 E",
    "mecha_parts": [
-    "SOUL",
-    "FEAST"
+    "EARNEST"
    ]
   },
   {
@@ -1053,11 +1051,11 @@
    "initials": "S.B.",
    "class": "제국의 설계자 · 왕좌의 조언자",
    "weapon": null,
-   "mecha": "DORNAST-R",
-   "mecha_ko": "도르나스트 R",
+   "mecha": "NEROLI-S",
+   "mecha_ko": "네롤리 S",
    "mecha_parts": [
     "OR",
-    "STRAND"
+    "LINES"
    ]
   },
   {
@@ -1078,11 +1076,10 @@
    "initials": "M.S.",
    "class": "요절한 천재 · 점성 책사",
    "weapon": null,
-   "mecha": "MARDUIN-G",
-   "mecha_ko": "마르두인 G",
+   "mecha": "DREAM-I",
+   "mecha_ko": "드림 I",
    "mecha_parts": [
-    "DRUM",
-    "GAIN"
+    "ADMIRE"
    ]
   },
   {
@@ -1104,10 +1101,10 @@
    "initials": "C.W.",
    "class": "여제의 호위 · 괴력 투사",
    "weapon": null,
-   "mecha": "COLTHEN-O",
-   "mecha_ko": "콜텐 O",
+   "mecha": "OBERON-E",
+   "mecha_ko": "오베론 E",
    "mecha_parts": [
-    "CLOTH",
+    "ROBE",
     "ONE"
    ]
   },
@@ -1130,11 +1127,10 @@
    "initials": "T.M.",
    "class": "쌍극의 호위 · 문지기",
    "weapon": "ardoulin",
-   "mecha": "THADEN-I",
-   "mecha_ko": "타덴 I",
+   "mecha": "THALER-E",
+   "mecha_ko": "탈러 E",
    "mecha_parts": [
-    "HIDE",
-    "TAN"
+    "LEATHER"
    ]
   },
   {
@@ -1156,11 +1152,11 @@
    "initials": "P.D.",
    "class": "철벽의 방패 기사",
    "weapon": null,
-   "mecha": "WONTA-M",
-   "mecha_ko": "원타 M",
+   "mecha": "AIRMAN-P",
+   "mecha_ko": "에어맨 P",
    "mecha_parts": [
     "MAN",
-    "TWO"
+    "PAIR"
    ]
   },
   {
@@ -1207,11 +1203,10 @@
    "initials": "T.S.",
    "class": "군도의 여제 · 폭풍술사",
    "weapon": null,
-   "mecha": "KESTRO-TER",
-   "mecha_ko": "케스트로 TER",
+   "mecha": "TANDEM-A",
+   "mecha_ko": "탠덤 A",
    "mecha_parts": [
-    "TREE",
-    "STORK"
+    "MANDATE"
    ]
   },
   {
@@ -1233,8 +1228,8 @@
    "initials": "B.S.",
    "class": "작은 패왕 · 돌격 창기사",
    "weapon": null,
-   "mecha": "NORTHAC-EN",
-   "mecha_ko": "노르탁 EN",
+   "mecha": "ANCHOR-TEN",
+   "mecha_ko": "앵커 TEN",
    "mecha_parts": [
     "CANE",
     "THORN"
@@ -1259,11 +1254,11 @@
    "initials": "M.R.",
    "class": "화염 마도사 · 전장의 선율사",
    "weapon": null,
-   "mecha": "MONDE-G",
-   "mecha_ko": "몬데 G",
+   "mecha": "MAGNET-ESS",
+   "mecha_ko": "마그넷 ESS",
    "mecha_parts": [
     "GEM",
-    "NOD"
+    "ASSENT"
    ]
   },
   {
@@ -1285,10 +1280,10 @@
    "initials": "R.S.",
    "class": "숲불꽃 마도사 · 젊은 지략가",
    "weapon": null,
-   "mecha": "WHEILAR-K",
-   "mecha_ko": "웨일라르 K",
+   "mecha": "HAYWIR-E",
+   "mecha_ko": "헤이와이어 E",
    "mecha_parts": [
-    "WALK",
+    "WAY",
     "HEIR"
    ]
   },
@@ -1311,10 +1306,10 @@
    "initials": "B.W.",
    "class": "학구의 장수 · 기습 전술가",
    "weapon": null,
-   "mecha": "BELHIVE-R",
-   "mecha_ko": "벨하이브 R",
+   "mecha": "DELIVER-E",
+   "mecha_ko": "딜리버 E",
    "mecha_parts": [
-    "HERB",
+    "REED",
     "VEIL"
    ]
   },
@@ -1389,8 +1384,8 @@
    "initials": "S.C.",
    "class": "군도의 원로 · 내정 대신",
    "weapon": null,
-   "mecha": "SULIHA-N",
-   "mecha_ko": "술리하 N",
+   "mecha": "INHAUL-S",
+   "mecha_ko": "인홀 S",
    "mecha_parts": [
     "SUN",
     "HAIL"
@@ -1441,8 +1436,8 @@
    "initials": "D.E.",
    "class": "폭압의 마왕 · 요새의 군주",
    "weapon": null,
-   "mecha": "WENDOMA-N",
-   "mecha_ko": "웬도마 N",
+   "mecha": "NOMAD-WEN",
+   "mecha_ko": "노매드 WEN",
    "mecha_parts": [
     "OMEN",
     "DAWN"
@@ -1467,8 +1462,8 @@
    "initials": "C.B.",
    "class": "황금 관의 대귀족",
    "weapon": null,
-   "mecha": "CHALDOR-I",
-   "mecha_ko": "칼도르 I",
+   "mecha": "ORCHID-AL",
+   "mecha_ko": "오키드 AL",
    "mecha_parts": [
     "CORD",
     "HAIL"
@@ -1519,11 +1514,10 @@
    "initials": "G.C.",
    "class": "계시의 대현자 · 뇌전 주술사",
    "weapon": "malgarect",
-   "mecha": "RHODEN-GE",
-   "mecha_ko": "로덴 GE",
+   "mecha": "ANGEL-S",
+   "mecha_ko": "에인절 S",
    "mecha_parts": [
-    "HORN",
-    "EDGE"
+    "ANGLES"
    ]
   },
   {
@@ -1545,11 +1539,11 @@
    "initials": "M.W.",
    "class": "떠돌이 신의 · 치유 연금술사",
    "weapon": "kelbusca",
-   "mecha": "SUMPHA-NA",
-   "mecha_ko": "숨파 NA",
+   "mecha": "MADDER-AN",
+   "mecha_ko": "매더 AN",
    "mecha_parts": [
-    "HUMAN",
-    "ASP"
+    "MAN",
+    "ADDER"
    ]
   }
  ]

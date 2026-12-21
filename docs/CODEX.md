@@ -46,21 +46,21 @@
 - **무기:** Morrhin · 모르힌 (창 · 원본 涯角槍) — 涯(가장자리) + 角 → `RIM + HORN`
 
 ### Cullarn Talamein · 쿨라른 탈라메인
-- **원본:** 마초 (馬超 · 자 孟起) | **인장:** `C.T.` | **메카 호출명:** CULLAN-R (컬란 R)
+- **원본:** 마초 (馬超 · 자 孟起) | **인장:** `C.T.` | **메카 호출명:** LUNAR-CL (루나 CL)
 - **클래스:** 초원의 기병대장 · 창기사
 - **이름 `Cullarn`:** 超 = 走 + 召 → `RUN + CALL`
 - **성 `Talamein`:** 馬 = 갈기와 꼬리를 그린 글자 → `MANE + TAIL`
 - **가문 모토:** *A Iuba Ad Caudam, Ventus.* — 갈기에서 꼬리까지, 바람.
 
 ### Mithraed Embar · 미스라에드 엠바르
-- **원본:** 황충 (黃忠 · 자 漢升) | **인장:** `M.E.` | **메카 호출명:** MITHRA-ED (미스라 ED)
+- **원본:** 황충 (黃忠 · 자 漢升) | **인장:** `M.E.` | **메카 호출명:** ALLOY-TY (얼로이 TY)
 - **클래스:** 호박빛 신궁 · 노장 명사수
-- **이름 `Mithraed`:** 忠 = 中 + 心 → `MID + HEART`
+- **이름 `Mithraed`:** 忠 = 中 + 心 → `MID + HEART` (메카는 `LOYALTY`)
 - **성 `Embar`:** 黃 = 누른빛 → `AMBER`
 - **가문 모토:** *Sucinum Tempus Servat.* — 호박은 시간을 가둔다.
 
 ### Tiberid Wyedale · 티베리드 와이데일
-- **원본:** 강유 (姜維 · 자 伯約) | **인장:** `T.W.` | **메카 호출명:** TIBIRE-D (티비레 D)
+- **원본:** 강유 (姜維 · 자 伯約) | **인장:** `T.W.` | **메카 호출명:** TRIBE-ID (트라이브 ID)
 - **클래스:** 계승자 · 창술 마법사
 - **이름 `Tiberid`:** 維 = 糸(묶는 실) + 隹 → `TIE + BIRD`
 - **성 `Wyedale`:** 姜 = 羊 + 女 → `EWE + LADY`
@@ -84,7 +84,7 @@
 *규율과 지략으로 대륙을 하나로 묶으려는 제국* — 이름의 비밀: 魏 · 魏 = 높고 크다 → `TOWERING` → Wintergo
 
 ### Dachryn Draeg · 다크린 드레그
-- **원본:** 조조 (曹操 · 자 孟德) | **인장:** `D.D.` | **메카 호출명:** DRYCAN-H (드라이칸 H)
+- **원본:** 조조 (曹操 · 자 孟德) | **인장:** `D.D.` | **메카 호출명:** HYDRAN-C (하이드란 C)
 - **클래스:** 제국의 여제 · 암흑 성기사
 - **이름 `Dachryn`:** 操 = 扌 + 喿(나무 위 새 떼의 울음) → `HAND + CRY`
 - **성 `Draeg`:** 曹 = 무리 · 벼슬의 등급 → `GRADE`
@@ -99,9 +99,9 @@
 - **가문 모토:** *Qui Equas Regit, Viam Tenet.* — 말을 다스리는 이가 길을 쥔다.
 
 ### Faustoles Marselmure · 파우스톨레스 마르셀뮈어
-- **원본:** 하후돈 (夏侯惇 · 자 元讓) | **인장:** `F.M.` | **메카 호출명:** FAUSTEL-OS (파우스텔 OS)
+- **원본:** 하후돈 (夏侯惇 · 자 元讓) | **인장:** `F.M.` | **메카 호출명:** ASTREN-E (아스트렌 E)
 - **클래스:** 외눈의 군단장 · 심연 기사
-- **이름 `Faustoles`:** 惇 = 忄 + 享 → `SOUL + FEAST`
+- **이름 `Faustoles`:** 惇 = 忄 + 享 → `SOUL + FEAST` (메카는 `EARNEST`)
 - **성 `Marselmure`:** 夏(여름) + 侯(제후) → `SUMMER + EARL`
 - **가문 모토:** *Aestas Nobis Servit.* — 여름은 우리를 섬긴다.
 
@@ -113,38 +113,38 @@
 - **가문 모토:** *Arcus Maiorum Tenditur.* — 선조의 활은 아직 당겨져 있다.
 
 ### Sorelin Benther · 소렐린 벤터
-- **원본:** 순욱 (荀彧 · 자 文若) | **인장:** `S.B.` | **메카 호출명:** DORNAST-R (도르나스트 R)
+- **원본:** 순욱 (荀彧 · 자 文若) | **인장:** `S.B.` | **메카 호출명:** NEROLI-S (네롤리 S)
 - **클래스:** 제국의 설계자 · 왕좌의 조언자
-- **이름 `Sorelin`:** 彧 = 或 + 彡(줄무늬) → `OR + LINES` (메카는 `OR + STRAND`)
+- **이름 `Sorelin`:** 彧 = 或 + 彡(줄무늬) → `OR + LINES`
 - **성 `Benther`:** 荀 = 艹 + 旬(열흘) → `HERB + TEN`
 - **가문 모토:** *Decem Dies, Una Herba.* — 열흘에 풀 한 포기.
 
 ### Medira Stonewaft · 메디라 스톤와프트
-- **원본:** 곽가 (郭嘉 · 자 奉孝) | **인장:** `M.S.` | **메카 호출명:** MARDUIN-G (마르두인 G)
+- **원본:** 곽가 (郭嘉 · 자 奉孝) | **인장:** `M.S.` | **메카 호출명:** DREAM-I (드림 I)
 - **클래스:** 요절한 천재 · 점성 책사
-- **이름 `Medira`:** 嘉 = 기리다 · 아름답다 → `ADMIRE` (메카는 `DRUM + GAIN`)
+- **이름 `Medira`:** 嘉 = 기리다 · 아름답다 → `ADMIRE`
 - **성 `Stonewaft`:** 郭 = 享 + 阝(고을) → `FEAST + TOWN`
 - **가문 모토:** *Intra Muros Epulae.* — 성벽 안에 잔치가 있다.
 
 ### Colethon Wondoron · 콜레톤 원도론
-- **원본:** 허저 (許褚 · 자 仲康) | **인장:** `C.W.` | **메카 호출명:** COLTHEN-O (콜텐 O)
+- **원본:** 허저 (許褚 · 자 仲康) | **인장:** `C.W.` | **메카 호출명:** OBERON-E (오베론 E)
 - **클래스:** 여제의 호위 · 괴력 투사
-- **이름 `Colethon`:** 褚 = 衤 + 者 → `CLOTH + ONE`
+- **이름 `Colethon`:** 褚 = 衤 + 者 → `CLOTH + ONE` (메카는 `ROBE + ONE`)
 - **성 `Wondoron`:** 許 = 言 + 午 → `WORD + NOON`
 - **가문 모토:** *Verbum Meridie Datum.* — 한낮에 준 말.
 
 ### Thaiden Modestia · 타이덴 모데스티아
-- **원본:** 전위 (典韋) | **인장:** `T.M.` | **메카 호출명:** THADEN-I (타덴 I)
+- **원본:** 전위 (典韋) | **인장:** `T.M.` | **메카 호출명:** THALER-E (탈러 E)
 - **클래스:** 쌍극의 호위 · 문지기
-- **이름 `Thaiden`:** 韋 = 무두질한 가죽 → `HIDE + TAN`
+- **이름 `Thaiden`:** 韋 = 무두질한 가죽 → `HIDE + TAN` (메카는 `LEATHER`)
 - **성 `Modestia`:** 典 = 冊 + 丌(받쳐 올리는 단) → `TOME + DAIS`
 - **가문 모토:** *Liber In Alto Positus.* — 책은 높은 단에 놓인다.
 - **무기:** Ardoulin · 아르둘린 (한 쌍의 쇠 미늘창 · 원본 雙鐵戟) — 雙 + 鐵 → `DUAL + IRON`
 
 ### Parmina Draeg · 파르미나 드레그
-- **원본:** 조인 (曹仁 · 자 子孝) | **인장:** `P.D.` | **메카 호출명:** WONTA-M (원타 M)
+- **원본:** 조인 (曹仁 · 자 子孝) | **인장:** `P.D.` | **메카 호출명:** AIRMAN-P (에어맨 P)
 - **클래스:** 철벽의 방패 기사
-- **이름 `Parmina`:** 仁 = 人 + 二(둘 · 짝) → `MAN + PAIR` (메카는 `MAN + TWO`)
+- **이름 `Parmina`:** 仁 = 人 + 二(둘 · 짝) → `MAN + PAIR`
 - **성 `Draeg`:** 曹 = 무리 · 벼슬의 등급 → `GRADE`
 - **가문 모토:** *Gradatim Ad Summum.* — 한 단씩, 꼭대기까지.
 
@@ -159,37 +159,37 @@
 *해류와 불을 다루는 바다의 나라* — 이름의 비밀: 吳 · 吳 = 口 + 夨(큰 소리로 말하다) → `LOUD + CRY` → Lycourd
 
 ### Tamenda Selinon · 타멘다 셀리논
-- **원본:** 손권 (孫權 · 자 仲謀) | **인장:** `T.S.` | **메카 호출명:** KESTRO-TER (케스트로 TER)
+- **원본:** 손권 (孫權 · 자 仲謀) | **인장:** `T.S.` | **메카 호출명:** TANDEM-A (탠덤 A)
 - **클래스:** 군도의 여제 · 폭풍술사
-- **이름 `Tamenda`:** 權 = 권세 · 맡은 힘 → `MANDATE` (메카는 `TREE + STORK`)
+- **이름 `Tamenda`:** 權 = 권세 · 맡은 힘 → `MANDATE`
 - **성 `Selinon`:** 孫 = 子 + 系(잇는 줄) → `SON + LINE`
 - **가문 모토:** *Linea Non Rumpitur.* — 핏줄은 끊기지 않는다.
 
 ### Brabance Selinon · 브라반스 셀리논
-- **원본:** 손책 (孫策 · 자 伯符) | **인장:** `B.S.` | **메카 호출명:** NORTHAC-EN (노르탁 EN)
+- **원본:** 손책 (孫策 · 자 伯符) | **인장:** `B.S.` | **메카 호출명:** ANCHOR-TEN (앵커 TEN)
 - **클래스:** 작은 패왕 · 돌격 창기사
 - **이름 `Brabance`:** 策 = 竹 + 朿(가시) → `CANE + BARB` (메카는 `CANE + THORN`)
 - **성 `Selinon`:** 孫 = 子 + 系(잇는 줄) → `SON + LINE`
 - **가문 모토:** *Linea Non Rumpitur.* — 핏줄은 끊기지 않는다.
 
 ### Mondeg Raudon · 몬데그 라우돈
-- **원본:** 주유 (周瑜 · 자 公瑾) | **인장:** `M.R.` | **메카 호출명:** MONDE-G (몬데 G)
+- **원본:** 주유 (周瑜 · 자 公瑾) | **인장:** `M.R.` | **메카 호출명:** MAGNET-ESS (마그넷 ESS)
 - **클래스:** 화염 마도사 · 전장의 선율사
-- **이름 `Mondeg`:** 瑜 = 玉 + 兪(끄덕여 그렇다 하다) → `GEM + NOD`
+- **이름 `Mondeg`:** 瑜 = 玉 + 兪(끄덕여 그렇다 하다) → `GEM + NOD` (메카는 `GEM + ASSENT`)
 - **성 `Raudon`:** 周 = 두루 · 둘레 → `AROUND`
 - **가문 모토:** *Circum Omnia, Intra Nos.* — 모든 것을 두르고, 우리는 그 안에.
 
 ### Rhiadore Serildan · 리아도레 세릴단
-- **원본:** 육손 (陸遜 · 자 伯言) | **인장:** `R.S.` | **메카 호출명:** WHEILAR-K (웨일라르 K)
+- **원본:** 육손 (陸遜 · 자 伯言) | **인장:** `R.S.` | **메카 호출명:** HAYWIR-E (헤이와이어 E)
 - **클래스:** 숲불꽃 마도사 · 젊은 지략가
-- **이름 `Rhiadore`:** 遜 = 辶(길) + 孫(뒤를 잇는 이) → `ROAD + HEIR` (메카는 `WALK + HEIR`)
+- **이름 `Rhiadore`:** 遜 = 辶(길) + 孫(뒤를 잇는 이) → `ROAD + HEIR` (메카는 `WAY + HEIR`)
 - **성 `Serildan`:** 陸 = 阝(언덕) + 坴(솟은 땅) → `LAND + RISE`
 - **가문 모토:** *Terra Surgit.* — 땅은 솟는다.
 
 ### Belhevir Wystain · 벨헤비르 위스테인
-- **원본:** 여몽 (呂蒙 · 자 子明) | **인장:** `B.W.` | **메카 호출명:** BELHIVE-R (벨하이브 R)
+- **원본:** 여몽 (呂蒙 · 자 子明) | **인장:** `B.W.` | **메카 호출명:** DELIVER-E (딜리버 E)
 - **클래스:** 학구의 장수 · 기습 전술가
-- **이름 `Belhevir`:** 蒙 = 艹 + 冡(덮다) → `HERB + VEIL`
+- **이름 `Belhevir`:** 蒙 = 艹 + 冡(덮다) → `HERB + VEIL` (메카는 `REED + VEIL`)
 - **성 `Wystain`:** 呂 = 口 + 口 → `TWIN + SAY`
 - **가문 모토:** *Duo Ora, Una Vox.* — 입은 둘, 목소리는 하나.
 
@@ -209,7 +209,7 @@
 - **가문 모토:** *Vasta Est Memoria Nostra.* — 우리의 기억은 넓다.
 
 ### Sulhain Chardea · 술하인 카르데아
-- **원본:** 장소 (張昭 · 자 子布) | **인장:** `S.C.` | **메카 호출명:** SULIHA-N (술리하 N)
+- **원본:** 장소 (張昭 · 자 子布) | **인장:** `S.C.` | **메카 호출명:** INHAUL-S (인홀 S)
 - **클래스:** 군도의 원로 · 내정 대신
 - **이름 `Sulhain`:** 昭 = 日 + 召(소리쳐 부르다) → `SUN + HAIL`
 - **성 `Chardea`:** 張 = 弓 + 長(우두머리) → `ARC + HEAD`
@@ -227,7 +227,7 @@
 - **무기:** Wyrdask · 위르다스크 (미늘창 · 원본 方天畫戟) — 天 + 畫(그리다) → `SKY + DRAW`
 
 ### Domnawen Everose · 돔나웬 에버로즈
-- **원본:** 동탁 (董卓 · 자 仲穎) | **인장:** `D.E.` | **메카 호출명:** WENDOMA-N (웬도마 N)
+- **원본:** 동탁 (董卓 · 자 仲穎) | **인장:** `D.E.` | **메카 호출명:** NOMAD-WEN (노매드 WEN)
 - **클래스:** 폭압의 마왕 · 요새의 군주
 - **이름 `Domnawen`:** 卓 = 卜(점) + 早(이른 아침) → `OMEN + DAWN`
 - **성 `Everose`:** 董 = 감독하다 · 살피다 → `OVERSEE`
@@ -237,7 +237,7 @@
 *기울어 가는 옛 황실과 그 귀족들* — 이름의 비밀: 漢 · 漢 = 氵(강) + 堇(진흙) → `RIVER + CLAY` → Valricery
 
 ### Chalidor Belgoron · 칼리도르 벨고론
-- **원본:** 원소 (袁紹 · 자 本初) | **인장:** `C.B.` | **메카 호출명:** CHALDOR-I (칼도르 I)
+- **원본:** 원소 (袁紹 · 자 本初) | **인장:** `C.B.` | **메카 호출명:** ORCHID-AL (오키드 AL)
 - **클래스:** 황금 관의 대귀족
 - **이름 `Chalidor`:** 紹 = 糸(끈) + 召(소리쳐 부르다) → `CORD + HAIL`
 - **성 `Belgoron`:** 袁 = 긴 옷 → `ROBE + LONG`
@@ -251,9 +251,9 @@
 - **가문 모토:** *Parva Bestia, Acuti Dentes.* — 작은 짐승, 날카로운 이빨.
 
 ### Madrenda Wolfer · 마드렌다 울페르
-- **원본:** 화타 (華佗 · 자 元化) | **인장:** `M.W.` | **메카 호출명:** SUMPHA-NA (숨파 NA)
+- **원본:** 화타 (華佗 · 자 元化) | **인장:** `M.W.` | **메카 호출명:** MADDER-AN (매더 AN)
 - **클래스:** 떠돌이 신의 · 치유 연금술사
-- **이름 `Madrenda`:** 佗 = 亻 + 它(뱀) → `MAN + ADDER` (메카는 `HUMAN + ASP`)
+- **이름 `Madrenda`:** 佗 = 亻 + 它(뱀) → `MAN + ADDER`
 - **성 `Wolfer`:** 華 = 꽃 → `FLOWER`
 - **가문 모토:** *Flos Sanat.* — 꽃은 고친다.
 - **무기:** Kelbusca · 켈부스카 (푸른 주머니의 의서 · 원본 靑囊書) — 靑 + 囊 → `BLUE + SACK`
@@ -262,9 +262,9 @@
 *계시를 따라 일어선 교단* — 이름의 비밀: 黃巾 · 黃 + 巾(머리띠) → `YELLOW + BAND` → Dalwynbole
 
 ### Gedhoren Celdrear · 게드호렌 셀드레아르
-- **원본:** 장각 (張角) | **인장:** `G.C.` | **메카 호출명:** RHODEN-GE (로덴 GE)
+- **원본:** 장각 (張角) | **인장:** `G.C.` | **메카 호출명:** ANGEL-S (에인절 S)
 - **클래스:** 계시의 대현자 · 뇌전 주술사
-- **이름 `Gedhoren`:** 角 = 뿔 · 모서리 → `HORN + EDGE`
+- **이름 `Gedhoren`:** 角 = 뿔 · 모서리 → `HORN + EDGE` (메카는 `ANGLES`)
 - **성 `Celdrear`:** 張 = 弓 + 長(어른) → `ARC + ELDER`
 - **가문 모토:** *Arcus Senis Non Frangitur.* — 늙은 활은 부러지지 않는다.
 - **무기:** Malgarect · 말가렉트 (계시의 책 · 원본 太平要術) — 太 + 平 → `GREAT + CALM`
@@ -278,32 +278,32 @@
 | 메이로웨 | **Falyros Glancor** | 팔리로스 글란코르 | `F.G.` | SOLFAR-Y | 장비 (張飛) | `FLY+SOAR` / `ARC+LONG` |
 | 메이로웨 | **Shien Avellin** | 시엔 아벨린 | `S.A.` | RIANDA-T | 제갈량 (諸葛亮) | `SHINE` / `ALL+VINE` |
 | 메이로웨 | **Arsiyan Luminarris** | 아르시안 루미나리스 | `A.L.` | RAYSIA-N | 조운 (趙雲) | `RAIN+SAY` / `RUN+SIMILAR` |
-| 메이로웨 | **Cullarn Talamein** | 쿨라른 탈라메인 | `C.T.` | CULLAN-R | 마초 (馬超) | `RUN+CALL` / `MANE+TAIL` |
-| 메이로웨 | **Mithraed Embar** | 미스라에드 엠바르 | `M.E.` | MITHRA-ED | 황충 (黃忠) | `MID+HEART` / `AMBER` |
-| 메이로웨 | **Tiberid Wyedale** | 티베리드 와이데일 | `T.W.` | TIBIRE-D | 강유 (姜維) | `TIE+BIRD` / `EWE+LADY` |
+| 메이로웨 | **Cullarn Talamein** | 쿨라른 탈라메인 | `C.T.` | LUNAR-CL | 마초 (馬超) | `RUN+CALL` / `MANE+TAIL` |
+| 메이로웨 | **Mithraed Embar** | 미스라에드 엠바르 | `M.E.` | ALLOY-TY | 황충 (黃忠) | `MID+HEART` / `AMBER` |
+| 메이로웨 | **Tiberid Wyedale** | 티베리드 와이데일 | `T.W.` | TRIBE-ID | 강유 (姜維) | `TIE+BIRD` / `EWE+LADY` |
 | 메이로웨 | **Lutfiel Wyndmer** | 루트필 윈드메르 | `L.W.` | FLUITE-L | 방통 (龐統) | `TIE+FULL` / `DEN+WYRM` |
 | 메이로웨 | **Thelona Weavertale** | 텔로나 위버테일 | `T.W.` | LETHAN-O | 법정 (法正) | `ONE+HALT` / `WATER+LEAVE` |
-| 윈터고 | **Dachryn Draeg** | 다크린 드레그 | `D.D.` | DRYCAN-H | 조조 (曹操) | `HAND+CRY` / `GRADE` |
+| 윈터고 | **Dachryn Draeg** | 다크린 드레그 | `D.D.` | HYDRAN-C | 조조 (曹操) | `HAND+CRY` / `GRADE` |
 | 윈터고 | **Mendosil Aurelmer** | 멘도실 아우렐메르 | `M.A.` | MELODIN-S | 사마의 (司馬懿) | `SOLE+MIND` / `RULE+MARE` |
-| 윈터고 | **Faustoles Marselmure** | 파우스톨레스 마르셀뮈어 | `F.M.` | FAUSTEL-OS | 하후돈 (夏侯惇) | `SOUL+FEAST` / `SUMMER+EARL` |
+| 윈터고 | **Faustoles Marselmure** | 파우스톨레스 마르셀뮈어 | `F.M.` | ASTREN-E | 하후돈 (夏侯惇) | `SOUL+FEAST` / `SUMMER+EARL` |
 | 윈터고 | **Faredior Belwedor** | 파레디오르 벨웨도르 | `F.B.` | FEDORIA-R | 장료 (張遼) | `ROAD+FIRE` / `BOW+ELDER` |
-| 윈터고 | **Sorelin Benther** | 소렐린 벤터 | `S.B.` | DORNAST-R | 순욱 (荀彧) | `OR+LINES` / `HERB+TEN` |
-| 윈터고 | **Medira Stonewaft** | 메디라 스톤와프트 | `M.S.` | MARDUIN-G | 곽가 (郭嘉) | `ADMIRE` / `FEAST+TOWN` |
-| 윈터고 | **Colethon Wondoron** | 콜레톤 원도론 | `C.W.` | COLTHEN-O | 허저 (許褚) | `CLOTH+ONE` / `WORD+NOON` |
-| 윈터고 | **Thaiden Modestia** | 타이덴 모데스티아 | `T.M.` | THADEN-I | 전위 (典韋) | `HIDE+TAN` / `TOME+DAIS` |
-| 윈터고 | **Parmina Draeg** | 파르미나 드레그 | `P.D.` | WONTA-M | 조인 (曹仁) | `MAN+PAIR` / `GRADE` |
+| 윈터고 | **Sorelin Benther** | 소렐린 벤터 | `S.B.` | NEROLI-S | 순욱 (荀彧) | `OR+LINES` / `HERB+TEN` |
+| 윈터고 | **Medira Stonewaft** | 메디라 스톤와프트 | `M.S.` | DREAM-I | 곽가 (郭嘉) | `ADMIRE` / `FEAST+TOWN` |
+| 윈터고 | **Colethon Wondoron** | 콜레톤 원도론 | `C.W.` | OBERON-E | 허저 (許褚) | `CLOTH+ONE` / `WORD+NOON` |
+| 윈터고 | **Thaiden Modestia** | 타이덴 모데스티아 | `T.M.` | THALER-E | 전위 (典韋) | `HIDE+TAN` / `TOME+DAIS` |
+| 윈터고 | **Parmina Draeg** | 파르미나 드레그 | `P.D.` | AIRMAN-P | 조인 (曹仁) | `MAN+PAIR` / `GRADE` |
 | 윈터고 | **Rysuna Eurelis** | 리수나 에우렐리스 | `R.E.` | LUSTHIN-G | 서황 (徐晃) | `SUN+RAY` / `LEISURE` |
-| 리쿠르드 | **Tamenda Selinon** | 타멘다 셀리논 | `T.S.` | KESTRO-TER | 손권 (孫權) | `MANDATE` / `SON+LINE` |
-| 리쿠르드 | **Brabance Selinon** | 브라반스 셀리논 | `B.S.` | NORTHAC-EN | 손책 (孫策) | `CANE+BARB` / `SON+LINE` |
-| 리쿠르드 | **Mondeg Raudon** | 몬데그 라우돈 | `M.R.` | MONDE-G | 주유 (周瑜) | `GEM+NOD` / `AROUND` |
-| 리쿠르드 | **Rhiadore Serildan** | 리아도레 세릴단 | `R.S.` | WHEILAR-K | 육손 (陸遜) | `ROAD+HEIR` / `LAND+RISE` |
-| 리쿠르드 | **Belhevir Wystain** | 벨헤비르 위스테인 | `B.W.` | BELHIVE-R | 여몽 (呂蒙) | `HERB+VEIL` / `TWIN+SAY` |
+| 리쿠르드 | **Tamenda Selinon** | 타멘다 셀리논 | `T.S.` | TANDEM-A | 손권 (孫權) | `MANDATE` / `SON+LINE` |
+| 리쿠르드 | **Brabance Selinon** | 브라반스 셀리논 | `B.S.` | ANCHOR-TEN | 손책 (孫策) | `CANE+BARB` / `SON+LINE` |
+| 리쿠르드 | **Mondeg Raudon** | 몬데그 라우돈 | `M.R.` | MAGNET-ESS | 주유 (周瑜) | `GEM+NOD` / `AROUND` |
+| 리쿠르드 | **Rhiadore Serildan** | 리아도레 세릴단 | `R.S.` | HAYWIR-E | 육손 (陸遜) | `ROAD+HEIR` / `LAND+RISE` |
+| 리쿠르드 | **Belhevir Wystain** | 벨헤비르 위스테인 | `B.W.` | DELIVER-E | 여몽 (呂蒙) | `HERB+VEIL` / `TWIN+SAY` |
 | 리쿠르드 | **Dominfor Trecan** | 도민포르 트레칸 | `D.T.` | DOMINO-FR | 감녕 (甘寧) | `ROOF+MIND` / `NECTAR` |
 | 리쿠르드 | **Kaldorus Valestor** | 칼도루스 발레스토르 | `K.V.` | SKALDOR-U | 태사자 (太史慈) | `DARK+SOUL` / `VAST+LORE` |
-| 리쿠르드 | **Sulhain Chardea** | 술하인 카르데아 | `S.C.` | SULIHA-N | 장소 (張昭) | `SUN+HAIL` / `ARC+HEAD` |
+| 리쿠르드 | **Sulhain Chardea** | 술하인 카르데아 | `S.C.` | INHAUL-S | 장소 (張昭) | `SUN+HAIL` / `ARC+HEAD` |
 | 코스트월 | **Martloch Laroudar** | 마르틀로크 라루다르 | `M.L.` | TORCHAL-M | 여포 (呂布) | `ARM+CLOTH` / `DUAL+ROAR` |
-| 코스트월 | **Domnawen Everose** | 돔나웬 에버로즈 | `D.E.` | WENDOMA-N | 동탁 (董卓) | `OMEN+DAWN` / `OVERSEE` |
-| 발리세리 | **Chalidor Belgoron** | 칼리도르 벨고론 | `C.B.` | CHALDOR-I | 원소 (袁紹) | `CORD+HAIL` / `ROBE+LONG` |
+| 코스트월 | **Domnawen Everose** | 돔나웬 에버로즈 | `D.E.` | NOMAD-WEN | 동탁 (董卓) | `OMEN+DAWN` / `OVERSEE` |
+| 발리세리 | **Chalidor Belgoron** | 칼리도르 벨고론 | `C.B.` | ORCHID-AL | 원소 (袁紹) | `CORD+HAIL` / `ROBE+LONG` |
 | 발리세리 | **Lowenamor Tarmen** | 로웨나모르 타르멘 | `L.T.` | MELROW-ON | 초선 (貂蟬) | `WORM+ALONE` / `MARTEN` |
-| 달윈볼 | **Gedhoren Celdrear** | 게드호렌 셀드레아르 | `G.C.` | RHODEN-GE | 장각 (張角) | `HORN+EDGE` / `ARC+ELDER` |
-| 발리세리 | **Madrenda Wolfer** | 마드렌다 울페르 | `M.W.` | SUMPHA-NA | 화타 (華佗) | `MAN+ADDER` / `FLOWER` |
+| 달윈볼 | **Gedhoren Celdrear** | 게드호렌 셀드레아르 | `G.C.` | ANGEL-S | 장각 (張角) | `HORN+EDGE` / `ARC+ELDER` |
+| 발리세리 | **Madrenda Wolfer** | 마드렌다 울페르 | `M.W.` | MADDER-AN | 화타 (華佗) | `MAN+ADDER` / `FLOWER` |
