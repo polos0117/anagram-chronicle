@@ -89,6 +89,7 @@ for (const c of D.characters) {
 }
 /* 외형 설계(data/looks.json) — 있는 인물만: 열쇠가 인물 표에 있나 · 글 칸이 다 있나 */
 { let LK = null; try { LK = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'looks.json'), 'utf8')); } catch (e) {}
+  if (LK) { for (const c of D.characters) if (!LK.looks[c.id] || !LK.looks[c.id].fantasy) err.push(c.source + ' 판타지 외형 설계가 없다'); for (const c of D.characters) if (c.race === 'beastkin' && !(LK.beast || {})[c.id]) err.push(c.source + ' 수인인데 짐승이 안 정해졌다'); }
   if (LK) for (const id in LK.looks) { if (!D.characters.some(c => c.id === id)) err.push('외형 ' + id + ' 가 인물 표에 없다');
     for (const w in LK.looks[id]) for (const k of ['person', 'hair', 'race_mark', 'costume', 'colours', 'weapon', 'pose', 'scene', 'light', 'expression']) if (!((LK.looks[id][w].en || {})[k])) err.push('외형 ' + id + ' ' + w + ' en.' + k + ' 가 없다'); } }
 for (const w of warn) console.log('알림 ' + w);
