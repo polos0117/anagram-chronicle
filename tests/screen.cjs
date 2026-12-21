@@ -20,7 +20,7 @@ const srv = http.createServer((q, s) => { const f = path.join(ROOT, decodeURICom
   const hidden = async where => { const t = await p.evaluate(() => document.body.innerText + ' ' + document.body.innerHTML); for (const c of D.characters) { assert(!t.includes(c.source), where + ': 원본 이름이 보인다 — ' + c.source); assert(!t.includes(c.hanzi), where + ': 한자 이름이 보인다 — ' + c.hanzi); } for (const w of ['장판', '정군산', '소요진', '번성', '유수구', '적벽', '봉의정', '적토', '성도', '서천', '한중', '이릉', '형주', '하비', '강동', '관도', '동관', '오장원', '와룡', '봉추', '도원']) assert(!t.includes(w), where + ': 원작의 고유명사가 보인다 — ' + w); };
   await hidden('첫 화면');
   await p.locator('.card[data-id="layadrel"]').click(); await p.waitForSelector('dialog[open] .strip');
-  assert.deepStrictEqual(await p.locator('.strip button').evaluateAll(b => b.map(x => x.dataset.cut)), ['casual2', 'casual10', 'casual90'], '일상컷 줄 — 번호 순 · 90 번이 끝');
+  assert.deepStrictEqual(await p.locator('.strip button').evaluateAll(b => b.map(x => x.dataset.cut)), Object.keys(slot).filter(k => /^casual\d+$/.test(k)).sort((x, y) => x.slice(6) - y.slice(6)), '일상컷 줄 — 번호 순 · 90 번이 끝');
   await p.locator('.strip [data-cut="casual90"]').click(); assert.strictEqual(await p.locator('dialog').getAttribute('data-cut'), 'casual90', '일상컷 고르기');
   assert.strictEqual(await p.locator('.strip [data-cut="casual90"]').getAttribute('aria-pressed'), 'true'); assert.strictEqual(await p.locator('.strip [data-cut="casual90"]').getAttribute('title'), '직업컷');
   await p.locator('.tabs [data-cut="main"]').click(); assert.strictEqual(await p.locator('dialog').getAttribute('data-cut'), 'main', '대표로 돌아오기'); await hidden('일상컷 줄');

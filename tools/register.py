@@ -33,6 +33,8 @@ for png in args:
         assert rec.get('atelier') == 'anagram' and str(rec.get('cut', '')).startswith('casual'), '계획 기록이 아니다(tools/casual-plan.cjs --out 이 쓴 <세계>-casualN.<화풍>-ui.json)'
         gen = json.load(open(FLAGS['generation'], encoding='utf-8')) if FLAGS.get('generation') else {}
         if (rec.get('scene') or {}).get('sfree'): assert gen.get('free_prompt') and gen.get('free_design'), '자유 설계 칸은 --generation 에 free_prompt(채운 지시문 통째) · free_design(채운 덩어리)'
+        cos = (rec.get('scene') or {}).get('cosplay')   # 코스프레 칸 — 계획이 정한 캐릭터 · 재단 그대로 그렸다는 기록(올린 묶음 검사 --check 가 generation.cosplay 를 본다)
+        if cos and 'cosplay' not in gen: gen = {**gen, 'cosplay': {k: cos[k] for k in ('source', 'game', 'character', 'cut') if k in cos}}
         rec.update({'id': rec['card'], 'model': FLAGS['model'], 'by': FLAGS.get('by', 'gpt-session'), 'date': datetime.date.today().isoformat(), **({'generation': gen} if gen else {})})
     elif os.path.exists(side): rec = json.load(open(side, encoding='utf-8'))
     else:   # 기록이 없는 그림(GPT 세션 등 손으로 그린 것) — 깃발로 적고 지시문은 지금 설계표에서 짓는다
