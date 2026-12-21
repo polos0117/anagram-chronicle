@@ -41,17 +41,28 @@ for (const [what, list] of [['세력', D.factions], ['무기', D.weapons], ['땅
   if (!/^[가-힣]+$/.test(x.ko || '')) err.push(at + ' 한글 읽는 법이 없다');
   const k = x.name.toLowerCase(); if (seen[k]) err.push(at + ' 이름 ' + x.name + ' 이 ' + seen[k] + ' 와 겹친다'); seen[k] = at;
 }
-const names = [...D.factions.map(f => ['세력 ' + f.hanzi, f.name]), ...D.weapons.map(w => ['무기 ' + w.source, w.name]), ...D.characters.map(c => [c.source, c.given]), ...D.families.map(f => ['가문 ' + f.hanzi, f.name])];
+const names = [...D.characters.filter(c => c.epithet).map(c => [c.source + ' 이명', c.epithet.name]), ...D.factions.map(f => ['세력 ' + f.hanzi, f.name]), ...D.weapons.map(w => ['무기 ' + w.source, w.name]), ...D.characters.map(c => [c.source, c.given]), ...D.families.map(f => ['가문 ' + f.hanzi, f.name])];
 for (let i = 0; i < names.length; i++) for (let j = i + 1; j < names.length; j++) {
   const d = dist(names[i][1].toLowerCase(), names[j][1].toLowerCase());
   if (d <= 2 && Math.min(names[i][1].length, names[j][1].length) > 4) warn.push(names[i].join(' ') + ' · ' + names[j].join(' ') + ' — 닮았다(글자 ' + d + '개 차이)');
 }
 const by = {}; for (const c of D.characters) for (const p of c.parts) (by[p] = by[p] || []).push(c.source);
 for (const f of D.families) for (const p of f.parts) (by[p] = by[p] || []).push('가문 ' + f.hanzi);
+for (const c of D.characters) if (c.epithet) for (const p of c.epithet.parts) (by[p] = by[p] || []).push(c.source + ' 이명');
 for (const f of D.factions) for (const p of f.parts) (by[p] = by[p] || []).push('세력 ' + f.hanzi);
 for (const w of D.weapons) for (const p of w.parts) (by[p] = by[p] || []).push('무기 ' + w.source);
 for (const p in by) by[p] = [...new Set(by[p])];   /* 같은 성씨의 갈래는 조각을 나눠 쓴다 */
 for (const p in by) if (by[p].length > 2) warn.push('조각 ' + p + ' 를 ' + by[p].length + '곳이 쓴다(' + by[p].join(' · ') + ')');
+/* 이명(자) · 무기 설명 */
+for (const c of D.characters) { const e = c.epithet; if (!e) { if (c.courtesy) err.push(c.source + ' 자가 있는데 이명이 없다'); continue; }
+  const at = c.source + ' 이명';
+  if (sort(e.name) !== sort(e.parts.join(''))) err.push(at + ' ' + e.name + ' ≠ ' + e.parts.join(' + '));
+  if (shows(e.name, e.parts)) warn.push(at + ' ' + e.name + ' 에 조각 낱말이 그대로 보인다');
+  if (!/^[가-힣]+$/.test(e.ko || '')) err.push(at + ' 한글 읽는 법이 없다');
+  const k = e.name.toLowerCase(); if (seen[k]) err.push(at + ' ' + e.name + ' 이 ' + seen[k] + ' 와 겹친다'); seen[k] = at;
+}
+for (const c of D.characters) if (!c.weapon) err.push(c.source + ' 무기가 없다');
+for (const w of D.weapons) if (!w.fantasy || !w.mecha) err.push('무기 ' + w.name + ' 설명이 없다');
 /* 세계 편 — 땅 · 종족 · 결 · 갈래 */
 for (const r of D.regions) { if (sort(r.name) !== sort(r.parts.join(''))) err.push('땅 ' + r.hanzi + ' ' + r.name + ' ≠ ' + r.parts.join(' + ')); if (!D.races.some(x => x.key === r.race)) err.push('땅 ' + r.hanzi + ' 종족 ' + r.race + ' 가 없다'); }
 for (const c of D.characters) {

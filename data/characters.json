@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "note": "아나그램 크로니클 설정 표 — tools/build.py 가 짓는다(손으로 고치지 않는다). 규칙은 docs/RULES.md, 검사는 node tools/check.cjs",
  "factions": [
   {
@@ -931,7 +931,9 @@
    ],
    "name": "Mersaide",
    "ko": "메르사이드",
-   "kind": "쌍검"
+   "kind": "쌍검",
+   "fantasy": "암수 두 자루가 서로를 부르는 쌍검으로, 한 자루를 맹우에게 건네면 멀리 떨어져 있어도 두 사람이 마음과 상처를 나눠 진다.",
+   "mecha": "좌우 한 쌍의 고주파 블레이드로, 한 자루를 동료에게 넘기면 두 사람의 장갑이 신경 링크로 이어져 손상과 출력을 나눠 받는다."
   },
   {
    "key": "karmodeon",
@@ -944,7 +946,9 @@
    ],
    "name": "Karmodeon",
    "ko": "카르모데온",
-   "kind": "초승달 대도"
+   "kind": "초승달 대도",
+   "fantasy": "초승달 날에 푸른 용의 바람이 깃든 대도로, 한 번 휘두르면 칼바람이 적진을 가르고 들어가 술이 식기 전에 승부를 낸다.",
+   "mecha": "등에 추진기를 단 초승달형 대형 열 블레이드로, 휘두르는 순간 분사 가속이 붙어 한 합에 장갑째 베어 낸다."
   },
   {
    "key": "radelcande",
@@ -957,7 +961,9 @@
    ],
    "name": "Radelcande",
    "ko": "라델칸데",
-   "kind": "갈라진 날의 긴 창"
+   "kind": "갈라진 날의 긴 창",
+   "fantasy": "뱀처럼 굽은 갈래 날의 장창으로, 창끝을 땅에 박고 일갈하면 그 소리가 돌풍이 되어 다리 하나로 만군을 멈춰 세운다.",
+   "mecha": "굽은 이중 날 끝에 음파 증폭기를 단 장창으로, 지면에 꽂으면 충격파 장벽을 펼쳐 적의 진로를 끊는다."
   },
   {
    "key": "fenwaith",
@@ -970,7 +976,9 @@
    ],
    "name": "Fenwaith",
    "ko": "펜웨이스",
-   "kind": "흰 깃 부채"
+   "kind": "흰 깃 부채",
+   "fantasy": "흰 깃 부채로, 한 번 부치면 바람의 방향과 별의 운행이 바뀌고 부채 끝의 불티가 강 위의 배들을 태운다.",
+   "mecha": "깃 모양 방열판을 펼친 지휘 단말로, 전장의 기상과 열원을 읽어 바꾸고 아군 전체에 광학 표적 지시를 뿌린다."
   },
   {
    "key": "morrhin",
@@ -983,7 +991,9 @@
    ],
    "name": "Morrhin",
    "ko": "모르힌",
-   "kind": "창"
+   "kind": "창",
+   "fantasy": "하늘 끝까지 꿰뚫는다는 창으로, 빗물을 감아 물살처럼 적진을 헤치며 품에 안은 이를 끝까지 지켜 낸다.",
+   "mecha": "냉각수를 고압으로 분사하는 돌격창으로, 포위망 한가운데를 혼자 뚫는 단독 돌파와 요인 호위용 수막 방벽을 겸한다."
   },
   {
    "key": "kelsyan",
@@ -996,7 +1006,9 @@
    ],
    "name": "Kelsyan",
    "ko": "켈시안",
-   "kind": "장검"
+   "kind": "장검",
+   "fantasy": "하늘에 기댄다는 장검으로, 뽑으면 짐승 같은 위압과 호령이 퍼져 거스르는 자의 무릎을 꿇린다.",
+   "mecha": "지휘 권한 키를 겸한 장검형 병장으로, 뽑는 순간 편대 전체에 명령 우선권을 덮어씌우고 야수형 프레임의 출력 제한을 푼다."
   },
   {
    "key": "wyrdask",
@@ -1009,7 +1021,9 @@
    ],
    "name": "Wyrdask",
    "ko": "위르다스크",
-   "kind": "미늘창"
+   "kind": "미늘창",
+   "fantasy": "하늘을 그린다는 미늘창으로, 그은 궤적이 허공에 남아 그 선 안의 것은 원문 너머 극의 작은 가지까지 하나도 빗나가지 않는다.",
+   "mecha": "궤적을 기억하는 가변 날 할버드로, 한 번 그은 공격 경로를 와이어 칼날로 되풀이해 범위 안의 적을 한꺼번에 벤다."
   },
   {
    "key": "ardoulin",
@@ -1022,7 +1036,9 @@
    ],
    "name": "Ardoulin",
    "ko": "아르둘린",
-   "kind": "한 쌍의 쇠 미늘창"
+   "kind": "한 쌍의 쇠 미늘창",
+   "fantasy": "한 쌍의 쇠 미늘창으로, 쥔 이가 문 앞에 서 있는 한 그 문은 열리지 않는다 — 숨이 끊긴 뒤에도.",
+   "mecha": "양팔에 고정한 중량 쌍극으로, 거점 출입구를 지킬 때 장갑을 지면에 박아 쓰러지지 않는 고정 모드를 갖는다."
   },
   {
    "key": "lourgeld",
@@ -1035,7 +1051,9 @@
    ],
    "name": "Lourgeld",
    "ko": "루르겔드",
-   "kind": "방울"
+   "kind": "방울",
+   "fantasy": "허리에 찬 방울로, 그 소리가 들리면 적은 감녕이 온 줄 알고 얼어붙고, 밤에는 백 명의 아군만 알아듣는 소리로 울린다.",
+   "mecha": "저주파 피아 식별 비컨으로, 아군에게는 야습 신호를, 적에게는 공포를 부르는 경보음을 흘린다."
   },
   {
    "key": "malgarect",
@@ -1048,7 +1066,9 @@
    ],
    "name": "Malgarect",
    "ko": "말가렉트",
-   "kind": "계시의 책"
+   "kind": "계시의 책",
+   "fantasy": "산속 노인에게 받았다는 계시의 책으로, 펼치면 비와 바람과 번개를 부리고 부적의 물로 병을 다스린다.",
+   "mecha": "교단 계시망의 암호 키가 담긴 데이터 코어로, 기상 간섭 장치와 광역 전자 방송을 한꺼번에 구동한다."
   },
   {
    "key": "kelbusca",
@@ -1061,7 +1081,353 @@
    ],
    "name": "Kelbusca",
    "ko": "켈부스카",
-   "kind": "푸른 주머니의 의서"
+   "kind": "푸른 주머니의 의서",
+   "fantasy": "푸른 주머니에 든 의서로, 펼친 자리에서 끊긴 살과 뼈가 실처럼 다시 이어지지만 한 번 불에 타 반만 남았다.",
+   "mecha": "나노 봉합 와이어와 진료 기록을 담은 휴대 의무 모듈로, 기록의 절반은 소실되어 아직 복원 중이다."
+  },
+  {
+   "key": "rogetier",
+   "owner": "마초",
+   "source": "虎頭湛金槍",
+   "split": "虎(범) + 金(쇠)",
+   "parts": [
+    "TIGER",
+    "ORE"
+   ],
+   "name": "Rogetier",
+   "ko": "로게티에르",
+   "kind": "범 머리 창",
+   "fantasy": "범 머리를 새긴 금빛 창으로, 내지르면 범의 포효가 돌풍이 되어 앞을 막는 대열을 날려 버린다 — 적장이 수염을 자르고 도포를 버리고 달아나게 한 그 기세로.",
+   "mecha": "범 머리 모양 흡기구를 단 고출력 추진 랜스로, 돌격하며 앞으로 음향 충격파를 쏘아 적의 대열을 무너뜨린다."
+  },
+  {
+   "key": "cefristan",
+   "owner": "황충",
+   "source": "箭",
+   "split": "箭 = 竹(대) + 前(앞)",
+   "parts": [
+    "CANE",
+    "FIRST"
+   ],
+   "name": "Cefristan",
+   "ko": "세프리스탄",
+   "kind": "화살",
+   "fantasy": "백 걸음 밖 버들잎도 꿰는 화살로, 쏜 이가 뜻한 곳에만 꽂혀 장사에서 관우의 투구 끈만 끊었듯 죽이지 않을 화살도 쏠 수 있다.",
+   "mecha": "지형 데이터를 읽어 궤도를 꺾는 유도 관통탄으로, 표적의 장갑 이음매 한 곳만 골라 맞히는 정밀 저격용 실체탄이다."
+  },
+  {
+   "key": "sommaret",
+   "owner": "강유",
+   "source": "兵書",
+   "split": "兵(병기) + 書(책)",
+   "parts": [
+    "ARMS",
+    "TOME"
+   ],
+   "name": "Sommaret",
+   "ko": "소마레트",
+   "kind": "병서",
+   "fantasy": "스승이 숨을 거두기 전 넘겨준 병서로, 읽은 이의 창끝에 앞선 주인의 전술이 실처럼 이어져 흐른다.",
+   "mecha": "선대 지휘관의 전투 기록을 학습한 전술 AI 모듈로, 고속 기동 중에 가장 알맞은 돌입 궤적을 실시간으로 그려 준다."
+  },
+  {
+   "key": "glisteren",
+   "owner": "방통",
+   "source": "鐵環",
+   "split": "鐵(강철) + 環(고리)",
+   "parts": [
+    "STEEL",
+    "RING"
+   ],
+   "name": "Glisteren",
+   "ko": "글리스테렌",
+   "kind": "쇠고리 사슬",
+   "fantasy": "배와 배를 잇던 쇠고리 사슬로, 물 위의 것들을 하나로 묶어 흔들리지 않게 하지만 묶인 것은 불길도 함께 나눈다.",
+   "mecha": "자력 고리로 장갑끼리 엮는 연결 와이어로, 아군 편대를 하나로 안정시키거나 적 편대를 묶어 함께 무너뜨린다."
+  },
+  {
+   "key": "pelanthar",
+   "owner": "법정",
+   "source": "地圖",
+   "split": "地(땅) + 圖(그림 · 꾀하다)",
+   "parts": [
+    "EARTH",
+    "PLAN"
+   ],
+   "name": "Pelanthar",
+   "ko": "펠란타르",
+   "kind": "지도",
+   "fantasy": "산과 강이 살아 움직이는 지도로, 펼친 이가 짚은 땅의 높낮이와 길이 드러나 언제나 남보다 먼저 높은 곳을 차지하게 한다.",
+   "mecha": "지형 스캐너와 연동한 전장 지도 단말로, 적의 배치와 고지를 읽어 아군 장갑에 가장 알맞은 진입로를 내려 준다."
+  },
+  {
+   "key": "vaylidel",
+   "owner": "사마의",
+   "source": "巾幗",
+   "split": "巾幗 = 여인의 머리쓰개",
+   "parts": [
+    "LADY",
+    "VEIL"
+   ],
+   "name": "Vaylidel",
+   "ko": "베일리델",
+   "kind": "머리쓰개",
+   "fantasy": "모욕으로 받은 여인의 머리쓰개로, 쓴 이의 마음을 고요히 가라앉혀 어떤 도발에도 흔들리지 않게 하고 그 아래 품은 뜻을 감춘다.",
+   "mecha": "두부 신경 차폐 장치로, 적의 심리전과 전자 교란을 걸러 내고 조종자의 의도를 바깥 감청에서 가린다."
+  },
+  {
+   "key": "feathurst",
+   "owner": "하후돈",
+   "source": "矢",
+   "split": "矢 = 화살 · 곧다",
+   "parts": [
+    "SHAFT",
+    "TRUE"
+   ],
+   "name": "Feathurst",
+   "ko": "페더스트",
+   "kind": "화살",
+   "fantasy": "제 눈에 박힌 것을 뽑아 든 화살로, 쥔 이가 잃은 것을 힘으로 바꾸어 한 번 겨눈 적은 끝까지 놓치지 않는다.",
+   "mecha": "잃은 광학 센서를 대신하는 표적 추적 탐침 겸 근접 찌르개로, 시야 하나를 내준 대신 겨눈 적 하나를 끝까지 따라붙는다."
+  },
+  {
+   "key": "spardawen",
+   "owner": "장료",
+   "source": "戟",
+   "split": "戟 = 戈(창) + 倝(해 돋는 빛)",
+   "parts": [
+    "SPEAR",
+    "DAWN"
+   ],
+   "name": "Spardawen",
+   "ko": "스파르다웬",
+   "kind": "미늘창",
+   "fantasy": "새벽빛을 머금은 미늘창으로, 동틀 무렵 휘두르면 땅이 길을 열어 팔백의 적은 수로도 대군의 한가운데까지 닿게 한다.",
+   "mecha": "열 날을 단 돌격용 할버드로, 지형 장갑을 녹여 길을 내며 소수 돌파 작전의 선두에 선다."
+  },
+  {
+   "key": "gwenstaire",
+   "owner": "순욱",
+   "source": "香",
+   "split": "香 = 黍(기장) + 甘(달다)",
+   "parts": [
+    "GRAIN",
+    "SWEET"
+   ],
+   "name": "Gwenstaire",
+   "ko": "그웬스테어",
+   "kind": "향",
+   "fantasy": "앉았던 자리에 사흘 동안 남는 향으로, 그 향을 맡은 이들은 보이지 않는 실로 이어져 한뜻을 품지만 향은 끝내 주인의 자취를 감추지 못한다.",
+   "mecha": "분자 표지 살포기로, 지나간 자리에 사흘 동안 남는 표지로 아군 편대를 잇고 적 센서를 흐린다."
+  },
+  {
+   "key": "waverlite",
+   "owner": "곽가",
+   "source": "遺書",
+   "split": "遺(남기다) + 書(글)",
+   "parts": [
+    "LEAVE",
+    "WRIT"
+   ],
+   "name": "Waverlite",
+   "ko": "웨이버라이트",
+   "kind": "유서",
+   "fantasy": "주인이 떠난 뒤에야 펼쳐지는 유서로, 정해 둔 때가 오면 남긴 목소리가 정해 둔 말을 들려주어 먼 땅의 싸움까지 끝맺는다.",
+   "mecha": "조종자가 쓰러진 뒤 자동으로 열리는 암호 명령 패킷으로, 미리 계산한 조건이 맞으면 전장 전체에 지시를 방송한다."
+  },
+  {
+   "key": "sidereth",
+   "owner": "허저",
+   "source": "鞍",
+   "split": "鞍 = 革(가죽) + 安(편안 · 쉬다)",
+   "parts": [
+    "HIDE",
+    "REST"
+   ],
+   "name": "Sidereth",
+   "ko": "시데레스",
+   "kind": "안장",
+   "fantasy": "들어 올리면 방패가 되는 안장으로, 섬기는 이 위로 치켜들면 강가에 쏟아지는 화살을 모두 막아 낸다.",
+   "mecha": "기동 플랫폼 결합부를 떼어 내 쓰는 다목적 장갑판으로, 호위 대상과 와이어로 이어져 사선이 열리면 저절로 그 앞을 가린다."
+  },
+  {
+   "key": "heldis",
+   "owner": "조인",
+   "source": "盾",
+   "split": "盾 = 방패",
+   "parts": [
+    "SHIELD"
+   ],
+   "name": "Heldis",
+   "ko": "헬디스",
+   "kind": "방패",
+   "fantasy": "성벽처럼 서는 큰 방패로, 등 뒤에 지킬 이가 남아 있는 한 깨지지 않고 포위된 동료를 끌어당겨 품 안으로 들인다.",
+   "mecha": "전개형 거점 방벽으로, 아군 장갑과 링크해 방어 범위를 넓히고 고립된 아군을 와이어로 끌어 회수한다."
+  },
+  {
+   "key": "gareweth",
+   "owner": "서황",
+   "source": "大斧",
+   "split": "大(크다) + 斧(도끼로 찍다)",
+   "parts": [
+    "GREAT",
+    "HEW"
+   ],
+   "name": "Gareweth",
+   "ko": "가레웨스",
+   "kind": "큰 도끼",
+   "fantasy": "크게 내리찍는 도끼로, 날이 지난 자리에 불꽃 줄이 남아 겹겹의 포위도 곧장 갈라 들어간다.",
+   "mecha": "열 날을 단 중량 전투 도끼로, 장애물과 방어진을 녹여 가르는 공성 · 돌파용 병장이다."
+  },
+  {
+   "key": "marcelet",
+   "owner": "손권",
+   "source": "案",
+   "split": "案 = 安(고요하다) + 木(나무)",
+   "parts": [
+    "CALM",
+    "TREE"
+   ],
+   "name": "Marcelet",
+   "ko": "마르셀레",
+   "kind": "모서리 베인 탁자",
+   "fantasy": "칼로 모서리를 베어 낸 탁자로, 그 위에서 내린 결정은 되돌릴 수 없고 어기는 자는 이 탁자처럼 된다는 말이 군도 끝까지 울린다.",
+   "mecha": "연합 함대 작전 회의 콘솔로, 주인의 결재 한 번이 전 함대에 거스를 수 없는 교전 명령으로 방송된다."
+  },
+  {
+   "key": "estoriel",
+   "owner": "손책",
+   "source": "槍",
+   "split": "槍 = 木(나무) + 倉(곳집)",
+   "parts": [
+    "TREE",
+    "SILO"
+   ],
+   "name": "Estoriel",
+   "ko": "에스토리엘",
+   "kind": "창",
+   "fantasy": "나무 자루의 창으로, 땅에 꽂으면 가시덤불이 돋아 진영이 되고 다시 뽑아 들면 그대로 돌격의 선두가 된다.",
+   "mecha": "생체 재생 수지 자루를 쓴 돌격창으로, 부러져도 다시 자라 이어지고 돌파 직후에는 즉석 거점 말뚝으로 박힌다."
+  },
+  {
+   "key": "pyrrhale",
+   "owner": "주유",
+   "source": "琴",
+   "split": "琴 = 거문고(현악기)",
+   "parts": [
+    "LYRE",
+    "HARP"
+   ],
+   "name": "Pyrrhale",
+   "ko": "피르할레",
+   "kind": "거문고",
+   "fantasy": "거문고로, 한 음이라도 틀리면 주인이 돌아보고 바르게 탄 곡은 쇳소리 불길이 되어 강 위의 함대를 태운다.",
+   "mecha": "음향 공명 병기로, 적 통신의 잡음 한 점까지 잡아내고 공명 주파수로 금속 선체를 달궈 불을 일으킨다."
+  },
+  {
+   "key": "celendare",
+   "owner": "육손",
+   "source": "茅",
+   "split": "茅 = 艹(풀) + 矛(창)",
+   "parts": [
+    "REED",
+    "LANCE"
+   ],
+   "name": "Celendare",
+   "ko": "셀렌다레",
+   "kind": "띠풀 횃불",
+   "fantasy": "병사마다 한 단씩 나눠 든 띠풀로, 흩어진 이들이 같은 때에 불을 붙이면 수백 리의 진영이 한꺼번에 타오른다.",
+   "mecha": "편대 전원이 나눠 지닌 소이 말뚝으로, 동기 신호 하나에 일제히 점화해 넓은 진지를 한 번에 불태운다."
+  },
+  {
+   "key": "peralobe",
+   "owner": "여몽",
+   "source": "白衣",
+   "split": "白(희다) + 衣(옷)",
+   "parts": [
+    "PALE",
+    "ROBE"
+   ],
+   "name": "Peralobe",
+   "ko": "페랄로베",
+   "kind": "흰 옷",
+   "fantasy": "흰 옷으로, 걸치면 장사꾼이나 뱃사공으로만 보여 적의 망루 바로 앞을 지나도 아무도 알아채지 못한다.",
+   "mecha": "민간 선원의 작업복으로 보이게 하는 광학 위장 외피로, 적 감시망의 식별을 속여 기습 거리까지 다가가게 한다."
+  },
+  {
+   "key": "pharnades",
+   "owner": "태사자",
+   "source": "手戟",
+   "split": "手(손) + 戟(갈래창)",
+   "parts": [
+    "HAND",
+    "SPEAR"
+   ],
+   "name": "Pharnades",
+   "ko": "파르나데스",
+   "kind": "던지는 짧은 미늘창",
+   "fantasy": "손에 쥐는 짧은 미늘창으로, 맞붙은 적과 서로 빼앗아 나눠 쥐면 그 적과 끊을 수 없는 약속이 맺어진다.",
+   "mecha": "와이어로 되돌아오는 투척형 단극으로, 적 장갑에 박히면 피아 식별 코드를 심어 싸운 상대를 아군 편대로 끌어들인다."
+  },
+  {
+   "key": "dorente",
+   "owner": "장소",
+   "source": "笏",
+   "split": "笏 = 竹(대) + 勿(말라)",
+   "parts": [
+    "REED",
+    "NOT"
+   ],
+   "name": "Dorente",
+   "ko": "도렌테",
+   "kind": "홀",
+   "fantasy": "원로가 쥐는 홀로, 이것을 들고 한 직언은 군주도 물리치지 못하며 곧은 말이 불빛처럼 숨은 거짓을 비춘다.",
+   "mecha": "내정 · 보급 관제 권한 키로, 군주의 명령에도 거부권을 걸 수 있는 원로 인증이 담겨 있다."
+  },
+  {
+   "key": "vestranes",
+   "owner": "동탁",
+   "source": "七星寶刀",
+   "split": "七 + 星",
+   "parts": [
+    "SEVEN",
+    "STAR"
+   ],
+   "name": "Vestranes",
+   "ko": "베스트라네스",
+   "kind": "칠성 보도",
+   "fantasy": "일곱 별이 박힌 보도로, 쥔 이에게 별빛 같은 위세를 주지만 언제나 그 칼을 바친 손이 등 뒤를 노린다.",
+   "mecha": "일곱 개의 광학 노드를 박은 단검형 병장으로, 은폐 상태로 품고 있다가 가까이에서 열 날을 켜는 암살용이다."
+  },
+  {
+   "key": "bewardale",
+   "owner": "원소",
+   "source": "佩刀",
+   "split": "佩(차다) + 刀(칼)",
+   "parts": [
+    "WEAR",
+    "BLADE"
+   ],
+   "name": "Bewardale",
+   "ko": "베와데일",
+   "kind": "허리에 찬 칼",
+   "fantasy": "허리에 찬 칼로, 비껴 쥐고 읍하면 그 자리의 누구도 길을 막지 못하고 따르는 가문들이 실처럼 뒤를 잇는다.",
+   "mecha": "명문가 인증을 겸한 의장 블레이드로, 뽑으면 동맹 가문 장갑들과의 편대 링크가 열린다."
+  },
+  {
+   "key": "longtide",
+   "owner": "초선",
+   "source": "釵",
+   "split": "釵 = 金(쇠) + 叉(갈래)",
+   "parts": [
+    "GOLD",
+    "TINE"
+   ],
+   "name": "Longtide",
+   "ko": "롱타이드",
+   "kind": "금비녀",
+   "fantasy": "머리에 꽂은 금비녀로, 춤출 때는 장신구지만 뽑아 들면 두 맹수를 서로 물어뜯게 만드는 독니가 된다.",
+   "mecha": "머리 장식형 근접 침투 단말로, 대상의 신경 링크에 숨어들어 두 적이 서로를 의심하게 만드는 교란 신호를 흘린다."
   }
  ],
  "characters": [
@@ -1084,6 +1450,17 @@
    "initials": "L.A.",
    "class": "맹약의 수호자 · 쌍검 성기사",
    "weapon": "mersaide",
+   "epithet": {
+    "hanzi": "玄德",
+    "split": "玄(검다 · 그윽하다) + 德(덕 · 쌓은 공)",
+    "parts": [
+     "SABLE",
+     "MERIT"
+    ],
+    "name": "Mirabelest",
+    "ko": "미라벨레스트",
+    "rule": 2
+   },
    "home": "you",
    "home_record": "탁군 탁현",
    "race": "beastkin",
@@ -1117,6 +1494,17 @@
    "initials": "G.D.",
    "class": "성기사단장 · 대도의 수호자",
    "weapon": "karmodeon",
+   "epithet": {
+    "hanzi": "雲長",
+    "split": "雲(구름) + 長(길다 · 오래다 — 長生의 長)",
+    "parts": [
+     "CLOUD",
+     "EVER"
+    ],
+    "name": "Velucorde",
+    "ko": "벨루코르데",
+    "rule": 2
+   },
    "home": "sili",
    "home_record": "하동군 해현",
    "race": "human",
@@ -1149,6 +1537,17 @@
    "initials": "F.G.",
    "class": "폭풍의 선봉 · 광전사",
    "weapon": "radelcande",
+   "epithet": {
+    "hanzi": "益德",
+    "split": "益(더하다 · 이롭다) + 德(덕)",
+    "parts": [
+     "GAIN",
+     "VIRTUE"
+    ],
+    "name": "Tavigurine",
+    "ko": "타비구리네",
+    "rule": 2
+   },
    "home": "you",
    "home_record": "탁군",
    "race": "beastkin",
@@ -1181,6 +1580,17 @@
    "initials": "S.A.",
    "class": "천체 대마법사 · 예언자",
    "weapon": "fenwaith",
+   "epithet": {
+    "hanzi": "孔明",
+    "split": "孔(구멍 — 毛孔) + 明(밝다 · 또렷하다)",
+    "parts": [
+     "PORE",
+     "CLEAR"
+    ],
+    "name": "Percelora",
+    "ko": "페르셀로라",
+    "rule": 2
+   },
    "home": "xu",
    "home_record": "낭야군 양도현",
    "race": "elf",
@@ -1213,6 +1623,17 @@
    "initials": "A.L.",
    "class": "은빛 용기사 · 창술사",
    "weapon": "morrhin",
+   "epithet": {
+    "hanzi": "子龍",
+    "split": "子(그대 · 선생 — 남을 높이는 말) + 龍(용)",
+    "parts": [
+     "SIR",
+     "DRAGON"
+    ],
+    "name": "Grandoris",
+    "ko": "그란도리스",
+    "rule": 2
+   },
    "home": "ji",
    "home_record": "상산군 진정현",
    "race": "beastkin",
@@ -1246,7 +1667,18 @@
    "fantasy_ko": "쿨라른 탈라메인",
    "initials": "C.T.",
    "class": "초원의 기병대장 · 창기사",
-   "weapon": null,
+   "weapon": "rogetier",
+   "epithet": {
+    "hanzi": "孟起",
+    "split": "孟(맏 · 으뜸) + 起(일어나다)",
+    "parts": [
+     "PRIME",
+     "ARISE"
+    ],
+    "name": "Esperimira",
+    "ko": "에스페리미라",
+    "rule": 2
+   },
    "home": "liang",
    "home_record": "우부풍 무릉현 — 자란 땅 양주(涼州)를 본적으로 친다",
    "race": "beastkin",
@@ -1280,7 +1712,18 @@
    "fantasy_ko": "미스라에드 엠바르",
    "initials": "M.E.",
    "class": "호박빛 신궁 · 노장 명사수",
-   "weapon": null,
+   "weapon": "cefristan",
+   "epithet": {
+    "hanzi": "漢升",
+    "split": "漢(한수 — 강) + 升(오르다)",
+    "parts": [
+     "STREAM",
+     "RISE"
+    ],
+    "name": "Mertarisse",
+    "ko": "메르타리세",
+    "rule": 2
+   },
    "home": "jing",
    "home_record": "남양군",
    "race": "sylvan",
@@ -1313,7 +1756,18 @@
    "fantasy_ko": "티베리드 와이데일",
    "initials": "T.W.",
    "class": "계승자 · 창술 마법사",
-   "weapon": null,
+   "weapon": "sommaret",
+   "epithet": {
+    "hanzi": "伯約",
+    "split": "伯(맏 · 백작) + 約(맺다 · 맹세)",
+    "parts": [
+     "EARL",
+     "OATH"
+    ],
+    "name": "Aloretha",
+    "ko": "알로레타",
+    "rule": 2
+   },
    "home": "liang",
    "home_record": "천수군 기현",
    "race": "beastkin",
@@ -1347,7 +1801,18 @@
    "fantasy_ko": "루트필 윈드메르",
    "initials": "L.W.",
    "class": "봉황의 책사 · 사슬 주술사",
-   "weapon": null,
+   "weapon": "glisteren",
+   "epithet": {
+    "hanzi": "士元",
+    "split": "士(선비) + 元(근원 · 뿌리)",
+    "parts": [
+     "SAGE",
+     "ROOT"
+    ],
+    "name": "Segotora",
+    "ko": "세고토라",
+    "rule": 2
+   },
    "home": "jing",
    "home_record": "양양군",
    "race": "sylvan",
@@ -1381,7 +1846,18 @@
    "fantasy_ko": "텔로나 위버테일",
    "initials": "T.W.",
    "class": "율법 마도사 · 냉혹한 책사",
-   "weapon": null,
+   "weapon": "pelanthar",
+   "epithet": {
+    "hanzi": "孝直",
+    "split": "孝(효 — 어버이를 섬김) + 直(곧다 · 참되다)",
+    "parts": [
+     "FILIAL",
+     "TRUE"
+    ],
+    "name": "Talifuriel",
+    "ko": "탈리푸리엘",
+    "rule": 2
+   },
    "home": "sili",
    "home_record": "우부풍 미현",
    "race": "human",
@@ -1416,6 +1892,17 @@
    "initials": "D.D.",
    "class": "제국의 여제 · 암흑 성기사",
    "weapon": "kelsyan",
+   "epithet": {
+    "hanzi": "孟德",
+    "split": "孟(처음 · 맏 — 孟春의 첫) + 德(덕 · 쌓은 공)",
+    "parts": [
+     "EARLY",
+     "MERIT"
+    ],
+    "name": "Myrtelaire",
+    "ko": "미르텔레어",
+    "rule": 2
+   },
    "home": "yu",
    "home_record": "패국 초현",
    "race": "human",
@@ -1449,7 +1936,18 @@
    "fantasy_ko": "멘도실 아우렐메르",
    "initials": "M.A.",
    "class": "그림자 재상 · 암흑 주술사",
-   "weapon": null,
+   "weapon": "vaylidel",
+   "epithet": {
+    "hanzi": "仲達",
+    "split": "仲(가운데 · 둘째) + 達(이르다)",
+    "parts": [
+     "MID",
+     "ARRIVE"
+    ],
+    "name": "Virdemira",
+    "ko": "비르데미라",
+    "rule": 2
+   },
    "home": "sili",
    "home_record": "하내군 온현",
    "race": "human",
@@ -1482,7 +1980,18 @@
    "fantasy_ko": "파우스톨레스 마르셀뮈어",
    "initials": "F.M.",
    "class": "외눈의 군단장 · 심연 기사",
-   "weapon": null,
+   "weapon": "feathurst",
+   "epithet": {
+    "hanzi": "元讓",
+    "split": "元(근원) + 讓(사양하다 · 내주다)",
+    "parts": [
+     "ORIGIN",
+     "CEDE"
+    ],
+    "name": "Coridegine",
+    "ko": "코리데기네",
+    "rule": 2
+   },
    "home": "yu",
    "home_record": "패국 초현",
    "race": "human",
@@ -1515,7 +2024,18 @@
    "fantasy_ko": "파레디오르 벨웨도르",
    "initials": "F.B.",
    "class": "돌격 기병대장 · 쌍월 기사",
-   "weapon": null,
+   "weapon": "spardawen",
+   "epithet": {
+    "hanzi": "文遠",
+    "split": "文(글 · 배움) + 遠(멀다)",
+    "parts": [
+     "LORE",
+     "AFAR"
+    ],
+    "name": "Farelora",
+    "ko": "파렐로라",
+    "rule": 2
+   },
    "home": "bing",
    "home_record": "안문군 마읍현",
    "race": "beastkin",
@@ -1549,7 +2069,18 @@
    "fantasy_ko": "소렐린 벤터",
    "initials": "S.B.",
    "class": "제국의 설계자 · 왕좌의 조언자",
-   "weapon": null,
+   "weapon": "gwenstaire",
+   "epithet": {
+    "hanzi": "文若",
+    "split": "文(글) + 若(같다 · ~처럼)",
+    "parts": [
+     "PROSE",
+     "AS"
+    ],
+    "name": "Sospera",
+    "ko": "소스페라",
+    "rule": 2
+   },
    "home": "yu",
    "home_record": "영천군 영음현",
    "race": "human",
@@ -1582,7 +2113,18 @@
    "fantasy_ko": "메디라 스톤와프트",
    "initials": "M.S.",
    "class": "요절한 천재 · 점성 책사",
-   "weapon": null,
+   "weapon": "waverlite",
+   "epithet": {
+    "hanzi": "奉孝",
+    "split": "奉(받들다 · 섬기다) + 孝(효)",
+    "parts": [
+     "SERVE",
+     "PIOUS"
+    ],
+    "name": "Vesperious",
+    "ko": "베스페리우스",
+    "rule": 2
+   },
    "home": "yu",
    "home_record": "영천군 양책현",
    "race": "human",
@@ -1614,7 +2156,18 @@
    "fantasy_ko": "콜레톤 원도론",
    "initials": "C.W.",
    "class": "여제의 호위 · 괴력 투사",
-   "weapon": null,
+   "weapon": "sidereth",
+   "epithet": {
+    "hanzi": "仲康",
+    "split": "仲(가운데) + 康(튼튼하다 · 편안하다)",
+    "parts": [
+     "MEDIAN",
+     "HALE"
+    ],
+    "name": "Madelhaine",
+    "ko": "마델헤인",
+    "rule": 2
+   },
    "home": "yu",
    "home_record": "패국 초현",
    "race": "human",
@@ -1649,6 +2202,7 @@
    "initials": "T.M.",
    "class": "쌍극의 호위 · 문지기",
    "weapon": "ardoulin",
+   "epithet": null,
    "home": "yan",
    "home_record": "진류군 기오현",
    "race": "human",
@@ -1680,7 +2234,18 @@
    "fantasy_ko": "파르미나 드레그",
    "initials": "P.D.",
    "class": "철벽의 방패 기사",
-   "weapon": null,
+   "weapon": "heldis",
+   "epithet": {
+    "hanzi": "子孝",
+    "split": "子(씨 · 자식) + 孝(효)",
+    "parts": [
+     "SEED",
+     "FILIAL"
+    ],
+    "name": "Felisadiel",
+    "ko": "펠리사디엘",
+    "rule": 2
+   },
    "home": "yu",
    "home_record": "패국 초현",
    "race": "human",
@@ -1713,7 +2278,18 @@
    "fantasy_ko": "리수나 에우렐리스",
    "initials": "R.E.",
    "class": "도끼 기사 · 규율의 장수",
-   "weapon": null,
+   "weapon": "gareweth",
+   "epithet": {
+    "hanzi": "公明",
+    "split": "公(귀인 · 공작) + 明(밝다 · 또렷하다)",
+    "parts": [
+     "NOBLE",
+     "CLEAR"
+    ],
+    "name": "Bellacorne",
+    "ko": "벨라코르네",
+    "rule": 2
+   },
    "home": "sili",
    "home_record": "하동군 양현",
    "race": "human",
@@ -1745,7 +2321,18 @@
    "fantasy_ko": "타멘다 셀리논",
    "initials": "T.S.",
    "class": "군도의 여제 · 폭풍술사",
-   "weapon": null,
+   "weapon": "marcelet",
+   "epithet": {
+    "hanzi": "仲謀",
+    "split": "仲(가운데) + 謀(꾀)",
+    "parts": [
+     "MEDIAL",
+     "RUSE"
+    ],
+    "name": "Aurismelde",
+    "ko": "아우리스멜데",
+    "rule": 2
+   },
    "home": "yang",
    "home_record": "오군 부춘현",
    "race": "merfolk",
@@ -1777,7 +2364,18 @@
    "fantasy_ko": "브라반스 셀리논",
    "initials": "B.S.",
    "class": "작은 패왕 · 돌격 창기사",
-   "weapon": null,
+   "weapon": "estoriel",
+   "epithet": {
+    "hanzi": "伯符",
+    "split": "伯(맏) + 符(부절 · 인)",
+    "parts": [
+     "FIRST",
+     "SEAL"
+    ],
+    "name": "Stelfaris",
+    "ko": "스텔파리스",
+    "rule": 2
+   },
    "home": "yang",
    "home_record": "오군 부춘현",
    "race": "merfolk",
@@ -1810,7 +2408,18 @@
    "fantasy_ko": "몬데그 라우돈",
    "initials": "M.R.",
    "class": "화염 마도사 · 전장의 선율사",
-   "weapon": null,
+   "weapon": "pyrrhale",
+   "epithet": {
+    "hanzi": "公瑾",
+    "split": "公(공평하다 · 공) + 瑾(아름다운 옥)",
+    "parts": [
+     "FAIR",
+     "JADE"
+    ],
+    "name": "Dejafira",
+    "ko": "데자피라",
+    "rule": 2
+   },
    "home": "yang",
    "home_record": "여강군 서현",
    "race": "merfolk",
@@ -1844,7 +2453,18 @@
    "fantasy_ko": "리아도레 세릴단",
    "initials": "R.S.",
    "class": "숲불꽃 마도사 · 젊은 지략가",
-   "weapon": null,
+   "weapon": "celendare",
+   "epithet": {
+    "hanzi": "伯言",
+    "split": "伯(어른 · 맏) + 言(말)",
+    "parts": [
+     "SENIOR",
+     "WORD"
+    ],
+    "name": "Rosewindor",
+    "ko": "로즈윈도르",
+    "rule": 2
+   },
    "home": "yang",
    "home_record": "오군 오현",
    "race": "merfolk",
@@ -1878,7 +2498,18 @@
    "fantasy_ko": "벨헤비르 위스테인",
    "initials": "B.W.",
    "class": "학구의 장수 · 기습 전술가",
-   "weapon": null,
+   "weapon": "peralobe",
+   "epithet": {
+    "hanzi": "子明",
+    "split": "子(아이) + 明(빛나다)",
+    "parts": [
+     "BAIRN",
+     "GLEAM"
+    ],
+    "name": "Gabelmarin",
+    "ko": "가벨마린",
+    "rule": 2
+   },
    "home": "yu",
    "home_record": "여남군 부피현",
    "race": "human",
@@ -1913,6 +2544,17 @@
    "initials": "D.T.",
    "class": "방울의 해적 · 기습 암살자",
    "weapon": "lourgeld",
+   "epithet": {
+    "hanzi": "興霸",
+    "split": "興(일어나다 · 흥하다) + 霸(으뜸 · 패자)",
+    "parts": [
+     "THRIVE",
+     "LORD"
+    ],
+    "name": "Thirveldor",
+    "ko": "티르벨도르",
+    "rule": 2
+   },
    "home": "yi",
    "home_record": "파군 임강현",
    "race": "drakin",
@@ -1946,7 +2588,18 @@
    "fantasy_ko": "칼도루스 발레스토르",
    "initials": "K.V.",
    "class": "쌍극의 궁기사 · 약속의 수호자",
-   "weapon": null,
+   "weapon": "pharnades",
+   "epithet": {
+    "hanzi": "子義",
+    "split": "子(그대 · 선생) + 義(옳음 · 의리)",
+    "parts": [
+     "SIR",
+     "HONOR"
+    ],
+    "name": "Rhosinor",
+    "ko": "로시노르",
+    "rule": 2
+   },
    "home": "qing",
    "home_record": "동래군 황현",
    "race": "elf",
@@ -1980,7 +2633,18 @@
    "fantasy_ko": "술하인 카르데아",
    "initials": "S.C.",
    "class": "군도의 원로 · 내정 대신",
-   "weapon": null,
+   "weapon": "dorente",
+   "epithet": {
+    "hanzi": "子布",
+    "split": "子(씨) + 布(베)",
+    "parts": [
+     "SEED",
+     "LINEN"
+    ],
+    "name": "Sendeline",
+    "ko": "센델리네",
+    "rule": 2
+   },
    "home": "xu",
    "home_record": "팽성국",
    "race": "elf",
@@ -2015,6 +2679,17 @@
    "initials": "M.L.",
    "class": "신살의 광전사 · 전쟁군주",
    "weapon": "wyrdask",
+   "epithet": {
+    "hanzi": "奉先",
+    "split": "奉(받들다) + 先(앞서다)",
+    "parts": [
+     "REVERE",
+     "LEAD"
+    ],
+    "name": "Everaldere",
+    "ko": "에베랄데레",
+    "rule": 2
+   },
    "home": "bing",
    "home_record": "오원군 구원현",
    "race": "beastkin",
@@ -2048,7 +2723,18 @@
    "fantasy_ko": "돔나웬 에버로즈",
    "initials": "D.E.",
    "class": "폭압의 마왕 · 요새의 군주",
-   "weapon": null,
+   "weapon": "vestranes",
+   "epithet": {
+    "hanzi": "仲穎",
+    "split": "仲(가운데) + 穎(이삭 끝의 까끄라기)",
+    "parts": [
+     "MEDIAL",
+     "AWN"
+    ],
+    "name": "Wilmadena",
+    "ko": "윌마데나",
+    "rule": 2
+   },
    "home": "liang",
    "home_record": "농서군 임조현",
    "race": "beastkin",
@@ -2082,7 +2768,18 @@
    "fantasy_ko": "칼리도르 벨고론",
    "initials": "C.B.",
    "class": "황금 관의 대귀족",
-   "weapon": null,
+   "weapon": "bewardale",
+   "epithet": {
+    "hanzi": "本初",
+    "split": "本(근본 · 바탕) + 初(처음 · 시작)",
+    "parts": [
+     "BASE",
+     "ONSET"
+    ],
+    "name": "Sebastone",
+    "ko": "세바스톤",
+    "rule": 2
+   },
    "home": "yu",
    "home_record": "여남군 여양현",
    "race": "human",
@@ -2116,7 +2813,8 @@
    "fantasy_ko": "로웨나모르 타르멘",
    "initials": "L.T.",
    "class": "환영의 무희 · 황혼의 암살자",
-   "weapon": null,
+   "weapon": "longtide",
+   "epithet": null,
    "home": "bing",
    "home_record": "기록에 없음(전승은 병주)",
    "race": "beastkin",
@@ -2151,6 +2849,7 @@
    "initials": "G.C.",
    "class": "계시의 대현자 · 뇌전 주술사",
    "weapon": "malgarect",
+   "epithet": null,
    "home": "ji",
    "home_record": "거록군",
    "race": "beastkin",
@@ -2184,6 +2883,17 @@
    "initials": "M.W.",
    "class": "떠돌이 신의 · 치유 연금술사",
    "weapon": "kelbusca",
+   "epithet": {
+    "hanzi": "元化",
+    "split": "元(머리 — 元의 본뜻) + 化(바뀌다)",
+    "parts": [
+     "HEAD",
+     "ALTER"
+    ],
+    "name": "Thaladere",
+    "ko": "탈라데레",
+    "rule": 2
+   },
    "home": "yu",
    "home_record": "패국 초현",
    "race": "human",

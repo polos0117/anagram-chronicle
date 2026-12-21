@@ -81,19 +81,76 @@ west|西涼|西 + 涼(서늘하다)|2|WEST+COOL|Costwole|코스트월|코스트�
 han|漢|漢 = 氵(강) + 堇(진흙)|1|RIVER+CLAY|Valricery|발리세리|발리세리 옛 황실 (The Old Court of Valricery)|기울어 가는 옛 황실과 그 귀족들
 turban|黃巾|黃 + 巾(머리띠)|2|YELLOW+BAND|Dalwynbole|달윈볼|달윈볼 교단 (The Order of Dalwynbole)|계시를 따라 일어선 교단
 """
-# 무기: 열쇠 | 임자 | 원본 | 풀이 | 영어 조각 | 이름 | 한글 | 갈래
+# 무기: 열쇠 | 임자 | 원본 | 풀이 | 영어 조각 | 이름 | 한글 | 갈래 | 판타지(전설의 무구) | 메카(전용 병장)
 WEAPONS = """
-mersaide|유비|雌雄一對劍|雌 + 雄(암 · 수)|DAME+SIRE|Mersaide|메르사이드|쌍검
-karmodeon|관우|靑龍偃月刀|龍 + 月|DRAKE+MOON|Karmodeon|카르모데온|초승달 대도
-radelcande|장비|丈八蛇矛|蛇 + 矛|ADDER+LANCE|Radelcande|라델칸데|갈라진 날의 긴 창
-fenwaith|제갈량|白羽扇|白 + 扇|WHITE+FAN|Fenwaith|펜웨이스|흰 깃 부채
-morrhin|조운|涯角槍|涯(가장자리) + 角|RIM+HORN|Morrhin|모르힌|창
-kelsyan|조조|倚天劍|倚(기대다) + 天|LEAN+SKY|Kelsyan|켈시안|장검
-wyrdask|여포|方天畫戟|天 + 畫(그리다)|SKY+DRAW|Wyrdask|위르다스크|미늘창
-ardoulin|전위|雙鐵戟|雙 + 鐵|DUAL+IRON|Ardoulin|아르둘린|한 쌍의 쇠 미늘창
-lourgeld|감녕|鈴|鈴 = 金 + 令|GOLD+RULE|Lourgeld|루르겔드|방울
-malgarect|장각|太平要術|太 + 平|GREAT+CALM|Malgarect|말가렉트|계시의 책
-kelbusca|화타|靑囊書|靑 + 囊|BLUE+SACK|Kelbusca|켈부스카|푸른 주머니의 의서
+mersaide|유비|雌雄一對劍|雌 + 雄(암 · 수)|DAME+SIRE|Mersaide|메르사이드|쌍검|암수 두 자루가 서로를 부르는 쌍검으로, 한 자루를 맹우에게 건네면 멀리 떨어져 있어도 두 사람이 마음과 상처를 나눠 진다.|좌우 한 쌍의 고주파 블레이드로, 한 자루를 동료에게 넘기면 두 사람의 장갑이 신경 링크로 이어져 손상과 출력을 나눠 받는다.
+karmodeon|관우|靑龍偃月刀|龍 + 月|DRAKE+MOON|Karmodeon|카르모데온|초승달 대도|초승달 날에 푸른 용의 바람이 깃든 대도로, 한 번 휘두르면 칼바람이 적진을 가르고 들어가 술이 식기 전에 승부를 낸다.|등에 추진기를 단 초승달형 대형 열 블레이드로, 휘두르는 순간 분사 가속이 붙어 한 합에 장갑째 베어 낸다.
+radelcande|장비|丈八蛇矛|蛇 + 矛|ADDER+LANCE|Radelcande|라델칸데|갈라진 날의 긴 창|뱀처럼 굽은 갈래 날의 장창으로, 창끝을 땅에 박고 일갈하면 그 소리가 돌풍이 되어 다리 하나로 만군을 멈춰 세운다.|굽은 이중 날 끝에 음파 증폭기를 단 장창으로, 지면에 꽂으면 충격파 장벽을 펼쳐 적의 진로를 끊는다.
+fenwaith|제갈량|白羽扇|白 + 扇|WHITE+FAN|Fenwaith|펜웨이스|흰 깃 부채|흰 깃 부채로, 한 번 부치면 바람의 방향과 별의 운행이 바뀌고 부채 끝의 불티가 강 위의 배들을 태운다.|깃 모양 방열판을 펼친 지휘 단말로, 전장의 기상과 열원을 읽어 바꾸고 아군 전체에 광학 표적 지시를 뿌린다.
+morrhin|조운|涯角槍|涯(가장자리) + 角|RIM+HORN|Morrhin|모르힌|창|하늘 끝까지 꿰뚫는다는 창으로, 빗물을 감아 물살처럼 적진을 헤치며 품에 안은 이를 끝까지 지켜 낸다.|냉각수를 고압으로 분사하는 돌격창으로, 포위망 한가운데를 혼자 뚫는 단독 돌파와 요인 호위용 수막 방벽을 겸한다.
+kelsyan|조조|倚天劍|倚(기대다) + 天|LEAN+SKY|Kelsyan|켈시안|장검|하늘에 기댄다는 장검으로, 뽑으면 짐승 같은 위압과 호령이 퍼져 거스르는 자의 무릎을 꿇린다.|지휘 권한 키를 겸한 장검형 병장으로, 뽑는 순간 편대 전체에 명령 우선권을 덮어씌우고 야수형 프레임의 출력 제한을 푼다.
+wyrdask|여포|方天畫戟|天 + 畫(그리다)|SKY+DRAW|Wyrdask|위르다스크|미늘창|하늘을 그린다는 미늘창으로, 그은 궤적이 허공에 남아 그 선 안의 것은 원문 너머 극의 작은 가지까지 하나도 빗나가지 않는다.|궤적을 기억하는 가변 날 할버드로, 한 번 그은 공격 경로를 와이어 칼날로 되풀이해 범위 안의 적을 한꺼번에 벤다.
+ardoulin|전위|雙鐵戟|雙 + 鐵|DUAL+IRON|Ardoulin|아르둘린|한 쌍의 쇠 미늘창|한 쌍의 쇠 미늘창으로, 쥔 이가 문 앞에 서 있는 한 그 문은 열리지 않는다 — 숨이 끊긴 뒤에도.|양팔에 고정한 중량 쌍극으로, 거점 출입구를 지킬 때 장갑을 지면에 박아 쓰러지지 않는 고정 모드를 갖는다.
+lourgeld|감녕|鈴|鈴 = 金 + 令|GOLD+RULE|Lourgeld|루르겔드|방울|허리에 찬 방울로, 그 소리가 들리면 적은 감녕이 온 줄 알고 얼어붙고, 밤에는 백 명의 아군만 알아듣는 소리로 울린다.|저주파 피아 식별 비컨으로, 아군에게는 야습 신호를, 적에게는 공포를 부르는 경보음을 흘린다.
+malgarect|장각|太平要術|太 + 平|GREAT+CALM|Malgarect|말가렉트|계시의 책|산속 노인에게 받았다는 계시의 책으로, 펼치면 비와 바람과 번개를 부리고 부적의 물로 병을 다스린다.|교단 계시망의 암호 키가 담긴 데이터 코어로, 기상 간섭 장치와 광역 전자 방송을 한꺼번에 구동한다.
+kelbusca|화타|靑囊書|靑 + 囊|BLUE+SACK|Kelbusca|켈부스카|푸른 주머니의 의서|푸른 주머니에 든 의서로, 펼친 자리에서 끊긴 살과 뼈가 실처럼 다시 이어지지만 한 번 불에 타 반만 남았다.|나노 봉합 와이어와 진료 기록을 담은 휴대 의무 모듈로, 기록의 절반은 소실되어 아직 복원 중이다.
+rogetier|마초|虎頭湛金槍|虎(범) + 金(쇠)|TIGER+ORE|Rogetier|로게티에르|범 머리 창|범 머리를 새긴 금빛 창으로, 내지르면 범의 포효가 돌풍이 되어 앞을 막는 대열을 날려 버린다 — 적장이 수염을 자르고 도포를 버리고 달아나게 한 그 기세로.|범 머리 모양 흡기구를 단 고출력 추진 랜스로, 돌격하며 앞으로 음향 충격파를 쏘아 적의 대열을 무너뜨린다.
+cefristan|황충|箭|箭 = 竹(대) + 前(앞)|CANE+FIRST|Cefristan|세프리스탄|화살|백 걸음 밖 버들잎도 꿰는 화살로, 쏜 이가 뜻한 곳에만 꽂혀 장사에서 관우의 투구 끈만 끊었듯 죽이지 않을 화살도 쏠 수 있다.|지형 데이터를 읽어 궤도를 꺾는 유도 관통탄으로, 표적의 장갑 이음매 한 곳만 골라 맞히는 정밀 저격용 실체탄이다.
+sommaret|강유|兵書|兵(병기) + 書(책)|ARMS+TOME|Sommaret|소마레트|병서|스승이 숨을 거두기 전 넘겨준 병서로, 읽은 이의 창끝에 앞선 주인의 전술이 실처럼 이어져 흐른다.|선대 지휘관의 전투 기록을 학습한 전술 AI 모듈로, 고속 기동 중에 가장 알맞은 돌입 궤적을 실시간으로 그려 준다.
+glisteren|방통|鐵環|鐵(강철) + 環(고리)|STEEL+RING|Glisteren|글리스테렌|쇠고리 사슬|배와 배를 잇던 쇠고리 사슬로, 물 위의 것들을 하나로 묶어 흔들리지 않게 하지만 묶인 것은 불길도 함께 나눈다.|자력 고리로 장갑끼리 엮는 연결 와이어로, 아군 편대를 하나로 안정시키거나 적 편대를 묶어 함께 무너뜨린다.
+pelanthar|법정|地圖|地(땅) + 圖(그림 · 꾀하다)|EARTH+PLAN|Pelanthar|펠란타르|지도|산과 강이 살아 움직이는 지도로, 펼친 이가 짚은 땅의 높낮이와 길이 드러나 언제나 남보다 먼저 높은 곳을 차지하게 한다.|지형 스캐너와 연동한 전장 지도 단말로, 적의 배치와 고지를 읽어 아군 장갑에 가장 알맞은 진입로를 내려 준다.
+vaylidel|사마의|巾幗|巾幗 = 여인의 머리쓰개|LADY+VEIL|Vaylidel|베일리델|머리쓰개|모욕으로 받은 여인의 머리쓰개로, 쓴 이의 마음을 고요히 가라앉혀 어떤 도발에도 흔들리지 않게 하고 그 아래 품은 뜻을 감춘다.|두부 신경 차폐 장치로, 적의 심리전과 전자 교란을 걸러 내고 조종자의 의도를 바깥 감청에서 가린다.
+feathurst|하후돈|矢|矢 = 화살 · 곧다|SHAFT+TRUE|Feathurst|페더스트|화살|제 눈에 박힌 것을 뽑아 든 화살로, 쥔 이가 잃은 것을 힘으로 바꾸어 한 번 겨눈 적은 끝까지 놓치지 않는다.|잃은 광학 센서를 대신하는 표적 추적 탐침 겸 근접 찌르개로, 시야 하나를 내준 대신 겨눈 적 하나를 끝까지 따라붙는다.
+spardawen|장료|戟|戟 = 戈(창) + 倝(해 돋는 빛)|SPEAR+DAWN|Spardawen|스파르다웬|미늘창|새벽빛을 머금은 미늘창으로, 동틀 무렵 휘두르면 땅이 길을 열어 팔백의 적은 수로도 대군의 한가운데까지 닿게 한다.|열 날을 단 돌격용 할버드로, 지형 장갑을 녹여 길을 내며 소수 돌파 작전의 선두에 선다.
+gwenstaire|순욱|香|香 = 黍(기장) + 甘(달다)|GRAIN+SWEET|Gwenstaire|그웬스테어|향|앉았던 자리에 사흘 동안 남는 향으로, 그 향을 맡은 이들은 보이지 않는 실로 이어져 한뜻을 품지만 향은 끝내 주인의 자취를 감추지 못한다.|분자 표지 살포기로, 지나간 자리에 사흘 동안 남는 표지로 아군 편대를 잇고 적 센서를 흐린다.
+waverlite|곽가|遺書|遺(남기다) + 書(글)|LEAVE+WRIT|Waverlite|웨이버라이트|유서|주인이 떠난 뒤에야 펼쳐지는 유서로, 정해 둔 때가 오면 남긴 목소리가 정해 둔 말을 들려주어 먼 땅의 싸움까지 끝맺는다.|조종자가 쓰러진 뒤 자동으로 열리는 암호 명령 패킷으로, 미리 계산한 조건이 맞으면 전장 전체에 지시를 방송한다.
+sidereth|허저|鞍|鞍 = 革(가죽) + 安(편안 · 쉬다)|HIDE+REST|Sidereth|시데레스|안장|들어 올리면 방패가 되는 안장으로, 섬기는 이 위로 치켜들면 강가에 쏟아지는 화살을 모두 막아 낸다.|기동 플랫폼 결합부를 떼어 내 쓰는 다목적 장갑판으로, 호위 대상과 와이어로 이어져 사선이 열리면 저절로 그 앞을 가린다.
+heldis|조인|盾|盾 = 방패|SHIELD|Heldis|헬디스|방패|성벽처럼 서는 큰 방패로, 등 뒤에 지킬 이가 남아 있는 한 깨지지 않고 포위된 동료를 끌어당겨 품 안으로 들인다.|전개형 거점 방벽으로, 아군 장갑과 링크해 방어 범위를 넓히고 고립된 아군을 와이어로 끌어 회수한다.
+gareweth|서황|大斧|大(크다) + 斧(도끼로 찍다)|GREAT+HEW|Gareweth|가레웨스|큰 도끼|크게 내리찍는 도끼로, 날이 지난 자리에 불꽃 줄이 남아 겹겹의 포위도 곧장 갈라 들어간다.|열 날을 단 중량 전투 도끼로, 장애물과 방어진을 녹여 가르는 공성 · 돌파용 병장이다.
+marcelet|손권|案|案 = 安(고요하다) + 木(나무)|CALM+TREE|Marcelet|마르셀레|모서리 베인 탁자|칼로 모서리를 베어 낸 탁자로, 그 위에서 내린 결정은 되돌릴 수 없고 어기는 자는 이 탁자처럼 된다는 말이 군도 끝까지 울린다.|연합 함대 작전 회의 콘솔로, 주인의 결재 한 번이 전 함대에 거스를 수 없는 교전 명령으로 방송된다.
+estoriel|손책|槍|槍 = 木(나무) + 倉(곳집)|TREE+SILO|Estoriel|에스토리엘|창|나무 자루의 창으로, 땅에 꽂으면 가시덤불이 돋아 진영이 되고 다시 뽑아 들면 그대로 돌격의 선두가 된다.|생체 재생 수지 자루를 쓴 돌격창으로, 부러져도 다시 자라 이어지고 돌파 직후에는 즉석 거점 말뚝으로 박힌다.
+pyrrhale|주유|琴|琴 = 거문고(현악기)|LYRE+HARP|Pyrrhale|피르할레|거문고|거문고로, 한 음이라도 틀리면 주인이 돌아보고 바르게 탄 곡은 쇳소리 불길이 되어 강 위의 함대를 태운다.|음향 공명 병기로, 적 통신의 잡음 한 점까지 잡아내고 공명 주파수로 금속 선체를 달궈 불을 일으킨다.
+celendare|육손|茅|茅 = 艹(풀) + 矛(창)|REED+LANCE|Celendare|셀렌다레|띠풀 횃불|병사마다 한 단씩 나눠 든 띠풀로, 흩어진 이들이 같은 때에 불을 붙이면 수백 리의 진영이 한꺼번에 타오른다.|편대 전원이 나눠 지닌 소이 말뚝으로, 동기 신호 하나에 일제히 점화해 넓은 진지를 한 번에 불태운다.
+peralobe|여몽|白衣|白(희다) + 衣(옷)|PALE+ROBE|Peralobe|페랄로베|흰 옷|흰 옷으로, 걸치면 장사꾼이나 뱃사공으로만 보여 적의 망루 바로 앞을 지나도 아무도 알아채지 못한다.|민간 선원의 작업복으로 보이게 하는 광학 위장 외피로, 적 감시망의 식별을 속여 기습 거리까지 다가가게 한다.
+pharnades|태사자|手戟|手(손) + 戟(갈래창)|HAND+SPEAR|Pharnades|파르나데스|던지는 짧은 미늘창|손에 쥐는 짧은 미늘창으로, 맞붙은 적과 서로 빼앗아 나눠 쥐면 그 적과 끊을 수 없는 약속이 맺어진다.|와이어로 되돌아오는 투척형 단극으로, 적 장갑에 박히면 피아 식별 코드를 심어 싸운 상대를 아군 편대로 끌어들인다.
+dorente|장소|笏|笏 = 竹(대) + 勿(말라)|REED+NOT|Dorente|도렌테|홀|원로가 쥐는 홀로, 이것을 들고 한 직언은 군주도 물리치지 못하며 곧은 말이 불빛처럼 숨은 거짓을 비춘다.|내정 · 보급 관제 권한 키로, 군주의 명령에도 거부권을 걸 수 있는 원로 인증이 담겨 있다.
+vestranes|동탁|七星寶刀|七 + 星|SEVEN+STAR|Vestranes|베스트라네스|칠성 보도|일곱 별이 박힌 보도로, 쥔 이에게 별빛 같은 위세를 주지만 언제나 그 칼을 바친 손이 등 뒤를 노린다.|일곱 개의 광학 노드를 박은 단검형 병장으로, 은폐 상태로 품고 있다가 가까이에서 열 날을 켜는 암살용이다.
+bewardale|원소|佩刀|佩(차다) + 刀(칼)|WEAR+BLADE|Bewardale|베와데일|허리에 찬 칼|허리에 찬 칼로, 비껴 쥐고 읍하면 그 자리의 누구도 길을 막지 못하고 따르는 가문들이 실처럼 뒤를 잇는다.|명문가 인증을 겸한 의장 블레이드로, 뽑으면 동맹 가문 장갑들과의 편대 링크가 열린다.
+longtide|초선|釵|釵 = 金(쇠) + 叉(갈래)|GOLD+TINE|Longtide|롱타이드|금비녀|머리에 꽂은 금비녀로, 춤출 때는 장신구지만 뽑아 들면 두 맹수를 서로 물어뜯게 만드는 독니가 된다.|머리 장식형 근접 침투 단말로, 대상의 신경 링크에 숨어들어 두 적이 서로를 의심하게 만드는 교란 신호를 흘린다.
+"""
+# 이명(자): 원본 | 자 | 풀이 | 영어 조각 | 이명 | 한글 | 규칙 — 판타지의 이명 · 메카의 개발 프로젝트명
+EPITHETS = """
+유비|玄德|玄(검다 · 그윽하다) + 德(덕 · 쌓은 공)|SABLE+MERIT|Mirabelest|미라벨레스트|2
+관우|雲長|雲(구름) + 長(길다 · 오래다 — 長生의 長)|CLOUD+EVER|Velucorde|벨루코르데|2
+장비|益德|益(더하다 · 이롭다) + 德(덕)|GAIN+VIRTUE|Tavigurine|타비구리네|2
+제갈량|孔明|孔(구멍 — 毛孔) + 明(밝다 · 또렷하다)|PORE+CLEAR|Percelora|페르셀로라|2
+조운|子龍|子(그대 · 선생 — 남을 높이는 말) + 龍(용)|SIR+DRAGON|Grandoris|그란도리스|2
+마초|孟起|孟(맏 · 으뜸) + 起(일어나다)|PRIME+ARISE|Esperimira|에스페리미라|2
+황충|漢升|漢(한수 — 강) + 升(오르다)|STREAM+RISE|Mertarisse|메르타리세|2
+강유|伯約|伯(맏 · 백작) + 約(맺다 · 맹세)|EARL+OATH|Aloretha|알로레타|2
+방통|士元|士(선비) + 元(근원 · 뿌리)|SAGE+ROOT|Segotora|세고토라|2
+법정|孝直|孝(효 — 어버이를 섬김) + 直(곧다 · 참되다)|FILIAL+TRUE|Talifuriel|탈리푸리엘|2
+조조|孟德|孟(처음 · 맏 — 孟春의 첫) + 德(덕 · 쌓은 공)|EARLY+MERIT|Myrtelaire|미르텔레어|2
+사마의|仲達|仲(가운데 · 둘째) + 達(이르다)|MID+ARRIVE|Virdemira|비르데미라|2
+하후돈|元讓|元(근원) + 讓(사양하다 · 내주다)|ORIGIN+CEDE|Coridegine|코리데기네|2
+장료|文遠|文(글 · 배움) + 遠(멀다)|LORE+AFAR|Farelora|파렐로라|2
+순욱|文若|文(글) + 若(같다 · ~처럼)|PROSE+AS|Sospera|소스페라|2
+곽가|奉孝|奉(받들다 · 섬기다) + 孝(효)|SERVE+PIOUS|Vesperious|베스페리우스|2
+허저|仲康|仲(가운데) + 康(튼튼하다 · 편안하다)|MEDIAN+HALE|Madelhaine|마델헤인|2
+조인|子孝|子(씨 · 자식) + 孝(효)|SEED+FILIAL|Felisadiel|펠리사디엘|2
+서황|公明|公(귀인 · 공작) + 明(밝다 · 또렷하다)|NOBLE+CLEAR|Bellacorne|벨라코르네|2
+손권|仲謀|仲(가운데) + 謀(꾀)|MEDIAL+RUSE|Aurismelde|아우리스멜데|2
+손책|伯符|伯(맏) + 符(부절 · 인)|FIRST+SEAL|Stelfaris|스텔파리스|2
+주유|公瑾|公(공평하다 · 공) + 瑾(아름다운 옥)|FAIR+JADE|Dejafira|데자피라|2
+육손|伯言|伯(어른 · 맏) + 言(말)|SENIOR+WORD|Rosewindor|로즈윈도르|2
+여몽|子明|子(아이) + 明(빛나다)|BAIRN+GLEAM|Gabelmarin|가벨마린|2
+감녕|興霸|興(일어나다 · 흥하다) + 霸(으뜸 · 패자)|THRIVE+LORD|Thirveldor|티르벨도르|2
+태사자|子義|子(그대 · 선생) + 義(옳음 · 의리)|SIR+HONOR|Rhosinor|로시노르|2
+장소|子布|子(씨) + 布(베)|SEED+LINEN|Sendeline|센델리네|2
+여포|奉先|奉(받들다) + 先(앞서다)|REVERE+LEAD|Everaldere|에베랄데레|2
+동탁|仲穎|仲(가운데) + 穎(이삭 끝의 까끄라기)|MEDIAL+AWN|Wilmadena|윌마데나|2
+원소|本初|本(근본 · 바탕) + 初(처음 · 시작)|BASE+ONSET|Sebastone|세바스톤|2
+화타|元化|元(머리 — 元의 본뜻) + 化(바뀌다)|HEAD+ALTER|Thaladere|탈라데레|2
 """
 # 가문 모토: 열쇠 | 라틴 | 뜻 — 성의 조각에서만 짓는다(인물의 생애는 넣지 않는다)
 MOTTOS = """
@@ -282,8 +339,12 @@ for line in FACTIONS.strip().split('\n'):
     fac.append({'key': key, 'hanzi': han, 'rule': int(rule), 'split': split, 'parts': parts.split('+'), 'name': name, 'ko': ko, 'title': title, 'note': note})
 wp, owner = [], {}
 for line in WEAPONS.strip().split('\n'):
-    key, who, src, split, parts, name, ko, kind = line.split('|')
-    wp.append({'key': key, 'owner': who, 'source': src, 'split': split, 'parts': parts.split('+'), 'name': name, 'ko': ko, 'kind': kind}); owner[who] = key
+    key, who, src, split, parts, name, ko, kind, wf, wm = line.split('|')
+    wp.append({'key': key, 'owner': who, 'source': src, 'split': split, 'parts': parts.split('+'), 'name': name, 'ko': ko, 'kind': kind, 'fantasy': wf, 'mecha': wm}); owner[who] = key
+epi = {}
+for line in EPITHETS.strip().split('\n'):
+    who, zi, split, parts, name, ko, rule = line.split('|')
+    epi[who] = {'hanzi': zi, 'split': split, 'parts': parts.split('+'), 'name': name, 'ko': ko, 'rule': int(rule)}
 T = lambda txt: [l.split('|') for l in txt.strip().split('\n')]
 regions = [{'key': k, 'hanzi': h, 'split': sp, 'rule': int(r), 'parts': pa.split('+'), 'name': n, 'ko': ko, 'race': rc, 'note': nt} for k, h, sp, r, pa, n, ko, rc, nt in T(REGIONS)]
 races = [{'key': k, 'ko': ko, 'fantasy': f, 'mecha': m} for k, ko, f, m in T(RACES)]
@@ -309,10 +370,10 @@ for line in ROWS.strip().split('\n'):
     F = fam[fk]
     out.append({'source': src, 'hanzi': han, 'courtesy': None if zi == '—' else zi, 'faction': fc, 'family': fk, 'rule': int(rule), 'split': split,
                 'parts': parts.split('+'), 'given': given, 'given_ko': gko, 'fantasy': given + ' ' + F['name'], 'fantasy_ko': gko + ' ' + F['ko'],
-                'initials': given[0] + '.' + F['name'][0] + '.', 'class': CLASS[src], 'weapon': owner.get(src),
+                'initials': given[0] + '.' + F['name'][0] + '.', 'class': CLASS[src], 'weapon': owner.get(src), 'epithet': epi.get(src),
                 'home': home[src][0], 'home_record': home[src][2], 'race': RG[home[src][0]]['race'], 'role': home[src][1], 'elements': elems(parts.split('+')),
                 'mecha': mecha, 'mecha_ko': mko, 'mecha_parts': (mparts or parts).split('+')})
-D = {'version': 4, 'note': '아나그램 크로니클 설정 표 — tools/build.py 가 짓는다(손으로 고치지 않는다). 규칙은 docs/RULES.md, 검사는 node tools/check.cjs',
+D = {'version': 5, 'note': '아나그램 크로니클 설정 표 — tools/build.py 가 짓는다(손으로 고치지 않는다). 규칙은 docs/RULES.md, 검사는 node tools/check.cjs',
      'factions': fac, 'regions': regions, 'races': races, 'elements': elements, 'part_element': PART_ELEMENT, 'roles': roles, 'families': list(fam.values()), 'weapons': wp, 'characters': out}
 json.dump(D, open('data/characters.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 open('data/characters.json', 'a').write('\n')
@@ -329,12 +390,15 @@ for f in fac:
               '- **클래스:** ' + c['class'] + ' (' + RL[c['role']]['ko'] + ' · 메카 ' + RL[c['role']]['mecha'] + ')',
               '- **본적 · 종족:** ' + RG[c['home']]['name'] + ' · ' + RG[c['home']]['ko'] + ' (' + c['home_record'] + ') · ' + RC[c['race']]['ko'],
               '- **결:** ' + ' · '.join(EL[e]['ko'] for e in c['elements']),
+              *(['- **이명 · 메카 프로젝트명 `' + c['epithet']['name'] + '`** (' + c['epithet']['ko'] + '): 자 ' + c['epithet']['hanzi'] + ' — ' + c['epithet']['split'] + ' → `' + ' + '.join(c['epithet']['parts']) + '`'] if c['epithet'] else []),
               '- **이름 `' + c['given'] + '`:** ' + c['split'] + ' → `' + ' + '.join(c['parts']) + '`' + ('' if c['mecha_parts'] == c['parts'] else ' (메카는 `' + ' + '.join(c['mecha_parts']) + '`)'),
               '- **성 `' + F['name'] + '`:** ' + F['split'] + ' → `' + ' + '.join(F['parts']) + '`',
               '- **가문 모토:** *' + F['motto'] + '* — ' + F['motto_ko']]
         if c['weapon']:
             w = W[c['weapon']]
             L.append('- **무기:** ' + w['name'] + ' · ' + w['ko'] + ' (' + w['kind'] + ' · 원본 ' + w['source'] + ') — ' + w['split'] + ' → `' + ' + '.join(w['parts']) + '`')
+            L.append('  - 판타지: ' + w['fantasy'])
+            L.append('  - 메카: ' + w['mecha'])
         L.append('')
 L += ['## 한눈에', '', '| 세력 | 판타지 | 읽는 법 | 인장 | 메카 | 원본 | 이름 / 성 조각 |', '|---|---|---|---|---|---|---|']
 fk = {f['key']: f['ko'] for f in fac}
