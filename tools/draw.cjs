@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /* 그림 그리기(OpenAI 그림 API) — 그리기는 사용자가 인물 · 세계 · 컷 · 장 수를 말했을 때만(크레딧).
    node tools/draw.cjs <인물 열쇠> <fantasy> <main|ability|ultimate> --out <폴더> [--model 26|25] [--ref <대표 그림>] [--n 1]
+   대표(main)를 다시 그릴 때 --ref 로 앞 대표를 주면 같은 사람으로 그린다.
    기본 모델은 data/style.json models.default(2.6). ability · ultimate 는 대표 그림이 참고 그림 — --ref 가 없으면 --out 폴더의 같은 판 대표(png), 그것도 없으면 그림 저장소에 등록된 대표.
    그림(png)과 기록(json — 지시문 · 모델 · 화풍 열쇠 · 컷)을 --out 에 쓴다. 올리기 · 등록은 tools/register.py.
    열쇠는 환경 변수 OPENAI_API_KEY 로만(찍지 않는다). */
@@ -13,7 +14,7 @@ if (!id || !world || !cut || !opt.out) { console.error(fs.readFileSync(__filenam
 const M = ST.models[opt.model || ST.models.default]; if (!M || !M.model) { console.error('모르는 모델 판: ' + opt.model); process.exit(2); }
 const name = n => `${id}_${world}_${M.style_key}_${cut}` + (n > 1 ? '.' + n : ''), out = path.resolve(opt.out);
 function refOf() {
-  if (cut === 'main') return null;
+  if (cut === 'main') return opt.ref && fs.existsSync(opt.ref) ? opt.ref : null;   /* 대표를 다시 그릴 때 — 앞 대표를 참고 그림으로 주면 같은 사람으로 */
   const c = [opt.ref, path.join(out, `${id}_${world}_${M.style_key}_main.png`), path.join(ROOT, '..', 'anagram-chronicle-img', 'img', `${id}_${world}_${M.style_key}_main.webp`)].filter(Boolean).find(f => fs.existsSync(f));
   if (!c) { console.error('참고 그림(대표)이 없다 — 먼저 main 을 그리거나 --ref 로 준다'); process.exit(2); }
   return c;
@@ -21,7 +22,8 @@ function refOf() {
 (async () => {
   if (!process.env.OPENAI_API_KEY) { console.error('OPENAI_API_KEY 가 없다'); process.exit(2); }
   fs.mkdirSync(out, { recursive: true });
-  const prompt = P.build(id, world, cut), ref = refOf(), N = Number(opt.n || 1);
+  const ref = refOf(), N = Number(opt.n || 1);
+  const prompt = P.build(id, world, cut).replace(/\n\n1\. STYLE/, (cut === 'main' && ref ? '\nThe attached image shows this same woman. Keep her exactly: the same face, hair, ears and other marks of her people, the same costume, colours and signature gear; redraw the scene as written below.' : '') + '\n\n1. STYLE');
   for (let n = 1; n <= N; n++) {
     const file = path.join(out, name(n) + '.png'); if (fs.existsSync(file)) { console.log(name(n), '이미 있음'); continue; }
     for (let t = 1; t <= 3; t++) { const t0 = Date.now();
