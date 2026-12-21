@@ -96,6 +96,7 @@ for (const c of D.characters) {
 { let IM = null, ST = null; try { IM = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'img.json'), 'utf8')); ST = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'style.json'), 'utf8')); } catch (e) {}
   if (IM && ST) { const keys = Object.values(ST.models).filter(v => v && v.style_key).map(v => v.style_key);
     for (const id in IM.img) { if (!D.characters.some(c => c.id === id)) err.push('등록부 ' + id + ' 가 인물 표에 없다');
+      for (const w in IM.img[id]) if (((IM.img[id][w][ST.models[ST.models.default].style_key]) || {}).main && !(((IM.picked || {})[id] || {})[w])) err.push('등록부 ' + id + ' ' + w + ' 대표가 있는데 고른 안(picked)이 없다');
       for (const w in IM.img[id]) for (const st in IM.img[id][w]) { if (!keys.includes(st)) err.push('등록부 ' + id + ' ' + w + ' 화풍 열쇠 ' + st + ' 가 화풍 표에 없다'); for (const c in IM.img[id][w][st]) if (IM.img[id][w][st][c] !== `${id}_${w}_${st}_${c}.webp`) err.push('등록부 ' + id + ' ' + c + ' 파일 이름이 규칙과 다르다'); } } } }
 for (const w of warn) console.log('알림 ' + w);
 for (const e of err) console.log('오류 ' + e);

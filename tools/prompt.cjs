@@ -1,14 +1,22 @@
 #!/usr/bin/env node
 /* 그림 지시문 짓기 — 외형 설계(data/looks.json) + 화풍(data/style.json)으로.
-   node tools/prompt.cjs <인물 열쇠> [fantasy] [main|ability|ultimate]
-   main(대표)은 참고 그림 없이, ability · ultimate 는 대표 그림을 참고 그림으로 넣어 같은 사람으로 그린다(docs/RULES.md 7절). */
+   node tools/prompt.cjs <인물 열쇠> [fantasy] [main|ability|ultimate] [--design ours1|ours2]
+   대표(main)는 안마다 하나 — ours1(1안 · looks 의 en) · ours2(2안 · looks 의 alt.en) · GPT 설계(tools/pack.cjs 의 주문 틀을 GPT 가 채운 것).
+   능력 · 궁극기는 **고른 대표의 안**으로 짓는다(data/img.json picked — 없으면 1안) — 고른 대표 그림을 참고 그림으로 넣어 같은 사람으로 그린다(docs/RULES.md 7절). */
 'use strict';
-const path = require('node:path'), R = f => require(path.join(__dirname, '..', 'data', f));
-function build(id, world = 'fantasy', cut = 'main') {
-  const LK = R('looks.json'), ST = R('style.json'), X = (LK.looks[id] || {})[world];
-  if (!X) throw new Error(id + ' ' + world + ' 외형 설계가 없다');
-  const L = X.en, c = cut === 'main' ? null : (X.cuts || {})[cut];
-  if (cut !== 'main' && !c) throw new Error(id + ' ' + world + ' ' + cut + ' 컷의 장면 글이 없다(looks.json fantasy.cuts)');
+const fs = require('node:fs'), path = require('node:path'), R = f => JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', f), 'utf8'));
+const SLOTS = ['person', 'hair', 'costume', 'colours', 'exposure', 'scene', 'pose', 'light', 'expression'];   /* GPT 설계가 채우는 칸 — 종족 표지 · 무기 · 화풍 · 제약은 틀에 박혀 있다 */
+function lookOf(id, world, design) {
+  const X = (R('looks.json').looks[id] || {})[world]; if (!X) throw new Error(id + ' ' + world + ' 외형 설계가 없다');
+  if (design == null) { const p = ((R('img.json').picked || {})[id] || {})[world]; design = p ? (p.look ? p : p.design) : 'ours1'; }
+  if (design === 'ours1') return { X, L: X.en, design };
+  if (design === 'ours2') { if (!X.alt || !X.alt.en) throw new Error(id + ' ' + world + ' 2안(alt)이 없다'); return { X, L: { ...X.en, ...X.alt.en }, design }; }
+  if (design && design.look) return { X, L: { ...X.en, ...design.look }, design: design.design };   /* GPT 설계 — 고른 뒤 등록부에 칸이 남는다 */
+  throw new Error('모르는 안: ' + JSON.stringify(design));
+}
+function compose(X, L, cut, world) {
+  const ST = R('style.json'), c = cut === 'main' ? null : (X.cuts || {})[cut];
+  if (cut !== 'main' && !c) throw new Error('컷 ' + cut + ' 의 장면 글이 없다(looks.json ' + world + '.cuts)');
   const head = `A full-body character image, vertical 2:3 (1024×1536): an original high-fantasy heroine, an adult woman — ${X.who}.${ST.lead ? ' ' + ST.lead : ''}`
     + (c ? '\nThe attached image shows this same woman. Keep her exactly: the same face, hair, ears and other marks of her people, the same costume, colours and signature gear. Only the scene, pose, light and expression below are new.' : '');
   return `${head}
@@ -41,5 +49,18 @@ Composition: her whole figure from the top of her head, ears or headpiece to bot
 ${c ? ST.constraints.fantasy.replace('One figure only — no second character or creature.', 'One main figure only — any other people are small, distant background figures or silhouettes without detail; any animal or mount appears only as a shape of light or shadow, never a real creature.') : ST.constraints.fantasy}
 Avoid: ${ST.avoid}`;
 }
-module.exports = { build };
-if (require.main === module) { const [id, world, cut] = process.argv.slice(2); if (!id) { console.error('node tools/prompt.cjs <인물 열쇠> [fantasy] [main|ability|ultimate]'); process.exit(2); } process.stdout.write(build(id, world || 'fantasy', cut || 'main') + '\n'); }
+function build(id, world = 'fantasy', cut = 'main', opt = {}) { const { X, L } = lookOf(id, world, opt.design); return compose(X, L, cut, world); }
+/* GPT 설계 주문의 틀 — 대표 지시문에서 채울 칸만 [칸] 으로 */
+function template(id, world = 'fantasy') { const { X } = lookOf(id, world, 'ours1'); return compose(X, { ...X.en, ...Object.fromEntries(SLOTS.map(k => [k, '[' + k.toUpperCase() + ']'])) }, 'main', world).replace('Exposure (bold): [EXPOSURE]', 'Exposure (bold): [EXPOSURE]'); }
+/* 채운 글에서 칸을 도로 뽑는다 — 틀 밖 글이 한 글자라도 다르면 null */
+function slotsOf(id, world, text) {
+  const T = template(id, world), esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const parts = T.split(/\[([A-Z]+)\]/), names = []; let rx = '^';
+  parts.forEach((p, i) => { if (i % 2) { names.push(p.toLowerCase()); rx += '([\\s\\S]+?)'; } else rx += esc(p); });
+  const m = new RegExp(rx + '\\s*$').exec(String(text).replace(/\r/g, '').trim()); if (!m) return null;
+  return Object.fromEntries(names.map((n, i) => [n, m[i + 1].trim().replace(/\.$/, n === 'exposure' ? '.' : '')]));
+}
+module.exports = { build, template, slotsOf, lookOf, SLOTS };
+if (require.main === module) { const a = process.argv.slice(2), di = a.indexOf('--design'), design = di >= 0 ? a.splice(di, 2)[1] : undefined, [id, world, cut] = a;
+  if (!id) { console.error('node tools/prompt.cjs <인물 열쇠> [fantasy] [main|ability|ultimate] [--design ours1|ours2]'); process.exit(2); }
+  process.stdout.write(build(id, world || 'fantasy', cut || 'main', { design }) + '\n'); }
