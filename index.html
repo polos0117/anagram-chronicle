@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>아나그램 크로니클 — 도감</title>
+<style>
+:root{--bg:#11131a;--bg2:#181b25;--panel:#1e2230;--line:#3a3f52;--ink:#ece6d6;--dim:#9a9fb0;--gold:#d2b26a;--gold2:#f0dca0;
+  --shu:#3fae84;--wei:#5d86d6;--wu:#d9525c;--west:#c79b56;--han:#a763c0;--turban:#d8b84a;--acc:var(--gold)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#232840 0,var(--bg) 60%) fixed,var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif}
+h1,h2,h3,.serif{font-family:"Cormorant Garamond","Noto Serif KR",Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:.02em}
+a{color:var(--gold2)}button{font:inherit;color:inherit;cursor:pointer}
+header.top{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;padding:12px clamp(14px,4vw,40px);background:rgba(17,19,26,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top h1{margin:0;font-size:1.5rem;color:var(--gold2)}header.top h1 small{font:400 .8rem/1 system-ui;color:var(--dim);margin-left:8px;letter-spacing:0}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.seg button{background:none;border:0;padding:6px 16px;color:var(--dim)}.seg button[aria-pressed=true]{background:var(--gold);color:#1b1608;font-weight:700}
+main{padding:24px clamp(14px,4vw,40px) 80px;max-width:1500px;margin:0 auto}
+.faction{margin:34px 0 10px;--acc:var(--gold)}.faction h2{margin:0;font-size:1.7rem;color:var(--acc)}.faction p{margin:2px 0 14px;color:var(--dim)}
+.faction h2 span{font:400 .95rem system-ui;color:var(--dim);margin-left:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px}
+.card{position:relative;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-align:left;padding:0;transition:transform .18s,border-color .18s,box-shadow .18s}
+.card:hover,.card:focus-visible{transform:translateY(-4px);border-color:var(--acc);box-shadow:0 10px 26px rgba(0,0,0,.45);outline:0}
+.pic{aspect-ratio:2/3;background:linear-gradient(160deg,#262b3d,#161924);display:grid;place-items:center;position:relative;overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.seal{font:600 2.6rem "Cormorant Garamond",Georgia,serif;color:var(--acc);opacity:.75;border:1px solid currentColor;border-radius:50%;width:110px;height:110px;display:grid;place-items:center}
+.card .meta{padding:10px 12px 12px;border-top:2px solid var(--acc)}
+.card .nm{font:600 1.15rem/1.25 "Cormorant Garamond","Noto Serif KR",Georgia,serif;color:var(--gold2)}.card .ko{font-size:.82rem;color:var(--dim)}
+.card .cls{font-size:.82rem;margin-top:4px}.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.chip{font-size:.72rem;padding:1px 8px;border:1px solid var(--line);border-radius:999px;color:var(--dim)}.chip.el{color:var(--gold2);border-color:#5d5333}
+dialog{width:min(1180px,96vw);max-height:94vh;padding:0;border:1px solid var(--acc,var(--gold));border-radius:14px;background:var(--bg2);color:var(--ink);overflow:hidden}
+dialog::backdrop{background:rgba(6,7,11,.78);backdrop-filter:blur(3px)}
+.sheet{display:grid;grid-template-columns:minmax(260px,42%) 1fr;grid-template-rows:minmax(0,1fr);height:min(94vh,960px)}
+.sheet .left{background:#0e1016;display:flex;flex-direction:column;min-height:0}.sheet .left .big{flex:1;min-height:0;display:grid;place-items:center;overflow:hidden}
+.sheet .left .big img{max-width:100%;max-height:100%;object-fit:contain;display:block}.tabs{display:flex;gap:6px;padding:8px;justify-content:center;flex-wrap:wrap}
+.tabs button{background:none;border:1px solid var(--line);border-radius:999px;padding:3px 12px;color:var(--dim);font-size:.85rem}.tabs button[aria-pressed=true]{border-color:var(--acc);color:var(--gold2)}
+.sheet .right{overflow:auto;min-height:0;padding:22px 26px 30px}.sheet h2{margin:0;font-size:2.1rem;color:var(--gold2);line-height:1.15}.sheet .sub{color:var(--dim);margin:2px 0 12px}
+.x{position:absolute;right:10px;top:8px;background:rgba(0,0,0,.5);border:1px solid var(--line);border-radius:50%;width:36px;height:36px;font-size:1.1rem;z-index:3}
+dl.facts{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:0 0 14px}dl.facts dt{color:var(--dim);white-space:nowrap}dl.facts dd{margin:0}
+.blk{border-top:1px solid var(--line);padding-top:12px;margin-top:14px}.blk h3{margin:0 0 6px;font-size:1.2rem;color:var(--acc)}
+.blk p{margin:4px 0}.blk .lab{color:var(--dim);font-size:.82rem;margin-right:6px}.motto{font-style:italic;font-family:"Cormorant Garamond",Georgia,serif;font-size:1.1rem;color:var(--gold2)}
+.rel button{background:none;border:0;padding:0;color:var(--gold2);text-decoration:underline dotted}
+.secret{margin-top:18px;border:1px dashed #6b5e36;border-radius:12px;padding:14px 16px;background:linear-gradient(180deg,rgba(210,178,106,.07),transparent)}
+.secret h3{margin:0 0 8px;color:var(--gold2);font-size:1.25rem}.secret ol{margin:0;padding:0;list-style:none}
+.secret li{padding:8px 0;border-top:1px solid #33301f;animation:rise .5s both}.secret li:first-child{border-top:0}
+.secret code{font:600 1rem ui-monospace,Menlo,Consolas,monospace;color:var(--gold2);letter-spacing:.06em}.secret .han{font-size:1.5rem;font-family:"Noto Serif KR","Songti SC",serif;color:#fff}
+.secret .who{font-size:1.6rem;font-family:"Noto Serif KR",serif;color:#fff}
+.btn{background:var(--gold);color:#1b1608;border:0;border-radius:999px;padding:8px 18px;font-weight:700}.btn.ghost{background:none;color:var(--dim);border:1px solid var(--line);font-weight:400}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+table{border-collapse:collapse;width:100%;margin:10px 0 26px}th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{color:var(--dim);font-weight:400;font-size:.85rem}
+td b{color:var(--gold2);font-family:"Cormorant Garamond","Noto Serif KR",Georgia,serif;font-size:1.1rem}
+.world h2{color:var(--gold2);margin:30px 0 4px}.note{color:var(--dim);font-size:.9rem}
+@media(max-width:820px){.sheet{grid-template-columns:1fr;grid-template-rows:auto;height:auto;overflow:auto}.sheet .left .big img{max-height:70vh}.sheet .right{overflow:visible}dialog{overflow:auto}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Anagram Chronicle <small>아나그램 크로니클 · 도감</small></h1>
+  <div class="seg" id="view"><button data-v="codex" aria-pressed="true">인물</button><button data-v="world" aria-pressed="false">세계</button></div>
+  <div class="seg" id="world"><button data-w="fantasy" aria-pressed="true">판타지</button><button data-w="mecha" aria-pressed="false">메카</button></div>
+</header>
+<main id="app"><p class="note">불러오는 중…</p></main>
+<dialog id="dlg"></dialog>
+<script>
+/* 도감 화면 — data/*.json 을 읽어 그린다. 원래 인물은 「이름의 비밀」 을 열기 전까지 어디에도 내보이지 않는다(사용자 2026-12-21 「원래 인물은 숨기고」). */
+'use strict';
+const IMG = ['../anagram-chronicle-img/img/', 'https://polos0117.github.io/anagram-chronicle-img/img/', 'https://raw.githubusercontent.com/polos0117/anagram-chronicle-img/main/img/'];
+const $ = (s, r = document) => r.querySelector(s), esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const S = { view: 'codex', world: 'fantasy', open: JSON.parse(localStorage.getItem('ac-open') || '{}'), worldSecret: false };
+let D, IM, LK, ST, BY = {}, RX;
+/* 글 속 원본 이름을 그 세계의 이름으로 — 능력 · 관계 · 연표 글은 원본 이름으로 적혀 있다 */
+const tr = t => String(t || '').replace(RX, m => S.world === 'mecha' ? BY[m].mecha : BY[m].given);
+function imgTag(file, alt, thumb) { if (!file) return ''; const p = (thumb ? 'thumb/' : '') + file; return `<img alt="${esc(alt)}" loading="lazy" src="${IMG[0] + p}" data-p="${esc(p)}" data-i="0" onerror="nextSrc(this)">`; }
+window.nextSrc = im => { const i = +im.dataset.i + 1; if (i < IMG.length) { im.dataset.i = i; im.src = IMG[i] + im.dataset.p; } else im.replaceWith(Object.assign(document.createElement('span'), { className: 'note', textContent: '그림을 못 불러왔다' })); };
+const pics = c => { const w = ((IM.img[c.id] || {})[S.world]) || {}, def = ST.models[ST.models.default].style_key; return Object.keys(w).sort((a, b) => (a === def ? -1 : 0) - (b === def ? -1 : 0)).map(k => ({ key: k, ...w[k] })); };
+const nameOf = c => S.world === 'mecha' ? c.mecha : c.fantasy, koOf = c => S.world === 'mecha' ? c.mecha_ko : c.fantasy_ko;
+const by = (arr, k) => Object.fromEntries(arr.map(x => [x.key, x]));
+function codex() {
+  const EL = by(D.elements), RC = by(D.races), RL = by(D.roles);
+  return D.factions.map(f => { const cs = D.characters.filter(c => c.faction === f.key); if (!cs.length) return '';
+    return `<section class="faction" style="--acc:var(--${f.key})"><h2>${esc(f.name)}<span>${esc(f.title.replace(/\s*\(.*$/, ''))} · 도읍 ${esc((f.capital || {}).name || '')}</span></h2><p>${esc(S.world === 'mecha' ? f.mecha : f.fantasy)}</p><div class="grid">`
+      + cs.map(c => { const p = pics(c)[0];
+        return `<button class="card" data-id="${c.id}" style="--acc:var(--${f.key})"><div class="pic">${p && p.main ? imgTag(p.main, nameOf(c), true) : `<span class="seal">${esc(c.initials.replace(/\./g, ''))}</span>`}</div>
+        <div class="meta"><div class="nm">${esc(nameOf(c))}</div><div class="ko">${esc(koOf(c))}</div><div class="cls">${esc(S.world === 'mecha' ? RL[c.role].mecha : c.class)}</div>
+        <div class="chips"><span class="chip">${esc(RC[c.race].name || RC[c.race].ko)}</span>${c.elements.map(e => `<span class="chip el">${esc(EL[e].ko)}</span>`).join('')}</div></div></button>`; }).join('') + '</div></section>'; }).join('');
+}
+function secretHtml(c) {
+  const F = D.families.find(f => f.key === c.family), W = D.weapons.find(w => w.key === c.weapon), n = S.open[c.id] || 0, P = a => `<code>${a.map(esc).join(' + ')}</code>`;
+  const steps = [
+    `<span class="lab">이름의 글자를 다시 늘어놓으면</span><br><b class="serif">${esc(c.given)}</b> → ${P(c.parts)}　·　<b class="serif">${esc(F.name)}</b> → ${P(F.parts)}`,
+    `<span class="lab">다른 이름들도</span><br>메카 호출명 <b class="serif">${esc(c.mecha)}</b> → ${P(c.mecha_parts)}${c.epithet ? `　·　이명 <b class="serif">${esc(c.epithet.name)}</b> → ${P(c.epithet.parts)}` : ''}${W ? `　·　${esc(W.kind)} <b class="serif">${esc(W.name)}</b> → ${P(W.parts)}` : ''}`,
+    `<span class="lab">그 낱말들은 글자의 조각이다</span><br>${esc(c.split)}<br>${esc(F.split)}${c.epithet ? '<br>' + esc(c.epithet.hanzi + ' — ' + c.epithet.split) : ''}${W ? '<br>' + esc(W.source + ' — ' + W.split) : ''}`,
+    `<span class="lab">그 글자를 모으면</span><br><span class="han">${esc(c.hanzi)}</span>　<span class="who">${esc(c.source)}</span>${c.courtesy ? `　<span class="lab">자 ${esc(c.courtesy)}</span>` : ''}<br><span class="lab">${esc(c.ultimate.source)}</span> ${esc(c.ultimate.story)}`];
+  return `<div class="secret" id="secret"><h3>이름의 비밀</h3><ol>${steps.slice(0, n).map(s => `<li>${s}</li>`).join('')}</ol>
+    <p style="margin:10px 0 0">${n < steps.length ? `<button class="btn" data-act="next">${n ? '다음 겹 열기' : '이름의 비밀 열기'} (${n}/${steps.length})</button>` : ''} ${n ? '<button class="btn ghost" data-act="lock">다시 잠그기</button>' : ''}</p></div>`;
+}
+function sheet(c, cut, ed) {
+  const f = D.factions.find(x => x.key === c.faction), F = D.families.find(x => x.key === c.family), W = D.weapons.find(w => w.key === c.weapon), RG = by(D.regions)[c.home], RC = by(D.races)[c.race], RL = by(D.roles)[c.role], EL = by(D.elements);
+  const ps = pics(c), p = ps.find(x => x.key === ed) || ps[0], mecha = S.world === 'mecha', cuts = [['main', '대표'], ['ability', mecha ? '시스템' : '능력'], ['ultimate', mecha ? '오버드라이브' : '궁극기']];
+  cut = p && p[cut] ? cut : 'main';
+  const look = (((LK.looks[c.id] || {})[S.world]) || {}).ko || {}, rel = D.relations.filter(r => r.a === c.source || r.b === c.source);
+  $('#dlg').style.setProperty('--acc', `var(--${f.key})`);
+  $('#dlg').innerHTML = `<button class="x" data-act="close" aria-label="닫기">✕</button><div class="sheet"><div class="left"><div class="big">${p && p[cut] ? imgTag(p[cut], nameOf(c)) : `<span class="seal" style="width:160px;height:160px;font-size:3.6rem">${esc(c.initials.replace(/\./g, ''))}</span>`}</div>
+    ${p ? `<div class="tabs">${cuts.filter(([k]) => p[k]).map(([k, t]) => `<button data-cut="${k}" aria-pressed="${k === cut}">${t}</button>`).join('')}${ps.length > 1 ? ps.map(x => `<button data-ed="${x.key}" aria-pressed="${x.key === p.key}">${x.key === ST.models[ST.models.default].style_key ? '기본 판' : '다른 판'}</button>`).join('') : ''}</div>` : `<div class="tabs"><span class="note">${mecha ? '메카 그림은 아직 없다' : '그림은 아직 없다'}</span></div>`}</div>
+    <div class="right"><h2>${esc(nameOf(c))}</h2><div class="sub">${esc(koOf(c))} · 인장 ${esc(c.initials)}${mecha ? ' · 판타지 이름 ' + esc(c.fantasy) : ' · 메카 호출명 ' + esc(c.mecha)}</div>
+    <dl class="facts"><dt>${mecha ? '병과' : '클래스'}</dt><dd>${esc(mecha ? RL.mecha + ' (' + RL.ko + ')' : c.class + ' (' + RL.ko + ')')}</dd>
+      <dt>세력</dt><dd>${esc(f.title.replace(/\s*\(.*$/, ''))}</dd><dt>본적 · 종족</dt><dd>${esc(RG.name)} (${esc(RG.ko)}) · ${esc(RC.name || '')} ${esc(RC.ko)}${mecha ? ' — ' + esc(RC.mecha) : ''}</dd>
+      <dt>결</dt><dd>${c.elements.map(e => esc(EL[e].ko) + ' <span class="note">' + esc(mecha ? EL[e].mecha : EL[e].fantasy) + '</span>').join(' · ')}</dd>
+      ${c.epithet ? `<dt>${mecha ? '개발 프로젝트명' : '이명'}</dt><dd>${esc(c.epithet.name)} (${esc(c.epithet.ko)})</dd>` : ''}${look['한 줄'] && !mecha ? `<dt>모습</dt><dd>${esc(look['한 줄'])}</dd>` : ''}</dl>
+    <div class="blk"><h3>${esc(F.name)} 가문</h3><p class="motto">${esc(F.motto)}</p><p>${esc(F.motto_ko)}</p></div>
+    ${W ? `<div class="blk"><h3>${esc(W.name)} <span class="note">${esc(W.ko)} · ${esc(W.kind)}</span></h3><p>${esc(tr(mecha ? W.mecha : W.fantasy))}</p></div>` : ''}
+    <div class="blk"><h3>${esc(c.ability.name)}</h3><p><span class="lab">${mecha ? '고유 시스템' : '고유 마법'}</span>${esc(tr(mecha ? c.ability.mecha : c.ability.fantasy))}</p></div>
+    <div class="blk"><h3>${esc(c.ultimate.name)}</h3><p><span class="lab">${mecha ? '오버드라이브' : '궁극기'}</span>${esc(tr(mecha ? c.ultimate.mecha : c.ultimate.fantasy))}</p></div>
+    ${rel.length ? `<div class="blk rel"><h3>인연</h3>${rel.map(r => { const o = BY[r.a === c.source ? r.b : r.a]; return `<p><span class="lab">${esc(D.relation_kinds[r.kind])}</span><button data-id="${o.id}">${esc(nameOf(o))}</button>${(S.open[c.id] || 0) >= 4 ? ' — ' + esc(tr(r.line)) : ''}</p>`; }).join('')}${(S.open[c.id] || 0) >= 4 ? '' : '<p class="note">인연의 이야기는 이름의 비밀을 다 열면 보인다.</p>'}</div>` : ''}
+    ${secretHtml(c)}</div></div>`;
+  $('#dlg').dataset.id = c.id; $('#dlg').dataset.cut = cut; $('#dlg').dataset.ed = p ? p.key : '';
+  if (!$('#dlg').open) $('#dlg').showModal(); if (location.hash.slice(1) !== c.id) history.replaceState(null, '', '#' + c.id);
+}
+function worldView() {   /* 비밀 칸은 닫혀 있을 때 문서에 아예 넣지 않는다(가리기만 하면 원본이 문서에 남는다) */
+  const sec = S.worldSecret, X = (h, body) => sec ? (h ? '<th>' + body + '</th>' : '<td>' + body() + '</td>') : '', P = a => `<code>${a.map(esc).join(' + ')}</code>`, RC = by(D.races);
+  return `<div class="world"><p><button class="btn${sec ? ' ghost' : ''}" data-act="wsecret">${sec ? '이름의 비밀 닫기' : '세계 이름의 비밀 열기'}</button> <span class="note">세력 · 땅 · 도읍 · 종족의 이름도 같은 방식으로 지었다.</span></p>
+  <h2>세력</h2><table><tr><th>세력</th><th>도읍</th><th>${S.world === 'mecha' ? '메카' : '판타지'}</th>${X(1, '이름의 비밀')}</tr>${D.factions.map(f => `<tr><td><b style="color:var(--${f.key})">${esc(f.name)}</b><br><span class="note">${esc(f.ko)}</span></td><td><b>${esc(f.capital.name)}</b><br><span class="note">${esc(f.capital.ko)}</span></td><td>${esc(S.world === 'mecha' ? f.mecha + ' — ' + f.capital.mecha : f.fantasy + ' — ' + f.capital.fantasy)}</td>${X(0, () => `${esc(f.hanzi)} → ${P(f.parts)}<br>${esc(f.capital.hanzi)} → ${P(f.capital.parts)}`)}</tr>`).join('')}</table>
+  <h2>땅과 종족</h2><p class="note">종족은 태어난 땅이 정한다 — 섬기는 세력과는 따로다.</p><table><tr><th>땅</th><th>종족</th><th>모습</th><th>이 땅에서 난 이</th>${X(1, '이름의 비밀')}</tr>${D.regions.map(r => `<tr><td><b>${esc(r.name)}</b><br><span class="note">${esc(r.ko)}</span></td><td>${esc(RC[r.race].name || '')}<br><span class="note">${esc(RC[r.race].ko)}</span></td><td>${esc(r.note)}</td><td>${D.characters.filter(c => c.home === r.key).map(c => `<a href="#${c.id}">${esc(nameOf(c))}</a>`).join(' · ')}</td>${X(0, () => `${esc(r.hanzi)} — ${esc(r.split)} → ${P(r.parts)}`)}</tr>`).join('')}</table>
+  <table><tr><th>종족</th><th>${S.world === 'mecha' ? '메카의 대응' : '표지'}</th>${X(1, '이름의 비밀')}</tr>${D.races.map(r => `<tr><td><b>${esc(r.name || r.ko)}</b><br><span class="note">${esc(r.ko)}</span></td><td>${esc(S.world === 'mecha' ? r.mecha : r.fantasy)}</td>${X(0, () => `${r.parts ? esc(r.hanzi) + ' → ' + P(r.parts) : ''}`)}</tr>`).join('')}</table>
+  <h2>결</h2><p class="note">결은 이름의 조각에서 나온다.</p><table><tr><th>결</th><th>${S.world === 'mecha' ? '핵심 기술' : '마법'}</th><th>주로 가진 이</th></tr>${D.elements.map(e => `<tr><td><b>${esc(e.ko)}</b></td><td>${esc(S.world === 'mecha' ? e.mecha : e.fantasy)}</td><td>${D.characters.filter(c => c.elements[0] === e.key).map(c => `<a href="#${c.id}">${esc(nameOf(c))}</a>`).join(' · ')}</td></tr>`).join('')}</table>
+  <h2>역사</h2><table><tr><th></th><th>사건</th><th>무슨 일이었나</th><th>얽힌 이</th>${X(1, '원본')}</tr>${D.history.map(h => `<tr><td>${h.n}</td><td><b>${esc(tr(h.name))}</b></td><td>${esc(tr(S.world === 'mecha' ? h.mecha : h.fantasy))}</td><td>${h.who.filter(w => BY[w]).map(w => `<a href="#${BY[w].id}">${esc(nameOf(BY[w]))}</a>`).join(' · ')}</td>${X(0, () => `${esc(h.source)}`)}</tr>`).join('')}</table></div>`;
+}
+function render() { $('#app').innerHTML = S.view === 'world' ? worldView() : codex(); for (const b of document.querySelectorAll('#view button')) b.setAttribute('aria-pressed', b.dataset.v === S.view); for (const b of document.querySelectorAll('#world button')) b.setAttribute('aria-pressed', b.dataset.w === S.world); }
+const openId = id => { const c = D.characters.find(x => x.id === id); if (c) sheet(c, 'main'); };
+document.addEventListener('click', e => { const t = e.target.closest('button,a'); if (!t) return; const dlg = $('#dlg'), cur = () => D.characters.find(x => x.id === dlg.dataset.id);
+  if (t.dataset.v) { S.view = t.dataset.v; render(); } else if (t.dataset.w) { S.world = t.dataset.w; render(); if (dlg.open) sheet(cur(), dlg.dataset.cut); }
+  else if (t.dataset.id) openId(t.dataset.id); else if (t.dataset.cut) sheet(cur(), t.dataset.cut, dlg.dataset.ed); else if (t.dataset.ed) sheet(cur(), dlg.dataset.cut, t.dataset.ed);
+  else if (t.dataset.act === 'close') dlg.close(); else if (t.dataset.act === 'wsecret') { S.worldSecret = !S.worldSecret; render(); }
+  else if (t.dataset.act === 'next' || t.dataset.act === 'lock') { const c = cur(); S.open[c.id] = t.dataset.act === 'lock' ? 0 : (S.open[c.id] || 0) + 1; localStorage.setItem('ac-open', JSON.stringify(S.open)); sheet(c, dlg.dataset.cut, dlg.dataset.ed); $('#secret').scrollIntoView({ block: 'nearest' }); }
+  else if (t.tagName === 'A' && t.getAttribute('href').startsWith('#')) { e.preventDefault(); openId(t.getAttribute('href').slice(1)); } });
+$('#dlg').addEventListener('close', () => history.replaceState(null, '', location.pathname + location.search));
+$('#dlg').addEventListener('click', e => { if (e.target === $('#dlg')) $('#dlg').close(); });
+Promise.all(['characters', 'img', 'looks', 'style'].map(n => fetch('data/' + n + '.json').then(r => r.json()))).then(([d, im, lk, st]) => { D = d; IM = im; LK = lk; ST = st;
+  for (const c of D.characters) BY[c.source] = c; RX = new RegExp(Object.keys(BY).sort((a, b) => b.length - a.length).join('|'), 'g'); render(); if (location.hash.length > 1) openId(location.hash.slice(1)); })
+  .catch(e => { $('#app').innerHTML = '<p class="note">표를 못 읽었다 — 웹 서버로 열어야 한다(파일을 바로 열면 안 된다): ' + esc(e.message) + '</p>'; });
+</script>
+</body>
+</html>

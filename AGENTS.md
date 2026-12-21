@@ -7,6 +7,7 @@
 - `data/looks.json`(외형 설계) · `data/style.json`(화풍) — 손으로 쓰는 표.
 - `data/img.json` — 그림 등록부(`tools/register.py` 가 쓴다).
 - `tools/check.cjs` — 검사. 무엇이든 고친 뒤 `python3 tools/build.py && node tools/check.cjs` 가 PASS(오류 0 · 알림 0)여야 한다.
+- `index.html` — 도감 화면(표를 읽어 그린다 · 그림은 그림 저장소에서). **원래 인물은 「이름의 비밀」 을 네 겹 다 열기 전까지 화면 어디에도 내보이지 않는다**(사용자 2026-12-21 「원래 인물은 숨기고」) — 원본 이름 · 한자 · 원작의 지명과 고유명사 모두. 능력 · 궁극기 · 무기 · 역사처럼 처음부터 보이는 글에는 원작의 고유명사를 쓰지 않고(이 세계의 말로), 관계 글과 일화 풀이는 비밀을 다 연 뒤에만 보인다. `node tests/screen.cjs` 가 본다.
 - 그림 도구: `tools/prompt.cjs`(지시문) · `tools/pack.cjs`(묶음) · `tools/sheet.py`(시트) · `tools/register.py`(등록) · `tools/draw.cjs`(API 그리기).
 - 그림은 따로 된 저장소 [anagram-chronicle-img](https://github.com/polos0117/anagram-chronicle-img)(옆 폴더 `../anagram-chronicle-img`).
 
