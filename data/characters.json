@@ -1007,7 +1007,7 @@
    "name": "Kelsyan",
    "ko": "켈시안",
    "kind": "장검",
-   "fantasy": "하늘에 기댄다는 장검으로, 뽑으면 짐승 같은 위압과 호령이 퍼져 거스르는 자의 무릎을 꿇린다.",
+   "fantasy": "하늘에 기댄다는 장검으로, 뽑으면 밤 같은 위압과 호령이 퍼져 거스르는 자의 무릎을 꿇린다.",
    "mecha": "지휘 권한 키를 겸한 장검형 병장으로, 뽑는 순간 편대 전체에 명령 우선권을 덮어씌우고 야수형 프레임의 출력 제한을 푼다."
   },
   {
@@ -1852,6 +1852,7 @@
     "metal",
     "mind"
    ],
+   "elements_set_by_hand": false,
    "mecha": "DELLARY-A",
    "mecha_ko": "델라리 A",
    "mecha_parts": [
@@ -1907,6 +1908,7 @@
    "elements": [
     "wind"
    ],
+   "elements_set_by_hand": false,
    "mecha": "AETHER-F",
    "mecha_ko": "에테르 F",
    "mecha_parts": [
@@ -1962,6 +1964,7 @@
    "elements": [
     "wind"
    ],
+   "elements_set_by_hand": false,
    "mecha": "SOLFAR-Y",
    "mecha_ko": "솔파르 Y",
    "mecha_parts": [
@@ -2017,6 +2020,7 @@
    "elements": [
     "fire"
    ],
+   "elements_set_by_hand": false,
    "mecha": "RIANDA-T",
    "mecha_ko": "리안다 T",
    "mecha_parts": [
@@ -2073,6 +2077,7 @@
     "water",
     "voice"
    ],
+   "elements_set_by_hand": false,
    "mecha": "RAYSIA-N",
    "mecha_ko": "레이시아 N",
    "mecha_parts": [
@@ -2130,6 +2135,7 @@
     "wind",
     "voice"
    ],
+   "elements_set_by_hand": false,
    "mecha": "LUNAR-CL",
    "mecha_ko": "루나 CL",
    "mecha_parts": [
@@ -2168,8 +2174,8 @@
     "rule": 2
    },
    "ability": {
-    "name": "해마다 단단해지는 시위",
-    "fantasy": "활을 잡은 해가 쌓일수록 황충의 시위가 바위처럼 굳어, 나이 든 지금의 화살이 젊은 날보다 더 멀리 더 무겁게 날아간다.",
+    "name": "해마다 벼려지는 살촉",
+    "fantasy": "활을 잡은 해가 쌓일수록 황충의 살촉이 더 곱게 벼려져, 나이 든 지금의 화살이 젊은 날보다 더 멀리 더 깊이 박힌다.",
     "mecha": "운용 연수만큼 쌓인 사격 기록으로 반동 보정과 포신 안정이 해마다 갱신되어, 오래 쓴 기체일수록 사거리와 관통력이 오른다."
    },
    "ultimate": {
@@ -2184,9 +2190,10 @@
    "race": "sylvan",
    "role": "marksman",
    "elements": [
-    "earth",
+    "metal",
     "mind"
    ],
+   "elements_set_by_hand": true,
    "mecha": "ALLOY-TY",
    "mecha_ko": "얼로이 TY",
    "mecha_parts": [
@@ -2243,6 +2250,7 @@
     "thread",
     "wind"
    ],
+   "elements_set_by_hand": false,
    "mecha": "TRIBE-ID",
    "mecha_ko": "트라이브 ID",
    "mecha_parts": [
@@ -2300,6 +2308,7 @@
     "water",
     "thread"
    ],
+   "elements_set_by_hand": false,
    "mecha": "FLUITE-L",
    "mecha_ko": "플루이트 L",
    "mecha_parts": [
@@ -2357,6 +2366,7 @@
     "mind",
     "earth"
    ],
+   "elements_set_by_hand": false,
    "mecha": "LETHAN-O",
    "mecha_ko": "레탄 O",
    "mecha_parts": [
@@ -2396,7 +2406,7 @@
    },
    "ability": {
     "name": "짧은 노래의 부름",
-    "fantasy": "조조가 읊은 노래가 바람을 타고 멀리 퍼지면, 그 노래를 들은 떠돌이 재주꾼과 맹수 같은 장수들이 제 발로 조조의 진영을 찾아온다.",
+    "fantasy": "조조가 읊은 노래가 밤바람을 타고 멀리 퍼지면, 그 노래를 들은 떠돌이 재주꾼들이, 흠이 있어 그늘에 숨어 살던 이들까지 제 발로 조조의 진영을 찾아온다.",
     "mecha": "광역 모집 방송에 조조의 음성 서명을 실어 독립 용병 장갑들에게 계약 신호를 보내고, 응답한 기체를 즉시 휘하 편대로 등록한다."
    },
    "ultimate": {
@@ -2411,9 +2421,10 @@
    "race": "human",
    "role": "sovereign",
    "elements": [
-    "beast",
-    "voice"
+    "voice",
+    "shadow"
    ],
+   "elements_set_by_hand": true,
    "mecha": "HYDRAN-C",
    "mecha_ko": "하이드란 C",
    "mecha_parts": [
@@ -2470,6 +2481,7 @@
    "elements": [
     "mind"
    ],
+   "elements_set_by_hand": false,
    "mecha": "MELODIN-S",
    "mecha_ko": "멜로딘 S",
    "mecha_parts": [
@@ -2508,25 +2520,26 @@
     "rule": 2
    },
    "ability": {
-    "name": "가라앉은 물의 마음",
-    "fantasy": "장수가 다치거나 붙잡혀도 하후돈의 고요한 마음이 물처럼 대열에 퍼져, 두려움과 아픔이 병사들 사이로 번지지 않는다.",
-    "mecha": "편대 신경 링크에 흐르는 공포 · 통증 신호를 냉각 루프처럼 흡수해 흩어 버려, 지휘기가 피격되어도 편대원의 동조가 흐트러지지 않는다."
+    "name": "꺼지지 않는 화톳불",
+    "fantasy": "장수가 다치거나 붙잡혀도 하후돈의 도타운 마음이 화톳불처럼 대열 한가운데 타올라, 두려움과 아픔이 병사들 사이로 번지지 않는다.",
+    "mecha": "편대 신경 링크에 흐르는 공포 · 통증 신호를 열로 바꿔 태워 버려, 지휘기가 피격되어도 편대원의 동조가 흐트러지지 않는다."
    },
    "ultimate": {
-    "name": "내준 눈의 물결",
+    "name": "내준 눈의 불씨",
     "source": "拔矢啖睛",
     "story": "날아온 화살에 한쪽 눈을 잃고도 물러서지 않고 그대로 싸움을 이어 갔다.",
-    "fantasy": "하후돈이 소중한 것 하나를 내주는 순간 그 빈자리에서 깊은 물이 솟아, 잃은 눈 대신 물결이 닿는 모든 곳을 보는 눈이 되어 그 싸움이 끝날 때까지 어떤 적도 놓치지 않는다.",
-    "mecha": "손상된 센서 하나를 스스로 차단하고 그 연산 자원을 유체 감지망에 돌려, 주변 액체와 공기 흐름으로 전 방위를 감지하는 전장 인식 모드로 전환한다."
+    "fantasy": "하후돈이 소중한 것 하나를 내주는 순간 그 빈자리에 불씨가 켜져, 잃은 눈 대신 그 빛이 닿는 모든 곳을 보는 눈이 되어 그 싸움이 끝날 때까지 어떤 적도 놓치지 않는다.",
+    "mecha": "손상된 센서 하나를 스스로 차단하고 그 연산 자원을 열 · 광학 감지망에 돌려, 주변의 열 흔적으로 전 방위를 감지하는 전장 인식 모드로 전환한다."
    },
    "home": "yu",
    "home_record": "패국 초현",
    "race": "human",
    "role": "vanguard",
    "elements": [
-    "water",
+    "fire",
     "mind"
    ],
+   "elements_set_by_hand": true,
    "mecha": "ASTREN-E",
    "mecha_ko": "아스트렌 E",
    "mecha_parts": [
@@ -2583,6 +2596,7 @@
     "earth",
     "fire"
    ],
+   "elements_set_by_hand": false,
    "mecha": "FEDORIA-R",
    "mecha_ko": "페도리아 R",
    "mecha_parts": [
@@ -2640,6 +2654,7 @@
     "shadow",
     "thread"
    ],
+   "elements_set_by_hand": false,
    "mecha": "NEROLI-S",
    "mecha_ko": "네롤리 S",
    "mecha_parts": [
@@ -2695,6 +2710,7 @@
    "elements": [
     "voice"
    ],
+   "elements_set_by_hand": false,
    "mecha": "DREAM-I",
    "mecha_ko": "드림 I",
    "mecha_parts": [
@@ -2751,6 +2767,7 @@
     "thread",
     "mind"
    ],
+   "elements_set_by_hand": false,
    "mecha": "OBERON-E",
    "mecha_ko": "오베론 E",
    "mecha_parts": [
@@ -2797,6 +2814,7 @@
    "elements": [
     "beast"
    ],
+   "elements_set_by_hand": false,
    "mecha": "THALER-E",
    "mecha_ko": "탈러 E",
    "mecha_parts": [
@@ -2852,6 +2870,7 @@
    "elements": [
     "thread"
    ],
+   "elements_set_by_hand": false,
    "mecha": "AIRMAN-P",
    "mecha_ko": "에어맨 P",
    "mecha_parts": [
@@ -2908,6 +2927,7 @@
    "elements": [
     "fire"
    ],
+   "elements_set_by_hand": false,
    "mecha": "LUSTHIN-G",
    "mecha_ko": "러스틴 G",
    "mecha_parts": [
@@ -2963,6 +2983,7 @@
    "elements": [
     "voice"
    ],
+   "elements_set_by_hand": false,
    "mecha": "TANDEM-A",
    "mecha_ko": "탠덤 A",
    "mecha_parts": [
@@ -3018,6 +3039,7 @@
    "elements": [
     "wood"
    ],
+   "elements_set_by_hand": false,
    "mecha": "ANCHOR-TEN",
    "mecha_ko": "앵커 TEN",
    "mecha_parts": [
@@ -3075,6 +3097,7 @@
     "metal",
     "voice"
    ],
+   "elements_set_by_hand": false,
    "mecha": "MAGNET-ESS",
    "mecha_ko": "마그넷 ESS",
    "mecha_parts": [
@@ -3132,6 +3155,7 @@
     "earth",
     "thread"
    ],
+   "elements_set_by_hand": false,
    "mecha": "HAYWIR-E",
    "mecha_ko": "헤이와이어 E",
    "mecha_parts": [
@@ -3186,9 +3210,10 @@
    "race": "human",
    "role": "strategist",
    "elements": [
-    "wood",
-    "shadow"
+    "shadow",
+    "wood"
    ],
+   "elements_set_by_hand": true,
    "mecha": "DELIVER-E",
    "mecha_ko": "딜리버 E",
    "mecha_parts": [
@@ -3227,25 +3252,26 @@
     "rule": 2
    },
    "ability": {
-    "name": "어디든 디딤돌",
-    "fantasy": "감녕이 뱃전에서 뛰어내리는 곳은 강물 위든 성벽 아래든 단단한 땅이 솟아 디딜 곳이 생긴다.",
-    "mecha": "착지 지점의 수면이나 벽면을 순간 경화시키는 지형 제어 패드로, 어떤 지형에서도 즉석 상륙과 돌입이 가능하다."
+    "name": "물 위의 디딤",
+    "fantasy": "감녕이 뱃전에서 뛰어내리면 강물이 그 발을 받쳐 올리고, 허리의 방울 소리가 닿는 데까지 물길이 따라와 성벽 아래까지 배 없이 닿는다.",
+    "mecha": "착지 지점의 수면을 순간 고압으로 받쳐 올리는 유체 제어 패드와 음향 유도로, 강과 해안 어디서든 즉석 상륙과 돌입이 가능하다."
    },
    "ultimate": {
     "name": "백 명의 밤",
     "source": "百騎劫魏營",
     "story": "단 백 명의 기병을 이끌고 밤에 조조의 진영에 뛰어들어 휘젓고 한 사람도 잃지 않고 돌아왔다.",
-    "fantasy": "감녕과 함께 나선 백 명은 그 밤 동안 어디로 뛰어들든 발밑에 길이 생기고 서로의 마음이 이어져, 적진을 휘젓고 돌아올 때까지 한 사람도 떨어져 나가지 않는다.",
-    "mecha": "최대 백 기의 소편대를 야간 강습 링크로 묶어 모든 기체에 즉석 디딤 지형과 피아 위치 공유를 걸고, 적 진지를 순회 돌파한 뒤 전원 귀환 경로로 이탈한다."
+    "fantasy": "감녕과 함께 나선 백 명은 그 밤 동안 어디로 뛰어들든 발밑에 물길이 따라오고 방울 소리로 서로를 알아봐, 적진을 휘젓고 돌아올 때까지 한 사람도 떨어져 나가지 않는다.",
+    "mecha": "최대 백 기의 소편대를 야간 강습 링크로 묶어 모든 기체에 수막 활주와 음향 피아 식별을 걸고, 적 진지를 순회 돌파한 뒤 전원 귀환 경로로 이탈한다."
    },
    "home": "yi",
    "home_record": "파군 임강현",
    "race": "drakin",
    "role": "vanguard",
    "elements": [
-    "earth",
-    "mind"
+    "water",
+    "voice"
    ],
+   "elements_set_by_hand": true,
    "mecha": "DOMINO-FR",
    "mecha_ko": "도미노 FR",
    "mecha_parts": [
@@ -3303,6 +3329,7 @@
     "shadow",
     "mind"
    ],
+   "elements_set_by_hand": false,
    "mecha": "SKALDOR-U",
    "mecha_ko": "스칼도르 U",
    "mecha_parts": [
@@ -3360,6 +3387,7 @@
     "fire",
     "voice"
    ],
+   "elements_set_by_hand": false,
    "mecha": "INHAUL-S",
    "mecha_ko": "인홀 S",
    "mecha_parts": [
@@ -3417,6 +3445,7 @@
     "beast",
     "thread"
    ],
+   "elements_set_by_hand": false,
    "mecha": "TORCHAL-M",
    "mecha_ko": "토르칼 M",
    "mecha_parts": [
@@ -3474,6 +3503,7 @@
     "shadow",
     "fire"
    ],
+   "elements_set_by_hand": false,
    "mecha": "NOMAD-WEN",
    "mecha_ko": "노매드 WEN",
    "mecha_parts": [
@@ -3531,6 +3561,7 @@
     "thread",
     "voice"
    ],
+   "elements_set_by_hand": false,
    "mecha": "ORCHID-AL",
    "mecha_ko": "오키드 AL",
    "mecha_parts": [
@@ -3578,6 +3609,7 @@
     "beast",
     "shadow"
    ],
+   "elements_set_by_hand": false,
    "mecha": "MELROW-ON",
    "mecha_ko": "멜로우 ON",
    "mecha_parts": [
@@ -3606,9 +3638,9 @@
    "weapon": "malgarect",
    "epithet": null,
    "ability": {
-    "name": "누런 띠의 쇠살",
-    "fantasy": "누런 띠를 두른 신도들의 살갗이 쇠처럼 굳고 무리 짓는 짐승의 용기가 돌아, 칼과 창을 두려워하지 않게 된다.",
-    "mecha": "교단 신도 장갑에 일괄 경화 패치와 군집 반응 알고리즘을 배포해, 다수 기체가 한 무리처럼 겁 없이 돌진한다."
+    "name": "누런 띠의 뇌성",
+    "fantasy": "장각의 외침이 누런 띠를 두른 신도들의 가슴에서 천둥처럼 되울려, 그 소리가 닿는 동안에는 누구도 칼과 창을 두려워하지 않는다.",
+    "mecha": "교단 신도 장갑에 장각의 음성 서명을 동시 중계해 군집 반응을 걸어, 다수 기체가 한 무리처럼 겁 없이 돌진한다."
    },
    "ultimate": {
     "name": "누런 하늘의 계시",
@@ -3622,9 +3654,10 @@
    "race": "beastkin",
    "role": "mystic",
    "elements": [
-    "metal",
-    "beast"
+    "voice",
+    "fire"
    ],
+   "elements_set_by_hand": true,
    "mecha": "ANGEL-S",
    "mecha_ko": "에인절 S",
    "mecha_parts": [
@@ -3681,6 +3714,7 @@
     "thread",
     "beast"
    ],
+   "elements_set_by_hand": false,
    "mecha": "ANADEM-DR",
    "mecha_ko": "아나뎀 DR",
    "mecha_parts": [
