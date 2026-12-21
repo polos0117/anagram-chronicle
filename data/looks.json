@@ -1,6 +1,6 @@
 {
  "version": 2,
- "note": "외형 설계 — 그림에 쓰는 글(en)과 사람이 읽는 요약(ko). 2026-12-21 화풍 시험용 네 명의 판타지 대표부터(사용자 「외형 설계 써줘」). 두 세계의 외형은 다른 사람으로 쓴다(docs/RULES.md 7절). 설정에서 끌어오는 것: 종족 표지(races) · 결의 색과 무늬(elements) · 세력 색 · 무기(weapons) · 클래스. 모두 성인 여성, 얼굴은 사람. 노출은 다른 공방처럼 과감하게(사용자 2026-12-21 「노출은 다른 공방처럼 과감하게 하고」) — exposure 칸: 옷이 설계로 살을 드러내되 은밀한 부위는 가린다. 2026-12-21 서른네 명 판타지 대표 모두 — who(지시문 첫 줄의 구절) · beast(수인 열 명의 짐승).",
+ "note": "외형 설계 — 그림에 쓰는 글(en)과 사람이 읽는 요약(ko). 2026-12-21 화풍 시험용 네 명의 판타지 대표부터(사용자 「외형 설계 써줘」). 두 세계의 외형은 다른 사람으로 쓴다(docs/RULES.md 7절). 설정에서 끌어오는 것: 종족 표지(races) · 결의 색과 무늬(elements) · 세력 색 · 무기(weapons) · 클래스. 모두 성인 여성, 얼굴은 사람. 노출은 다른 공방처럼 과감하게(사용자 2026-12-21 「노출은 다른 공방처럼 과감하게 하고」) — exposure 칸: 옷이 설계로 살을 드러내되 은밀한 부위는 가린다. 2026-12-21 서른네 명 판타지 대표 모두 — who(지시문 첫 줄의 구절) · beast(수인 열 명의 짐승). 능력 · 궁극기 컷의 장면 글은 인물마다 fantasy.cuts(ability · ultimate — scene · pose · light · expression)에 — 대표 그림을 참고 그림으로 넣어 같은 사람으로 그린다. 유비부터(2026-12-21).",
  "faction_colours": {
   "shu": "비취 초록 · 금",
   "wei": "남청 · 은",
@@ -39,7 +39,23 @@
      "expression": "warm, kind and quietly steadfast",
      "exposure": "her knight's dress opens to show skin — the tabard is cut away at the sides over a short sleeveless mail shirt, baring her waist and the sides of her ribs, a deep open neckline with natural cleavage, bare upper arms between pauldron and vambrace, and a high front slit in the tabard's skirt showing her thighs above tall boots; the armour pieces stay on. Intimate areas covered; no corset."
     },
-    "who": "a wolf-eared knight-protector of the cold northern woods, who carries a pair of sister swords and gives one away to those she trusts"
+    "who": "a wolf-eared knight-protector of the cold northern woods, who carries a pair of sister swords and gives one away to those she trusts",
+    "cuts": {
+     "ability": {
+      "ko": "믿음이 엮는 쇠비늘 — 따르는 이들의 믿음이 얇은 쇠비늘이 되어 행렬을 덮는다",
+      "scene": "a forest road at dusk in the cold northern woods; far behind her, small and distant, a long column of refugees and soldiers with lanterns winds between the trees. Thousands of thin, leaf-sized steel scales drift up from the column like sparks and gather in the air around her, overlapping into a great shimmering curved wall of scale-mail that arches over her and back along the road",
+      "pose": "standing at the head of the road facing the viewer, one sword held low, her free hand raised open toward the gathering scales as they lock together; her wolf ears pricked forward, her braid and tabard lifting in the stir of air",
+      "light": "the last amber light of dusk and the warm points of distant lanterns, each steel scale catching a small bright glint",
+      "expression": "gentle and resolute, a steady reassuring half-smile"
+     },
+     "ultimate": {
+      "ko": "세 번 두드린 문 — 세 번째 부름에 문이 열리고 두 사람의 마력이 하나로 흐른다",
+      "scene": "the yard of a humble thatched stone cottage in deep winter snow, bare apple trees and a low wattle fence; the plank door of the cottage has just swung open and a flood of warm golden light pours out of the doorway, streaming toward her in bright ribbons that wind around her arms and her two swords; her own footprints, trodden three times over, lead up through the snow to the door",
+      "pose": "standing in the snow before the open door seen in three-quarter view, one hand still raised from the third knock, the other holding both sheathed swords at her side; the ribbons of light meeting a soft green-gold glow rising from her own chest",
+      "light": "cold blue winter twilight on the snow against the strong warm light from the open doorway, rim-lighting her face, ears and braid",
+      "expression": "a breath of relief and quiet joy, eyes bright, lips parted in a small smile"
+     }
+    }
    }
   },
   "gwin": {
