@@ -113,5 +113,10 @@ for (const c of D.characters) {
       for (const w in IM.img[id]) for (const st in IM.img[id][w]) { if (!keys.includes(st)) err.push('등록부 ' + id + ' ' + w + ' 화풍 열쇠 ' + st + ' 가 화풍 표에 없다'); for (const c in IM.img[id][w][st]) if (IM.img[id][w][st][c] !== `${id}_${w}_${st}_${c}.webp`) err.push('등록부 ' + id + ' ' + c + ' 파일 이름이 규칙과 다르다'); } } } }
 for (const w of warn) console.log('알림 ' + w);
 for (const e of err) console.log('오류 ' + e);
+/* 컷 정보 — 등록된 일상컷마다 도감 크게 보기의 한 줄이 있나(node tools/cut-info.cjs 가 쓴다) */
+{ let CI = {}; try { CI = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'cut-info.json'), 'utf8')).info || {}; } catch (e) {}
+  let IMJ = {}; try { IMJ = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'img.json'), 'utf8')).img || {}; } catch (e) {}
+  for (const id in IMJ) for (const w in IMJ[id]) for (const st in IMJ[id][w]) for (const c in IMJ[id][w][st]) if (/^casual\d+$/.test(c) && !CI[IMJ[id][w][st][c]]) err.push(id + ' ' + w + ' ' + c + ' 컷 정보가 없다 — node tools/cut-info.cjs');
+  for (const k in CI) for (const ch of D.characters) if (CI[k].includes(ch.source) || CI[k].includes(ch.hanzi)) err.push('컷 정보 ' + k + ' 에 원래 인물 이름이 보인다'); }
 console.log((err.length ? 'FAIL' : 'PASS') + ' 세력 ' + D.factions.length + ' · 무기 ' + D.weapons.length + ' · 가문 ' + D.families.length + ' · 인물 ' + D.characters.length + ' · 오류 ' + err.length + ' · 알림 ' + warn.length);
 process.exit(err.length ? 1 : 0);

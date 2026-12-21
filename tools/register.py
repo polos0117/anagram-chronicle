@@ -73,3 +73,4 @@ for png in args:
         R.setdefault('picked', {}).setdefault(i, {})[w] = {'design': rec.get('design') or 'ours1', **({'look': rec['look']} if rec.get('look') else {})}
     print('등록', name, os.path.getsize(dst) // 1024, 'KB')
 json.dump(R, open(os.path.join(ROOT, 'data', 'img.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1); open(os.path.join(ROOT, 'data', 'img.json'), 'a').write('\n')
+subprocess.run(['node', os.path.join(ROOT, 'tools', 'cut-info.cjs')], check=False)   # 도감 크게 보기의 일상컷 한 줄(data/cut-info.json) — 등록부와 같이 커밋한다

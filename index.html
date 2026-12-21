@@ -50,10 +50,19 @@ dl.facts{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:0 0 14p
 @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 table{border-collapse:collapse;width:100%;margin:10px 0 26px}th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{color:var(--dim);font-weight:400;font-size:.85rem}
 td b{color:var(--gold2);font-family:"Cormorant Garamond","Noto Serif KR",Georgia,serif;font-size:1.1rem}
+/* 크게 보기(2026-12-21 사용자 「크게보기 할때는 이미지랑 컷정보, 즐겨찾기, 양옆으로 넘기기버튼만 보이게 해줘」) — 그림 · 컷 정보 · 즐겨찾기 · 양옆 넘기기(와 닫기)만 */
+.zoom{background:none;border:0;padding:0;display:grid;place-items:center;width:100%;height:100%;min-height:0;cursor:zoom-in}.zoom img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+#big{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;padding:0;border:0;border-radius:0;background:#000;overflow:hidden}#big::backdrop{background:#000}
+#big .stage{position:absolute;inset:0;display:grid;place-items:center}#big .stage img{max-width:100%;max-height:100%;object-fit:contain;display:block;user-select:none;-webkit-user-drag:none}
+#big .bar{position:absolute;left:0;right:0;bottom:0;padding:26px 14px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(0,0,0,.82));display:flex;align-items:flex-end;gap:10px;pointer-events:none}
+#big .info{flex:1;min-width:0;color:#f1ead8;text-shadow:0 1px 3px #000}#big .info b{display:block;font:600 1.05rem/1.3 "Cormorant Garamond","Noto Serif KR",Georgia,serif;color:var(--gold2)}#big .info span{display:block;font-size:.86rem;line-height:1.4;overflow-wrap:anywhere}#big .info small{color:#b9b3a3;font-size:.75rem}
+#big .rb{pointer-events:auto;flex:none;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(0,0,0,.55);color:#fff;font-size:1.25rem;line-height:1}#big .rb[aria-pressed=true]{color:#ffd76a;border-color:#ffd76a}
+#big .vx{position:absolute;right:10px;top:calc(10px + env(safe-area-inset-top));z-index:2}#big .nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:64px;border:0;border-radius:10px;background:rgba(0,0,0,.42);color:#fff;font-size:1.6rem;z-index:2}#big .nav.p{left:6px}#big .nav.n{right:6px}#big .nav:disabled{opacity:0;pointer-events:none}
+#big .say{position:absolute;left:50%;top:14%;transform:translateX(-50%);background:rgba(0,0,0,.75);color:#fff;padding:6px 14px;border-radius:999px;font-size:.85rem;pointer-events:none;opacity:0;transition:opacity .2s}#big .say.on{opacity:1}
 .world h2{color:var(--gold2);margin:30px 0 4px}.note{color:var(--dim);font-size:.9rem}
 /* 좁은 화면(폴드5 접은 화면 344 · 펼친 화면 690 — 사용자 2026-12-21 「모바일(폴드5)에 맞게 수정해줘」): 인물 장은 화면을 꽉 채우고 한 줄로 흐른다 — 그림은 폭에 맞춰 통째로, 닫기 단추는 따라온다 */
 @media(max-width:820px){dialog{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;border:0;border-radius:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain}
-.sheet{display:block;height:auto}.sheet .left{min-width:0}.sheet .left .big{display:block;overflow:visible;text-align:center}.sheet .left .big img{width:auto;max-width:100%;height:auto;max-height:72dvh;margin:0 auto}
+.sheet{display:block;height:auto}.sheet .left{min-width:0}.sheet .left .big{display:block;overflow:visible;text-align:center}.sheet .left .big img{width:auto;max-width:100%;height:auto;max-height:72dvh;margin:0 auto}.zoom{display:block;height:auto}
 .sheet .left .big .seal{margin:40px auto;display:grid}.tabs{padding:8px 10px;gap:6px}.tabs button{padding:6px 14px;font-size:.9rem}.strip{padding:0 10px 10px;-webkit-overflow-scrolling:touch}.strip button{width:60px;height:60px}
 .sheet .right{overflow:visible;padding:16px 16px 40px}.sheet .right h2{font-size:1.5rem;overflow-wrap:anywhere}.x{position:fixed;right:10px;top:10px;width:40px;height:40px;background:rgba(0,0,0,.62)}
 .facts{grid-template-columns:4.6em minmax(0,1fr);gap:4px 10px}.facts dd,.blk p,.secret li{overflow-wrap:anywhere}.btn{padding:9px 16px}
@@ -70,13 +79,15 @@ td b{color:var(--gold2);font-family:"Cormorant Garamond","Noto Serif KR",Georgia
 </header>
 <main id="app"><p class="note">불러오는 중…</p></main>
 <dialog id="dlg"></dialog>
+<dialog id="big" aria-label="크게 보기"></dialog>
+<script src="lib/favorites.js?v=1"></script>
 <script>
 /* 도감 화면 — data/*.json 을 읽어 그린다. 원래 인물은 「이름의 비밀」 을 열기 전까지 어디에도 내보이지 않는다(사용자 2026-12-21 「원래 인물은 숨기고」). */
 'use strict';
 const IMG = ['../anagram-chronicle-img/img/', 'https://polos0117.github.io/anagram-chronicle-img/img/', 'https://raw.githubusercontent.com/polos0117/anagram-chronicle-img/main/img/'];
 const $ = (s, r = document) => r.querySelector(s), esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const S = { view: 'codex', world: 'fantasy', open: JSON.parse(localStorage.getItem('ac-open') || '{}'), worldSecret: false };
-let D, IM, LK, ST, BY = {}, RX;
+let D, IM, LK, ST, BY = {}, RX, CI = {};   /* CI — 일상컷 한 줄 정보(data/cut-info.json, 없으면 빈 채로) */
 /* 글 속 원본 이름을 그 세계의 이름으로 — 능력 · 관계 · 연표 글은 원본 이름으로 적혀 있다 */
 const tr = t => String(t || '').replace(RX, m => S.world === 'mecha' ? BY[m].mecha : BY[m].given);
 function imgTag(file, alt, thumb) { if (!file) return ''; const p = (thumb ? 'thumb/' : '') + file; return `<img alt="${esc(alt)}" loading="lazy" src="${IMG[0] + p}" data-p="${esc(p)}" data-i="0" onerror="nextSrc(this)">`; }
@@ -111,7 +122,7 @@ function sheet(c, cut, ed) {
   const cas = p ? Object.keys(p).filter(k => /^casual\d+$/.test(k)).sort((a, b) => a.slice(6) - b.slice(6)) : [], casName = k => k === 'casual90' ? '직업컷' : '일상 ' + k.slice(6);
   const look = (((LK.looks[c.id] || {})[S.world]) || {}).ko || {}, rel = D.relations.filter(r => r.a === c.source || r.b === c.source);
   $('#dlg').style.setProperty('--acc', `var(--${f.key})`);
-  $('#dlg').innerHTML = `<button class="x" data-act="close" aria-label="닫기">✕</button><div class="sheet"><div class="left"><div class="big">${p && p[cut] ? imgTag(p[cut], nameOf(c)) : `<span class="seal" style="width:160px;height:160px;font-size:3.6rem">${esc(c.initials.replace(/\./g, ''))}</span>`}</div>
+  $('#dlg').innerHTML = `<button class="x" data-act="close" aria-label="닫기">✕</button><div class="sheet"><div class="left"><div class="big">${p && p[cut] ? `<button class="zoom" data-act="zoom" aria-label="크게 보기">${imgTag(p[cut], nameOf(c))}</button>` : `<span class="seal" style="width:160px;height:160px;font-size:3.6rem">${esc(c.initials.replace(/\./g, ''))}</span>`}</div>
     ${p ? `<div class="tabs">${cuts.filter(([k]) => p[k]).map(([k, t]) => `<button data-cut="${k}" aria-pressed="${k === cut}">${t}</button>`).join('')}${ps.length > 1 ? ps.map(x => `<button data-ed="${x.key}" aria-pressed="${x.key === p.key}">${x.key === ST.models[ST.models.default].style_key ? '기본 판' : '다른 판'}</button>`).join('') : ''}</div>${cas.length ? `<div class="strip"><span class="lab">일상컷 ${cas.length}</span>${cas.map(k => `<button data-cut="${k}" aria-pressed="${k === cut}" title="${casName(k)}" aria-label="${casName(k)}">${imgTag(p[k], nameOf(c) + ' ' + casName(k), true)}<span class="n">${k === 'casual90' ? '직' : k.slice(6)}</span></button>`).join('')}</div>` : ''}` : `<div class="tabs"><span class="note">${mecha ? '메카 그림은 아직 없다' : '그림은 아직 없다'}</span></div>`}</div>
     <div class="right"><h2>${esc(nameOf(c))}</h2><div class="sub">${esc(koOf(c))} · 인장 ${esc(c.initials)}${mecha ? ' · 판타지 이름 ' + esc(c.fantasy) : ' · 메카 호출명 ' + esc(c.mecha)}</div>
     <dl class="facts"><dt>${mecha ? '병과' : '클래스'}</dt><dd>${esc(mecha ? RL.mecha + ' (' + RL.ko + ')' : c.class + ' (' + RL.ko + ')')}</dd>
@@ -137,8 +148,34 @@ function worldView() {   /* 비밀 칸은 닫혀 있을 때 문서에 아예 넣
   <h2>역사</h2><table><tr><th></th><th>사건</th><th>무슨 일이었나</th><th>얽힌 이</th>${X(1, '원본')}</tr>${D.history.map(h => `<tr><td>${h.n}</td><td><b>${esc(tr(h.name))}</b></td><td>${esc(tr(S.world === 'mecha' ? h.mecha : h.fantasy))}</td><td>${h.who.filter(w => BY[w]).map(w => `<a href="#${BY[w].id}">${esc(nameOf(BY[w]))}</a>`).join(' · ')}</td>${X(0, () => `${esc(h.source)}`)}</tr>`).join('')}</table></div>`;
 }
 function render() { $('#app').innerHTML = S.view === 'world' ? worldView() : codex(); for (const b of document.querySelectorAll('#view button')) b.setAttribute('aria-pressed', b.dataset.v === S.view); for (const b of document.querySelectorAll('#world button')) b.setAttribute('aria-pressed', b.dataset.w === S.world); }
+/* 크게 보기 — 그 인물 · 세계 · 판의 컷을 차례로(대표 → 능력 → 궁극기 → 일상 1 … → 직업컷) */
+const FAV = window.AtelierFavorites, ABS = 'https://polos0117.github.io/anagram-chronicle-img/img/';
+const cutList = p => ['main', 'ability', 'ultimate'].filter(k => p[k]).concat(Object.keys(p).filter(k => /^casual\d+$/.test(k)).sort((a, b) => a.slice(6) - b.slice(6)));
+const cutTitle = (c, k) => { const m = S.world === 'mecha'; return k === 'main' ? '대표' : k === 'ability' ? (m ? '고유 시스템' : '능력') : k === 'ultimate' ? (m ? '오버드라이브' : '궁극기') : k === 'casual90' ? '직업컷' : '일상 ' + k.slice(6); };
+const cutNote = (c, p, k) => k === 'main' ? (S.world === 'mecha' ? by(D.roles)[c.role].mecha : c.class) : k === 'ability' ? c.ability.name : k === 'ultimate' ? c.ultimate.name : (CI[p[k]] || '');
+function view(c, cut, ed) {
+  const ps = pics(c), p = ps.find(x => x.key === ed) || ps[0]; if (!p) return; const L = cutList(p), i = Math.max(0, L.indexOf(cut)), k = L[i], V = $('#big'), on = FAV && FAV.has('anagram', p[k]);
+  V.dataset.id = c.id; V.dataset.cut = k; V.dataset.ed = p.key;
+  V.innerHTML = `<div class="stage">${imgTag(p[k], nameOf(c) + ' ' + cutTitle(c, k))}</div><button class="rb vx" data-act="vclose" aria-label="닫기">✕</button>
+    <button class="nav p" data-vnav="-1" aria-label="앞 그림" ${i ? '' : 'disabled'}>‹</button><button class="nav n" data-vnav="1" aria-label="다음 그림" ${i < L.length - 1 ? '' : 'disabled'}>›</button>
+    <div class="bar"><div class="info"><b>${esc(nameOf(c))} · ${esc(cutTitle(c, k))}</b><span>${esc(cutNote(c, p, k))}</span><small>${i + 1} / ${L.length}${ps.length > 1 ? ' · ' + (p.key === ST.models[ST.models.default].style_key ? '기본 판' : '다른 판') : ''}</small></div>
+    <button class="rb" data-act="fav" aria-pressed="${on ? 'true' : 'false'}" aria-label="즐겨찾기">${on ? '★' : '☆'}</button></div><div class="say" role="status"></div>`;
+  if (!V.open) V.showModal();
+}
+const vcur = () => { const V = $('#big'); return [D.characters.find(x => x.id === V.dataset.id), V.dataset.cut, V.dataset.ed]; };
+function vnav(d) { const [c, cut, ed] = vcur(), p = pics(c).find(x => x.key === ed), L = cutList(p), j = L.indexOf(cut) + d; if (j >= 0 && j < L.length) view(c, L[j], ed); }
+function vfav() { const [c, cut, ed] = vcur(), p = pics(c).find(x => x.key === ed), say = $('#big .say'), had = FAV && FAV.has('anagram', p[cut]);
+  const on = FAV ? FAV.toggle({ a: 'anagram', key: c.id, file: p[cut], title: nameOf(c), sub: cutTitle(c, cut), thumb: ABS + 'thumb/' + p[cut], full: ABS + p[cut], link: '/anagram-chronicle/#' + [c.id, S.world, cut, ed].join('/') }) : false;
+  const b = $('#big [data-act="fav"]'); b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.textContent = on ? '★' : '☆';
+  say.textContent = on ? '즐겨찾기에 담았다' : had ? '즐겨찾기에서 뺐다' : ((FAV && FAV.message && FAV.message()) || '담지 못했다 — 저장이 막혀 있다'); say.classList.add('on'); clearTimeout(vfav.t); vfav.t = setTimeout(() => say.classList.remove('on'), 1400); }
+$('#big').addEventListener('close', () => { const [c, cut, ed] = vcur(); if (c && $('#dlg').open) sheet(c, cut, ed); });
+$('#big').addEventListener('keydown', e => { if (e.key === 'ArrowLeft') vnav(-1); else if (e.key === 'ArrowRight') vnav(1); });
+{ let x0 = null, y0 = 0; $('#big').addEventListener('touchstart', e => { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; y0 = e.touches[0].clientY; }, { passive: true });
+  $('#big').addEventListener('touchend', e => { if (x0 == null) return; const t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0; x0 = null; if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.5) vnav(dx < 0 ? 1 : -1); }, { passive: true }); }
 const openId = id => { const c = D.characters.find(x => x.id === id); if (c) sheet(c, 'main'); };
 document.addEventListener('click', e => { const t = e.target.closest('button,a'); if (!t) return; const dlg = $('#dlg'), cur = () => D.characters.find(x => x.id === dlg.dataset.id);
+  if (t.dataset.vnav) return vnav(+t.dataset.vnav); if (t.dataset.act === 'vclose') { const [c, cut, ed] = vcur(); $('#big').close(); if (c && dlg.open) sheet(c, cut, ed); return; } if (t.dataset.act === 'fav') return vfav();
+  if (t.dataset.act === 'zoom') return view(cur(), dlg.dataset.cut, dlg.dataset.ed);
   if (t.dataset.v) { S.view = t.dataset.v; render(); } else if (t.dataset.w) { S.world = t.dataset.w; render(); if (dlg.open) sheet(cur(), dlg.dataset.cut); }
   else if (t.dataset.id) openId(t.dataset.id); else if (t.dataset.cut) sheet(cur(), t.dataset.cut, dlg.dataset.ed); else if (t.dataset.ed) sheet(cur(), dlg.dataset.cut, t.dataset.ed);
   else if (t.dataset.act === 'close') dlg.close(); else if (t.dataset.act === 'wsecret') { S.worldSecret = !S.worldSecret; render(); }
@@ -147,7 +184,11 @@ document.addEventListener('click', e => { const t = e.target.closest('button,a')
 $('#dlg').addEventListener('close', () => history.replaceState(null, '', location.pathname + location.search));
 $('#dlg').addEventListener('click', e => { if (e.target === $('#dlg')) $('#dlg').close(); });
 Promise.all(['characters', 'img', 'looks', 'style'].map(n => fetch('data/' + n + '.json').then(r => r.json()))).then(([d, im, lk, st]) => { D = d; IM = im; LK = lk; ST = st;
-  for (const c of D.characters) BY[c.source] = c; RX = new RegExp(Object.keys(BY).sort((a, b) => b.length - a.length).join('|'), 'g'); render(); if (location.hash.length > 1) openId(location.hash.slice(1)); })
+  for (const c of D.characters) BY[c.source] = c; RX = new RegExp(Object.keys(BY).sort((a, b) => b.length - a.length).join('|'), 'g'); render();
+  fetch('data/cut-info.json').then(r => r.ok ? r.json() : {}).then(j => { CI = j.info || {}; }).catch(() => {});
+  /* 주소 #<열쇠> 또는 즐겨찾기가 여는 #<열쇠>/<세계>/<컷>/<판> */
+  if (location.hash.length > 1) { const [id, w, cut, ed] = decodeURIComponent(location.hash.slice(1)).split('/'), c = D.characters.find(x => x.id === id);
+    if (c && (w === 'fantasy' || w === 'mecha')) { S.world = w; render(); sheet(c, cut || 'main', ed); if (cut) view(c, cut, ed); } else if (c) openId(id); } })
   .catch(e => { $('#app').innerHTML = '<p class="note">표를 못 읽었다 — 웹 서버로 열어야 한다(파일을 바로 열면 안 된다): ' + esc(e.message) + '</p>'; });
 </script>
 </body>

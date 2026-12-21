@@ -21,9 +21,20 @@ const srv = http.createServer((q, s) => { const f = path.join(ROOT, decodeURICom
   await hidden('첫 화면');
   await p.locator('.card[data-id="layadrel"]').click(); await p.waitForSelector('dialog[open] .strip');
   assert.deepStrictEqual(await p.locator('.strip button').evaluateAll(b => b.map(x => x.dataset.cut)), Object.keys(slot).filter(k => /^casual\d+$/.test(k)).sort((x, y) => x.slice(6) - y.slice(6)), '일상컷 줄 — 번호 순 · 90 번이 끝');
-  await p.locator('.strip [data-cut="casual90"]').click(); assert.strictEqual(await p.locator('dialog').getAttribute('data-cut'), 'casual90', '일상컷 고르기');
+  await p.locator('.strip [data-cut="casual90"]').click(); assert.strictEqual(await p.locator('dialog#dlg').getAttribute('data-cut'), 'casual90', '일상컷 고르기');
   assert.strictEqual(await p.locator('.strip [data-cut="casual90"]').getAttribute('aria-pressed'), 'true'); assert.strictEqual(await p.locator('.strip [data-cut="casual90"]').getAttribute('title'), '직업컷');
-  await p.locator('.tabs [data-cut="main"]').click(); assert.strictEqual(await p.locator('dialog').getAttribute('data-cut'), 'main', '대표로 돌아오기'); await hidden('일상컷 줄');
+  /* 크게 보기 — 그림 · 컷 정보 · 즐겨찾기 · 양옆 넘기기(와 닫기)만 */
+  await p.locator('.zoom').click(); await p.waitForSelector('#big[open]');
+  assert.deepStrictEqual(await p.locator('#big button').evaluateAll(b => b.map(x => x.dataset.act || 'nav' + x.dataset.vnav)), ['vclose', 'nav-1', 'nav1', 'fav'], '크게 보기 단추');
+  assert.strictEqual(await p.locator('#big h2, #big .facts, #big .tabs, #big .strip').count(), 0, '크게 보기엔 설정 · 단추 줄이 없다');
+  assert((await p.locator('#big .info b').innerText()).includes('직업컷'), '컷 정보'); assert.strictEqual(await p.locator('#big .nav.n').isDisabled(), true, '마지막 그림에선 다음 단추가 없다');
+  await p.locator('#big .nav.p').click(); assert.notStrictEqual(await p.locator('#big').getAttribute('data-cut'), 'casual90', '앞 그림으로');
+  const cutNow = await p.locator('#big').getAttribute('data-cut');
+  await p.locator('#big [data-act="fav"]').click(); assert.strictEqual(await p.locator('#big [data-act="fav"]').getAttribute('aria-pressed'), 'true', '즐겨찾기 담기');
+  const favs = await p.evaluate(() => JSON.parse(localStorage.getItem('atelier_favorites_v1') || '[]')); assert.strictEqual(favs.length, 1); assert.strictEqual(favs[0].a, 'anagram'); assert(favs[0].link.endsWith('#layadrel/fantasy/' + cutNow + '/' + KEY), '즐겨찾기 주소');
+  await p.locator('#big [data-act="fav"]').click(); assert.strictEqual(await p.evaluate(() => JSON.parse(localStorage.getItem('atelier_favorites_v1') || '[]').length), 0, '즐겨찾기 빼기'); await hidden('크게 보기');
+  await p.locator('#big [data-act="vclose"]').click(); assert.strictEqual(await p.locator('dialog#dlg').getAttribute('data-cut'), cutNow, '닫으면 인물 장이 보던 그림으로');
+  await p.locator('.tabs [data-cut="main"]').click(); assert.strictEqual(await p.locator('dialog#dlg').getAttribute('data-cut'), 'main', '대표로 돌아오기'); await hidden('일상컷 줄');
   await p.locator('[data-act="close"]').click();
   await p.locator('.card[data-id="gwin"]').click(); await p.waitForSelector('dialog[open] h2');
   assert.strictEqual(await p.locator('dialog h2').innerText(), 'Gwin Dorwier'); await hidden('인물 장');
@@ -37,5 +48,5 @@ const srv = http.createServer((q, s) => { const f = path.join(ROOT, decodeURICom
   assert.strictEqual(await p.locator('.world tr').count() > 40, true, '세계 표');
   await p.locator('[data-act="wsecret"]').click(); assert((await p.locator('.world').innerText()).includes('TOWERING'), '세계 이름의 비밀');
   assert.deepStrictEqual(errs, [], '화면 오류');
-  await b.close(); srv.close(); console.log('PASS 도감 화면: 카드 ' + D.characters.length + ' · 숨김 · 일상컷 줄 · 인물 장 · 이름의 비밀 네 겹 · 세계 · 메카');
+  await b.close(); srv.close(); console.log('PASS 도감 화면: 카드 ' + D.characters.length + ' · 숨김 · 일상컷 줄 · 크게 보기 · 인물 장 · 이름의 비밀 네 겹 · 세계 · 메카');
 })().catch(e => { console.error('FAIL', e.message); process.exit(1); });
