@@ -107,7 +107,7 @@ function sheet(c, cut, ed) {
     <dl class="facts"><dt>${mecha ? '병과' : '클래스'}</dt><dd>${esc(mecha ? RL.mecha + ' (' + RL.ko + ')' : c.class + ' (' + RL.ko + ')')}</dd>
       <dt>세력</dt><dd>${esc(f.title.replace(/\s*\(.*$/, ''))}</dd><dt>본적 · 종족</dt><dd>${esc(RG.name)} (${esc(RG.ko)}) · ${esc(RC.name || '')} ${esc(RC.ko)}${mecha ? ' — ' + esc(RC.mecha) : ''}</dd>
       <dt>결</dt><dd>${c.elements.map(e => esc(EL[e].ko) + ' <span class="note">' + esc(mecha ? EL[e].mecha : EL[e].fantasy) + '</span>').join(' · ')}</dd>
-      ${c.epithet ? `<dt>${mecha ? '개발 프로젝트명' : '이명'}</dt><dd>${esc(c.epithet.name)} (${esc(c.epithet.ko)})</dd>` : ''}${look['한 줄'] && !mecha ? `<dt>모습</dt><dd>${esc(look['한 줄'])}</dd>` : ''}</dl>
+      ${c.epithet ? `<dt>${mecha ? '개발 프로젝트명' : '이명'}</dt><dd>${esc(c.epithet.name)} (${esc(c.epithet.ko)})</dd>` : ''}${look['한 줄'] ? `<dt>모습</dt><dd>${esc(look['한 줄'])}</dd>` : ''}</dl>
     <div class="blk"><h3>${esc(F.name)} 가문</h3><p class="motto">${esc(F.motto)}</p><p>${esc(F.motto_ko)}</p></div>
     ${W ? `<div class="blk"><h3>${esc(W.name)} <span class="note">${esc(W.ko)} · ${esc(W.kind)}</span></h3><p>${esc(tr(mecha ? W.mecha : W.fantasy))}</p></div>` : ''}
     <div class="blk"><h3>${esc(c.ability.name)}</h3><p><span class="lab">${mecha ? '고유 시스템' : '고유 마법'}</span>${esc(tr(mecha ? c.ability.mecha : c.ability.fantasy))}</p></div>

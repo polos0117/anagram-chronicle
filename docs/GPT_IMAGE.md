@@ -10,6 +10,8 @@ git clone https://github.com/polos0117/anagram-chronicle-img.git   # 옆에(../a
 cd anagram-chronicle
 node tools/pack.cjs build <인물>          # 원본 이름(관우) · 판타지 이름(Gwin) · 열쇠(gwin) 어느 것이든
 ```
+**메카 세계**는 모든 명령에 `--world mecha` 를 붙이고(`pack.cjs build · check` · `register.py`), 아래 파일 이름의 `fantasy` 자리가 `mecha` 가 된다. 메카 GPT 설계 둘은 꼴(A · B · C — 주문 글에 적혀 있다)을 서로 다르게 고른다.
+
 `pack/<열쇠>/` (커밋하지 않는다): `fantasy-prompt.txt`(우리 1안) · `fantasy-prompt2.txt`(우리 2안) · `fantasy-free.txt`(GPT 설계 주문) · `fantasy-ability-prompt.txt` · `fantasy-ultimate-prompt.txt` · `INDEX.md`.
 INDEX 의 「고른 대표」 가 이미 있으면 대표는 다시 그리지 않는다(사람이 바꾸라고 한 것만) — 4로 간다.
 

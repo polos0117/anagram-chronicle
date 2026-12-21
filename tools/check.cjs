@@ -90,7 +90,19 @@ for (const c of D.characters) {
 /* 외형 설계(data/looks.json) — 있는 인물만: 열쇠가 인물 표에 있나 · 글 칸이 다 있나 */
 { let LK = null; try { LK = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'looks.json'), 'utf8')); } catch (e) {}
   if (LK) { for (const c of D.characters) if (!LK.looks[c.id] || !LK.looks[c.id].fantasy) err.push(c.source + ' 판타지 외형 설계가 없다'); for (const c of D.characters) if (c.race === 'beastkin' && !(LK.beast || {})[c.id]) err.push(c.source + ' 수인인데 짐승이 안 정해졌다'); for (const c of D.characters) { const al = (((LK.looks[c.id] || {}).fantasy || {}).alt || {}).en; if (!al) err.push(c.source + ' 판타지 2안(alt)이 없다'); else for (const k of ['person', 'hair', 'costume', 'colours', 'exposure', 'scene', 'pose', 'light', 'expression']) if (!al[k]) err.push(c.source + ' 2안 en.' + k + ' 가 없다'); }
-    for (const c of D.characters) for (const k of ['ability', 'ultimate']) if (!(((LK.looks[c.id] || {}).fantasy || {}).cuts || {})[k]) err.push(c.source + ' 판타지 ' + k + ' 컷의 장면 글이 없다'); }
+    for (const c of D.characters) for (const k of ['ability', 'ultimate']) if (!(((LK.looks[c.id] || {}).fantasy || {}).cuts || {})[k]) err.push(c.source + ' 판타지 ' + k + ' 컷의 장면 글이 없다');
+    /* 메카 — 있으면 본다(2026-12-21): 칸 · 2안 · 장면 글 · 꼴 셋(A · B · C)이 1안 · 2안에 고르게, 한 인물의 두 안은 다른 꼴 */
+    const MK = D.characters.filter(c => (LK.looks[c.id] || {}).mecha), fr = { 1: {}, 2: {} };
+    for (const c of MK) { const X = LK.looks[c.id].mecha, al = X.alt || {};
+      for (const k of ['person', 'hair', 'race_mark', 'costume', 'colours', 'weapon', 'pose', 'scene', 'light', 'expression', 'exposure']) if (!(X.en || {})[k]) err.push(c.source + ' 메카 en.' + k + ' 가 없다');
+      for (const k of ['person', 'hair', 'costume', 'colours', 'exposure', 'scene', 'pose', 'light', 'expression']) if (!(al.en || {})[k]) err.push(c.source + ' 메카 2안 en.' + k + ' 가 없다');
+      if (!X.who || !X.ko || !al.ko) err.push(c.source + ' 메카 who · ko 가 없다');
+      for (const k of ['ability', 'ultimate']) for (const f of ['ko', 'scene', 'pose', 'light', 'expression']) if (!((X.cuts || {})[k] || {})[f]) err.push(c.source + ' 메카 ' + k + ' 컷 ' + f + ' 가 없다');
+      if (!/^[ABC]$/.test(X.frame || '') || !/^[ABC]$/.test(al.frame || '') || X.frame === al.frame) err.push(c.source + ' 메카 꼴(frame)이 없거나 두 안이 같다');
+      fr[1][X.frame] = (fr[1][X.frame] || 0) + 1; fr[2][al.frame] = (fr[2][al.frame] || 0) + 1;
+      for (const e of [X.en, al.en]) for (const k in (e || {})) { const m = /\b(girl|child|children|teen|teenage|kid|young|muscular|chinese|japanese|korean|asian|pagoda|kimono|hanfu|blood|wound|scar|scales)\b/i.exec(e[k]); if (m) err.push(c.source + ' 메카 ' + k + ' 에 쓰지 않는 낱말: ' + m[0]); } }
+    if (MK.length && MK.length !== D.characters.length) warn.push('메카 외형 설계가 ' + MK.length + '명만 있다');
+    if (MK.length === D.characters.length) for (const n of [1, 2]) { const v = 'ABC'.split('').map(k => fr[n][k] || 0); if (Math.max(...v) - Math.min(...v) > 2) err.push('메카 ' + n + '안의 꼴이 고르지 않다: A ' + v[0] + ' · B ' + v[1] + ' · C ' + v[2]); } }
   if (LK) for (const id in LK.looks) { if (!D.characters.some(c => c.id === id)) err.push('외형 ' + id + ' 가 인물 표에 없다');
     for (const w in LK.looks[id]) for (const k of ['person', 'hair', 'race_mark', 'costume', 'colours', 'weapon', 'pose', 'scene', 'light', 'expression']) if (!((LK.looks[id][w].en || {})[k])) err.push('외형 ' + id + ' ' + w + ' en.' + k + ' 가 없다'); } }
 /* 그림 등록부(data/img.json) — 열쇠가 인물 표 · 화풍 표에 있나 */

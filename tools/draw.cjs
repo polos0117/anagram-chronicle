@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* 그림 그리기(OpenAI 그림 API) — 그리기는 사용자가 인물 · 세계 · 컷 · 장 수를 말했을 때만(크레딧).
-   node tools/draw.cjs <인물 열쇠> <fantasy> <main|ability|ultimate> --out <폴더> [--model 26|25] [--ref <대표 그림>] [--n 1]
+   node tools/draw.cjs <인물 열쇠> <fantasy|mecha> <main|ability|ultimate> --out <폴더> [--model 26|25] [--ref <대표 그림>] [--n 1]
    대표(main)를 다시 그릴 때 --ref 로 앞 대표를 주면 같은 사람으로 그린다.
    기본 모델은 data/style.json models.default(2.6). ability · ultimate 는 대표 그림이 참고 그림 — --ref 가 없으면 --out 폴더의 같은 판 대표(png), 그것도 없으면 그림 저장소에 등록된 대표.
    그림(png)과 기록(json — 지시문 · 모델 · 화풍 열쇠 · 컷)을 --out 에 쓴다. 올리기 · 등록은 tools/register.py.

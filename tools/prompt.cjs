@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* 그림 지시문 짓기 — 외형 설계(data/looks.json) + 화풍(data/style.json)으로.
-   node tools/prompt.cjs <인물 열쇠> [fantasy] [main|ability|ultimate] [--design ours1|ours2]
+   node tools/prompt.cjs <인물 열쇠> [fantasy|mecha] [main|ability|ultimate] [--design ours1|ours2]
    대표(main)는 안마다 하나 — ours1(1안 · looks 의 en) · ours2(2안 · looks 의 alt.en) · GPT 설계(tools/pack.cjs 의 주문 틀을 GPT 가 채운 것).
    능력 · 궁극기는 **고른 대표의 안**으로 짓는다(data/img.json picked — 없으면 1안) — 고른 대표 그림을 참고 그림으로 넣어 같은 사람으로 그린다(docs/RULES.md 7절). */
 'use strict';
@@ -17,8 +17,9 @@ function lookOf(id, world, design) {
 function compose(X, L, cut, world) {
   const ST = R('style.json'), c = cut === 'main' ? null : (X.cuts || {})[cut];
   if (cut !== 'main' && !c) throw new Error('컷 ' + cut + ' 의 장면 글이 없다(looks.json ' + world + '.cuts)');
-  const head = `A full-body character image, vertical 2:3 (1024×1536): an original high-fantasy heroine, an adult woman — ${X.who}.${ST.lead ? ' ' + ST.lead : ''}`
-    + (c ? '\nThe attached image shows this same woman. Keep her exactly: the same face, hair, ears and other marks of her people, the same costume, colours and signature gear. Only the scene, pose, light and expression below are new.' : '');
+  const M = world === 'mecha';   /* 메카 — 기계 장갑을 입은 사람(로봇이 아니다). 꼴 셋(A 가벼운 장갑 · B 전신 강화복 · C 슈트 + 외골격)은 costume 글에 들어 있다 */
+  const head = `A full-body character image, vertical 2:3 (1024×1536): ${M ? 'an original science-fiction mecha heroine, an adult woman wearing machine armour (a person, not a robot)' : 'an original high-fantasy heroine, an adult woman'} — ${X.who}.${ST.lead ? ' ' + ST.lead : ''}`
+    + (c ? '\nThe attached image shows this same woman. Keep her exactly: the same face, hair, ears and other marks of her people, the same ' + (M ? 'machine armour' : 'costume') + ', colours and signature gear. Only the scene, pose, light and expression below are new.' : '');
   return `${head}
 
 1. STYLE
@@ -32,9 +33,9 @@ Her people: ${L.race_mark}; her face is fully human.
 Expression: ${c ? c.expression : L.expression}.
 Anatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers${ST.anatomy ? '; ' + ST.anatomy : ''}.
 
-3. COSTUME AND EQUIPMENT — HIGH FANTASY
-Costume: ${L.costume}.
-${ST.ornament}
+3. ${M ? 'MACHINE ARMOUR AND EQUIPMENT — MECHA SCIENCE FICTION' : 'COSTUME AND EQUIPMENT — HIGH FANTASY'}
+${M ? 'Armour' : 'Costume'}: ${L.costume}.
+${M ? ST.finish_mecha : ST.ornament}
 Colours: ${L.colours}.
 Signature gear: ${L.weapon}. Full scale: each object whole, drawn once.
 Exposure (bold): ${L.exposure}
@@ -46,7 +47,7 @@ Light: ${c ? c.light : L.light}; a clear rim of light along her hair, shoulders 
 Composition: her whole figure from the top of her head, ears or headpiece to both feet inside the frame with clear margins, about ${c ? 'two-thirds' : 'four-fifths'} of the image height, the figure sharp and the background softer; camera slightly below chest height with natural perspective.
 
 5. CONSTRAINTS
-${c ? ST.constraints.fantasy.replace('One figure only — no second character or creature.', 'One main figure only — any other people are small, distant background figures or silhouettes without detail; any animal or mount appears only as a shape of light or shadow, never a real creature.') : ST.constraints.fantasy}
+${M ? (c ? ST.constraints.mecha.replace('One figure only — no second character, no giant robot or creature.', 'One main figure only — any other people are small, distant armoured figures or silhouettes without detail; no giant robot or creature.') : ST.constraints.mecha) : c ? ST.constraints.fantasy.replace('One figure only — no second character or creature.', 'One main figure only — any other people are small, distant background figures or silhouettes without detail; any animal or mount appears only as a shape of light or shadow, never a real creature.') : ST.constraints.fantasy}
 Avoid: ${ST.avoid}`;
 }
 function build(id, world = 'fantasy', cut = 'main', opt = {}) { const { X, L } = lookOf(id, world, opt.design); return compose(X, L, cut, world); }
@@ -62,5 +63,5 @@ function slotsOf(id, world, text) {
 }
 module.exports = { build, template, slotsOf, lookOf, SLOTS };
 if (require.main === module) { const a = process.argv.slice(2), di = a.indexOf('--design'), design = di >= 0 ? a.splice(di, 2)[1] : undefined, [id, world, cut] = a;
-  if (!id) { console.error('node tools/prompt.cjs <인물 열쇠> [fantasy] [main|ability|ultimate] [--design ours1|ours2]'); process.exit(2); }
+  if (!id) { console.error('node tools/prompt.cjs <인물 열쇠> [fantasy|mecha] [main|ability|ultimate] [--design ours1|ours2]'); process.exit(2); }
   process.stdout.write(build(id, world || 'fantasy', cut || 'main', { design }) + '\n'); }

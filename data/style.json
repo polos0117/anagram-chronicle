@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "note": "화풍 — 한국형 글로시 게임 일러스트 + 피부 광택(사용자 2026-12-21 「응 이 조합으로 바꿔줘」). 포켓몬 공방의 옛 화풍 glossy_kr_game 글에 원소 공방 화풍(anime_25d_paint)의 피부 광택 줄을 더한 것. 앞서 정했던 반실사 유화는 history 에. light 가 비어 있으면 인물 설계의 빛 글을 쓴다. ornament — 「의상이 너무 밋밋한거 같네. 갑옷 장식등을 화려하게」: 모든 인물의 옷 글 뒤에 붙는 장식 줄. 시험 그림은 올리지 않았다. models — 그림 모델 판(사용자 2026-12-21 「기본은 2.6으로 하고,2.5도 등록할 수 있게 해줘」): 화풍 글은 같고 그림 이름의 화풍 열쇠만 다르다(kr_game_gloss · kr_game_gloss_25) — 한 인물 · 세계 · 컷에 두 판이 나란히 등록된다.",
  "key": "kr_game_gloss",
  "recipe": null,
@@ -10,7 +10,9 @@
  "avoid": "flat single-tone cel shading, photographic appearance, plastic 3D-render finish, corset, modern material, machinery.",
  "constraints": {
   "fantasy": "One figure only — no second character or creature. No captions, floating or frame text, no logo, watermark, speech bubble or frame border; no readable words anywhere. A Western medieval high-fantasy setting and dress only — stone castles, Romanesque or Gothic architecture, plate, mail, gowns and mantles — with no Chinese or East Asian architecture, tiled pagoda roofs, robes, sashes or hanzi.",
-  "note": "관우를 그려 보니 초록 겉옷 · 초승달 대도 · 관문 성벽이 모여 중국풍 누각과 옷이 나왔다 — 이름의 비밀을 열어야 원래 인물이 드러나야 하므로 판타지는 서양 중세로 못박는다(삼국 공방 판타지와 같은 줄)."
+  "note": "관우를 그려 보니 초록 겉옷 · 초승달 대도 · 관문 성벽이 모여 중국풍 누각과 옷이 나왔다 — 이름의 비밀을 열어야 원래 인물이 드러나야 하므로 판타지는 서양 중세로 못박는다(삼국 공방 판타지와 같은 줄).",
+  "mecha": "One figure only — no second character, no giant robot or creature. No captions, floating or frame text, no logo, watermark, speech bubble or frame border; no readable words, letters or numbers anywhere. A science-fiction setting and machinery only — no medieval or fantasy dress, and no Chinese or East Asian architecture, robes, sashes or hanzi.",
+  "note_mecha": "2026-12-21 메카 세계 — 유비 미감 시험 세 꼴(A 가벼운 장갑 · B 전신 강화복 · C 파일럿 슈트 + 외골격 프레임)을 서른네 명의 1안 · 2안에 고르게 나눈다(사용자 「세가지를 전체 케릭터의 1,2안에 고르게 분포시켜주면 될거 같은데」). 꼴은 looks 의 mecha.frame · mecha.alt.frame."
  },
  "ornament": "Ornament: richly decorated — engraved and gilded armour edges, filigree, raised scrollwork, embroidery in metal thread, set gemstones, fine chains and tassels; every piece of armour and cloth carries crafted detail, ornate rather than plain, while the overall silhouette stays clear.",
  "history": [
@@ -39,5 +41,6 @@
    "style_key": "kr_game_gloss_25",
    "ko": "2.5"
   }
- }
+ },
+ "finish_mecha": "Finish: crisp hard-surface detail — panel lines, vents, small warning stripes without letters, glowing status lights, enamel paint with fine chips and polished metal edges; richly detailed rather than plain, the overall silhouette clear."
 }
