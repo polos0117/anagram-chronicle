@@ -1,6 +1,6 @@
 {
- "version": 4,
- "note": "외형 설계 — 그림에 쓰는 글(en)과 사람이 읽는 요약(ko). 2026-12-21 화풍 시험용 네 명의 판타지 대표부터(사용자 「외형 설계 써줘」). 두 세계의 외형은 다른 사람으로 쓴다(docs/RULES.md 7절). 설정에서 끌어오는 것: 종족 표지(races) · 결의 색과 무늬(elements) · 세력 색 · 무기(weapons) · 클래스. 모두 성인 여성, 얼굴은 사람. 노출은 다른 공방처럼 과감하게(사용자 2026-12-21 「노출은 다른 공방처럼 과감하게 하고」) — exposure 칸: 옷이 설계로 살을 드러내되 은밀한 부위는 가린다. 2026-12-21 서른네 명 판타지 대표 모두 — who(지시문 첫 줄의 구절) · beast(수인 열 명의 짐승). 능력 · 궁극기 컷의 장면 글은 인물마다 fantasy.cuts(ability · ultimate — scene · pose · light · expression)에 — 대표 그림을 참고 그림으로 넣어 같은 사람으로 그린다. 유비부터(2026-12-21). 2026-12-21 유비 2판 — 게임 캐릭터처럼 예쁘고 화려하게(더 또렷한 미인 얼굴 · 층 많은 의상 · 빛나는 무기 · 움직이는 자세 · 결의 빛 입자). 나머지 서른셋도 이 결로 다시 쓴다. 2026-12-21 나머지 서른셋도 2판(같은 결) — 머리색 · 눈색 · 수인의 짐승 · 종족 표지는 1판 그대로.",
+ "version": 5,
+ "note": "외형 설계 — 그림에 쓰는 글(en)과 사람이 읽는 요약(ko). 2026-12-21 화풍 시험용 네 명의 판타지 대표부터(사용자 「외형 설계 써줘」). 두 세계의 외형은 다른 사람으로 쓴다(docs/RULES.md 7절). 설정에서 끌어오는 것: 종족 표지(races) · 결의 색과 무늬(elements) · 세력 색 · 무기(weapons) · 클래스. 모두 성인 여성, 얼굴은 사람. 노출은 다른 공방처럼 과감하게(사용자 2026-12-21 「노출은 다른 공방처럼 과감하게 하고」) — exposure 칸: 옷이 설계로 살을 드러내되 은밀한 부위는 가린다. 2026-12-21 서른네 명 판타지 대표 모두 — who(지시문 첫 줄의 구절) · beast(수인 열 명의 짐승). 능력 · 궁극기 컷의 장면 글은 인물마다 fantasy.cuts(ability · ultimate — scene · pose · light · expression)에 — 대표 그림을 참고 그림으로 넣어 같은 사람으로 그린다. 유비부터(2026-12-21). 2026-12-21 유비 2판 — 게임 캐릭터처럼 예쁘고 화려하게(더 또렷한 미인 얼굴 · 층 많은 의상 · 빛나는 무기 · 움직이는 자세 · 결의 빛 입자). 나머지 서른셋도 이 결로 다시 쓴다. 2026-12-21 나머지 서른셋도 2판(같은 결) — 머리색 · 눈색 · 수인의 짐승 · 종족 표지는 1판 그대로. 2026-12-21 능력 · 궁극기 장면 글 서른네 명 모두.",
  "faction_colours": {
   "shu": "비취 초록 · 금",
   "wei": "남청 · 은",
@@ -87,7 +87,23 @@
      "expression": "cool, composed and dignified, a faint proud smile",
      "exposure": "her dress armour opens to show skin — the right shoulder and arm are bare beside the wing pauldron, the cuirass has a deep plunging neckline with natural cleavage, and the split skirt panels show her thighs above the boots; the armour pieces stay on. Intimate areas covered; no corset."
     },
-    "who": "a tall black-haired paladin captain of the wind, a guardian of the mountain gates who keeps every oath she swears"
+    "who": "a tall black-haired paladin captain of the wind, a guardian of the mountain gates who keeps every oath she swears",
+    "cuts": {
+     "ability": {
+      "ko": "호송하는 순풍 — 산길을 오르는 수레 행렬 뒤로 은초록 바람 줄기가 불어 짐마차 덮개를 돛처럼 부풀린다",
+      "scene": "a long switchback mountain road at midday under high white clouds; far behind her, small and distant, a train of covered wagons and horses climbs toward a Romanesque gate tower, and a broad visible river of pale silver-green wind flows up the road from behind the column, filling the wagon covers like sails and carrying feathers and motes of light past her",
+      "pose": "striding uphill along the road seen in profile, the glaive resting across her shoulders, turning her head to look back over her shoulder at the column; her half-cape and two long front locks streaming forward in the tailwind",
+      "light": "bright noon sun through high cloud, the wind current shimmering silver wherever it catches the light",
+      "expression": "calm and watchful, a quiet protective softness in her eyes"
+     },
+     "ultimate": {
+      "ko": "다섯 관문의 바람 — 좁은 고갯길의 다섯 돌 관문이 칼바람에 차례로 열린다",
+      "scene": "a narrow mountain pass at stormy dusk, five Romanesque stone gatehouses standing one behind another up the road; a single crescent blade of wind has torn through them all and every iron-bound gate hangs flung open in turn, while small, distant armoured silhouettes of the gate wardens step aside against the walls and torn banners without emblems whip in the gale",
+      "pose": "striding out of the nearest open gateway toward the viewer, the glaive swept low behind her at the end of one great cut, its crescent of wind still hanging in the air above her; her half-cape and hair whipped forward around her",
+      "light": "storm-dark violet dusk, the five open gateways glowing one after another with a pale blue wind-light down the line, and the dragon engraving blazing blue",
+      "expression": "grave and unshakable, her eyes fixed on the road far ahead"
+     }
+    }
    }
   },
   "falyros": {
@@ -119,7 +135,23 @@
      "expression": "wild, fearless and exhilarated",
      "exposure": "her war harness shows plenty of skin — the leather cuirass is cut with a deep plunging neckline and natural cleavage, her left shoulder and arm are bare, a bare midriff shows between the cuirass and the belt, and the short skirt leaves her thighs bare above the boots; the armour pieces stay on. Intimate areas covered; no corset."
     },
-    "who": "a leopard-eared storm berserker of the northern woods, whose single battle cry can halt an army on a narrow bridge"
+    "who": "a leopard-eared storm berserker of the northern woods, whose single battle cry can halt an army on a narrow bridge",
+    "cuts": {
+     "ability": {
+      "ko": "멈추면 꺼지는 돌풍 — 내달리는 걸음마다 등 뒤의 돌풍이 혜성 꼬리처럼 커진다",
+      "scene": "an open autumn moorland of heather and dry-stone walls in the early morning; a growing spiral of wind trails behind her like the tail of a comet, built from her own running steps — whirling leaves, heather sprigs, dust and crackling blue threads of lightning — and every footprint behind her leaves a ring of flattened, swirling grass",
+      "pose": "at full sprint toward the viewer on a low diagonal, body leaning hard forward, the spear trailing back in one hand; her hair, cloak and spotted tail stretched straight back in the gust",
+      "light": "crisp low morning sun from the side, small flashes of lightning flickering inside the trailing gust",
+      "expression": "wild exhilaration, a fierce grin showing her teeth"
+     },
+     "ultimate": {
+      "ko": "다리 위의 일갈 — 좁은 돌다리 한가운데의 외침이 폭풍이 되어 맞은편 대군을 밀어낸다",
+      "scene": "a narrow single-span stone bridge over a deep river gorge under a black storm sky; on the far bank, small and distant, ranks of armoured horsemen with lances rear back, pushed away by a huge visible ring of wind and lightning rolling out from her across the span, rain driven sideways; fine cracks already run through the old stones behind her heels",
+      "pose": "planted alone at the middle of the bridge, feet wide, the spear butt rammed down into the stones, chest thrust forward mid-roar; her cloak, hair and tail blasted backward by the force of her own voice",
+      "light": "storm darkness split by lightning, harsh white-blue flashes rim-lighting her from the far side",
+      "expression": "a thunderous battle roar, mouth wide, eyes blazing"
+     }
+    }
    }
   },
   "shien": {
@@ -151,7 +183,23 @@
      "expression": "serene and knowing, a faint mysterious smile",
      "exposure": "her gown opens to show skin — her shoulders are bare beneath the feather mantle, the bodice has a deep plunging neckline with natural cleavage, and the high side slits show her thighs as the skirt flares. Intimate areas covered; no corset."
     },
-    "who": "a silver-haired elven archmage of the stars, a seer who reads the heavens and turns the wind with a fan of white feathers"
+    "who": "a silver-haired elven archmage of the stars, a seer who reads the heavens and turns the wind with a fan of white feathers",
+    "cuts": {
+     "ability": {
+      "ko": "여덟 문의 별진 — 서리 내린 호숫가 땅에 별빛 선의 여덟 문 진이 그어지고 그 안에서 적이 맴돈다",
+      "scene": "a frosted lakeshore field at night under a dense starfield; a vast circle of eight gates is traced across the frozen ground in lines of white starlight and ember-orange fire, small, distant dark silhouettes of soldiers wandering in loops inside its rings, and only one gate on the far side glowing open",
+      "pose": "kneeling on one knee at the edge of the circle, one palm pressed to the frost where the lines of light flow out from her fingertips, the feather fan held out wide in her other hand; her feather cloak spread over the frost and her silver hair lifting in the cold air",
+      "light": "deep blue starlight from above and the warm ember-gold glow of the circle lines from below",
+      "expression": "serene concentration, eyes half-lowered"
+     },
+     "ultimate": {
+      "ko": "열린 성문의 거문고 — 텅 빈 성의 문을 열어 두고 성루에서 수금을 타니 빈 성벽마다 별빛 군세의 기척이 차오른다",
+      "scene": "the top of the gatehouse of an empty walled Romanesque town at sunset, the great gate below standing wide open onto an empty road; along the deserted walls, towers and windows around her glimmer faint outlines of banners and helmets made of pale starlight, and far off across the plain small, distant ranks of an army are turning away",
+      "pose": "seated cross-legged on the parapet, a small lyre resting in her lap and the feather fan tucked at her side, one hand plucking the strings; her hair and feather cloak stirring gently in the evening breeze",
+      "light": "warm golden sunset behind her, the phantom starlight shapes glimmering pale blue in the shadows of the walls",
+      "expression": "utterly composed, a faint knowing smile"
+     }
+    }
    }
   },
   "arsiyan": {
@@ -183,7 +231,23 @@
      "expression": "earnest, pure and determined",
      "exposure": "her dress armour opens to show skin — the breastplate has a deep plunging neckline with natural cleavage, a bare midriff shows between the breastplate and the chain belt, and her thighs show between the tassets and the greaves through the split skirt; the armour pieces stay on. Intimate areas covered; no corset."
     },
-    "who": "a silver dragoon knight of the northern plains, a lancer who answers when she is called"
+    "who": "a silver dragoon knight of the northern plains, a lancer who answers when she is called",
+    "cuts": {
+     "ability": {
+      "ko": "부름을 따르는 물길 — 부르는 소리를 따라 적진 한가운데로 빛나는 물길이 열리고 그 위를 미끄러져 간다",
+      "scene": "a rain-soaked battlefield plain at grey midday; a channel of bright glowing water has split open through the mud and through the dark ranks of small, distant soldiers, and she glides along it at great speed, a long curving wake of spray behind her, toward a tiny far-off cloaked silhouette standing on a hill",
+      "pose": "skimming low along the water on bent knees, the spear held level and trailing behind her; her ponytail, cloak and white tail streaming back, spray bursting from her boots",
+      "light": "diffuse grey rain light, the channel of water glowing sapphire from within",
+      "expression": "focused urgency, lips set, eyes locked on the far hill"
+     },
+     "ultimate": {
+      "ko": "장판파의 단기 — 품에 지킬 이를 안고 겹겹의 포위 속을 물살의 소용돌이로 헤쳐 나온다",
+      "scene": "the middle of a vast trampled plain at smoky dusk, ringed by row upon row of small, distant silhouetted spearmen; a tall spiralling sheath of glowing water whirls around her body, and arrows and blades glance off it and fall harmlessly away into the mud",
+      "pose": "running forward through the ring, one arm cradling a small bundled figure wrapped in her cloak against her chest, the other thrusting the spear out through the whirling water; her ponytail and tail flying behind her",
+      "light": "smoky orange dusk, the water spiral glowing bright blue-white around her",
+      "expression": "fierce and tender at once, jaw set, eyes shining"
+     }
+    }
    }
   },
   "cullarn": {
@@ -215,7 +279,23 @@
      "expression": "dazzling, proud and daring",
      "exposure": "her parade armour opens to show skin — the scale bodice leaves her shoulders bare, a bare midriff shows between the bodice and the jewelled belt, and the high side openings of the tabard and skirt show her thighs as she runs; the armour pieces stay on. Intimate areas covered; no corset."
     },
-    "who": "a lion-maned cavalry captain of the western steppe, a splendid lancer whose charge scatters every rank before her"
+    "who": "a lion-maned cavalry captain of the western steppe, a splendid lancer whose charge scatters every rank before her",
+    "cuts": {
+     "ability": {
+      "ko": "휘파람 한 번의 재집결 — 휘파람 한 번에 흩어진 기병들이 금빛 바람을 타고 그 등 뒤로 모여든다",
+      "scene": "a windswept steppe at golden late afternoon, scattered standing stones in the grass; from every direction across the plain, long streams of golden wind sweep toward her, carrying small, distant silhouettes of riders that converge into a column behind her",
+      "pose": "standing tall with the lance planted upright beside her, two fingers at her lips in a sharp whistle; her mane of hair, cloak and lion tail lashing in the gathering wind",
+      "light": "low golden sun raking across the grass, the wind streams glowing gold",
+      "expression": "commanding and sure, eyes narrowed with confidence"
+     },
+     "ultimate": {
+      "ko": "수염을 버린 바람 — 한 사람을 쫓는 돌격에 그의 깃발 · 투구 장식 · 망토가 바람에 하나씩 벗겨져 날아온다",
+      "scene": "a dusty road through a river gorge at noon, a single small, distant rider fleeing ahead of her; whirling back toward her in a golden gale come the things torn from him one by one — a plumed helmet crest, a rich embroidered mantle, a banner without emblem, gilded badges of rank — all ripped free and tumbling through the air",
+      "pose": "charging forward on foot at full stride, the lance levelled ahead, one hand reaching out as if to snatch the flying mantle; her mane, cloak and tail streaming behind her",
+      "light": "harsh white noon sun through yellow dust, the gale glowing gold",
+      "expression": "a predatory, laughing grin"
+     }
+    }
    }
   },
   "mithraed": {
@@ -247,7 +327,23 @@
      "expression": "calm, keen and quietly confident",
      "exposure": "her ranger's armour shows skin — the sleeveless brigandine leaves her arms and shoulders bare, a bare midriff shows beneath it, and the split skirt panels show her thighs above the boots as she kneels; the armour pieces stay on. Intimate areas covered; no corset."
     },
-    "who": "a veteran sylvan archer of the briar woods, an old master of the longbow whose arrows land only where she wills"
+    "who": "a veteran sylvan archer of the briar woods, an old master of the longbow whose arrows land only where she wills",
+    "cuts": {
+     "ability": {
+      "ko": "해마다 벼려지는 살촉 — 들어 올린 화살촉에서 나이테 같은 호박빛 고리가 겹겹이 퍼진다",
+      "scene": "a quiet grove of old yew trees in late autumn, fallen leaves thick on the ground; from the arrowhead she holds up, rings of amber light ripple outward layer upon layer like the growth rings of an ancient tree, each ring finer and brighter than the last",
+      "pose": "seated on a mossy fallen log, the longbow laid across her knees, holding a single arrow up at eye level and turning it slowly between her fingers; her braid and leaves stirring in a light breeze",
+      "light": "soft late-autumn afternoon light slanting through the trees, the amber rings glowing warm",
+      "expression": "quiet pride, a wry old master's smile"
+     },
+     "ultimate": {
+      "ko": "정군산을 내리달리는 노장 — 산비탈째 기운 기세에 실린 화살 한 발이 골짜기의 적 대장 막사로 내리꽂힌다",
+      "scene": "the summit of a steep rocky mountain at sunrise; the whole slope below seems to tilt down into the valley in a cascade of boulders, dust and amber light, and a single glowing arrow streaks down the mountainside toward a small, distant command tent with banners on the valley floor",
+      "pose": "leaping down from the summit edge in mid-air, the bow just released and held out at arm's length, the other hand still at her cheek; cloak and braid flying upward with the plunge",
+      "light": "sunrise blazing from behind the mountain, the arrow trail and falling dust glowing amber",
+      "expression": "fierce, absolute focus, eyes narrowed down the line of the arrow"
+     }
+    }
    }
   },
   "tiberid": {
@@ -279,7 +375,23 @@
      "expression": "earnest, focused and stubborn",
      "exposure": "her battle-mage's armour shows skin — the doublet-bodice has a deep neckline with natural cleavage, a bare midriff shows below the short doublet, and her upper arms are bare beneath the half-plate; the armour pieces stay on. Intimate areas covered; no corset."
     },
-    "who": "a fox-eared spear-mage of the cold western passes, the heir who carries on her teacher's unfinished campaign"
+    "who": "a fox-eared spear-mage of the cold western passes, the heir who carries on her teacher's unfinished campaign",
+    "cuts": {
+     "ability": {
+      "ko": "실 끝의 연 — 산등성이 너머로 띄운 금실 연의 실을 손끝으로 쥐고 적진의 움직임을 느낀다",
+      "scene": "a high wind-scoured western pass on an overcast day; a large diamond kite woven of glowing gold thread flies far out beyond the ridge, a fine shining line running down from it to her hand, and in the valley beyond small, distant campfires and moving silhouettes are traced in gold wherever the thread's light touches them",
+      "pose": "standing on a rock outcrop seen in three-quarter back view, one hand holding the taut thread, the spear in the other, the old book floating open at her shoulder; her fox tail and cloak blown sideways by the wind",
+      "light": "grey diffuse daylight, the golden thread and kite shining against the clouds",
+      "expression": "intent listening, eyes half closed, sensing through her fingertips"
+     },
+     "ultimate": {
+      "ko": "아홉 번의 북벌 — 다시 나선 출정길 뒤로 앞선 여덟 번의 군세가 금빛 메아리로 겹쳐 함께 진군한다",
+      "scene": "a broad mountain road descending into a valley at dawn after fresh snow; behind her march eight overlapping translucent columns of small, distant soldiers made of wind and golden light, layered like echoes one over another, and old footprints glowing gold in the snow all along the road",
+      "pose": "striding forward toward the viewer, the spear raised high overhead and pointing the way ahead, the book floating open behind her and pouring out threads of light; her tail and cloak swept back",
+      "light": "pale cold dawn light on the snow and the warm golden glow of the echoing columns behind her",
+      "expression": "resolute and determined, with a trace of sorrow in her eyes"
+     }
+    }
    }
   },
   "lutfiel": {
@@ -311,7 +423,23 @@
      "expression": "lazy, mischievous and clever",
      "exposure": "her dress shows skin — the bodice has a deep neckline with natural cleavage, her shoulders are bare beneath the capelet, and the short front of the skirt shows her legs as she sits. Intimate areas covered; no corset."
     },
-    "who": "a sylvan chain-sorceress of the lake country, a drowsy-eyed tactician who binds ships and fortunes together"
+    "who": "a sylvan chain-sorceress of the lake country, a drowsy-eyed tactician who binds ships and fortunes together",
+    "cuts": {
+     "ability": {
+      "ko": "하루에 흘린 백 날 — 밤의 호숫가 진영에서 짐마차와 궤짝이 빛나는 물길을 타고 한꺼번에 흘러간다",
+      "scene": "a lakeside army camp at night seen from a wooden jetty; glowing teal currents run up out of the lake and through the camp like streets of water, and crates, barrels and small distant carts float along them in tidy lines while every signal lantern in the camp flickers on at once",
+      "pose": "lounging lazily against a stack of crates at the end of the jetty, one leg drawn up, one hand trailing in the water as the chain uncoils from her arm into the lake and the currents flow out from it",
+      "light": "deep blue night, the teal glow of the currents and the warm points of many lanterns",
+      "expression": "drowsy and half-lidded, an amused little smile"
+     },
+     "ultimate": {
+      "ko": "이어진 배의 불 — 붉은 절벽 아래 쇠사슬로 묶인 함대에 붙은 불이 사슬을 타고 배 끝까지 번진다",
+      "scene": "beneath towering red cliffs at night, a great fleet of Western carracks lashed together hull to hull by heavy glowing iron chains; fire has caught one ship and is running along the chains from deck to deck across the whole fleet, sparks and smoke rising into the dark",
+      "pose": "standing on a wave-washed rock at the waterline, swinging the last length of chain out from her arm toward the fleet, her body twisting with the throw; her hair and skirts flung sideways",
+      "light": "roaring orange firelight on the red cliffs and the water, the sea-green runes on her chain glowing against it",
+      "expression": "a sly, crooked smile"
+     }
+    }
    }
   },
   "thelona": {
@@ -343,7 +471,23 @@
      "expression": "cool, aloof and calculating",
      "exposure": "her magister's attire shows skin — the bodice has a deep plunging neckline with natural cleavage, a bare midriff shows beneath it, and the split front of the coat shows her legs above the boots. Intimate areas covered; no corset."
     },
-    "who": "a cold-eyed law mage of the high passes, a strategist who keeps an exact ledger of every kindness and every slight"
+    "who": "a cold-eyed law mage of the high passes, a strategist who keeps an exact ledger of every kindness and every slight",
+    "cuts": {
+     "ability": {
+      "ko": "마음에 박는 말뚝 — 손끝으로 튕긴 의심 하나가 멀리 적진 한가운데 빛나는 돌 말뚝으로 박힌다",
+      "scene": "a misty ridge road in the cold early morning, an enemy camp small and distant in the valley below; a slender shard of glowing green-gold stone has flown from her hand and driven into the middle of the camp as a towering stake of light, thin cracks of green light spreading out from it through the ground like roots",
+      "pose": "standing at the edge of the road, arm extended, having just flicked two fingers forward, the map rolled in her other hand; her coat tails lifting in the breeze",
+      "light": "cold pale morning mist, the stake and its cracks glowing green-gold",
+      "expression": "cool and cutting, a thin satisfied smile"
+     },
+     "ultimate": {
+      "ko": "한 끼와 눈 흘김의 장부 — 하늘에 펼친 빛의 장부에서 한쪽엔 금빛이 흘러가고 한쪽 땅은 꺼져 내린다",
+      "scene": "a cliffside stone terrace at stormy sunset; a vast ledger of floating, glowing pages with no readable writing spreads open in the air before her, on one side pouring a river of gold light down to small, distant allied figures, on the other side the ground beneath small, distant enemy silhouettes sinking away into a dark hollow",
+      "pose": "standing between the two sides with both arms spread wide, as if tearing the ledger open; her coat flaring out behind her",
+      "light": "half of the scene in warm gold light, half in cold storm shadow, divided at her body",
+      "expression": "utterly cold satisfaction, chin raised"
+     }
+    }
    }
   },
   "dachryn": {
@@ -375,7 +519,23 @@
      "expression": "imperious, amused and cunning",
      "exposure": "her regalia opens to show skin — the cuirass has a deep plunging neckline with natural cleavage, her shoulders are bare under the mantle, and the split skirt shows her thigh as she leans forward; the armour pieces stay on. Intimate areas covered; no corset."
     },
-    "who": "a dark paladin empress of the iron empire, small in stature and vast in command, whose voice bends the knees of the defiant"
+    "who": "a dark paladin empress of the iron empire, small in stature and vast in command, whose voice bends the knees of the defiant",
+    "cuts": {
+     "ability": {
+      "ko": "짧은 노래의 부름 — 달밤 성가퀴에서 부르는 노래가 보랏빛 띠로 퍼지고 먼 길의 떠돌이들이 성으로 발을 돌린다",
+      "scene": "the battlements of a black Gothic fortress under a full moon; her song spreads out over the dark countryside as drifting ribbons of violet light, and on the distant roads below small, lone silhouettes carrying lanterns turn and begin walking toward the castle",
+      "pose": "standing at the parapet seen in profile, one foot raised on the low wall, the sword resting point-down beside her, one hand at her breast as she sings; her cloak flowing in the night wind",
+      "light": "cool silver moonlight and the soft violet glow of the song ribbons",
+      "expression": "eyes closed in song, proud and faintly melancholy"
+     },
+     "ultimate": {
+      "ko": "매실 숲의 호령 — 메마른 행군길 끝에 보랏빛 신기루의 과수원이 피어나고 지친 군사들이 고개를 든다",
+      "scene": "a parched dusty road through bare hills under a merciless noon sun; on the horizon ahead a shimmering mirage of a lush orchard heavy with ripe plums rises in violet-tinted light, and behind her a long column of small, distant weary soldiers lifts its head",
+      "pose": "standing on a boulder above the road, the sword thrust forward to point at the horizon, mouth open in a shout; her cloak blown out behind her",
+      "light": "blinding white heat haze, the mirage glowing violet and green",
+      "expression": "a commanding shout, fierce conviction"
+     }
+    }
    }
   },
   "mendosil": {
@@ -407,7 +567,23 @@
      "expression": "patient, sensual and inscrutable",
      "exposure": "her gown shows skin — the back is cut open to the waist, her shoulders are bare, and a high side slit shows one leg as she walks. Intimate areas covered; no corset."
     },
-    "who": "a veiled shadow chancellor of the iron empire, a patient schemer who waits in stillness for the single day that matters"
+    "who": "a veiled shadow chancellor of the iron empire, a patient schemer who waits in stillness for the single day that matters",
+    "cuts": {
+     "ability": {
+      "ko": "기다림이 쌓는 수 — 빗속에 닫힌 진에서 적진의 초조함이 은빛 실로 걷혀 와 손의 말에 감긴다",
+      "scene": "a palisaded hilltop camp in steady rain at twilight, its gates shut; across the valley a small, distant enemy camp flickers restlessly, and thin threads of pale silver light drift over the rain from it and spool slowly around the heavy silver chess piece in her hand",
+      "pose": "seated perfectly still on a camp chair beneath a dripping canvas awning, legs crossed, the veil drawn over her head, turning the chess piece in her fingers",
+      "light": "grey rain twilight, the threads glowing faint silver",
+      "expression": "utterly patient, faintly amused"
+     },
+     "ultimate": {
+      "ko": "앓아누운 늑대 — 병상에서 일어서는 순간 그 그림자가 새벽 도읍의 모든 성문과 곳간으로 뻗어 있다",
+      "scene": "a high bedchamber in a Gothic capital at first dawn, a canopied sickbed and a tall open window behind it; her shadow stretches enormously out through the window and across the rooftops of the sleeping city below, reaching into every gate, tower and granary",
+      "pose": "rising from the sickbed in one smooth motion, throwing the blanket aside, one bare foot on the floor, the veil sliding back from her head",
+      "light": "cold first dawn light through the window, her long black shadow cutting across it",
+      "expression": "the sudden, sharp wolfish glint of a predator awakening"
+     }
+    }
    }
   },
   "faustoles": {
@@ -439,7 +615,23 @@
      "expression": "fierce, unbroken and defiant",
      "exposure": "her armour shows skin — the cuirass has a deep plunging neckline with natural cleavage, her upper arms are bare, and a bare midriff shows between the cuirass and the belt; the armour pieces stay on. Intimate areas covered; no corset."
     },
-    "who": "a one-eyed legion commander of the iron empire, an abyss knight who turned what she lost into a fire that will not go out"
+    "who": "a one-eyed legion commander of the iron empire, an abyss knight who turned what she lost into a fire that will not go out",
+    "cuts": {
+     "ability": {
+      "ko": "꺼지지 않는 화톳불 — 눈 내린 진영 한가운데 화톳불이 깃대처럼 솟아 어둠의 안개를 밀어낸다",
+      "scene": "a battle camp on a snowy night after a hard day, tents half-buried, small, distant soldiers huddled in groups; at its centre a great bonfire rises into a towering column of flame shaped like a burning standard, its warm glow pushing back a creeping dark fog at the camp edge",
+      "pose": "standing before the bonfire with her back to it, arms spread wide, the arrow raised in one fist; her black half-cape billowing in the updraft",
+      "light": "blazing firelight from behind rim-lighting her, cold blue snow-light on her front",
+      "expression": "steady, warm, unbreakable resolve"
+     },
+     "ultimate": {
+      "ko": "내준 눈의 불씨 — 안대 아래 켜진 호박빛 불의 눈이 연기 속 숨은 적을 모두 비춘다",
+      "scene": "a smoke-filled battlefield at night, everything grey and hazy; an amber flame-eye has ignited over her eyepatch, and its glow sweeps out ahead of her in a wide cone that reveals small, distant hidden enemies in the smoke as glowing amber outlines",
+      "pose": "turning on her heel mid-stride, the longsword drawn and the burning arrow raised in her other fist, her head turned so the flame-eye sweeps the field; her half-cape whirling",
+      "light": "smoky darkness cut by the amber beam of her flame-eye",
+      "expression": "fearless and fierce, a cold half-smile"
+     }
+    }
    }
   },
   "faredior": {
@@ -471,7 +663,23 @@
      "expression": "cool, daring and focused",
      "exposure": "her armour shows skin — a bare midriff shows below the cropped brigandine, which has a deep neckline with natural cleavage, and her thighs show between the tassets and the boots through the split skirt; the armour pieces stay on. Intimate areas covered; no corset."
     },
-    "who": "a lynx-eared dawn rider of the northern highlands, a halberd captain whose name alone makes whole camps fall silent"
+    "who": "a lynx-eared dawn rider of the northern highlands, a halberd captain whose name alone makes whole camps fall silent",
+    "cuts": {
+     "ability": {
+      "ko": "적을수록 단단한 불씨 — 밤 고원의 작은 화톳불 둘레 결사대에게 흙빛과 불빛이 흘러든다",
+      "scene": "a rocky highland hollow at night under a sky of stars; around a small campfire sit a handful of small, distant soldiers, and from her halberd ribbons of ember-orange fire and earthen bronze light flow down into each of them, making their silhouettes glow",
+      "pose": "standing on a boulder above the fire, the halberd held upright with both hands, its blade glowing; her lynx ears pricked and her hair lifted by the heat",
+      "light": "warm firelight from below, cold starlight above",
+      "expression": "grim and warm at once, a soldier's comradely half-smile"
+     },
+     "ultimate": {
+      "ko": "소요진의 새벽 — 동틀 무렵의 돌입에 그 이름이 땅을 타고 불꽃 갈라짐으로 적진 끝까지 내달린다",
+      "scene": "a wide river ford at sunrise, shallow water and shingle; from where she charges a crack of fire and split earth races ahead across the ground toward a vast camp of small, distant tents on the far shore, and the banners there sag as it reaches them",
+      "pose": "leaping off the riverbank in mid-air with the halberd swung overhead in both hands, water splashing below her; her hair, cloak and short tail flung back",
+      "light": "the blazing sun breaking over the horizon behind her, gold and red",
+      "expression": "a fierce war cry"
+     }
+    }
    }
   },
   "sorelin": {
@@ -503,7 +711,23 @@
      "expression": "gentle, gracious and serene",
      "exposure": "her gown shows skin — her shoulders are bare above the off-the-shoulder neckline, which dips to natural cleavage, and the high front slit shows one leg as she walks. Intimate areas covered; no corset."
     },
-    "who": "an elegant imperial architect and counsellor of the throne, whose fragrance lingers in every hall she has walked through"
+    "who": "an elegant imperial architect and counsellor of the throne, whose fragrance lingers in every hall she has walked through",
+    "cuts": {
+     "ability": {
+      "ko": "그림자로 고르는 자리 — 회랑 바닥에 드리운 사람들의 긴 그림자를 향로 연기의 실로 이어 준다",
+      "scene": "a vaulted Gothic chancery hall in late afternoon; small, distant officials stand along the aisle, their long shadows stretched across the floor, and the lavender smoke from her censer drifts down in glowing threads that stitch one shadow to another",
+      "pose": "gliding down the aisle in three-quarter view, the censer swinging out on its chain, her gaze lowered to the shadows; her sleeves and train flowing",
+      "light": "slanting golden afternoon light through tall lancet windows, long violet shadows on the floor",
+      "expression": "perceptive and gentle, a small knowing smile"
+     },
+     "ultimate": {
+      "ko": "맞아들인 정당한 이름 — 무너진 궁 마당에서 찾아 든 작은 금관의 그림자가 주군의 깃발 위로 겹친다",
+      "scene": "a rain-washed ruined palace courtyard at dusk; she lifts a battered small golden crown from the rubble, and its shadow stretches enormously up across a great hanging banner without emblem behind her, the shadow of the crown settling over the banner",
+      "pose": "kneeling on one knee among the stones, raising the crown in both hands, the censer set beside her trailing smoke; her train spread over the wet flagstones",
+      "light": "grey dusk gloom with a single shaft of light breaking through the clouds onto the crown",
+      "expression": "reverent and solemn, quietly determined"
+     }
+    }
    }
   },
   "medira": {
@@ -535,7 +759,23 @@
      "expression": "playful, languid and clever",
      "exposure": "her gown shows skin — it has slipped off both shoulders, leaving them bare, the chemise has a deep neckline with natural cleavage, and the side slit shows her thigh as she sits. Intimate areas covered; no corset."
     },
-    "who": "a frail, brilliant star-reading strategist of the iron empire, who seals her last counsel in a letter for the day she is gone"
+    "who": "a frail, brilliant star-reading strategist of the iron empire, who seals her last counsel in a letter for the day she is gone",
+    "cuts": {
+     "ability": {
+      "ko": "먼저 울리는 메아리 — 소리 내어 한 말이 은빛 고리로 퍼져 절벽에서 되돌아오고 아래 길의 군사들이 미리 몸을 피한다",
+      "scene": "a misty mountain valley in early morning; her spoken words spread out as rings of silver sound-light and echo back from the cliffs, and on the trail below small, distant soldiers step aside just as the first stones of a rockfall begin to tumble",
+      "pose": "standing on a narrow ledge, one hand cupped at her mouth as she calls, the sealed letter held in the other; her wide sleeves and hem fluttering",
+      "light": "pale morning mist, the rings of sound glowing silver",
+      "expression": "urgent yet calm, lips parted mid-word"
+     },
+     "ultimate": {
+      "ko": "열 가지 이길 까닭 — 한 가지씩 꼽을 때마다 머리 위에 은빛 별이 하나씩 켜져 열 개의 호를 이룬다",
+      "scene": "an open hilltop at night before a battle, a dark enemy rampart of small, distant banners along the horizon; above her an arc of ten silver stars is lighting up one by one, the tenth just igniting, and cracks of light are splitting the distant rampart",
+      "pose": "standing with one hand raised, counting on her fingers, the sealed letter tucked in her belt; her gown and sleeves lifting in a sudden wind",
+      "light": "cool silver starlight from the arc above her",
+      "expression": "frail but brilliant certainty, a bright, playful smile"
+     }
+    }
    }
   },
   "colethon": {
@@ -567,7 +807,23 @@
      "expression": "gentle, steadfast and unafraid",
      "exposure": "her armour shows skin — the open gambeson-bodice shows deep natural cleavage, her arms and left shoulder are bare, and a bare midriff shows above the wide belt; the armour pieces stay on. Intimate areas covered; no corset."
     },
-    "who": "a towering, guileless bodyguard of the empress, a strongwoman who raises a saddle as a shield against a storm of arrows"
+    "who": "a towering, guileless bodyguard of the empress, a strongwoman who raises a saddle as a shield against a storm of arrows",
+    "cuts": {
+     "ability": {
+      "ko": "속지 않는 우직함 — 늪의 도깨비불 · 환영이 몰려들다 그 몸에 닿자 미끄러져 흩어진다",
+      "scene": "a misty marsh at night; eerie will-o'-the-wisps, false lights and shimmering mirage shapes swirl toward her and slide off her like water off glass, shattering into harmless motes around her feet",
+      "pose": "standing squarely in the reeds with her arms folded, the saddle slung across her back, head tilted as she looks at the lights",
+      "light": "eerie green glow of the wisps against a plain warm silver light on her",
+      "expression": "guileless puzzlement, a blunt unimpressed frown"
+     },
+     "ultimate": {
+      "ko": "갑옷을 벗은 맞대결 — 무거운 쇠 겉옷을 벗어 던지자 은실의 결투장이 둘러쳐진다",
+      "scene": "a sandy riverbank at noon, a wide ring of glowing silver threads stretched around her like a duelling list; outside the ring small, distant watchers, and on its far side a single small, distant silhouette of a rival with a lance",
+      "pose": "striding forward into the ring, hurling aside a heavy outer coat of iron plates that crashes into the sand, the saddle gripped in her other hand",
+      "light": "hot white noon sun, the silver threads glinting",
+      "expression": "a broad, joyful battle grin"
+     }
+    }
    }
   },
   "thaiden": {
@@ -599,7 +855,23 @@
      "expression": "quiet, stoic and immovable",
      "exposure": "her armour shows skin — the cuirass has a deep neckline with natural cleavage, her upper arms are bare, and her thighs show between the leather faulds; the armour pieces stay on. Intimate areas covered; no corset."
     },
-    "who": "a massive twin-halberd gatekeeper of the river plains, who stands in the doorway so that no one passes while she remains"
+    "who": "a massive twin-halberd gatekeeper of the river plains, who stands in the doorway so that no one passes while she remains",
+    "cuts": {
+     "ability": {
+      "ko": "한 손의 깃대 — 쓰러진 큰 깃대를 한 손으로 세우자 짐승 룬의 빛이 병사들의 팔로 번진다",
+      "scene": "a trampled battlefield on a windy grey afternoon; she lifts a fallen great standard with a plain banner, amber beast runes running down its pole into the ground and spreading out in glowing lines to small, distant soldiers around her, whose raised weapons glow amber",
+      "pose": "one halberd planted in the earth, her other arm hoisting the huge standard pole high above her head, the banner snapping in the wind",
+      "light": "overcast sky with a single shaft of sunlight on her, amber rune-light below",
+      "expression": "a roaring, rallying cry"
+     },
+     "ultimate": {
+      "ko": "문 앞의 오래된 맹수 — 빗속 목책 문을 등진 그 몸 뒤로 문보다 큰 맹수의 그림자가 솟는다",
+      "scene": "the gate of a timber palisade camp at night in heavy rain; behind her an enormous amber-outlined shadow of a great maned beast rises over the gate, larger than the gate itself, and far beyond it a small, distant rider escapes into the dark",
+      "pose": "planted in the gateway with feet wide, both halberds swept out to either side to bar the way",
+      "light": "flickering torchlight in the rain and the amber glow of the beast shadow",
+      "expression": "immovable ferocity, a low growl"
+     }
+    }
    }
   },
   "parmina": {
@@ -631,7 +903,23 @@
      "expression": "warm, steady and protective",
      "exposure": "her armour shows skin — the cuirass has a deep neckline with natural cleavage, her upper arms are bare, and the short tabard and split skirt show her thighs; the armour pieces stay on. Intimate areas covered; no corset."
     },
-    "who": "an iron-wall shield knight of the empire, who holds the flooded fortress to the very last stone"
+    "who": "an iron-wall shield knight of the empire, who holds the flooded fortress to the very last stone",
+    "cuts": {
+     "ability": {
+      "ko": "성벽을 깁는 실 — 무너진 성벽 틈을 은실로 크게 꿰매자 떨어진 돌들이 실을 타고 제자리로 떠오른다",
+      "scene": "a breached Romanesque fortress wall under a clear night after a siege, rubble spilling down the slope below the gap; long glowing silver threads cross the breach in great zigzag stitches, and the fallen stones float slowly back up along them, fitting themselves into place course by course",
+      "pose": "kneeling high on the rubble in three-quarter view, the tower shield leaning against her back, drawing a long thread of silver light out of the gap with her outstretched hand as if pulling a needle; her hair and short cape stirring in the night wind",
+      "light": "cool moonlight from above and the bright silver glow of the threads lighting her from the side",
+      "expression": "calm, careful concentration, lips pressed together"
+     },
+     "ultimate": {
+      "ko": "물에 잠긴 번성 — 지붕 처마까지 찬 물 위로 성 안 사람들이 모두 은실 한 가닥씩으로 그녀에게 꿰여 있다",
+      "scene": "inside a flooded walled town at the break of dawn, the storm just passing; brown floodwater reaches the eaves of the stone houses, small, distant townsfolk huddle on the rooftops, and from each of them a glowing silver thread runs across the water to gather in her hand, the whole town woven together like a net of light",
+      "pose": "standing on the gatehouse roof at the edge of the water, the tower shield braced on her forearm against the wind and spray, the gathered threads clenched in her other fist and pulled taut",
+      "light": "the first pale gold of dawn breaking through torn storm clouds, the silver threads shining against the dark water",
+      "expression": "exhausted yet unbreakable, a faint steady smile"
+     }
+    }
    }
   },
   "rysuna": {
@@ -663,7 +951,23 @@
      "expression": "stern, disciplined and resolute",
      "exposure": "her armour shows skin — the cuirass has a deep neckline with natural cleavage, her arms are bare, and a bare midriff shows between the cuirass and the belt; the armour pieces stay on. Intimate areas covered; no corset."
     },
-    "who": "a disciplined axe knight of the central lands, who cuts straight through ring upon ring of siege lines"
+    "who": "a disciplined axe knight of the central lands, who cuts straight through ring upon ring of siege lines",
+    "cuts": {
+     "ability": {
+      "ko": "약한 고리를 비추는 횃불 — 횃불을 들자 겹겹의 포위망 가운데 가장 얇은 한 곳만 붉게 달아오른다",
+      "scene": "a windy hilltop at night overlooking a plain ringed by concentric siege lines of trenches and wooden palisades, dotted with countless small, distant campfires; as she lifts her torch, one thin stretch of one ring begins to glow bright ember-red, a single line of red light marking where it is weakest",
+      "pose": "standing at the crest seen from slightly behind, raising a blazing torch high in one hand and pointing down at the red line with the head of the axe in the other; her hair and skirt panels blown sideways",
+      "light": "deep night, the warm torchlight on her face and armour and the red glow rising from the plain below",
+      "expression": "sharp and decisive, eyes narrowed on the target"
+     },
+     "ultimate": {
+      "ko": "거침없이 들어간 길 — 열 겹의 참호와 목책이 그녀 뒤로 한 줄기 곧은 불길에 갈라져 있다",
+      "scene": "a misty siege field in the morning; ten rings of trenches and wooden palisades have been split open in one perfectly straight line of fire stretching far back behind her, and ahead through the mist rises the grey wall of a besieged city with small, distant defenders on its battlements",
+      "pose": "charging straight toward the viewer at full stride, the battle-axe swinging down and forward in a blazing arc of flame; her hair ends and skirt panels flying back",
+      "light": "cool grey morning mist lit from behind by the roaring line of fire",
+      "expression": "disciplined fury, jaw set"
+     }
+    }
    }
   },
   "tamenda": {
@@ -695,7 +999,23 @@
      "expression": "regal, assured and commanding",
      "exposure": "her regalia shows skin — the bodice has a deep plunging neckline with natural cleavage, one shoulder and both forearms are bare to show the sparse pearl-pale scales, and the split skirt shows her thigh as she leans forward. Intimate areas covered; no corset."
     },
-    "who": "a blue-eyed, violet-haired sea-folk empress of the isles, master of the fleet who rules from a table no one dares defy"
+    "who": "a blue-eyed, violet-haired sea-folk empress of the isles, master of the fleet who rules from a table no one dares defy",
+    "cuts": {
+     "ability": {
+      "ko": "이름 불러 맡기기 — 부른 이름이 글자 없는 바다빛 빛 고리가 되어 부두 끝의 선장에게 날아가 내려앉는다",
+      "scene": "a stone harbour quay at sunrise, tall Western sailing ships at anchor behind; her called name travels across the water as a glowing sea-blue ring of light with no letters, settling like a circlet over a small, distant cloaked captain at the end of the pier, and the small, distant sailors around him turn toward him at once",
+      "pose": "standing on a stone mooring bollard at the quay's edge, one arm stretched out and pointing across the water, the sword lowered in her other hand; her crimson mantle streaming in the sea wind",
+      "light": "low gold sunrise across the sea and the soft sea-blue glow of the ring",
+      "expression": "regal and trusting, a poised half-smile"
+     },
+     "ultimate": {
+      "ko": "유수구의 큰 배 — 쏟아진 화살과 마법이 한쪽 뱃전에 박혀 배가 기울자 키를 돌려 반대쪽으로 받아 낸다",
+      "scene": "the high stern deck of a great Western carrack at a river mouth under a hail of arrows and spell-lights from a small, distant fortified shore; countless arrows and glowing sparks stud one whole side of the hull and the sails without piercing them, the ship heeling under their weight",
+      "pose": "gripping the great tiller with both hands and leaning her whole body against it to bring the ship about, one boot braced on the tilted deck, the sword at her hip; her mantle and hair blown across her",
+      "light": "grey stormy afternoon, a sea-blue glow rising from the water around the hull",
+      "expression": "cool, amused defiance, one corner of her mouth lifted"
+     }
+    }
    }
   },
   "brabance": {
@@ -727,7 +1047,23 @@
      "expression": "bright, fearless and laughing",
      "exposure": "her armour shows skin — a bare midriff shows below the half-plate bodice, her arms are bare to show the sparse pearl-pale scales, and the short tassets leave her thighs bare above the boots; the armour pieces stay on. Intimate areas covered; no corset."
     },
-    "who": "a sea-folk conqueror of the river isles, a laughing spear knight who claimed every shore she set foot on"
+    "who": "a sea-folk conqueror of the river isles, a laughing spear knight who claimed every shore she set foot on",
+    "cuts": {
+     "ability": {
+      "ko": "이긴 땅에 내리는 뿌리 — 창을 꽂은 땅에서 초록빛이 번져 무릎 꿇은 병사들의 그림자에 뿌리와 새싹이 돋는다",
+      "scene": "a just-won seaside meadow on a bright spring morning, a ruined stone watchtower on the headland behind; green light spreads out through the grass from where her spear stands, and the long shadows of small, distant kneeling soldiers sprout roots and fresh green shoots, wild red roses opening along the ground between them",
+      "pose": "crouched low on one knee, both hands on the spear shaft as she drives it into the earth; her topknot and cloak tossed by the sea breeze",
+      "light": "fresh clear spring morning light with a green shimmer rising from the ground",
+      "expression": "warm, laughing triumph"
+     },
+     "ultimate": {
+      "ko": "맡긴 옥새의 진군 — 금 인장을 치켜든 진군 뒤로 해변에서 숲이 솟구쳐 진영이 되며 땅을 덮어 간다",
+      "scene": "a wide coastline at midday, surf on the sand; as she marches up from the beach a forest of oaks, briars and roses surges up out of the ground behind her and spreads inland across the hills, the new trees forming walled camps where small, distant banners rise",
+      "pose": "striding up the beach toward the viewer, the spear across her shoulder, holding a small golden seal-stone high in her other hand; her topknot and cloak streaming",
+      "light": "bright high midday sun, green light flowing along the rising forest",
+      "expression": "bold, open laughter"
+     }
+    }
    }
   },
   "mondeg": {
@@ -759,7 +1095,23 @@
      "expression": "serene, graceful and attentive",
      "exposure": "her gown shows skin — her shoulders are bare, the gold breastplate-bodice shows deep natural cleavage, and the skirt split to the hip shows her leg as she turns. Intimate areas covered; no corset."
     },
-    "who": "a sea-folk flame mage and musician of the fleet, whose harp turns a perfect melody into fire upon the river"
+    "who": "a sea-folk flame mage and musician of the fleet, whose harp turns a perfect melody into fire upon the river",
+    "cuts": {
+     "ability": {
+      "ko": "쇠북 한 장단 — 쇠북 장단이 놋빛 고리로 파도 위에 퍼지고 폭풍 속 함대가 한 박자로 노를 젓는다",
+      "scene": "a heaving grey sea on a stormy morning; around her ship a fleet of small, distant longships moves in perfect formation, all their oars rising and falling as one, while rings of brass-gold sound-light pulse out across the waves from the drum she strikes",
+      "pose": "standing braced at the prow beside a bronze war drum, the harp slung at her hip, one arm raised high with a mallet about to fall on the drum; her gown and sheer sleeves whipped back by the spray",
+      "light": "cold storm-grey light broken by the warm brass-gold pulses of each drumbeat",
+      "expression": "composed, eyes closed, listening to the rhythm"
+     },
+     "ultimate": {
+      "ko": "적벽을 덮은 불길 — 절벽 위 하프의 공명에 아래 강 위 함대가 달아올라 불이 바람을 타고 끝까지 번진다",
+      "scene": "a high clifftop above a wide river at night, a strong east wind blowing; the resonance of her music spreads out over the water in wide glowing rings, and far below a vast enemy fleet glows red-hot ship by ship as the fire leaps along the wind to its farthest end",
+      "pose": "seated on a clifftop rock with her back half to the viewer and her head turned, the harp in her lap and both hands playing; her gown, sleeves and hair whipping toward the river",
+      "light": "night lit from below by towering orange fire, the harp strings glowing gold",
+      "expression": "rapt and transported, lips slightly parted"
+     }
+    }
    }
   },
   "rhiadore": {
@@ -791,7 +1143,23 @@
      "expression": "earnest, shy and resolute",
      "exposure": "her attire shows skin — a bare midriff shows below the fitted bodice, her arms are bare to show the sparse pearl-pale scales, and the short front of the skirt shows her legs. Intimate areas covered; no corset."
     },
-    "who": "a young sea-folk scholar of the marshes, a patient tactician who waits and then sets the whole riverbank alight"
+    "who": "a young sea-folk scholar of the marshes, a patient tactician who waits and then sets the whole riverbank alight",
+    "cuts": {
+     "ability": {
+      "ko": "내준 땅의 실 — 물러나는 발자국마다 빛나는 실이 남고 멀리 뒤쫓는 적의 행렬이 길게 늘어져 얽힌다",
+      "scene": "a retreat through flooded marsh woodland on an overcast afternoon, willows and reed beds; faint glowing threads trail out from each of her footprints across the mud and water, and far behind her small, distant enemy columns stretch out thin and long, their lines snagging in the threads",
+      "pose": "walking away seen in three-quarter back view, glancing back over her shoulder, the unlit reed torch held loosely at her side; her coat tails trailing",
+      "light": "soft, flat overcast light, the threads glinting pale gold",
+      "expression": "patient and secretive, a hint of a smile"
+     },
+     "ultimate": {
+      "ko": "칠백 리 진영의 불 — 발밑의 팽팽한 실에 횃불을 던지자 불길이 달려 강을 따라 끝없이 늘어선 진영이 한꺼번에 타오른다",
+      "scene": "a long winding river valley on a hot, windy summer night; a web of taut glowing threads runs from her feet down the valley, and fire races along them so that a seemingly endless line of small, distant wooden camps along the river bursts into flame all at once, the blaze curving away to the horizon",
+      "pose": "standing on the edge of a high riverbank, her body twisting as she flings the flaring reed torch down onto the taut thread at her feet; her hair and coat swept up in the hot wind",
+      "light": "night blazing orange from end to end of the valley, embers swirling around her",
+      "expression": "quiet, solemn triumph"
+     }
+    }
    }
   },
   "belhevir": {
@@ -823,7 +1191,23 @@
      "expression": "cheeky, bold and triumphant",
      "exposure": "her armour shows skin — the cuirass has a deep neckline with natural cleavage, a bare midriff shows beneath it, and the short tassets leave her thighs bare above the boots; the armour pieces stay on. Intimate areas covered; no corset."
     },
-    "who": "a scholar general of the isles who crosses the river disguised in a plain white cloak, learned and swift"
+    "who": "a scholar general of the isles who crosses the river disguised in a plain white cloak, learned and swift",
+    "cuts": {
+     "ability": {
+      "ko": "그늘을 드리우는 숲 — 손을 댄 어린나무가 큰 그늘 나무로 자라 광장 사람들의 적의를 재운다",
+      "scene": "a newly taken riverside market square of half-timbered houses on a hot summer afternoon; a sapling she touches has shot up into a vast shade tree, its cool green canopy spreading over the whole square, and beneath it small, distant villagers and disarmed soldiers doze peacefully in the shade",
+      "pose": "kneeling on one knee at the foot of the trunk, one palm pressed to the bark where green light spreads, the old book open on her other knee; her white hood fallen back and loose leaves drifting around her",
+      "light": "dappled summer sunlight through the leaves, green shadow light",
+      "expression": "gentle and thoughtful, eyes lowered"
+     },
+     "ultimate": {
+      "ko": "사흘 만에 다시 본 눈 — 사흘의 그늘에서 걸어 나오자 등 뒤로 거대한 나무가 솟고 마법이 한 단계 커진다",
+      "scene": "the edge of a dense dark forest at dawn on the third day; behind her a colossal tree bursts upward out of the shadows of the wood, and her aura of green light and shadow swells around her like a second canopy, while across the clearing small, distant enemy silhouettes stumble back",
+      "pose": "stepping out of the forest shadow toward the viewer, flinging the white cloak back with one arm, the short sword blazing green in her other hand and the book tucked beneath it",
+      "light": "golden dawn shafts piercing the mist behind her, green glow around her",
+      "expression": "a confident, sharp smile"
+     }
+    }
    }
   },
   "dominfor": {
@@ -855,7 +1239,23 @@
      "expression": "wild, cocky and thrilled",
      "exposure": "her outfit shows skin — the bodice-vest has a deep neckline with natural cleavage, her midriff is bare beneath the open coat, and the short breeches leave her legs bare above the boots. Intimate areas covered; no corset."
     },
-    "who": "a horned, bell-girdled pirate raider of the cloud-ringed valleys, whose jingling bells freeze her enemies in the night"
+    "who": "a horned, bell-girdled pirate raider of the cloud-ringed valleys, whose jingling bells freeze her enemies in the night",
+    "cuts": {
+     "ability": {
+      "ko": "물 위의 디딤 — 뛰어내린 밤 강물이 발밑에서 솟아 받치고 방울 소리를 따라 물길이 성벽 아래까지 이어진다",
+      "scene": "a wide dark river at night beneath a towering castle wall; she runs across the open water, each step landing on a column of water that rises to meet her foot, and a ribbon of glowing water follows behind her like a road all the way from a small, distant ship to the foot of the wall",
+      "pose": "sprinting across the surface in mid-stride, body leaning forward, the cutlass held back low, the brass bells at her belt swinging; her coat tails and hair flying",
+      "light": "cold moonlight on the river, warm brass glints from the bells",
+      "expression": "reckless delight, a wide grin"
+     },
+     "ultimate": {
+      "ko": "백 명의 밤 — 빗속 적 진영을 물길이 가로지르고 방울빛을 단 백 개의 작은 그림자가 함께 휘젓는다",
+      "scene": "a sleeping enemy camp at midnight in pouring rain, rows of tents and toppled barricades; glowing streams of water flow through it like paths, and a hundred small, distant figures, each marked by a glowing brass bell-light, dart along them among the tents",
+      "pose": "crouched on top of an overturned supply wagon in the middle of the camp, the cutlass thrust high as a signal, the bells at her belt ringing; rain flying off her hair and coat",
+      "light": "dark rain lit only by the glowing water and the brass bell-lights",
+      "expression": "a wild, mischievous grin"
+     }
+    }
    }
   },
   "kaldorus": {
@@ -887,7 +1287,23 @@
      "expression": "resolute, loyal and fearless",
      "exposure": "her armour shows skin — her arms are bare, a bare midriff shows beneath the leather bodice, and the short tassets leave her thighs bare above the boots; the armour pieces stay on. Intimate areas covered; no corset."
     },
-    "who": "an elven archer-knight of the green cape, who keeps every promise she makes even with her enemies"
+    "who": "an elven archer-knight of the green cape, who keeps every promise she makes even with her enemies",
+    "cuts": {
+     "ability": {
+      "ko": "약속을 지키는 그림자 — 떠나는 그녀 뒤로 보랏빛 그림자만 남아 약속한 집 문 앞을 지킨다",
+      "scene": "a crossroads of old stone milestones at dusk on a green cape above the sea; she is walking away down one road, while her own violet shadow has stayed behind, standing upright and separate on the path before the door of a small, distant cottage, glowing softly",
+      "pose": "walking away along the road in three-quarter back view, the bow in one hand, looking back over her shoulder and raising two fingers of her other hand in a promise; her ponytail and ribbon trailing",
+      "light": "deep purple dusk with the last pink of the sky over the sea",
+      "expression": "a sincere, warm smile"
+     },
+     "ultimate": {
+      "ko": "과녁을 쏘며 빠져나간 길 — 마지막 한 발과 함께 그녀의 그림자가 보랏빛 길로 포위의 틈을 흘러 나간다",
+      "scene": "an open field before a besieged walled city at hazy noon, a straw target riddled with arrows in front of her; behind her a long trail of violet shadow streams away across the grass toward a gap in the ring of small, distant besiegers, who stand slack and inattentive",
+      "pose": "loosing her final arrow at the target, the bowstring still singing, her body already twisting away to run toward the gap; her ponytail and ribbon whipping around",
+      "light": "hazy, flat noon light, violet shadow-glow along her bow",
+      "expression": "sly calm, a sidelong glance"
+     }
+    }
    }
   },
   "sulhain": {
@@ -919,7 +1335,23 @@
      "expression": "stern, upright and unflinching",
      "exposure": "her gown shows skin — her shoulders are bare above the off-the-shoulder neckline, which dips to deep natural cleavage, and the high front slit shows one leg as she steps forward. Intimate areas covered; no corset."
     },
-    "who": "an elder elven minister of the isles, whose rod of office gives her plain words the force of law"
+    "who": "an elder elven minister of the isles, whose rod of office gives her plain words the force of law",
+    "cuts": {
+     "ability": {
+      "ko": "등불 아래 장부 — 펼친 장부에서 빛의 선이 곳간의 자루마다 이어지고 빼돌려진 몫만 어둡게 비어 있다",
+      "scene": "a vast vaulted stone granary at night, sacks and barrels stacked to the rafters; from the ledger she has opened beneath a hanging lantern, glowing lines of light rise and stretch out to every sack and barrel, and here and there dark empty gaps glare where shares are missing; the ledger pages carry no readable writing",
+      "pose": "standing at a tall lectern seen from the side, one hand flat on the open ledger, the rod of office raised in the other toward a dark gap; her ruby earrings swinging",
+      "light": "warm amber lantern light in the dark granary, thin threads of gold light",
+      "expression": "shrewd and stern, one brow raised"
+     },
+     "ultimate": {
+      "ko": "맡겨진 안살림 — 홀 끝 불빛 속에 곳간 · 항구 · 탑이 빛의 모형으로 떠올라 나라 살림이 이어진다",
+      "scene": "a high candlelit hall of state at night, an empty council table behind; from the flame at the tip of her rod, light spreads to reveal the whole realm in miniature floating in the air — granaries, harbours with ships, towers and roads — as glowing golden images, and far behind on a dais a small, distant cloaked figure sits on a throne",
+      "pose": "standing at the foot of the dais in three-quarter view, raising the rod high with its flame, her other hand open toward the floating realm; her hair and long sleeves drifting in the warm air",
+      "light": "golden candlelight and the soft glow of the floating realm",
+      "expression": "dignified and devoted, calm eyes"
+     }
+    }
    }
   },
   "martloch": {
@@ -951,7 +1383,23 @@
      "expression": "wild, arrogant and exultant",
      "exposure": "her armour shows skin — the cuirass has a deep neckline with natural cleavage, her shoulders are bare, a bare midriff shows between the cuirass and the belt, and the tabard's high side slits show her thighs; the armour pieces stay on. Intimate areas covered; no corset."
     },
-    "who": "a tiger-eared god-slaying warlord of the northern highlands, the mightiest blade of her age and loyal to no one"
+    "who": "a tiger-eared god-slaying warlord of the northern highlands, the mightiest blade of her age and loyal to no one",
+    "cuts": {
+     "ability": {
+      "ko": "적토와 하나 된 몸 — 붉은 금실로 짜인 빛의 말과 한 몸이 되어 붉은 흙먼지 들판을 질주한다",
+      "scene": "a red dust plain at sunset; beneath her gallops a great warhorse whose silhouette is woven entirely of glowing red-gold threads, the same threads running up from it into her legs and arms and along the halberd, so that horse and rider move as one body, red dust exploding behind them",
+      "pose": "riding the glowing horse at full gallop, low over its neck, the halberd levelled forward along its head; her hair, feathers, cloak and striped tail streaming straight back",
+      "light": "blazing red sunset behind her, the red-gold threads glowing brightest where they meet her body",
+      "expression": "fierce exultation, teeth bared"
+     },
+     "ultimate": {
+      "ko": "셋을 홀로 맞은 관문 — 둘러싼 세 그림자의 공격이 서로 걸린 붉은 실에 엉켜 하나도 넘어오지 못한다",
+      "scene": "before a vast stone fortress gate in a howling dust storm; three small, distant silhouettes of warriors surround her on three sides — one with a pair of swords, one with a glaive, one with a spear — their weapons and limbs caught and tangled in red-gold threads that stretch between them",
+      "pose": "braced low with her feet wide, the halberd held crosswise overhead in both hands, red threads radiating from its twin crescent blades out to the three silhouettes; her cloak and tail lashing in the storm",
+      "light": "dim brown dust-storm light, the red-gold threads glowing hot",
+      "expression": "savage joy, a wide fierce grin"
+     }
+    }
    }
   },
   "domnawen": {
@@ -983,7 +1431,23 @@
      "expression": "haughty, indulgent and dangerous",
      "exposure": "her regalia shows skin — the gown has a deep plunging neckline with natural cleavage, her shoulders are bare under the iron pauldrons, and the high side slit shows her leg as she lounges. Intimate areas covered; no corset."
     },
-    "who": "a bear-eared tyrant queen of the western marches, who seized a throne by force and rules beneath black lanterns"
+    "who": "a bear-eared tyrant queen of the western marches, who seized a throne by force and rules beneath black lanterns",
+    "cuts": {
+     "ability": {
+      "ko": "검은 등불 아래 — 검은 등불 거리의 사람들은 고개를 숙이고 빛 밖에서는 원망의 그림자가 기어든다",
+      "scene": "a captured Gothic city street at night, black iron lanterns hung from every gable burning with a dark violet flame; within their light small, distant townsfolk bow low in doorways, while just beyond its edge long shadows of resentment creep along the walls after her",
+      "pose": "strolling down the middle of the street toward the viewer, the jewelled short sword resting lazily on her shoulder, a black lantern swinging from her other hand; her cloak trailing over the cobbles",
+      "light": "dark violet lantern flame and drifting red embers in deep night",
+      "expression": "smug and cruel, heavy-lidded"
+     },
+     "ultimate": {
+      "ko": "바뀐 옥좌 — 빈 옥좌 앞에서 검은 불을 치켜들자 바닥의 두 그림자가 자리를 바꾼다",
+      "scene": "a vast Gothic throne hall at midnight, the throne empty on its dais; two tall shadows cast across the floor before it — one crowned, one bare-headed — are sliding past each other and changing places, swirling with black and red flame",
+      "pose": "standing at the foot of the dais seen from a low angle, holding a black flame high in her open hand, the short sword lowered in the other; her cloak sweeping out behind her",
+      "light": "black flame, red embers and cold moonlight through tall lancet windows",
+      "expression": "a triumphant sneer"
+     }
+    }
    }
   },
   "chalidor": {
@@ -1015,7 +1479,23 @@
      "expression": "haughty, magnificent and welcoming",
      "exposure": "her gown shows skin — her shoulders are bare above a wide neckline that dips to deep natural cleavage, and the high front slit shows one leg as she strides. Intimate areas covered; no corset."
     },
-    "who": "a golden-crowned high noble of the old court, the stately leader of a league of eighteen banners"
+    "who": "a golden-crowned high noble of the old court, the stately leader of a league of eighteen banners",
+    "cuts": {
+     "ability": {
+      "ko": "백 갈래의 진언 — 책사들의 속삭임이 빛의 띠로 모여 아직 펼쳐지지 않은 여러 갈래 길을 그린다",
+      "scene": "a grand campaign pavilion of striped canvas at dusk, its sides rolled up; glowing ribbons of whispered voices drift in from small, distant advisors around the edges and converge around her, branching into a web of many possible paths of light over a table map with no readable writing, none of them yet unfolded",
+      "pose": "seated on a gilded campaign chair, leaning back, chin resting on one hand, the other hand on her sword hilt; her long train spread over the carpet",
+      "light": "warm golden dusk light through the open pavilion, pale gold ribbons of voice",
+      "expression": "grand indecision, lost in thought"
+     },
+     "ultimate": {
+      "ko": "맹주의 단 — 맹세하는 단 둘레의 깃발들이 한 줄기 금빛 실로 이어진다",
+      "scene": "a tall wooden oath platform on a wide plain on a bright morning; a great ring of banners without emblems, nine on each side of the platform, are joined one to the next by a single golden thread of light, and below them small, distant armies are drawn up in one vast host",
+      "pose": "standing at the very edge of the platform, the sword drawn and raised straight to the sky in oath, her other hand on her heart; her long train and mantle blowing back",
+      "light": "bright clear morning sun, the golden thread glinting",
+      "expression": "proud and glorious"
+     }
+    }
    }
   },
   "lowenamor": {
@@ -1047,7 +1527,23 @@
      "expression": "alluring, mysterious and dangerous",
      "exposure": "her costume shows skin — the silk bodice has a deep neckline with natural cleavage, her midriff is bare above the low coin belt, and the skirt split from the hip shows her thighs as she spins. Intimate areas covered; no corset."
     },
-    "who": "a cat-eared dancer of the twilight court, a beautiful assassin who sets two great beasts against each other"
+    "who": "a cat-eared dancer of the twilight court, a beautiful assassin who sets two great beasts against each other",
+    "cuts": {
+     "ability": {
+      "ko": "달이 숨는 춤 — 춤추자 높은 창의 달이 구름 뒤로 숨고 어스름 속에 보랏빛 연기 거울이 떠돈다",
+      "scene": "a dim Gothic palace ballroom at night with tall lancet windows; as she dances, the full moon in the windows slides behind clouds, and in the dimness tall drifting mirrors of violet smoke float around her, each glimmering with soft shifting light",
+      "pose": "caught mid-pirouette on tiptoe, arms raised and crossed above her head, silk panels spinning out, her long tail curling around her",
+      "light": "fading moonlight and violet glimmer in the darkened hall",
+      "expression": "an enchanting, mysterious smile, eyes half-lidded"
+     },
+     "ultimate": {
+      "ko": "봉의정의 어스름 — 그녀가 추는 춤 곁의 벽에서 두 맹수의 그림자가 서로를 향해 돌아선다",
+      "scene": "a Gothic garden pavilion on a lake at twilight, its pale stone wall lit by lanterns; on the wall two huge beast shadows, a tiger and a bear, rear up and turn on each other with bared claws, while beyond the lake two small, distant figures stand back to back",
+      "pose": "dancing between the two shadows in a low swaying turn, the gold hairpin drawn and raised high in one hand, the other trailing her silk",
+      "light": "violet twilight and warm lantern light thrown against the wall",
+      "expression": "cool, sad and cunning"
+     }
+    }
    }
   },
   "gedhoren": {
@@ -1079,7 +1575,23 @@
      "expression": "rapt, fervent and ecstatic",
      "exposure": "her vestments show skin — the gown has slipped from her shoulders, leaving them bare, the neckline plunges to natural cleavage, and the skirt split to the hip shows her leg. Intimate areas covered; no corset."
     },
-    "who": "a doe-eared prophet of the wide northern plains, a storm-calling sage who proclaims that the sky itself will change"
+    "who": "a doe-eared prophet of the wide northern plains, a storm-calling sage who proclaims that the sky itself will change",
+    "cuts": {
+     "ability": {
+      "ko": "누런 띠의 뇌성 — 언덕 위 외침이 아래 신도들의 가슴에서 금빛 번개 고리로 되울린다",
+      "scene": "a grassy hilltop at stormy dusk; below it spreads a sea of small, distant followers with yellow armbands, and from among them her shout echoes back as rings of golden lightning rising up from the crowd into the low clouds",
+      "pose": "standing at the hill's edge mid-shout, one arm thrust forward and down toward the crowd, the open book held up in the other; her gown and hair lifting",
+      "light": "ochre-yellow storm light with golden lightning",
+      "expression": "ecstatic, mouth wide"
+     },
+     "ultimate": {
+      "ko": "누런 하늘의 계시 — 푸른 하늘이 파도처럼 누렇게 바뀌고 온 들판의 작은 그림자들이 함께 일어선다",
+      "scene": "a vast open plain at noon; the sky is changing from blue to golden yellow like a great wave sweeping across it from horizon to horizon, and beneath the yellow light countless small, distant figures rise to their feet together across the whole land",
+      "pose": "kneeling on one knee on the grass with the book laid open on the ground before her, both arms flung wide to the sky, head thrown back; her hair and gown blown upward",
+      "light": "golden yellow light flooding down from the transformed sky",
+      "expression": "rapture, eyes wide to the sky"
+     }
+    }
    }
   },
   "madrenda": {
@@ -1111,7 +1623,23 @@
      "expression": "warm, bright and kind",
      "exposure": "her outfit shows skin — the bodice-vest has a deep neckline with natural cleavage, her midriff is bare beneath the open coat, and the short skirt shows her legs above the boots. Intimate areas covered; no corset."
     },
-    "who": "a wandering healer-alchemist of the plains, who mends what is broken with threads of light from a half-burnt book"
+    "who": "a wandering healer-alchemist of the plains, who mends what is broken with threads of light from a half-burnt book",
+    "cuts": {
+     "ability": {
+      "ko": "아픔을 재우는 탕약 — 끓는 구리 증류기에서 따른 탕약의 김이 푸른 졸음 안개로 천막에 퍼진다",
+      "scene": "a field infirmary tent at night, rows of small, distant cots with sleepers, herbs hung from the ridge pole; she pours a glowing draught from a bubbling copper alembic into a cup, and its vapour curls out across the tent as a soft drowsy blue mist that settles over the sleepers",
+      "pose": "standing at a cluttered workbench in three-quarter view, pouring with one hand, the half-burnt book held open in the other with its threads of light reaching toward the cup",
+      "light": "warm amber lamplight and the soft blue glow of the mist",
+      "expression": "gentle and tender, a soft smile"
+     },
+     "ultimate": {
+      "ko": "다섯 짐승의 놀이 — 해 뜨는 산 풀밭에서 범 · 사슴 · 곰 · 원숭이 · 학의 빛 윤곽이 차례로 감돈다",
+      "scene": "a high mountain meadow at sunrise above a sea of clouds; five glowing outlines of light in the shapes of a tiger, a deer, a bear, a monkey and a crane circle around her one after another, each leaving a bright trail of light",
+      "pose": "in a low tiger-like crouch with hands curled like claws, the book floating open beside her shoulder; her coat tails sweeping out",
+      "light": "golden sunrise light on dew-wet grass",
+      "expression": "playful and lively, a bright laugh"
+     }
+    }
    }
   }
  },

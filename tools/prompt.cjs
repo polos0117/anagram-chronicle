@@ -38,7 +38,7 @@ Light: ${c ? c.light : L.light}; a clear rim of light along her hair, shoulders 
 Composition: her whole figure from the top of her head, ears or headpiece to both feet inside the frame with clear margins, about ${c ? 'two-thirds' : 'four-fifths'} of the image height, the figure sharp and the background softer; camera slightly below chest height with natural perspective.
 
 5. CONSTRAINTS
-${c ? ST.constraints.fantasy.replace('One figure only — no second character or creature.', 'One main figure only — any other people are small, distant background figures without detail; no creature.') : ST.constraints.fantasy}
+${c ? ST.constraints.fantasy.replace('One figure only — no second character or creature.', 'One main figure only — any other people are small, distant background figures or silhouettes without detail; any animal or mount appears only as a shape of light or shadow, never a real creature.') : ST.constraints.fantasy}
 Avoid: ${ST.avoid}`;
 }
 module.exports = { build };
