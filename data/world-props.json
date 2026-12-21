@@ -1,0 +1,2107 @@
+{
+ "version": 1,
+ "note": "세계 소품 사전 — city-atelier data/world-props.json 에서 트리 소품(data/casual-tree-v2.json props)만 옮김(2026-12-05). 메카 · 솔라펑크는 사이버펑크 글을 빌린다(솔라펑크는 금지 낱말 — 네온 · 홀로그램 · 녹 … — 이 든 글은 빼서 일반 글). 전승은 일반 글. clothes — 일상컷 옷의 결(lore_old 는 전승 세계의 옛 장소에서만)",
+ "clothes": {
+  "note": "세계 결 — 일상컷 옷을 그 세계가 만들면(2026-12-05 사용자 「같은 수영복이나 일상복이라도 차이가 나게」 → 「응 다 해줘」). en 은 천 · 잠금 바탕, groups 는 옷 갈래 묶음(family_groups)마다 그 세계판, touches 는 컷마다 둘(장신구 · 머리 · 화장 · 신발 · 가방), prints 는 무늬 · 색, hosiery 는 데니어 줄의 nylon 자리. 옷 모양 · 가림 · 노출은 그대로. 전통 · 신화 드레이프 · 레트로 · 서브컬처 · 무대 · 할로윈 갈래는 옷 자체가 시대 · 정체라 묶음에 넣지 않는다 — 바탕 · 꾸밈 · 무늬만(한복이 버슬 드레스가 되지 않게).",
+  "family_groups": {
+   "casual": [
+    "everyday",
+    "dongtan",
+    "streetwear",
+    "office",
+    "adventure"
+   ],
+   "outer": [
+    "winter_knit",
+    "outdoor",
+    "workwear"
+   ],
+   "dress": [
+    "evening",
+    "party",
+    "editorial",
+    "bridal",
+    "gothic"
+   ],
+   "swim": [
+    "swimwear",
+    "resort",
+    "bath"
+   ],
+   "home": [
+    "homewear"
+   ],
+   "lingerie": [
+    "lingerie"
+   ],
+   "active": [
+    "active"
+   ],
+   "uniform": [
+    "roleplay"
+   ]
+  },
+  "group_ko": {
+   "casual": "평상복",
+   "outer": "겉옷",
+   "dress": "드레스",
+   "swim": "수영복",
+   "home": "홈웨어",
+   "lingerie": "속옷",
+   "active": "운동복",
+   "uniform": "제복 · 의상"
+  },
+  "fantasy": {
+   "ko": "판타지 결 — 서민 · 귀족의 손으로 지은 옷",
+   "en": "Her clothes are her world's everyday dress, not regalia — made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.",
+   "hosiery": "fine silk",
+   "prints": "embroidered, woven or block-printed motifs such as vines, runes or heraldic stripes; an animal print becomes a pattern woven in thread",
+   "groups": {
+    "casual": {
+     "ko": "장날 차림 — 끈 리넨 상의 · 스웨이드 바지 · 가죽 띠",
+     "en": "each piece is remade as its storybook counterpart in the same cut — a top becomes a laced linen chemise-top with an embroidered edge, trousers become fitted suede breeches, a jacket becomes a short wool jerkin, with a tooled leather belt and a small pouch"
+    },
+    "outer": {
+     "ko": "두건 망토 · 누빔 재킷 · 손뜨개 스웨터",
+     "en": "outerwear becomes a hooded wool mantle, a quilted jerkin or a hand-knitted cable jumper with horn toggles, over soft laced leather boots"
+    },
+    "dress": {
+     "ko": "실크 · 벨벳 · 브로케이드, 끈 등판 · 덩굴 자수 · 보석 허리띠",
+     "en": "dresses are cut from silk, velvet or brocade, with a laced back, embroidered vines along the hems and a jewelled girdle at the waist"
+    },
+    "swim": {
+     "ko": "봄 샘의 목욕 차림 — 실크 · 고운 털실, 매듭 끈 · 물결 자수 · 조개 구슬",
+     "en": "swimwear is a bathing set for a spring pool — silk or fine-knit wool pieces tied with cords at the hips and neck, edged with embroidered waves and small shell or pearl beads"
+    },
+    "home": {
+     "ko": "리넨 슈미즈 · 짧은 블루머 · 리본 띠 실크 가운",
+     "en": "loungewear is a soft linen chemise with short bloomers, or a silk robe tied with a ribbon sash, lace at the edges"
+    },
+    "lingerie": {
+     "ko": "실크 · 레이스 코르셀렛, 리본 끈 · 꽃 자수 · 진주 단추",
+     "en": "lingerie is a silk-and-lace corselet set with ribbon lacing, embroidered flowers and tiny pearl buttons"
+    },
+    "active": {
+     "ko": "검술장 · 승마장 훈련복 — 가죽 끈 상의 · 니트 바지 · 손목 가죽 감기",
+     "en": "sportswear is a training kit for a sword yard or a riding field — a laced leather bodice or fitted wrap top, close-fitting knitted or suede breeches of the same length, leather wrist wraps and soft boots"
+    },
+    "uniform": {
+     "ko": "길드 · 궁정 차림 — 자수 덧옷 · 브로케이드 띠 · 가죽 끈 · 법랑 배지",
+     "en": "costumes and uniforms are remade as guild or court dress — embroidered tabards, brocade sashes, leather harness straps and enamel badges, no modern insignia"
+    }
+   },
+   "touches": [
+    {
+     "key": "circlet",
+     "kind": "acc",
+     "ko": "은실 서클릿",
+     "en": "a thin circlet of braided silver wire"
+    },
+    {
+     "key": "moonstone",
+     "kind": "acc",
+     "ko": "월장석 목걸이",
+     "en": "a pendant of polished moonstone on a leather cord"
+    },
+    {
+     "key": "rune_cuff",
+     "kind": "acc",
+     "ko": "룬 가죽 팔찌",
+     "en": "a leather wrist cuff stamped with a small rune"
+    },
+    {
+     "key": "gem_ring",
+     "kind": "acc",
+     "ko": "꼰 구리 보석 반지",
+     "en": "a ring of twisted copper set with a small gem"
+    },
+    {
+     "key": "bone_pin",
+     "kind": "hair",
+     "ko": "나무 · 뼈 비녀",
+     "en": "a carved wooden hairpin"
+    },
+    {
+     "key": "braid_ribbon",
+     "kind": "hair",
+     "ko": "땋은 머리 리본",
+     "en": "a ribbon threaded through a braid"
+    },
+    {
+     "key": "dried_flower",
+     "kind": "hair",
+     "ko": "귀 뒤 마른 꽃",
+     "en": "a sprig of dried flowers tucked behind one ear"
+    },
+    {
+     "key": "berry_lips",
+     "kind": "makeup",
+     "ko": "열매 물 입술 · 콜",
+     "en": "faintly berry-stained lips and a touch of kohl"
+    },
+    {
+     "key": "ankle_boots",
+     "kind": "shoes",
+     "ko": "끈 가죽 앵클부츠",
+     "en": "soft lace-up leather ankle boots"
+    },
+    {
+     "key": "belt_pouch",
+     "kind": "bag",
+     "ko": "자수 허리 주머니",
+     "en": "an embroidered belt pouch"
+    },
+    {
+     "key": "satchel",
+     "kind": "bag",
+     "ko": "무늬 가죽 숄더백",
+     "en": "a shoulder satchel of tooled leather"
+    }
+   ]
+  },
+  "steampunk": {
+   "ko": "스팀펑크 결 — 가스등 동화 도시의 깔끔한 거리 옷",
+   "en": "Her clothes are her world's everyday dress of a storybook gaslamp city — made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.",
+   "hosiery": "back-seamed silk",
+   "prints": "pinstripe, gingham, damask, paisley or engraved botanical prints; an animal print becomes a damask woven pattern",
+   "groups": {
+    "casual": {
+     "ko": "가스등 거리 옷 — 레이스 단 블라우스 · 놋쇠 단추 울 바지 · 조끼 · 가죽 코르셋 띠",
+     "en": "each piece is remade as its gaslamp-city counterpart in the same cut — a top becomes a fine cotton blouse-top with a lace edge and tiny pearl buttons, trousers become tailored wool trousers with brass buttons, a jacket becomes a fitted waistcoat or a short frock jacket, with a narrow leather cincher at the waist"
+    },
+    "outer": {
+     "ko": "울 그레이트코트 · 케이프 코트 · 단추 긴 부츠",
+     "en": "outerwear becomes a tailored wool greatcoat or a short cape-coat with brass toggles, knits are fine wool with leather elbow patches, over tall buttoned boots"
+    },
+    "dress": {
+     "ko": "버슬 시대 선 — 뼈대 보디스 · 뒤 드레이프 · 레이스 소매 · 카메오",
+     "en": "dresses follow the bustle-era line — a boned bodice with visible seams, a gathered back drape or bustle bow, lace cuffs and a cameo at the throat or waist"
+    },
+    "swim": {
+     "ko": "가스등 휴양지 수영복 — 줄무늬 면 저지 · 세일러 깃 단 · 작은 단추 줄 · 리본",
+     "en": "swimwear is a gaslamp-resort bathing suit — striped cotton jersey or silk with sailor-collar trim, a row of tiny buttons along the shoulder or hip and a ribbon bow"
+    },
+    "home": {
+     "ko": "레이스 슈미즈 · 리본 드로어즈 · 누빔 실크 가운",
+     "en": "loungewear is a silk or cotton lawn chemise and drawers with lace frills and ribbon ties, or a quilted silk dressing robe with a tasselled cord"
+    },
+    "lingerie": {
+     "ko": "뼈대 코르셋 · 실크 가터 · 레이스 드로어즈",
+     "en": "lingerie is a boned corset with a busk front and laced back, silk garters with brass clips, lace drawers and ribbon trim"
+    },
+    "active": {
+     "ko": "가스등 시대 운동복 — 줄무늬 저지 · 끈 보디스 · 털실 호스 · 가죽 장갑",
+     "en": "sportswear is a gaslamp-era athletic kit — a fitted striped jersey or laced bodice, leg pieces as close-fitting knitted wool hose of the same length, leather gloves and laced ankle boots"
+    },
+    "uniform": {
+     "ko": "가스등 제복 — 땋은 장식끈 · 놋쇠 단추 · 견장 끈 · 회중시계 줄",
+     "en": "costumes and uniforms are remade as gaslamp liveries — frogged braid, brass buttons, epaulette cords and a pocket-watch chain, no real insignia"
+    }
+   },
+   "touches": [
+    {
+     "key": "cameo",
+     "kind": "acc",
+     "ko": "벨벳 카메오 초커",
+     "en": "a cameo choker on a velvet ribbon"
+    },
+    {
+     "key": "lace_gloves",
+     "kind": "acc",
+     "ko": "짧은 레이스 장갑",
+     "en": "short lace gloves"
+    },
+    {
+     "key": "pocket_watch",
+     "kind": "acc",
+     "ko": "허리 회중시계",
+     "en": "a pocket watch on a fine chain clipped at her waist"
+    },
+    {
+     "key": "gear_brooch",
+     "kind": "acc",
+     "ko": "작은 톱니 브로치",
+     "en": "a brooch of tiny brass gears"
+    },
+    {
+     "key": "pin_curls",
+     "kind": "hair",
+     "ko": "관자놀이 핀컬",
+     "en": "soft pin curls at one temple"
+    },
+    {
+     "key": "fascinator",
+     "kind": "hair",
+     "ko": "작은 실크햇 장식",
+     "en": "a tiny tilted top-hat fascinator with a feather"
+    },
+    {
+     "key": "rosebud",
+     "kind": "makeup",
+     "ko": "장미 봉오리 입술 · 볼 홍조",
+     "en": "rosebud lips and a soft blush"
+    },
+    {
+     "key": "button_boots",
+     "kind": "shoes",
+     "ko": "단추 굽 앵클부츠",
+     "en": "buttoned heeled ankle boots"
+    },
+    {
+     "key": "carpet_clutch",
+     "kind": "bag",
+     "ko": "놋쇠 잠금 카펫백 클러치",
+     "en": "a carpet-bag clutch with a brass clasp"
+    },
+    {
+     "key": "reticule",
+     "kind": "bag",
+     "ko": "구슬 레티큘 주머니",
+     "en": "a beaded reticule purse on her wrist"
+    }
+   ]
+  },
+  "cyberpunk": {
+   "ko": "사이버펑크 결 — 네온 거대 도시의 테크웨어",
+   "en": "Her clothes are her world's everyday techwear of a neon megacity — made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.",
+   "hosiery": "nano-mesh",
+   "prints": "glitch patterns, circuit lines, holographic gradients or digital camo; an animal print becomes a pixelated or holographic version",
+   "groups": {
+    "casual": {
+     "ko": "네온 거리 옷 — 빛나는 솔기 · 반투명 · 무지개빛 덧조각 · 끈 · 자석 버클",
+     "en": "each piece is remade as its neon-city counterpart in the same cut — matte technical cotton with a thin glowing seam, a translucent or iridescent layer piece, utility straps and a magnetic buckle"
+    },
+    "outer": {
+     "ko": "방수 테크 쉘 · 패딩 — 테이프 솔기 · 빛나는 후드 단 · 두꺼운 밑창",
+     "en": "outerwear becomes a waterproof tech shell or puffer with taped seams, a light-up hood edge and reflective piping, over chunky treaded boots"
+    },
+    "dress": {
+     "ko": "리퀴드 메탈 새틴 · 홀로그램 비닐 · 메시, 광섬유 솔기",
+     "en": "dresses are cut from liquid-metal satin, holographic vinyl or fine mesh, with fibre-optic seams glowing softly along the edges"
+    },
+    "swim": {
+     "ko": "광택 네오프렌 · 젖은 듯한 홀로그램 천 — 빛나는 파이핑 · 자석 잠금 · 컷아웃 끈",
+     "en": "swimwear is glossy neoprene or wet-look holographic fabric with glowing piping along the edges, magnetic clasps and cut-out straps"
+    },
+    "home": {
+     "ko": "큰 테크 니트 티 · 새틴 세트 · 빛나는 작은 패치 · 불 켜지는 실내화",
+     "en": "loungewear is an oversized tech-knit tee or a satin set with a small glowing logo-free patch, and light-up house slippers"
+    },
+    "lingerie": {
+     "ko": "라텍스 느낌 광택 · 고운 메시, LED 실 단 · 크롬 고리 · 하네스 끈",
+     "en": "lingerie is glossy latex-look fabric or fine mesh with thin LED-thread trim, chrome rings and strappy harness details"
+    },
+    "active": {
+     "ko": "압박복 — 열지도 색 패널 · 빛나는 심박 줄 · 손목 화면",
+     "en": "sportswear is a compression set with heat-map colour panels, a glowing heart-rate stripe and a wrist-band display without readable text"
+    },
+    "uniform": {
+     "ko": "기업 · 거리 패거리판 — 성형 어깨 패널 · 바이저 단 · 빛나는 배지",
+     "en": "costumes and uniforms are remade as corp or street-crew versions — moulded shoulder panels, visor-like trims and glowing badges without readable text"
+    }
+   },
+   "touches": [
+    {
+     "key": "led_cuffs",
+     "kind": "acc",
+     "ko": "LED 귀 커프",
+     "en": "LED ear cuffs"
+    },
+    {
+     "key": "glow_choker",
+     "kind": "acc",
+     "ko": "빛나는 초커",
+     "en": "a thin glowing choker"
+    },
+    {
+     "key": "tech_gloves",
+     "kind": "acc",
+     "ko": "손가락 없는 테크 장갑",
+     "en": "fingerless techwear gloves"
+    },
+    {
+     "key": "chrome_nails",
+     "kind": "makeup",
+     "ko": "크롬 손톱",
+     "en": "chrome-tipped nails"
+    },
+    {
+     "key": "graphic_liner",
+     "kind": "makeup",
+     "ko": "그래픽 아이라인 · 눈 밑 빛 점",
+     "en": "sharp graphic eyeliner with a small glowing dot under one eye"
+    },
+    {
+     "key": "iridescent",
+     "kind": "makeup",
+     "ko": "무지개빛 하이라이터",
+     "en": "iridescent highlighter on her cheekbones"
+    },
+    {
+     "key": "visor",
+     "kind": "hair",
+     "ko": "머리에 올린 사이버 바이저",
+     "en": "a slim cyber-visor pushed up into her hair"
+    },
+    {
+     "key": "chrome_clips",
+     "kind": "hair",
+     "ko": "줄지은 크롬 머리핀",
+     "en": "tiny chrome hair clips in a row"
+    },
+    {
+     "key": "light_soles",
+     "kind": "shoes",
+     "ko": "불 켜지는 밑창 플랫폼 운동화",
+     "en": "platform sneakers with light-up soles"
+    },
+    {
+     "key": "clear_sling",
+     "kind": "bag",
+     "ko": "투명 슬링백",
+     "en": "a transparent sling bag"
+    }
+   ]
+  },
+  "mecha": {
+   "ko": "메카 결 — 우주 함선 · 콜로니의 승무원 평상복",
+   "en": "Her clothes are her world's off-duty crew wear of a starship-and-colony future — made of smooth technical fabrics, soft-shell panels and fine knit, with magnetic clasps, piped seams and small rank-free insignia shapes; clean, fitted and practical, no armour.",
+   "hosiery": "compression-knit",
+   "prints": "geometric panel blocks, hex-grid textures or hazard-stripe trims; an animal print becomes a hex-grid or geometric version",
+   "groups": {
+    "casual": {
+     "ko": "비번 승무원 옷 — 이음매 없는 니트 · 소프트쉘 패널 · 색 구분 파이핑 · 자석 잠금",
+     "en": "each piece is remade as off-duty crew wear in the same cut — seamless fitted knit, a soft-shell panel at the shoulder or hip, colour-coded piping and magnetic clasps instead of buttons"
+    },
+    "outer": {
+     "ko": "패딩 비행 재킷 · 갑판 코트 — 자석 깃 · 미끄럼 방지 갑판 부츠",
+     "en": "outerwear becomes a padded flight jacket or a soft-shell deck coat with its magnetic collar folded open, patch-free sleeve panels and grip-soled deck boots"
+    },
+    "dress": {
+     "ko": "정거장 연회복 — 새틴 마감 기능 천 · 기하 패널 솔기 · 금속 어깨 조각 · 단의 빛 줄",
+     "en": "dresses are station-gala wear — satin-finish technical fabric with geometric panel seams, a metallic shoulder piece and a thin light line along the hem"
+    },
+    "swim": {
+     "ko": "콜로니 수영장 — 압박 천 · 패널 솔기 · 색 구분 파이핑 · 자석 잠금",
+     "en": "swimwear is a colony-pool suit of smooth compression fabric with panel seams, colour-coded piping and a small magnetic clasp at the hip or neck"
+    },
+    "home": {
+     "ko": "승무원 숙소 세트 — 이음매 없는 니트 상의 · 반바지 · 파이핑",
+     "en": "loungewear is a soft crew-quarters set — a seamless knit top and shorts with piping and a small ship's-colour tab"
+    },
+    "lingerie": {
+     "ko": "이음매 없는 압박 니트 · 접착 단 · 금속 파이핑 · 기하 패널 무늬",
+     "en": "lingerie is a seamless compression-knit set with bonded edges, thin metallic piping and a geometric panel pattern"
+    },
+    "active": {
+     "ko": "체육 갑판 — 압박복 패널 솔기 · 손목 모니터 · 운동화",
+     "en": "sportswear is a gym-deck kit — a compression layer with panel seams, a wrist-band monitor without readable text and grip-soled trainers"
+    },
+    "uniform": {
+     "ko": "함대 · 콜로니 제복판 — 어깨 파이핑 · 계급 없는 갈매기 무늬 · 깃 탭 · 자석 벨트",
+     "en": "costumes and uniforms are remade as fleet or colony uniforms — shoulder piping, rank-free chevron shapes, a collar tab and a magnetic belt, no real insignia"
+    }
+   },
+   "touches": [
+    {
+     "key": "comm_cuff",
+     "kind": "acc",
+     "ko": "손목 통신 커프",
+     "en": "a slim comm cuff on her wrist"
+    },
+    {
+     "key": "id_tag",
+     "kind": "acc",
+     "ko": "글자 없는 ID 목걸이",
+     "en": "a dog-tag style ID pendant without readable text"
+    },
+    {
+     "key": "planet_pin",
+     "kind": "acc",
+     "ko": "행성 모양 콜로니 배지",
+     "en": "a small colony pin shaped like a ringed planet, no letters"
+    },
+    {
+     "key": "headset",
+     "kind": "acc",
+     "ko": "목에 건 얇은 헤드셋",
+     "en": "a thin headset band resting around her neck"
+    },
+    {
+     "key": "flight_gloves",
+     "kind": "acc",
+     "ko": "손가락 없는 비행 장갑",
+     "en": "fingerless flight gloves"
+    },
+    {
+     "key": "metal_cuff_tail",
+     "kind": "hair",
+     "ko": "금속 커프로 묶은 높은 포니테일",
+     "en": "her hair in a sleek high ponytail held by a metal cuff"
+    },
+    {
+     "key": "mag_clip",
+     "kind": "hair",
+     "ko": "함선 색 자석 머리핀",
+     "en": "a magnetic hair clip in her ship's colour"
+    },
+    {
+     "key": "matte_flick",
+     "kind": "makeup",
+     "ko": "매트 피부 · 가는 색 아이라인",
+     "en": "a clean matte finish and a thin coloured eyeliner flick"
+    },
+    {
+     "key": "deck_boots",
+     "kind": "shoes",
+     "ko": "자석 밑창 갑판 부츠",
+     "en": "magnetic-soled deck boots"
+    },
+    {
+     "key": "shell_pouch",
+     "kind": "bag",
+     "ko": "하드쉘 슬링 파우치",
+     "en": "a compact hard-shell sling pouch"
+    }
+   ]
+  },
+  "solarpunk": {
+   "ko": "솔라펑크 결 — 밝은 가까운 미래의 공학 천",
+   "en": "Her clothes are her world's everyday dress of a bright solarpunk city — made of engineered natural materials: solar-weave fabric, technical knit, mycelium leather and bio-resin trims in clean light colours, always modern and engineered.",
+   "hosiery": "plant-fibre",
+   "prints": "botanical line prints, leaf-vein patterns or soft gradient dyes; an animal print becomes a botanical or gradient version",
+   "groups": {
+    "casual": {
+     "ko": "정원 도시 옷 — 솔라 직물 · 잎 모양 레이저 타공 · 바이오 레진 버클 · 씨앗 구슬 단",
+     "en": "each piece is remade as its solarpunk counterpart in the same cut — clean technical cotton or solar-weave with laser-cut leaf perforations, a bio-resin buckle and a thin seed-bead trim"
+    },
+    "outer": {
+     "ko": "솔라 패널 직물 쉘 · 균사체 가죽 재킷 · 재생 섬유 니트",
+     "en": "outerwear becomes a light solar-panel-weave shell with leaf-vein seams, a mycelium-leather jacket or a recycled-fibre knit with bio-resin toggles"
+    },
+    "dress": {
+     "ko": "조류 실크 · 꽃잎 겹 솔라 직물 · 레진에 넣은 눌린 꽃 · 덩굴 솔기",
+     "en": "dresses are cut from flowing algae-silk or petal-layered solar-weave, with pressed-flower panels sealed in clear bio-resin and vine-like seams"
+    },
+    "swim": {
+     "ko": "재생 섬유 기능 니트 — 밝은 색 · 잎 모양 레이저 컷 · 바이오 레진 고리 · 씨앗 구슬 단",
+     "en": "swimwear is recycled-fibre technical knit in clean bright colours, with laser-cut leaf shapes, bio-resin rings and a seed-bead edge"
+    },
+    "home": {
+     "ko": "대나무 니트 세트 · 조류 실크 가운 · 잎 무늬 단",
+     "en": "loungewear is a soft bamboo-knit set or a light algae-silk robe with leaf-print trim"
+    },
+    "lingerie": {
+     "ko": "조류 실크 · 식물 섬유 레이스 · 식물 자수 · 작은 레진 잠금",
+     "en": "lingerie is algae-silk and fine plant-fibre lace with botanical embroidery and tiny bio-resin clasps"
+    },
+    "active": {
+     "ko": "재생 섬유 압박 니트 — 잎맥 통풍 줄 · 균사체 가죽 단",
+     "en": "sportswear is recycled-fibre compression knit with leaf-vein ventilation lines and mycelium-leather trims"
+    },
+    "uniform": {
+     "ko": "정원 도시판 — 밝은 재단 · 글자 없는 잎 배지 · 레진 단추",
+     "en": "costumes and uniforms are remade as garden-city versions — clean light tailoring, leaf-shaped badges without letters and bio-resin buttons"
+    }
+   },
+   "touches": [
+    {
+     "key": "resin_earrings",
+     "kind": "acc",
+     "ko": "눌린 꽃 레진 귀걸이",
+     "en": "earrings of clear bio-resin with a pressed flower inside"
+    },
+    {
+     "key": "seed_bracelet",
+     "kind": "acc",
+     "ko": "씨앗 구슬 팔찌",
+     "en": "a seed-bead bracelet"
+    },
+    {
+     "key": "lumen_pendant",
+     "kind": "acc",
+     "ko": "은은히 빛나는 생물발광 목걸이",
+     "en": "a small softly glowing bioluminescent pendant"
+    },
+    {
+     "key": "leaf_cuff",
+     "kind": "acc",
+     "ko": "잎 레진 팔찌",
+     "en": "a cuff of pressed leaves set in clear resin"
+    },
+    {
+     "key": "succulent_pin",
+     "kind": "hair",
+     "ko": "살아 있는 다육 머리핀",
+     "en": "a hairpin topped with a tiny live succulent"
+    },
+    {
+     "key": "vine_braid",
+     "kind": "hair",
+     "ko": "머리에 땋은 작은 덩굴",
+     "en": "a small green vine braided into her hair"
+    },
+    {
+     "key": "sun_hat",
+     "kind": "hair",
+     "ko": "솔라 섬유 챙 넓은 모자",
+     "en": "a light wide-brim sun hat of solar fibre",
+     "not_times": [
+      "night_out",
+      "past_midnight"
+     ]
+    },
+    {
+     "key": "dewy",
+     "kind": "makeup",
+     "ko": "이슬 피부 · 연두 아이라인",
+     "en": "dewy natural makeup with a soft green eyeliner"
+    },
+    {
+     "key": "myco_sandals",
+     "kind": "shoes",
+     "ko": "균사체 가죽 샌들",
+     "en": "mycelium-leather sandals"
+    },
+    {
+     "key": "net_tote",
+     "kind": "bag",
+     "ko": "재생 섬유 그물 토트",
+     "en": "a net tote of recycled fibre"
+    }
+   ]
+  },
+  "lore_old": {
+   "ko": "옛 시대 결 — 그 땅 · 그 시대 옷(전승 세계의 옛 장소)",
+   "en": "Her clothes are the everyday dress of that land and age — made the way that age made clothes: woven silk, linen, cotton, wool and leather, with tied, wrapped or hooked closures; nothing synthetic, no zips, no printed logos.",
+   "hosiery": "fine silk",
+   "prints": "woven, embroidered, resist-dyed or block-printed motifs of that land; an animal print becomes an embroidered pattern",
+   "groups": {
+    "casual": {
+     "ko": "그 시대 평상복 — 단추 대신 끈 · 여밈 · 핀, 허리 띠, 단의 짠 띠",
+     "en": "each piece is remade as that land's everyday dress of that age in the same cut — tied, wrapped or pinned instead of buttoned, with a sash or cord at the waist and simple woven bands at the edges"
+    },
+    "outer": {
+     "ko": "그 시대 솜옷 · 털 조끼 · 두루마기 꼴 겉옷, 끈 · 토글 · 핀",
+     "en": "outerwear becomes that age's padded or wool overcoat, wrap or fur-lined vest, closed with ties, toggles or pins"
+    },
+    "dress": {
+     "ko": "그 땅 그 시대의 잔치옷 — 실크 · 고운 리넨 · 자수 깃 · 단 띠 · 띠 · 옥 장신구",
+     "en": "dresses become that land's festive dress of that age — silk or fine linen with embroidered collar and hem bands, a sash or girdle and metal or jade ornaments"
+    },
+    "swim": {
+     "ko": "그 시대 목욕 여밈 — 리넨 · 면 조각을 어깨 · 엉덩이에서 끈으로",
+     "en": "swimwear is a bathing wrap of that age — fine linen or cotton pieces tied with cords at the shoulder and hip, edged with simple woven bands"
+    },
+    "home": {
+     "ko": "그 시대 속옷 겉옷 · 속치마 — 면 · 실크, 띠로 묶음",
+     "en": "loungewear is that age's inner robe or underdress — soft cotton or silk tied with a sash"
+    },
+    "lingerie": {
+     "ko": "그 시대 속옷 — 실크 가슴띠 · 보디스, 여며 묶고 단에 자수",
+     "en": "lingerie is that age's inner wear — a silk chest band or bodice, wrapped and tied, with embroidered edges"
+    },
+    "active": {
+     "ko": "말타기 · 활쏘기 · 춤옷 — 몸에 맞게 여미고 손목 · 발목을 묶음",
+     "en": "sportswear is that age's practical dress for riding, archery or dance — fitted, wrapped and tied at the wrist and ankle"
+    },
+    "uniform": {
+     "ko": "그 시대 관아 · 궁 시종 차림 — 띠 · 자수 흉배 · 매듭 끈",
+     "en": "costumes and uniforms are remade as that age's livery or court-attendant dress — sashes, embroidered badges and knotted cords, no modern insignia"
+    }
+   },
+   "touches": [
+    {
+     "key": "hair_stick",
+     "kind": "hair",
+     "ko": "나무 · 옥 · 은 비녀",
+     "en": "a hair stick of carved wood, jade or silver"
+    },
+    {
+     "key": "hair_cord",
+     "kind": "hair",
+     "ko": "머리 댕기",
+     "en": "a ribbon tied in her hair"
+    },
+    {
+     "key": "sash_pouch",
+     "kind": "bag",
+     "ko": "띠에 단 수 주머니",
+     "en": "a small embroidered pouch at her sash"
+    },
+    {
+     "key": "jade_bracelet",
+     "kind": "acc",
+     "ko": "옥 · 구슬 팔찌",
+     "en": "a jade or bead bracelet"
+    },
+    {
+     "key": "silver_earrings",
+     "kind": "acc",
+     "ko": "두드린 은 귀걸이",
+     "en": "earrings of beaten silver"
+    },
+    {
+     "key": "fan",
+     "kind": "acc",
+     "ko": "띠에 꽂은 접부채",
+     "en": "a folding fan tucked into her sash"
+    },
+    {
+     "key": "tassel",
+     "kind": "acc",
+     "ko": "띠에 늘어뜨린 매듭 술",
+     "en": "a knotted tassel ornament hanging from her sash"
+    },
+    {
+     "key": "petal_lips",
+     "kind": "makeup",
+     "ko": "꽃잎 물 입술 · 옅은 분",
+     "en": "lips tinted with a petal stain and a light powder"
+    },
+    {
+     "key": "cloth_shoes",
+     "kind": "shoes",
+     "ko": "그 땅의 천 · 가죽 신",
+     "en": "soft cloth or leather shoes of that land"
+    }
+   ]
+  }
+ },
+ "props": {
+  "phone": {
+   "ko": "휴대폰",
+   "worlds": {
+    "fantasy": {
+     "en": "a palm-sized messenger crystal glowing faintly with a waiting message",
+     "not_uses": [
+      "phone_look",
+      "phone_selfie"
+     ]
+    },
+    "steampunk": {
+     "en": "a brass pocket telegraph with a folded telegram slip",
+     "not_uses": [
+      "phone_look",
+      "phone_selfie"
+     ]
+    },
+    "cyberpunk": {
+     "en": "a holographic phone screen projected from her wrist"
+    },
+    "mecha": {
+     "en": "a holographic phone screen projected from her wrist"
+    }
+   }
+  },
+  "cup": {
+   "ko": "컵",
+   "worlds": {
+    "fantasy": {
+     "en": "a pewter cup"
+    },
+    "steampunk": {
+     "en": "a painted enamel mug"
+    },
+    "cyberpunk": {
+     "en": "a self-heating tumbler with a glowing band"
+    },
+    "mecha": {
+     "en": "a self-heating tumbler with a glowing band"
+    },
+    "solarpunk": {
+     "en": "a self-heating tumbler with a glowing band"
+    }
+   }
+  },
+  "drink_glass": {
+   "ko": "술잔",
+   "worlds": {
+    "fantasy": {
+     "en": "a small glazed porcelain wine cup"
+    },
+    "steampunk": {
+     "en": "a thick pressed-glass tumbler"
+    },
+    "cyberpunk": {
+     "en": "a glass of glowing liquor on a lit base"
+    },
+    "mecha": {
+     "en": "a glass of glowing liquor on a lit base"
+    },
+    "solarpunk": {
+     "en": "a glass of glowing liquor on a lit base"
+    }
+   }
+  },
+  "umbrella": {
+   "ko": "우산",
+   "worlds": {
+    "fantasy": {
+     "en": "an oiled-paper umbrella painted with flowers"
+    },
+    "steampunk": {
+     "en": "a black waxed-canvas umbrella on a brass-ribbed frame"
+    },
+    "cyberpunk": {
+     "en": "a transparent umbrella with a light-up rim"
+    },
+    "mecha": {
+     "en": "a transparent umbrella with a light-up rim"
+    },
+    "solarpunk": {
+     "en": "a transparent umbrella with a light-up rim"
+    }
+   }
+  },
+  "book": {
+   "ko": "책",
+   "worlds": {
+    "fantasy": {
+     "en": "a leather-bound book with gilt edges"
+    },
+    "steampunk": {
+     "en": "a cloth-bound book with brass corner guards"
+    },
+    "cyberpunk": {
+     "en": "a thin glowing e-paper slate"
+    },
+    "mecha": {
+     "en": "a thin glowing e-paper slate"
+    },
+    "solarpunk": {
+     "en": "a thin glowing e-paper slate"
+    }
+   }
+  },
+  "shopping_bag": {
+   "ko": "쇼핑봉투",
+   "worlds": {
+    "fantasy": {
+     "en": "a woven willow basket"
+    },
+    "steampunk": {
+     "en": "a brown paper parcel tied with string"
+    },
+    "cyberpunk": {
+     "en": "a glossy shopping bag with a glowing handle"
+    },
+    "mecha": {
+     "en": "a glossy shopping bag with a glowing handle"
+    },
+    "solarpunk": {
+     "en": "a glossy shopping bag with a glowing handle"
+    }
+   }
+  },
+  "ticket": {
+   "ko": "표 · 승차권",
+   "worlds": {
+    "fantasy": {
+     "en": "a wax-sealed travel token"
+    },
+    "steampunk": {
+     "en": "a punched cardboard tram ticket"
+    },
+    "cyberpunk": {
+     "en": "a holographic transit pass"
+    },
+    "mecha": {
+     "en": "a holographic transit pass"
+    }
+   }
+  },
+  "camera": {
+   "ko": "사진기",
+   "worlds": {
+    "fantasy": {
+     "en": "a brass-bound memory glass that keeps a captured image",
+     "not_uses": [
+      "camera_check"
+     ]
+    },
+    "steampunk": {
+     "en": "a folding wooden bellows camera",
+     "not_uses": [
+      "camera_check"
+     ]
+    },
+    "cyberpunk": {
+     "en": "a palm-sized camera drone"
+    },
+    "mecha": {
+     "en": "a palm-sized camera drone"
+    },
+    "solarpunk": {
+     "en": "a palm-sized camera drone"
+    }
+   }
+  },
+  "water_bottle": {
+   "ko": "물병",
+   "worlds": {
+    "fantasy": {
+     "en": "a leather waterskin"
+    },
+    "steampunk": {
+     "en": "a corked glass bottle in a wicker sleeve"
+    },
+    "cyberpunk": {
+     "en": "a smart bottle with a glowing level line"
+    },
+    "mecha": {
+     "en": "a smart bottle with a glowing level line"
+    },
+    "solarpunk": {
+     "en": "a smart bottle with a glowing level line"
+    }
+   }
+  },
+  "fan": {
+   "ko": "부채",
+   "worlds": {
+    "fantasy": {
+     "en": "a painted silk folding fan"
+    },
+    "steampunk": {
+     "en": "a pleated paper fan"
+    },
+    "cyberpunk": {
+     "en": "a whirring palm-sized electric fan"
+    },
+    "mecha": {
+     "en": "a whirring palm-sized electric fan"
+    },
+    "solarpunk": {
+     "en": "a whirring palm-sized electric fan"
+    }
+   }
+  },
+  "float_ring": {
+   "ko": "튜브",
+   "worlds": {
+    "fantasy": {
+     "en": "a ring of bundled reeds that floats"
+    },
+    "steampunk": {
+     "en": "a striped canvas float ring"
+    },
+    "cyberpunk": {
+     "en": "a glowing inflatable ring"
+    },
+    "mecha": {
+     "en": "a glowing inflatable ring"
+    },
+    "solarpunk": {
+     "en": "a glowing inflatable ring"
+    }
+   }
+  },
+  "microphone": {
+   "ko": "마이크",
+   "worlds": {
+    "fantasy": {
+     "en": "a carved speaking-shell that carries her voice"
+    },
+    "steampunk": {
+     "en": "a brass-horned voice trumpet"
+    },
+    "cyberpunk": {
+     "en": "a glowing wireless microphone"
+    },
+    "mecha": {
+     "en": "a glowing wireless microphone"
+    },
+    "solarpunk": {
+     "en": "a glowing wireless microphone"
+    }
+   }
+  },
+  "ice_skates": {
+   "ko": "스케이트",
+   "worlds": {
+    "fantasy": {
+     "en": "laced leather boots on bright steel skating blades"
+    },
+    "steampunk": {
+     "en": "laced leather skating boots on polished blades with brass fittings"
+    },
+    "cyberpunk": {
+     "en": "sleek skating boots on blades edged with soft light"
+    },
+    "mecha": {
+     "en": "sleek skating boots on blades edged with soft light"
+    },
+    "solarpunk": {
+     "en": "sleek skating boots on blades edged with soft light"
+    }
+   }
+  },
+  "popcorn_tub": {
+   "ko": "팝콘 통",
+   "worlds": {
+    "fantasy": {
+     "en": "a paper cone of honey-glazed popped corn"
+    },
+    "steampunk": {
+     "en": "a striped paper bag of buttered popcorn"
+    },
+    "cyberpunk": {
+     "en": "a glowing ring-handled tub of flavoured popcorn"
+    },
+    "mecha": {
+     "en": "a glowing ring-handled tub of flavoured popcorn"
+    },
+    "solarpunk": {
+     "en": "a glowing ring-handled tub of flavoured popcorn"
+    }
+   }
+  },
+  "glasses_3d": {
+   "ko": "3D 안경",
+   "worlds": {
+    "fantasy": {
+     "en": "a pair of tinted crystal viewing lenses on a thin gold wire"
+    },
+    "steampunk": {
+     "en": "a pair of brass-rimmed stereoscope spectacles"
+    },
+    "cyberpunk": {
+     "en": "a pair of slim smart-film viewing glasses"
+    },
+    "mecha": {
+     "en": "a pair of slim smart-film viewing glasses"
+    },
+    "solarpunk": {
+     "en": "a pair of slim smart-film viewing glasses"
+    }
+   }
+  },
+  "bowling_ball": {
+   "ko": "볼링공",
+   "worlds": {
+    "fantasy": {
+     "en": "a polished wooden skittle ball"
+    },
+    "steampunk": {
+     "en": "a heavy lacquered bowling ball with brass finger rings"
+    },
+    "cyberpunk": {
+     "en": "a glossy bowling ball with a softly glowing core"
+    },
+    "mecha": {
+     "en": "a glossy bowling ball with a softly glowing core"
+    },
+    "solarpunk": {
+     "en": "a glossy bowling ball with a softly glowing core"
+    }
+   }
+  },
+  "game_cards": {
+   "ko": "보드게임 카드",
+   "worlds": {
+    "fantasy": {
+     "en": "a hand of painted parchment game cards"
+    },
+    "steampunk": {
+     "en": "a hand of gilt-edged pasteboard game cards"
+    },
+    "cyberpunk": {
+     "en": "a hand of thin glowing game cards"
+    },
+    "mecha": {
+     "en": "a hand of thin glowing game cards"
+    },
+    "solarpunk": {
+     "en": "a hand of thin glowing game cards"
+    }
+   }
+  },
+  "game_box": {
+   "ko": "보드게임 상자",
+   "worlds": {
+    "fantasy": {
+     "en": "a carved wooden box of game pieces"
+    },
+    "steampunk": {
+     "en": "a lacquered wooden game box with brass clasps"
+    },
+    "cyberpunk": {
+     "en": "a slim matte game case with a glowing seam"
+    },
+    "mecha": {
+     "en": "a slim matte game case with a glowing seam"
+    },
+    "solarpunk": {
+     "en": "a slim matte game case with a glowing seam"
+    }
+   }
+  },
+  "escape_key": {
+   "ko": "녹슨 열쇠",
+   "worlds": {
+    "fantasy": {
+     "en": "an old iron key on a ring"
+    },
+    "steampunk": {
+     "en": "an ornate brass key on a ring"
+    },
+    "cyberpunk": {
+     "en": "a chunky old-style metal key on a ring"
+    },
+    "mecha": {
+     "en": "a chunky old-style metal key on a ring"
+    },
+    "solarpunk": {
+     "en": "a chunky old-style metal key on a ring"
+    }
+   }
+  },
+  "phone_pouch": {
+   "ko": "방수 폰 파우치",
+   "worlds": {
+    "fantasy": {
+     "en": "a small oilskin pouch on a cord",
+     "not_uses": [
+      "pouch_shot"
+     ]
+    },
+    "steampunk": {
+     "en": "a small oilskin pouch on a cord",
+     "not_uses": [
+      "pouch_shot"
+     ]
+    },
+    "cyberpunk": {
+     "en": "a clear waterproof phone pouch on a lanyard"
+    },
+    "mecha": {
+     "en": "a clear waterproof phone pouch on a lanyard"
+    },
+    "solarpunk": {
+     "en": "a clear waterproof phone pouch on a lanyard"
+    }
+   }
+  },
+  "ski_goggles": {
+   "ko": "스키 고글",
+   "worlds": {
+    "fantasy": {
+     "en": "a pair of carved horn snow goggles with thin slits"
+    },
+    "steampunk": {
+     "en": "a pair of brass-framed snow goggles with smoked lenses"
+    },
+    "cyberpunk": {
+     "en": "a pair of mirrored ski goggles with a heads-up glow"
+    },
+    "mecha": {
+     "en": "a pair of mirrored ski goggles with a heads-up glow"
+    },
+    "solarpunk": {
+     "en": "a pair of mirrored ski goggles with a heads-up glow"
+    }
+   }
+  },
+  "cocoa_mug": {
+   "ko": "핫초코 머그",
+   "worlds": {
+    "fantasy": {
+     "en": "a clay mug of spiced hot chocolate"
+    },
+    "steampunk": {
+     "en": "an enamel mug of hot cocoa topped with cream"
+    },
+    "cyberpunk": {
+     "en": "a self-heating mug of hot cocoa with a glowing band"
+    },
+    "mecha": {
+     "en": "a self-heating mug of hot cocoa with a glowing band"
+    },
+    "solarpunk": {
+     "en": "a self-heating mug of hot cocoa with a glowing band"
+    }
+   }
+  },
+  "sled": {
+   "ko": "나무 썰매",
+   "worlds": {
+    "fantasy": {
+     "en": "a small wooden sled with a woven rope"
+    },
+    "steampunk": {
+     "en": "a small wooden sled with brass runners"
+    },
+    "cyberpunk": {
+     "en": "a sleek light sled with glowing runners"
+    },
+    "mecha": {
+     "en": "a sleek light sled with glowing runners"
+    },
+    "solarpunk": {
+     "en": "a sleek light sled with glowing runners"
+    }
+   }
+  },
+  "cotton_candy": {
+   "ko": "솜사탕",
+   "worlds": {
+    "fantasy": {
+     "en": "a cloud of spun honey sugar on a stick"
+    },
+    "steampunk": {
+     "en": "a cloud of pink spun sugar on a stick"
+    },
+    "cyberpunk": {
+     "en": "a cloud of glowing pink cotton candy on a stick"
+    },
+    "mecha": {
+     "en": "a cloud of glowing pink cotton candy on a stick"
+    },
+    "solarpunk": {
+     "en": "a cloud of glowing pink cotton candy on a stick"
+    }
+   }
+  },
+  "animal_ears": {
+   "ko": "동물 귀 머리띠",
+   "worlds": {
+    "fantasy": {
+     "en": "a ribboned headband with soft felt animal ears"
+    },
+    "steampunk": {
+     "en": "a velvet headband with little stitched animal ears"
+    },
+    "cyberpunk": {
+     "en": "a headband with fluffy animal ears that softly glow at the tips"
+    },
+    "mecha": {
+     "en": "a headband with fluffy animal ears that softly glow at the tips"
+    },
+    "solarpunk": {
+     "en": "a headband with fluffy animal ears that softly glow at the tips"
+    }
+   }
+  },
+  "balloon": {
+   "ko": "풍선",
+   "worlds": {
+    "fantasy": {
+     "en": "a painted silk balloon on a long ribbon"
+    },
+    "steampunk": {
+     "en": "a striped silk balloon on a long ribbon"
+    },
+    "cyberpunk": {
+     "en": "a softly glowing balloon on a long ribbon"
+    },
+    "mecha": {
+     "en": "a softly glowing balloon on a long ribbon"
+    },
+    "solarpunk": {
+     "en": "a softly glowing balloon on a long ribbon"
+    }
+   }
+  },
+  "cheer_stick": {
+   "ko": "응원 막대",
+   "worlds": {
+    "fantasy": {
+     "en": "a pair of ribboned wooden clappers"
+    },
+    "steampunk": {
+     "en": "a tin rattle on a wooden handle"
+    },
+    "cyberpunk": {
+     "en": "a pair of glowing inflatable cheering sticks"
+    },
+    "mecha": {
+     "en": "a pair of glowing inflatable cheering sticks"
+    },
+    "solarpunk": {
+     "en": "a pair of glowing inflatable cheering sticks"
+    }
+   }
+  },
+  "cheer_towel": {
+   "ko": "응원 수건",
+   "worlds": {
+    "fantasy": {
+     "en": "a long embroidered cheering scarf in bright colours, no lettering"
+    },
+    "steampunk": {
+     "en": "a long striped wool cheering scarf, no lettering"
+    },
+    "cyberpunk": {
+     "en": "a long light-up cheering towel in bright colours, no lettering"
+    },
+    "mecha": {
+     "en": "a long light-up cheering towel in bright colours, no lettering"
+    },
+    "solarpunk": {
+     "en": "a long light-up cheering towel in bright colours, no lettering"
+    }
+   }
+  },
+  "team_flag": {
+   "ko": "응원 깃발",
+   "worlds": {
+    "fantasy": {
+     "en": "a small silk pennant in bright colours, no crest or lettering"
+    },
+    "steampunk": {
+     "en": "a small striped bunting pennant on a brass stick, no crest or lettering"
+    },
+    "cyberpunk": {
+     "en": "a small glowing pennant in bright colours, no crest or lettering"
+    },
+    "mecha": {
+     "en": "a small glowing pennant in bright colours, no crest or lettering"
+    },
+    "solarpunk": {
+     "en": "a small glowing pennant in bright colours, no crest or lettering"
+    }
+   }
+  },
+  "flower_bucket": {
+   "ko": "꽃 양동이",
+   "worlds": {
+    "fantasy": {
+     "en": "a wooden pail of fresh cut tulips"
+    },
+    "steampunk": {
+     "en": "a zinc bucket of fresh cut tulips"
+    },
+    "cyberpunk": {
+     "en": "a frosted tub of fresh cut tulips"
+    },
+    "mecha": {
+     "en": "a frosted tub of fresh cut tulips"
+    },
+    "solarpunk": {
+     "en": "a frosted tub of fresh cut tulips"
+    }
+   }
+  },
+  "hair_dryer": {
+   "ko": "드라이기",
+   "worlds": {
+    "fantasy": {
+     "en": "a carved warm-wind charm that breathes soft heat"
+    },
+    "steampunk": {
+     "en": "a brass hot-air hair blower with a turned wooden handle"
+    },
+    "cyberpunk": {
+     "en": "a slim hair blower with a glowing ring"
+    },
+    "mecha": {
+     "en": "a slim hair blower with a glowing ring"
+    },
+    "solarpunk": {
+     "en": "a slim hair blower with a glowing ring"
+    }
+   }
+  },
+  "nail_polish": {
+   "ko": "매니큐어",
+   "worlds": {
+    "fantasy": {
+     "en": "a tiny glass vial of tinted lacquer with a fine brush"
+    },
+    "steampunk": {
+     "en": "a tiny cut-glass bottle of nail lacquer"
+    },
+    "cyberpunk": {
+     "en": "a small bottle of colour-shift nail polish"
+    },
+    "mecha": {
+     "en": "a small bottle of colour-shift nail polish"
+    },
+    "solarpunk": {
+     "en": "a small bottle of colour-shift nail polish"
+    }
+   }
+  },
+  "reflector": {
+   "ko": "반사판",
+   "worlds": {
+    "fantasy": {
+     "en": "a round sheet of polished silver held in a hoop"
+    },
+    "steampunk": {
+     "en": "a round hoop of stretched gilt silk"
+    },
+    "cyberpunk": {
+     "en": "a round folding reflector with a softly glowing rim"
+    },
+    "mecha": {
+     "en": "a round folding reflector with a softly glowing rim"
+    },
+    "solarpunk": {
+     "en": "a round folding reflector with a softly glowing rim"
+    }
+   }
+  },
+  "festival_flyer": {
+   "ko": "축제 전단",
+   "worlds": {
+    "fantasy": {
+     "en": "a folded hand-painted festival leaflet, no readable text"
+    },
+    "steampunk": {
+     "en": "a folded printed festival leaflet with bright engravings, no readable text"
+    },
+    "cyberpunk": {
+     "en": "a folded flexible flyer with moving doodles, no readable text"
+    },
+    "mecha": {
+     "en": "a folded flexible flyer with moving doodles, no readable text"
+    },
+    "solarpunk": {
+     "en": "a folded flexible flyer with moving doodles, no readable text"
+    }
+   }
+  },
+  "golf_club": {
+   "ko": "골프채",
+   "worlds": {
+    "fantasy": {
+     "en": "a carved wooden club with a leather-wrapped grip"
+    },
+    "steampunk": {
+     "en": "a hickory-shafted golf club with a brass head"
+    },
+    "cyberpunk": {
+     "en": "a sleek golf club with a glowing grip"
+    },
+    "mecha": {
+     "en": "a sleek golf club with a glowing grip"
+    },
+    "solarpunk": {
+     "en": "a sleek golf club with a glowing grip"
+    }
+   }
+  },
+  "helmet": {
+   "ko": "헬멧",
+   "worlds": {
+    "fantasy": {
+     "en": "a padded leather riding cap with a short brim"
+    },
+    "steampunk": {
+     "en": "a brass-rimmed leather driving helmet with flip-up goggles"
+    },
+    "cyberpunk": {
+     "en": "a sleek visor helmet with a glowing strip"
+    },
+    "mecha": {
+     "en": "a sleek visor helmet with a glowing strip"
+    },
+    "solarpunk": {
+     "en": "a sleek visor helmet with a glowing strip"
+    }
+   }
+  },
+  "luggage": {
+   "ko": "여행 가방",
+   "worlds": {
+    "fantasy": {
+     "en": "a leather-strapped travel trunk"
+    },
+    "steampunk": {
+     "en": "a brass-cornered steamer trunk"
+    },
+    "cyberpunk": {
+     "en": "a sleek hover-case with a glowing handle"
+    },
+    "mecha": {
+     "en": "a sleek hover-case with a glowing handle"
+    },
+    "solarpunk": {
+     "en": "a sleek hover-case with a glowing handle"
+    }
+   }
+  },
+  "hose": {
+   "ko": "물 호스",
+   "worlds": {
+    "fantasy": {
+     "en": "a leather water hose from the well pump"
+    },
+    "steampunk": {
+     "en": "a canvas hose with a brass spray nozzle"
+    },
+    "cyberpunk": {
+     "en": "a coiled smart hose with a glowing nozzle"
+    },
+    "mecha": {
+     "en": "a coiled smart hose with a glowing nozzle"
+    },
+    "solarpunk": {
+     "en": "a coiled smart hose with a glowing nozzle"
+    }
+   }
+  },
+  "wash_sponge": {
+   "ko": "세차 스펀지",
+   "worlds": {
+    "fantasy": {
+     "en": "a soapy sea sponge"
+    },
+    "steampunk": {
+     "en": "a soapy natural sponge"
+    },
+    "cyberpunk": {
+     "en": "a foaming smart sponge"
+    },
+    "mecha": {
+     "en": "a foaming smart sponge"
+    },
+    "solarpunk": {
+     "en": "a foaming smart sponge"
+    }
+   }
+  },
+  "surfboard": {
+   "ko": "서프보드",
+   "worlds": {
+    "fantasy": {
+     "en": "an enchanted wave-board of pale carved wood, its runes glinting"
+    },
+    "steampunk": {
+     "en": "a long varnished wooden steam board with a little brass fin"
+    },
+    "cyberpunk": {
+     "en": "a slim anti-gravity board with a softly glowing edge"
+    },
+    "mecha": {
+     "en": "a slim anti-gravity board with a softly glowing edge"
+    },
+    "solarpunk": {
+     "en": "a slim anti-gravity board with a softly glowing edge"
+    }
+   }
+  },
+  "skateboard": {
+   "ko": "스케이트보드",
+   "worlds": {
+    "fantasy": {
+     "en": "an enchanted wave-board of carved wood that hovers a hand's width off the ground",
+     "not_uses": [
+      "skate_spin"
+     ]
+    },
+    "steampunk": {
+     "en": "a little wooden steam board on brass wheels"
+    },
+    "cyberpunk": {
+     "en": "an anti-gravity board with glowing edges",
+     "not_uses": [
+      "skate_spin"
+     ]
+    },
+    "mecha": {
+     "en": "an anti-gravity board with glowing edges",
+     "not_uses": [
+      "skate_spin"
+     ]
+    },
+    "solarpunk": {
+     "en": "an anti-gravity board with glowing edges",
+     "not_uses": [
+      "skate_spin"
+     ]
+    }
+   }
+  },
+  "roller_skates": {
+   "ko": "롤러스케이트",
+   "worlds": {
+    "fantasy": {
+     "en": "a pair of wooden-wheeled skates on soft leather boots"
+    },
+    "steampunk": {
+     "en": "a pair of brass-wheeled roller skates on laced boots"
+    },
+    "cyberpunk": {
+     "en": "a pair of roller skates with glowing wheels"
+    },
+    "mecha": {
+     "en": "a pair of roller skates with glowing wheels"
+    },
+    "solarpunk": {
+     "en": "a pair of roller skates with glowing wheels"
+    }
+   }
+  },
+  "snowboard": {
+   "ko": "스노보드",
+   "worlds": {
+    "fantasy": {
+     "en": "an enchanted snow-board of carved pale wood"
+    },
+    "steampunk": {
+     "en": "a polished wooden snow board with brass bindings"
+    },
+    "cyberpunk": {
+     "en": "an anti-gravity snowboard with a glowing edge"
+    },
+    "mecha": {
+     "en": "an anti-gravity snowboard with a glowing edge"
+    },
+    "solarpunk": {
+     "en": "an anti-gravity snowboard with a glowing edge"
+    }
+   }
+  },
+  "paddle": {
+   "ko": "노 · 패들",
+   "worlds": {
+    "fantasy": {
+     "en": "a carved wooden oar"
+    },
+    "steampunk": {
+     "en": "a varnished wooden paddle with brass tips"
+    },
+    "cyberpunk": {
+     "en": "a light paddle with a glowing grip"
+    },
+    "mecha": {
+     "en": "a light paddle with a glowing grip"
+    },
+    "solarpunk": {
+     "en": "a light paddle with a glowing grip"
+    }
+   }
+  },
+  "toast": {
+   "ko": "토스트",
+   "worlds": {
+    "fantasy": {
+     "en": "a slice of warm honey bread"
+    },
+    "steampunk": {
+     "en": "a slice of buttered toast"
+    },
+    "cyberpunk": {
+     "en": "a square of printed bread with a glowing jam stripe"
+    },
+    "mecha": {
+     "en": "a square of printed bread with a glowing jam stripe"
+    },
+    "solarpunk": {
+     "en": "a square of printed bread with a glowing jam stripe"
+    }
+   }
+  },
+  "handheld": {
+   "ko": "휴대용 게임기",
+   "worlds": {
+    "fantasy": {
+     "en": "a palm-sized rune puzzle-board whose glowing tiles slide under her thumbs"
+    },
+    "steampunk": {
+     "en": "a clockwork brass pocket game box with tiny levers and a ticking dial"
+    },
+    "cyberpunk": {
+     "en": "a slim holo-console projecting a little glowing game field above her hands"
+    },
+    "mecha": {
+     "en": "a slim holo-console projecting a little glowing game field above her hands"
+    },
+    "solarpunk": {
+     "en": "a slim holo-console projecting a little glowing game field above her hands"
+    }
+   }
+  },
+  "gamepad": {
+   "ko": "게임 패드",
+   "worlds": {
+    "fantasy": {
+     "en": "a carved crystal game orb that lights up under her thumbs"
+    },
+    "steampunk": {
+     "en": "a brass lever box wired to a clockwork game cabinet"
+    },
+    "cyberpunk": {
+     "en": "a light holo-controller linked to a wall-sized game projection"
+    },
+    "mecha": {
+     "en": "a light holo-controller linked to a wall-sized game projection"
+    },
+    "solarpunk": {
+     "en": "a light holo-controller linked to a wall-sized game projection"
+    }
+   }
+  },
+  "pc_rig": {
+   "ko": "게임용 컴퓨터",
+   "worlds": {
+    "fantasy": {
+     "en": "a scrying-glass game desk — rows of glowing rune keys under her fingers before a shimmering crystal pane"
+    },
+    "steampunk": {
+     "en": "a difference-engine game desk — brass typewriter keys under her fingers before a glowing glass dial pane"
+    },
+    "cyberpunk": {
+     "en": "a neural-visor gaming rig — a backlit keyboard under her fingers, a slim visor pushed up on her head, floating game panes with no readable text"
+    },
+    "mecha": {
+     "en": "a neural-visor gaming rig — a backlit keyboard under her fingers, a slim visor pushed up on her head, floating game panes with no readable text"
+    },
+    "solarpunk": {
+     "en": "a neural-visor gaming rig — a backlit keyboard under her fingers, a slim visor pushed up on her head, floating game panes with no readable text"
+    }
+   }
+  },
+  "basketball": {
+   "ko": "농구공",
+   "worlds": {
+    "fantasy": {
+     "en": "a stitched leather ball"
+    },
+    "steampunk": {
+     "en": "a panelled leather ball with brass-ringed seams"
+    },
+    "cyberpunk": {
+     "en": "a glowing light-ball"
+    },
+    "mecha": {
+     "en": "a glowing light-ball"
+    },
+    "solarpunk": {
+     "en": "a glowing light-ball"
+    }
+   }
+  },
+  "bat": {
+   "ko": "야구 배트",
+   "worlds": {
+    "fantasy": {
+     "en": "a turned wooden club-bat"
+    },
+    "steampunk": {
+     "en": "a lacquered ash bat with a brass end cap"
+    },
+    "cyberpunk": {
+     "en": "a carbon bat with a glowing grip"
+    },
+    "mecha": {
+     "en": "a carbon bat with a glowing grip"
+    },
+    "solarpunk": {
+     "en": "a carbon bat with a glowing grip"
+    }
+   }
+  },
+  "mitt": {
+   "ko": "야구 글러브",
+   "worlds": {
+    "fantasy": {
+     "en": "a stitched leather catching glove"
+    },
+    "steampunk": {
+     "en": "a padded catching glove with brass buckles"
+    },
+    "cyberpunk": {
+     "en": "a smart catching glove with a glowing palm"
+    },
+    "mecha": {
+     "en": "a smart catching glove with a glowing palm"
+    },
+    "solarpunk": {
+     "en": "a smart catching glove with a glowing palm"
+    }
+   }
+  },
+  "soccer_ball": {
+   "ko": "축구공",
+   "worlds": {
+    "fantasy": {
+     "en": "a stitched leather ball"
+    },
+    "steampunk": {
+     "en": "a laced leather football"
+    },
+    "cyberpunk": {
+     "en": "a glowing light-ball"
+    },
+    "mecha": {
+     "en": "a glowing light-ball"
+    },
+    "solarpunk": {
+     "en": "a glowing light-ball"
+    }
+   }
+  },
+  "volleyball": {
+   "ko": "배구공",
+   "worlds": {
+    "fantasy": {
+     "en": "a soft stitched leather ball"
+    },
+    "steampunk": {
+     "en": "a panelled kid-leather ball"
+    },
+    "cyberpunk": {
+     "en": "a glowing light-ball"
+    },
+    "mecha": {
+     "en": "a glowing light-ball"
+    },
+    "solarpunk": {
+     "en": "a glowing light-ball"
+    }
+   }
+  },
+  "badminton_racket": {
+   "ko": "배드민턴 라켓",
+   "worlds": {
+    "fantasy": {
+     "en": "a gut-strung light racket and a feathered shuttlecock"
+    },
+    "steampunk": {
+     "en": "a wooden battledore and a feathered shuttlecock"
+    },
+    "cyberpunk": {
+     "en": "a feather-light racket and a glowing shuttle"
+    },
+    "mecha": {
+     "en": "a feather-light racket and a glowing shuttle"
+    },
+    "solarpunk": {
+     "en": "a feather-light racket and a glowing shuttle"
+    }
+   }
+  },
+  "pingpong_paddle": {
+   "ko": "탁구채",
+   "worlds": {
+    "fantasy": {
+     "en": "a small wooden paddle and a polished ball"
+    },
+    "steampunk": {
+     "en": "a vellum-faced paddle and a little ivory-white ball"
+    },
+    "cyberpunk": {
+     "en": "a slim paddle and a glowing ball"
+    },
+    "mecha": {
+     "en": "a slim paddle and a glowing ball"
+    },
+    "solarpunk": {
+     "en": "a slim paddle and a glowing ball"
+    }
+   }
+  },
+  "sand_bucket": {
+   "ko": "모래 양동이",
+   "worlds": {
+    "fantasy": {
+     "en": "a little wooden pail and a carved spade"
+    },
+    "steampunk": {
+     "en": "a tin pail and a brass-edged spade"
+    },
+    "cyberpunk": {
+     "en": "a softly glowing pail and a light-edged spade"
+    },
+    "mecha": {
+     "en": "a softly glowing pail and a light-edged spade"
+    },
+    "solarpunk": {
+     "en": "a softly glowing pail and a light-edged spade"
+    }
+   }
+  },
+  "air_float": {
+   "ko": "공기매트",
+   "worlds": {
+    "fantasy": {
+     "en": "a floating lily-pad raft heaped with silk cushions"
+    },
+    "steampunk": {
+     "en": "a brass-ringed cork float"
+    },
+    "cyberpunk": {
+     "en": "a glowing hover-float skimming the water"
+    },
+    "mecha": {
+     "en": "a glowing hover-float skimming the water"
+    },
+    "solarpunk": {
+     "en": "a glowing hover-float skimming the water"
+    }
+   }
+  },
+  "water_gun": {
+   "ko": "물총",
+   "worlds": {
+    "fantasy": {
+     "en": "a carved wooden water squirter"
+    },
+    "steampunk": {
+     "en": "a brass pump water pistol"
+    },
+    "cyberpunk": {
+     "en": "a glowing water blaster"
+    },
+    "mecha": {
+     "en": "a glowing water blaster"
+    },
+    "solarpunk": {
+     "en": "a glowing water blaster"
+    }
+   }
+  },
+  "racket": {
+   "ko": "라켓",
+   "worlds": {
+    "fantasy": {
+     "en": "a gut-strung wooden racket"
+    },
+    "steampunk": {
+     "en": "a wooden racket with a brass-bound frame"
+    },
+    "cyberpunk": {
+     "en": "a light racket with glowing strings"
+    },
+    "mecha": {
+     "en": "a light racket with glowing strings"
+    },
+    "solarpunk": {
+     "en": "a light racket with glowing strings"
+    }
+   }
+  },
+  "sun_hat": {
+   "ko": "챙 넓은 밀짚모자",
+   "note": "2026-11-27 모자 · 안경 소품(사용자 「모자종류,안경등의 종류를 더 늘리고 쓰는것만 아니라 걸치거나 드는 장면 등도」) — 세계마다 그 세계의 모자 · 안경으로",
+   "worlds": {
+    "fantasy": {
+     "en": "a wide-brimmed woven straw hat tied with a faded ribbon"
+    },
+    "steampunk": {
+     "en": "a wide-brimmed straw boater with a striped silk band"
+    },
+    "cyberpunk": {
+     "en": "a wide-brimmed sun hat of glossy woven fibre-optic straw, its brim edge glowing faintly"
+    },
+    "mecha": {
+     "en": "a wide-brimmed sun hat of glossy woven fibre-optic straw, its brim edge glowing faintly"
+    },
+    "solarpunk": {
+     "en": "a wide-brimmed sun hat of glossy woven fibre-optic straw, its brim edge glowing faintly"
+    }
+   }
+  },
+  "ball_cap": {
+   "ko": "야구 모자",
+   "note": "2026-11-27 모자 · 안경 소품(사용자 「모자종류,안경등의 종류를 더 늘리고 쓰는것만 아니라 걸치거나 드는 장면 등도」) — 세계마다 그 세계의 모자 · 안경으로",
+   "worlds": {
+    "fantasy": {
+     "en": "a soft felt traveller's cap with a short leather brim"
+    },
+    "steampunk": {
+     "en": "a tweed flat cap with a short stiff brim"
+    },
+    "cyberpunk": {
+     "en": "a sleek matte visor cap with a thin glowing seam along the brim"
+    },
+    "mecha": {
+     "en": "a sleek matte visor cap with a thin glowing seam along the brim"
+    },
+    "solarpunk": {
+     "en": "a sleek matte visor cap with a thin glowing seam along the brim"
+    }
+   }
+  },
+  "sunglasses": {
+   "ko": "선글라스",
+   "note": "2026-11-27 모자 · 안경 소품(사용자 「모자종류,안경등의 종류를 더 늘리고 쓰는것만 아니라 걸치거나 드는 장면 등도」) — 세계마다 그 세계의 모자 · 안경으로",
+   "worlds": {
+    "fantasy": {
+     "en": "a pair of smoked-crystal spectacles in thin gold frames"
+    },
+    "steampunk": {
+     "en": "a pair of round tinted spectacles in brass rims"
+    },
+    "cyberpunk": {
+     "en": "a pair of slim mirrored smart shades"
+    },
+    "mecha": {
+     "en": "a pair of slim mirrored smart shades"
+    },
+    "solarpunk": {
+     "en": "a pair of slim mirrored smart shades"
+    }
+   }
+  },
+  "eyeglasses": {
+   "ko": "안경",
+   "note": "2026-11-27 모자 · 안경 소품(사용자 「모자종류,안경등의 종류를 더 늘리고 쓰는것만 아니라 걸치거나 드는 장면 등도」) — 세계마다 그 세계의 모자 · 안경으로",
+   "worlds": {
+    "fantasy": {
+     "en": "a pair of round gold-rimmed reading spectacles"
+    },
+    "steampunk": {
+     "en": "a pair of brass-rimmed spectacles with a fine chain"
+    },
+    "cyberpunk": {
+     "en": "a pair of thin smart glasses with a faint readout on one lens"
+    },
+    "mecha": {
+     "en": "a pair of thin smart glasses with a faint readout on one lens"
+    },
+    "solarpunk": {
+     "en": "a pair of thin smart glasses with a faint readout on one lens"
+    }
+   }
+  },
+  "lipstick": {
+   "ko": "립스틱",
+   "note": "2026-11-27 도발적 자세 · 옷 입고 벗기 · 악기(사용자 「도발적이고 뇌쇄적인 포즈나 의상」 · 「악기가 없는거 같아」) — 세계마다 그 세계의 물건으로",
+   "worlds": {
+    "fantasy": {
+     "en": "a slim carved-bone stick of deep-red lip rouge"
+    },
+    "steampunk": {
+     "en": "a gilt-cased stick of deep-red rouge with a tiny mirror lid"
+    },
+    "cyberpunk": {
+     "en": "a slim chrome lipstick that glows faintly at its tip"
+    },
+    "mecha": {
+     "en": "a slim chrome lipstick that glows faintly at its tip"
+    },
+    "solarpunk": {
+     "en": "a slim chrome lipstick that glows faintly at its tip"
+    }
+   }
+  },
+  "high_heels": {
+   "ko": "손에 든 하이힐",
+   "note": "2026-11-27 도발적 자세 · 옷 입고 벗기 · 악기(사용자 「도발적이고 뇌쇄적인 포즈나 의상」 · 「악기가 없는거 같아」) — 세계마다 그 세계의 물건으로",
+   "worlds": {
+    "fantasy": {
+     "en": "a pair of embroidered silk heeled slippers"
+    },
+    "steampunk": {
+     "en": "a pair of buttoned leather heeled boots with brass eyelets"
+    },
+    "cyberpunk": {
+     "en": "a pair of translucent strappy heels with softly glowing soles"
+    },
+    "mecha": {
+     "en": "a pair of translucent strappy heels with softly glowing soles"
+    },
+    "solarpunk": {
+     "en": "a pair of translucent strappy heels with softly glowing soles"
+    }
+   }
+  },
+  "violin": {
+   "ko": "바이올린",
+   "note": "2026-11-27 도발적 자세 · 옷 입고 벗기 · 악기(사용자 「도발적이고 뇌쇄적인 포즈나 의상」 · 「악기가 없는거 같아」) — 세계마다 그 세계의 물건으로",
+   "worlds": {
+    "fantasy": {
+     "en": "a carved wooden fiddle and its bow, vines inlaid along its neck"
+    },
+    "steampunk": {
+     "en": "a brass-fitted violin and its bow, tiny gears set into its scroll"
+    },
+    "cyberpunk": {
+     "en": "a slim skeletal electric violin and its bow, light running along its strings"
+    },
+    "mecha": {
+     "en": "a slim skeletal electric violin and its bow, light running along its strings"
+    },
+    "solarpunk": {
+     "en": "a slim skeletal electric violin and its bow, light running along its strings"
+    }
+   }
+  },
+  "flute": {
+   "ko": "플루트",
+   "note": "2026-11-27 도발적 자세 · 옷 입고 벗기 · 악기(사용자 「도발적이고 뇌쇄적인 포즈나 의상」 · 「악기가 없는거 같아」) — 세계마다 그 세계의 물건으로",
+   "worlds": {
+    "fantasy": {
+     "en": "a slender silver flute engraved with leaves"
+    },
+    "steampunk": {
+     "en": "a brass flute with clockwork keys"
+    },
+    "cyberpunk": {
+     "en": "a sleek transparent flute lit softly from within"
+    },
+    "mecha": {
+     "en": "a sleek transparent flute lit softly from within"
+    },
+    "solarpunk": {
+     "en": "a sleek transparent flute lit softly from within"
+    }
+   }
+  },
+  "saxophone": {
+   "ko": "색소폰",
+   "note": "2026-11-27 도발적 자세 · 옷 입고 벗기 · 악기(사용자 「도발적이고 뇌쇄적인 포즈나 의상」 · 「악기가 없는거 같아」) — 세계마다 그 세계의 물건으로",
+   "worlds": {
+    "fantasy": {
+     "en": "a curved brass horn with a reed mouthpiece and leaf-engraved bell"
+    },
+    "steampunk": {
+     "en": "a gleaming brass saxophone with riveted keys"
+    },
+    "cyberpunk": {
+     "en": "a chrome saxophone with neon lines along its bell"
+    },
+    "mecha": {
+     "en": "a chrome saxophone with neon lines along its bell"
+    }
+   }
+  },
+  "tambourine": {
+   "ko": "탬버린",
+   "note": "2026-11-27 도발적 자세 · 옷 입고 벗기 · 악기(사용자 「도발적이고 뇌쇄적인 포즈나 의상」 · 「악기가 없는거 같아」) — 세계마다 그 세계의 물건으로",
+   "worlds": {
+    "fantasy": {
+     "en": "a wooden frame drum ringed with tiny silver bells"
+    },
+    "steampunk": {
+     "en": "a brass-rimmed tambourine with little cog-shaped jingles"
+    },
+    "cyberpunk": {
+     "en": "a translucent tambourine whose jingles flicker with light"
+    },
+    "mecha": {
+     "en": "a translucent tambourine whose jingles flicker with light"
+    },
+    "solarpunk": {
+     "en": "a translucent tambourine whose jingles flicker with light"
+    }
+   }
+  },
+  "ukulele": {
+   "ko": "우쿨렐레",
+   "note": "2026-11-27 도발적 자세 · 옷 입고 벗기 · 악기(사용자 「도발적이고 뇌쇄적인 포즈나 의상」 · 「악기가 없는거 같아」) — 세계마다 그 세계의 물건으로",
+   "worlds": {
+    "fantasy": {
+     "en": "a small four-stringed wooden lute"
+    },
+    "steampunk": {
+     "en": "a small brass-fitted four-string guitar"
+    },
+    "cyberpunk": {
+     "en": "a compact clear-bodied four-string guitar lit from inside"
+    },
+    "mecha": {
+     "en": "a compact clear-bodied four-string guitar lit from inside"
+    },
+    "solarpunk": {
+     "en": "a compact clear-bodied four-string guitar lit from inside"
+    }
+   }
+  }
+ }
+}

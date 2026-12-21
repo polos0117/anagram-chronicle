@@ -1,0 +1,130 @@
+{
+ "version": 1,
+ "note": "「캐릭터만의 컷」 90번 — 직업컷(신수 공방 data/casual-own.json 꼴을 2026-12-21 옮김). 인물마다 · 세계마다(fantasy · mecha) 한 장, 노출 단계 bold → moderate → low. 세계 씬: job_ko · base(받침 — 트리 장소, 이 저장소 장소 열쇠 ow_* · wd_* 도 된다) · place(Place 줄 글) · activity(Scene note 줄 글 — 손 · 자세 말은 preset 과 맞게, node tests/own-check.cjs) · preset(자세 추천 — 두 세계가 다르게) · prop(그 일의 도구 글) · use(sig_hold · sig_raise · sig_both · sig_low · sig_work 또는 트리 소품 동작) · ofam · outfit(bold · moderate · low). 직업은 클래스 · 갈래 · 일화에서, 그 세계의 일로(판타지 = 서양 중세, 메카 = SF). 이 컷은 원래 장비 일부(머리 장식 · 입는 장비 조각)를 보여도 된다(조립기 SIGN.own). 실제 상표 · 작품 · 회사 이름은 쓰지 않는다. 비어 있는 인물은 계획기가 멈춘다(tools/casual-plan.cjs missingFor). 번호는 일상컷 90번(<세계>-casual90) — 일상 묶음 장수에는 안 센다",
+ "number": 90,
+ "levels": [
+  "bold",
+  "moderate",
+  "low"
+ ],
+ "tries_per_level": 3,
+ "cards": {
+  "layadrel": {
+   "root": {
+    "ko": "유비 — 짚신 · 돗자리를 엮어 팔던 시절, 피난민을 데리고 다닌 행렬",
+    "from": "history"
+   },
+   "mode": "per_world",
+   "worlds": {
+    "fantasy": {
+     "job_ko": "장터의 짚 바구니 · 돗자리 장인",
+     "base": "wd_fantasy_market_square",
+     "place": "a market square of a northern fantasy town in the morning — her own small stall of woven straw mats, baskets and sandals stacked on a trestle, timber-framed houses and townsfolk passing",
+     "activity": "she weaves at her stall, pulling a long strand of golden straw tight through the half-finished edge of a basket while chatting to passers-by",
+     "preset": "counter_work",
+     "use": "sig_both",
+     "ofam": "workwear",
+     "prop": "a half-woven basket of golden straw with a bundle of loose straw",
+     "outfit": {
+      "bold": "a market craftswoman look fitted to her body — a laced linen bodice cropped above the waist, a short wrap skirt with a leather apron tied at the hip and her sleeves pushed up",
+      "moderate": "a market craftswoman look — a laced linen bodice over a short-sleeved blouse, a knee-length wrap skirt and a leather apron",
+      "low": "a market craftswoman look — a long-sleeved linen blouse under a laced bodice, an ankle-length skirt and a full leather apron"
+     }
+    },
+    "mecha": {
+     "job_ko": "구호 창고 보급 담당",
+     "base": "street_grocery",
+     "place": "a relief supply counter at a frontier landing pad — shelves of ration packs and water pouches, a scanner on the counter and evacuees in thermal blankets waiting calmly outside",
+     "activity": "she runs the relief counter, holding up a ration pack to the light to check its seal before handing it over",
+     "preset": "counter_cup",
+     "use": "sig_raise",
+     "ofam": "workwear",
+     "prop": "a sealed ration pack with a green status strip",
+     "outfit": {
+      "bold": "a relief-crew look fitted to her body — a cropped jade utility vest with many pockets over a fitted tank top, short cargo shorts and a tool belt slung at her hip",
+      "moderate": "a relief-crew look — a jade utility vest over a short-sleeved fitted top, knee-length cargo shorts and a tool belt",
+      "low": "a relief-crew look — a long-sleeved jade utility jacket, cargo trousers tucked into boots and a tool belt"
+     }
+    }
+   }
+  },
+  "dachryn": {
+   "root": {
+    "ko": "조조 — 짧은 노래를 읊던 시인 군주",
+    "from": "ability"
+   },
+   "mode": "per_world",
+   "worlds": {
+    "fantasy": {
+     "job_ko": "궁정 시인 · 시 낭송가",
+     "base": "night_bar",
+     "place": "a candlelit salon of the iron palace in the evening — velvet chairs, a small round stage, navy drapes and guests listening in the half-dark",
+     "activity": "she is the evening's poet, holding up a single sheet of verse with no readable writing as she recites the last line to the room",
+     "preset": "chair_cross_prop",
+     "use": "sig_hold",
+     "ofam": "workwear",
+     "prop": "a single sheet of cream paper of verse with no readable writing",
+     "outfit": {
+      "bold": "a salon poet look fitted to her body — a black velvet bodice with a plunging neckline, a short tiered skirt of navy silk and long sheer gloves",
+      "moderate": "a salon poet look — a black velvet bodice with a square neckline, a knee-length navy silk skirt and long gloves",
+      "low": "a salon poet look — a high-collared black velvet jacket over a silk blouse, a long navy skirt and gloves"
+     }
+    },
+    "mecha": {
+     "job_ko": "제국 방송 진행자",
+     "base": "studio_sound",
+     "place": "an imperial broadcast booth — a microphone on a boom arm, soft red on-air light, dimmed panels without readable text and soundproof foam walls",
+     "activity": "she hosts the night broadcast, working the faders of the mixing desk with both hands as she leans toward the microphone",
+     "preset": "desk_work",
+     "use": "sig_both",
+     "ofam": "workwear",
+     "prop": "a compact mixing desk with glowing faders",
+     "outfit": {
+      "bold": "a broadcast host look fitted to her body — a cropped navy jacket with silver piping over a fitted black bandeau top, a short pencil skirt and a slim headset",
+      "moderate": "a broadcast host look — a fitted navy jacket over a black camisole, a knee-length pencil skirt and a slim headset",
+      "low": "a broadcast host look — a buttoned navy jacket over a high-necked black top, tailored trousers and a slim headset"
+     }
+    }
+   }
+  },
+  "tamenda": {
+   "root": {
+    "ko": "손권 — 강어귀 배의 주인, 결재 한 번으로 함대를 움직임",
+    "from": "story"
+   },
+   "mode": "per_world",
+   "worlds": {
+    "fantasy": {
+     "job_ko": "강어귀 나루의 뱃사공 · 수로 안내인",
+     "base": "wd_fantasy_harbour",
+     "place": "a fantasy harbour at the mouth of a great river — fishing boats and tall ships at the quay, nets drying on poles, gulls and the islands beyond",
+     "activity": "she guides boats through the river mouth, raising a long brass horn-lantern to signal a ship into its berth",
+     "preset": "stand_raise_3q",
+     "use": "sig_raise",
+     "ofam": "workwear",
+     "prop": "a long-handled brass signal lantern",
+     "outfit": {
+      "bold": "a harbour pilot look fitted to her body — a cropped crimson sailor's jacket with gold buttons open over a white bandeau, short sailcloth breeches and tall boots",
+      "moderate": "a harbour pilot look — a crimson sailor's jacket over a white shirt, knee-length sailcloth breeches and tall boots",
+      "low": "a harbour pilot look — a buttoned crimson sailor's coat over a white high-collared shirt, long sailcloth trousers and tall boots"
+     }
+    },
+    "mecha": {
+     "job_ko": "건선거 선체 검사관",
+     "base": "wd_mecha_parts_shop",
+     "place": "a hull inspection bay beside the dry dock — armour plates on racks, a diagnostic arm, welding glow behind safety glass",
+     "activity": "she inspects hull plating, sitting sideways on a crate and running a handheld scanner over a curved armour plate across her knees",
+     "preset": "bench_fix",
+     "use": "sig_both",
+     "ofam": "workwear",
+     "prop": "a handheld hull scanner and a curved crimson armour plate",
+     "outfit": {
+      "bold": "a dock inspector look fitted to her body — a cropped crimson work jacket with reflective stripes over a fitted white tank top, short utility shorts and work boots",
+      "moderate": "a dock inspector look — a crimson work jacket over a fitted white top, knee-length utility shorts and work boots",
+      "low": "a dock inspector look — a zipped crimson coverall with reflective stripes, sleeves rolled once, and work boots"
+     }
+    }
+   }
+  }
+ }
+}
