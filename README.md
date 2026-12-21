@@ -6,6 +6,7 @@
 
 - 도감: [docs/CODEX.md](docs/CODEX.md)
 - 세계 편: [docs/WORLD.md](docs/WORLD.md)
+- 그림: [anagram-chronicle-img](https://github.com/polos0117/anagram-chronicle-img)(화풍을 시험해 정한 뒤 올린다)
 - 규칙: [docs/RULES.md](docs/RULES.md)
 - 인물 표: `data/characters.json`(`python3 tools/build.py` 가 짓는다)
 - 검사: `node tools/check.cjs`

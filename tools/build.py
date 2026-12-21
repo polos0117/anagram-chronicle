@@ -518,7 +518,7 @@ out = []
 for line in ROWS.strip().split('\n'):
     src, han, zi, fc, fk, rule, split, parts, given, gko, mecha, mko, mparts = line.split('|')
     F = fam[fk]
-    out.append({'source': src, 'hanzi': han, 'courtesy': None if zi == '—' else zi, 'faction': fc, 'family': fk, 'rule': int(rule), 'split': split,
+    out.append({'id': given.lower(), 'source': src, 'hanzi': han, 'courtesy': None if zi == '—' else zi, 'faction': fc, 'family': fk, 'rule': int(rule), 'split': split,
                 'parts': parts.split('+'), 'given': given, 'given_ko': gko, 'fantasy': given + ' ' + F['name'], 'fantasy_ko': gko + ' ' + F['ko'],
                 'initials': given[0] + '.' + F['name'][0] + '.', 'class': CLASS[src], 'weapon': owner.get(src), 'epithet': epi.get(src), 'ability': abil[src]['ability'], 'ultimate': abil[src]['ultimate'],
                 'home': home[src][0], 'home_record': home[src][2], 'race': RG[home[src][0]]['race'], 'role': home[src][1], 'elements': ELEMENT_OVERRIDE.get(src) or elems(parts.split('+')), 'elements_set_by_hand': src in ELEMENT_OVERRIDE,

@@ -2147,6 +2147,7 @@
  },
  "characters": [
   {
+   "id": "layadrel",
    "source": "유비",
    "hanzi": "劉備",
    "courtesy": "玄德",
@@ -2205,6 +2206,7 @@
    ]
   },
   {
+   "id": "gwin",
    "source": "관우",
    "hanzi": "關羽",
    "courtesy": "雲長",
@@ -2260,6 +2262,7 @@
    ]
   },
   {
+   "id": "falyros",
    "source": "장비",
    "hanzi": "張飛",
    "courtesy": "益德",
@@ -2317,6 +2320,7 @@
    ]
   },
   {
+   "id": "shien",
    "source": "제갈량",
    "hanzi": "諸葛亮",
    "courtesy": "孔明",
@@ -2372,6 +2376,7 @@
    ]
   },
   {
+   "id": "arsiyan",
    "source": "조운",
    "hanzi": "趙雲",
    "courtesy": "子龍",
@@ -2430,6 +2435,7 @@
    ]
   },
   {
+   "id": "cullarn",
    "source": "마초",
    "hanzi": "馬超",
    "courtesy": "孟起",
@@ -2488,6 +2494,7 @@
    ]
   },
   {
+   "id": "mithraed",
    "source": "황충",
    "hanzi": "黃忠",
    "courtesy": "漢升",
@@ -2545,6 +2552,7 @@
    ]
   },
   {
+   "id": "tiberid",
    "source": "강유",
    "hanzi": "姜維",
    "courtesy": "伯約",
@@ -2603,6 +2611,7 @@
    ]
   },
   {
+   "id": "lutfiel",
    "source": "방통",
    "hanzi": "龐統",
    "courtesy": "士元",
@@ -2661,6 +2670,7 @@
    ]
   },
   {
+   "id": "thelona",
    "source": "법정",
    "hanzi": "法正",
    "courtesy": "孝直",
@@ -2719,6 +2729,7 @@
    ]
   },
   {
+   "id": "dachryn",
    "source": "조조",
    "hanzi": "曹操",
    "courtesy": "孟德",
@@ -2777,6 +2788,7 @@
    ]
   },
   {
+   "id": "mendosil",
    "source": "사마의",
    "hanzi": "司馬懿",
    "courtesy": "仲達",
@@ -2834,6 +2846,7 @@
    ]
   },
   {
+   "id": "faustoles",
    "source": "하후돈",
    "hanzi": "夏侯惇",
    "courtesy": "元讓",
@@ -2891,6 +2904,7 @@
    ]
   },
   {
+   "id": "faredior",
    "source": "장료",
    "hanzi": "張遼",
    "courtesy": "文遠",
@@ -2949,6 +2963,7 @@
    ]
   },
   {
+   "id": "sorelin",
    "source": "순욱",
    "hanzi": "荀彧",
    "courtesy": "文若",
@@ -3007,6 +3022,7 @@
    ]
   },
   {
+   "id": "medira",
    "source": "곽가",
    "hanzi": "郭嘉",
    "courtesy": "奉孝",
@@ -3062,6 +3078,7 @@
    ]
   },
   {
+   "id": "colethon",
    "source": "허저",
    "hanzi": "許褚",
    "courtesy": "仲康",
@@ -3120,6 +3137,7 @@
    ]
   },
   {
+   "id": "thaiden",
    "source": "전위",
    "hanzi": "典韋",
    "courtesy": null,
@@ -3166,6 +3184,7 @@
    ]
   },
   {
+   "id": "parmina",
    "source": "조인",
    "hanzi": "曹仁",
    "courtesy": "子孝",
@@ -3223,6 +3242,7 @@
    ]
   },
   {
+   "id": "rysuna",
    "source": "서황",
    "hanzi": "徐晃",
    "courtesy": "公明",
@@ -3280,6 +3300,7 @@
    ]
   },
   {
+   "id": "tamenda",
    "source": "손권",
    "hanzi": "孫權",
    "courtesy": "仲謀",
@@ -3335,6 +3356,7 @@
    ]
   },
   {
+   "id": "brabance",
    "source": "손책",
    "hanzi": "孫策",
    "courtesy": "伯符",
@@ -3392,6 +3414,7 @@
    ]
   },
   {
+   "id": "mondeg",
    "source": "주유",
    "hanzi": "周瑜",
    "courtesy": "公瑾",
@@ -3450,6 +3473,7 @@
    ]
   },
   {
+   "id": "rhiadore",
    "source": "육손",
    "hanzi": "陸遜",
    "courtesy": "伯言",
@@ -3508,6 +3532,7 @@
    ]
   },
   {
+   "id": "belhevir",
    "source": "여몽",
    "hanzi": "呂蒙",
    "courtesy": "子明",
@@ -3566,6 +3591,7 @@
    ]
   },
   {
+   "id": "dominfor",
    "source": "감녕",
    "hanzi": "甘寧",
    "courtesy": "興霸",
@@ -3624,6 +3650,7 @@
    ]
   },
   {
+   "id": "kaldorus",
    "source": "태사자",
    "hanzi": "太史慈",
    "courtesy": "子義",
@@ -3682,6 +3709,7 @@
    ]
   },
   {
+   "id": "sulhain",
    "source": "장소",
    "hanzi": "張昭",
    "courtesy": "子布",
@@ -3740,6 +3768,7 @@
    ]
   },
   {
+   "id": "martloch",
    "source": "여포",
    "hanzi": "呂布",
    "courtesy": "奉先",
@@ -3798,6 +3827,7 @@
    ]
   },
   {
+   "id": "domnawen",
    "source": "동탁",
    "hanzi": "董卓",
    "courtesy": "仲穎",
@@ -3856,6 +3886,7 @@
    ]
   },
   {
+   "id": "chalidor",
    "source": "원소",
    "hanzi": "袁紹",
    "courtesy": "本初",
@@ -3914,6 +3945,7 @@
    ]
   },
   {
+   "id": "lowenamor",
    "source": "초선",
    "hanzi": "貂蟬",
    "courtesy": null,
@@ -3962,6 +3994,7 @@
    ]
   },
   {
+   "id": "gedhoren",
    "source": "장각",
    "hanzi": "張角",
    "courtesy": null,
@@ -4009,6 +4042,7 @@
    ]
   },
   {
+   "id": "madrenda",
    "source": "화타",
    "hanzi": "華佗",
    "courtesy": "元化",
