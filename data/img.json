@@ -26,6 +26,25 @@
      "ability": "layadrel_fantasy_kr_game_gloss_25_ability.webp",
      "ultimate": "layadrel_fantasy_kr_game_gloss_25_ultimate.webp"
     }
+   },
+   "mecha": {
+    "kr_game_gloss": {
+     "main": "layadrel_mecha_kr_game_gloss_main.webp",
+     "ability": "layadrel_mecha_kr_game_gloss_ability.webp",
+     "ultimate": "layadrel_mecha_kr_game_gloss_ultimate.webp",
+     "casual1": "layadrel_mecha_kr_game_gloss_casual1.webp",
+     "casual2": "layadrel_mecha_kr_game_gloss_casual2.webp",
+     "casual3": "layadrel_mecha_kr_game_gloss_casual3.webp",
+     "casual4": "layadrel_mecha_kr_game_gloss_casual4.webp",
+     "casual5": "layadrel_mecha_kr_game_gloss_casual5.webp",
+     "casual6": "layadrel_mecha_kr_game_gloss_casual6.webp",
+     "casual7": "layadrel_mecha_kr_game_gloss_casual7.webp",
+     "casual8": "layadrel_mecha_kr_game_gloss_casual8.webp",
+     "casual9": "layadrel_mecha_kr_game_gloss_casual9.webp",
+     "casual90": "layadrel_mecha_kr_game_gloss_casual90.webp",
+     "casual10": "layadrel_mecha_kr_game_gloss_casual10.webp",
+     "casual11": "layadrel_mecha_kr_game_gloss_casual11.webp"
+    }
    }
   }
  },
@@ -33,6 +52,20 @@
   "layadrel": {
    "fantasy": {
     "design": "ours1"
+   },
+   "mecha": {
+    "design": "gpt2",
+    "look": {
+     "person": "an adult woman in her mid-twenties with a beautiful long oval face and a fine jaw, narrow upswept violet eyes with long lashes, straight slender brows, a straight nose and plum-tinted lips set in a cool, focused line; tall and long-limbed with a narrow waist, a modest bust and very long legs",
+     "hair": "deep teal hair cut in a sharp jaw-length bob with a heavy straight fringe and an undercut at the nape, one side tucked behind a gold antenna pin, a thin ribbon of green optical fibre tied round her head like a headband; her wolf ears keep their own fur",
+     "expression": "cool, sharp and intent, eyes fixed past the viewer",
+     "costume": "a sleek dark-jade pilot bodysuit with cream side panels and fine gold circuit lines, over which light armour units sit only on her limbs and back: on her left arm a single tall tower-shield unit of layered jade plates with a gold wolf's-head boss and a ring of hexagonal emitters, on her right arm a slim bladed gauntlet, asymmetric shoulder guards, knee-high mechanical greaves with skid plates and heel thrusters, and a compact back unit with a tall link antenna and two small shield drones docked on it; patched plates and hand-painted chevrons without letters",
+     "colours": "dark jade green and cream with bright gold lines and teal-white shield light, violet eyes and deep teal hair",
+     "exposure": "the bodysuit is cut bold — an open keyhole front from collar to navel showing natural cleavage and her midriff, a bare right shoulder beside the bladed gauntlet, and bare thighs between the suit's high-cut legs and the greaves; the armour units stay on. Intimate areas covered; no corset.",
+     "scene": "a high maintenance gantry above a geothermal plant at night in the rain, softly out of focus: steam columns, floodlights, pipework and catwalks far below, rain streaking through the light and hexagonal sparks scattering from her shield",
+     "pose": "sliding to a stop sideways on the wet gantry with her knees bent and her weight low, the tower-shield arm braced forward as its emitters flare, the other hand sweeping one blade out behind her, her hair and tail thrown forward by the stop",
+     "light": "cold white floodlight from above through rain, with teal-white light from the shield emitters and gold reflections on the wet steel"
+    }
    }
   }
  }
