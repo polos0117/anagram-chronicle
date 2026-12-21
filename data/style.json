@@ -1,0 +1,15 @@
+{
+ "version": 1,
+ "note": "화풍 — 사용자 2026-12-21 「반실사 유화로 정하고」. 화풍공방 후보 kr_semi_oil_rim(조합 km2-sp3-og4-rg2-x01)의 글 그대로. 조운 · 제갈량 · 손권 · 관우 판타지 대표를 2장씩 그려 보고 정했다(원소 · 포켓몬 · 삼국 공방 화풍과 후보 다섯도 견줌). 시험 그림은 올리지 않았다.",
+ "key": "kr_semi_oil_rim",
+ "recipe": "km2-sp3-og4-rg2-x01",
+ "ko": "한국 MMORPG · 반실사 유화 · 림 라이트",
+ "style": "Korean MMORPG character artwork. A semi-realistic painted face: realistic proportions and softly modelled volume, with features refined slightly beyond life. Oil painting with smooth glazes: deep layered colour and soft lost-and-found edges, with crisp detail kept for the ornaments.",
+ "face_proportions": "Face proportions: her face is never stretched or heavy, but its outline — jaw, cheekbones and chin — follows her own Face line below, not one shared small soft face. Bangs, side locks and headpieces frame the face without lengthening it.",
+ "light": "Light: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.",
+ "avoid": "a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "constraints": {
+  "fantasy": "One figure only — no second character or creature. No captions, floating or frame text, no logo, watermark, speech bubble or frame border; no readable words anywhere. A Western medieval high-fantasy setting and dress only — stone castles, Romanesque or Gothic architecture, plate, mail, gowns and mantles — with no Chinese or East Asian architecture, tiled pagoda roofs, robes, sashes or hanzi.",
+  "note": "관우를 그려 보니 초록 겉옷 · 초승달 대도 · 관문 성벽이 모여 중국풍 누각과 옷이 나왔다 — 이름의 비밀을 열어야 원래 인물이 드러나야 하므로 판타지는 서양 중세로 못박는다(삼국 공방 판타지와 같은 줄)."
+ }
+}
