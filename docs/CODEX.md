@@ -251,7 +251,7 @@
 - **가문 모토:** *Parva Bestia, Acuti Dentes.* — 작은 짐승, 날카로운 이빨.
 
 ### Madrenda Wolfer · 마드렌다 울페르
-- **원본:** 화타 (華佗 · 자 元化) | **인장:** `M.W.` | **메카 호출명:** MADDER-AN (매더 AN)
+- **원본:** 화타 (華佗 · 자 元化) | **인장:** `M.W.` | **메카 호출명:** ANADEM-DR (아나뎀 DR)
 - **클래스:** 떠돌이 신의 · 치유 연금술사
 - **이름 `Madrenda`:** 佗 = 亻 + 它(뱀) → `MAN + ADDER`
 - **성 `Wolfer`:** 華 = 꽃 → `FLOWER`
@@ -306,4 +306,4 @@
 | 발리세리 | **Chalidor Belgoron** | 칼리도르 벨고론 | `C.B.` | ORCHID-AL | 원소 (袁紹) | `CORD+HAIL` / `ROBE+LONG` |
 | 발리세리 | **Lowenamor Tarmen** | 로웨나모르 타르멘 | `L.T.` | MELROW-ON | 초선 (貂蟬) | `WORM+ALONE` / `MARTEN` |
 | 달윈볼 | **Gedhoren Celdrear** | 게드호렌 셀드레아르 | `G.C.` | ANGEL-S | 장각 (張角) | `HORN+EDGE` / `ARC+ELDER` |
-| 발리세리 | **Madrenda Wolfer** | 마드렌다 울페르 | `M.W.` | MADDER-AN | 화타 (華佗) | `MAN+ADDER` / `FLOWER` |
+| 발리세리 | **Madrenda Wolfer** | 마드렌다 울페르 | `M.W.` | ANADEM-DR | 화타 (華佗) | `MAN+ADDER` / `FLOWER` |

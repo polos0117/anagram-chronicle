@@ -70,7 +70,7 @@ ROWS = """
 원소|袁紹|本初|han|yuan|1|紹 = 糸(끈) + 召(소리쳐 부르다)|CORD+HAIL|Chalidor|칼리도르|ORCHID-AL|오키드 AL|
 초선|貂蟬|—|han|diao|1|蟬 = 虫 + 單(홀로)|WORM+ALONE|Lowenamor|로웨나모르|MELROW-ON|멜로우 ON|WORM+LONE
 장각|張角|—|turban|zhang_julu|2|角 = 뿔 · 모서리|HORN+EDGE|Gedhoren|게드호렌|ANGEL-S|에인절 S|ANGLES
-화타|華佗|元化|han|hua|1|佗 = 亻 + 它(뱀)|MAN+ADDER|Madrenda|마드렌다|MADDER-AN|매더 AN|
+화타|華佗|元化|han|hua|1|佗 = 亻 + 它(뱀)|MAN+ADDER|Madrenda|마드렌다|ANADEM-DR|아나뎀 DR|
 """
 # 세력: 열쇠 | 원본 | 풀이 | 규칙 | 영어 조각 | 이름 | 한글 | 부르는 말 | 한 줄
 FACTIONS = """
