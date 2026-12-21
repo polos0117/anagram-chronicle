@@ -1,12 +1,15 @@
 #!/usr/bin/env node
-/* 일상컷 묶음 계획 — 한 인물의 한 세계(fantasy · mecha) 일상컷 열 장을 서로 겹치지 않게 한 번에 짠다.
+/* 일상컷 묶음 계획 — 한 인물의 한 세계(fantasy · mecha) 일상컷 열한 장을 서로 겹치지 않게 한 번에 짠다.
    2026-12-21 신수 공방 tools/casual-plan.cjs(도시 공방 계획기를 신수 꼴로 옮긴 것 — 반복 줄이기 다섯 단계 · 뒤 3/4 고정형 · 「시키지 않은 소품은 막지 않는다」 까지 그 공방 main 그대로)를
    이 저장소 꼴로 옮겼다(사용자 「일상컷은 기존 다른 공방처럼 여러장 따로 그리는걸로」 → 「일상컷 진행해줘」). 바꾼 것만:
    - 짤 수 있는 세계 = 사용자가 고른 대표 그림이 등록된 세계(data/img.json img.<열쇠>.<세계>.<화풍>.main) — 그 그림이 참고 그림이다. 고른 안은 picked.
    - 장소는 섞은 풀 — 이 저장소 장소(data/anagram-casual.json: 인물 장소 ow_<열쇠>_<세계>_* · 밤거리 ul_* · 꿈 dr_* · 세계 목록 wd_<세계>_* — lib/prompt-casual.js atelierTree)
      ∪ 일반 장소(버전1 트리 places · 버전2 extra_places — World 줄이 그 세계로 입힌다).
-   - 세계마다 열 장 — 필수 넷: 인물 장소 컷(lifeMust — 이 저장소 장소에서만) · 란제리풍 · 수영복 · 역할극 / 보통 넷(상황 노출은 늘 이 가운데 한 장) / 자유 설계 둘(옷 자유 · 갈래 자유).
-     신수 공방의 게임 · 애니 코스프레 칸은 뺐다 — 이 저장소에 작품 코스프레 표(game-atelier 사본)가 없다. 코스프레 코드는 그대로 두고 칸만 안 짠다.
+   - 세계마다 열한 장(신수 공방과 같다) — 필수 다섯: 인물 장소 컷(lifeMust — 인물 고유 장소 ow_* 에서) · 란제리풍 · 수영복 · 역할극 · 게임 / 애니 코스프레 / 보통 넷(상황 노출은 늘 이 가운데 한 장) / 자유 설계 둘(옷 자유 · 갈래 자유).
+     코스프레 칸(2026-12-21 사용자 「코스프레칸 넣어줘」 — 첫 판엔 표가 없어 뺐었다): 표 data/game-cosplay.json · data/anime-cosplay.json · lib/cosplay-outfits.js 는 신수 공방 사본(원본 game-atelier — 고치지 않는다).
+     빼는 목록은 두지 않는다(사용자 「1번은 안빼도 돼. 관리하기 힘들어.」 — 삼국지 바탕 작품 · 동아시아 전통 옷 차림도 표 그대로). 코스프레 칸의 글만 거르는 낱말(banned_filter)에 걸리지 않는다(cosWorldOk — 그 세계 banned 만 본다).
+   - 인물 고유 장소(2026-12-21 사용자 「인물 고유 장소가 더 자주 나오게 해줘」): 인물 장소 필수 칸은 고유 장소(ow_<열쇠>_<세계>_*)에서만(맞는 곳이 하나도 없을 때만 세계 목록으로) ·
+     다른 칸도 묶음에 고유 장소가 OWN_PLACE_WANT 곳이 찰 때까지 OWN_PLACE_RATE 확률로 고유 장소 먼저(ownPick).
    - 사람 사이에 숨기 · 인물 사건(characters.<열쇠>.events — 세계마다 EVENT_NEED 이상) · 표지(signize — 무기 장신구 자리 · 입는 장비 디테일 worn) · 90번 직업컷(data/casual-own.json) 은 신수 공방 그대로.
      두 세계 모두 종족 표지가 남으니 등 덮는 옷(back_cover)은 꼬리 · 날개가 있는 인물의 두 세계 모두에서 안 쓴다(신수 공방 전승 세계 규칙).
    - 기록 · 이름: 그림 저장소(../anagram-chronicle-img) records/<열쇠>/<세계>-casualN.<화풍>-ui.json · img/<열쇠>_<세계>_<화풍>_casualN.webp(세 컷과 같은 이름 규칙, 등록은 tools/register.py --plan).
@@ -30,8 +33,8 @@ const BC = readEnv('ANAGRAM_CASUAL_FILE', 'data/anagram-casual.json');
 const IMG_FILE = process.env.ANAGRAM_IMG_FILE || path.join(ROOT, 'data', 'img.json'), IMG = () => JSON.parse(fs.readFileSync(IMG_FILE, 'utf8'));
 /* 카드 묶음(lib/casual-card.js) — 인물 · 외형(고른 안) · 이 저장소 표지 칸 */
 const D = require(path.join(ROOT, 'lib', 'casual-card.js')).design({ img: IMG(), casual: BC });
-/* 작품 코스프레는 이 저장소에 없다(game-atelier 표 · lib/cosplay-outfits.js 를 옮기지 않았다) — 코드가 부르는 셋만 빈 것으로 */
-const CO = { active: () => [], history: (L, u) => u || [], choose: (L, x) => x, valid: () => true };
+/* 작품 코스프레 — 표 · 옷 후보 모듈은 신수 공방 사본(2026-12-21) */
+const CO = require(path.join(ROOT, 'lib', 'cosplay-outfits.js'));   /* 신수 공방 사본(원본 game-atelier) */
 const tree = JSON.parse(read('data/casual-tree.json')), tree2raw = JSON.parse(read('data/casual-tree-v2.json'));
 const PROPS = JSON.parse(read('data/world-props.json'));   /* 세계 소품 사전(city 에서 옮김 — 메카 · 솔라펑크 더함) */
 const T2 = C2.make(P.atelierTree(tree2raw, tree, BC, D), tree), STYLE = P.STYLE;
@@ -41,11 +44,18 @@ const tree2 = T2.v2;
    전엔 열 장(2026-11-20 「포켓몬도 11장 까지 만드니까 그렇게 늘려도 되고」 — 보통 셋), 일곱(2026-11-11), 여섯(11-09), 다섯.
    옛 판 묶음은 열 장 그대로(casualSize — OLD_SIZE_STYLES 의 화풍: 2026-11-30 까지 그린 · 짠 묶음은 모두 이 화풍들이다, 기본 화풍 새 판 kr_drawn_rim_dewy_r2 엔 그날 일상컷 기록 · 계획이 하나도 없었다).
    열 장 묶음을 열한 장으로 채워 넣지 않는다 — 옛 판 칸 갈래는 KINDS_OLD */
-const CASUAL_N = 10, CASUAL_N_OLD = 9, RECENT_N = 8;   /* 신수 공방 열한 장에서 코스프레 한 칸을 뺐다 */
-const OLD_SIZE_STYLES = [];   /* 옛 판 묶음이 없다 — 늘 열 장 */
+const CASUAL_N = 11, CASUAL_N_OLD = 10, RECENT_N = 8;   /* 신수 공방과 같다(2026-12-21 코스프레 칸을 넣어 열 장 → 열한 장) */
+const OLD_SIZE_STYLES = [];   /* 옛 판 묶음이 없다(열 장 판으로 그린 일상컷이 없다) — 늘 열한 장 */
 const casualSize = style => OLD_SIZE_STYLES.includes(style) ? CASUAL_N_OLD : CASUAL_N;
 /* 생활 장면 먼저 고를 비율 — 필수 · 보통 칸이 생활 장면 쪽을 먼저 볼 확률(나머지는 일반 장소 먼저). 생활 장면 컷(lifeMust)은 늘 생활 장면 */
 const LIFE_FIRST = 0.5;
+/* 인물 고유 장소(data/anagram-casual.json characters.<열쇠>.worlds.<세계>.places → 장소 열쇠 ow_<열쇠>_<세계>_*, 2026-12-21 사용자 「인물 고유 장소가 더 자주 나오게 해줘」):
+   - 인물 장소 필수 칸(life)은 고유 장소에서만 고른다 — 그 칸의 다른 규칙(숨기 · 철 · 때 · 자세 추천이 남은 곳)에 맞는 고유 장소가 하나도 없을 때만 세계 목록 · 밤거리 · 꿈으로 물러난다.
+     쓴 횟수 무게(lean)는 그 인물의 고유 장소 다섯 사이에서 돈다(다른 인물은 그 장소를 못 쓴다).
+   - 그 밖의 칸(노출 갈래 · 코스프레 · 보통 · 숨기)도 묶음에 고유 장소가 OWN_PLACE_WANT 곳 미만이면 OWN_PLACE_RATE 확률로 고유 장소 먼저(전엔 사건 @장소로 올 때만).
+     한 묶음에 같은 장소는 두 번 없다(taken) — 고유 장소도 */
+const OWN_PLACE_RATE = 0.7, OWN_PLACE_WANT = 2;
+const isOwnPlace = (card, p) => String(p || '').startsWith('ow_' + card.key + '_' + (card.world || '') + '_');
 /* 도시 사건 장소 먼저(2026-11-29 사용자 「도시쪽 고유사건 비율 높여줘」) — 도시 사건(events[].types)은 그 도시 생활 장면 장소(places)에만 걸려 묶음 넷에 하나꼴로만 붙었다.
    세계 묶음에 아직 그 장소가 없으면 생활 장면 · 보통 칸이 CITY_EVENT_PLACE 확률로 그 장소에서 고른다(사건 고르기 eventize 는 첫 도시 사건을 조금 먼저) */
 const CITY_EVENT_PLACE = 0.8;
@@ -101,8 +111,8 @@ const sibShapeW = (U, k) => { let n = 0; for (const q of SHAPE_MEMBERS.get(SHAPE
 
 const EXPOSE_TYPES = ['lingerie', 'swimwear', 'roleplay'];   /* 노출 갈래 — 셋 다 필수(2026-11-20, 전엔 세계마다 하나씩 돌려 가며) */
 /* 묶음 칸 차례 — 생활 장면 컷(먼저) · 노출 갈래 셋 · 게임 코스프레 · 보통 넷(2026-11-30, 전엔 셋 — 옛 판 KINDS_OLD) · 옷 자유 · 갈래 자유 */
-const KINDS = ['life', ...EXPOSE_TYPES, 'plain', 'plain', 'plain', 'plain', 'ofree', 'gfree'], SCENE_N = KINDS.filter(k => k !== 'ofree' && k !== 'gfree').length;
-const KINDS_OLD = ['life', ...EXPOSE_TYPES, 'plain', 'plain', 'plain', 'ofree', 'gfree'];
+const KINDS = ['life', ...EXPOSE_TYPES, 'cosplay', 'plain', 'plain', 'plain', 'plain', 'ofree', 'gfree'], SCENE_N = KINDS.filter(k => k !== 'ofree' && k !== 'gfree').length;
+const KINDS_OLD = ['life', ...EXPOSE_TYPES, 'cosplay', 'plain', 'plain', 'plain', 'ofree', 'gfree'];
 const kindsOf = size => size === CASUAL_N_OLD ? KINDS_OLD : KINDS;
 const FAR = ['full_body', 'environmental'], NEAR = ['waist_up', 'chest_up', 'face_close'];   /* 2026-11-23 허리 위도 가까운 컷(사용자 「클로즈업을 가슴 위 아니면 허리 위까지해서 같이 묶는」) — 얼굴 클로즈업 여섯에 몰려 쉿 · 브이가 자주 나왔다 */
 const FRAMES = Object.keys(tree2.frames).filter(k => k !== 'note' && k !== 'detail');
@@ -182,7 +192,7 @@ const cosCutOk = (cut, place) => isWater(place) ? COS_SWIM.includes(cut) : !COS_
 /* 코스프레 장소 — 일반 장소는 버전1 표에 그 계열을 적은 곳만(코스프레 행사 · 테마 행사장 · 오락실 · 거실 · 침실 · 댄스 무대 · 물가 — 버전2 표는 계열을 어디서나 받는다), 생활 장면은 장면표 outfits 에 그 계열이 있을 때 */
 const cosPlace = place => lifeOf(place) ? famsAt(place).includes(COS_FAM) : ((CT.place(tree, place) || {}).outfits || []).includes(COS_FAM);
 /* 쓴 기록을 읽는 그림 저장소 — 이 공방 것만(원소 2026-11-16 「공방별로 따로 두는건?」 → 「응 그렇게 진행해줘」 — 다른 공방과는 같은 캐릭터가 나올 수 있다). 없으면 계획기가 멈춘다 */
-const COSPLAY_ROOTS = [];   /* 코스프레 칸이 없다 */
+const COSPLAY_ROOTS = [process.env.ANAGRAM_IMG_REPO || path.join(ROOT, '..', 'anagram-chronicle-img')];   /* 그림 저장소 하나 */
 /* 2026-12-17(일상컷 반복 줄이기 1단계 — 기록 참조 검증, 삼국 readGaps 꼴): 전엔 --cosplay-usage 를 주면 이 검사를 건너뛰어 사본 · 요약 · 색인 폴더를 주고도 0컷 읽고 짰다.
    이제 준 폴더도 readGaps 로 본다 — 없는 폴더 · 일상컷 기록 꼴이 하나도 없는 폴더는 멈춘다. 일부러 비우는 길은 none 하나 */
 function cosplayReposOk(opt = {}) {
@@ -368,6 +378,14 @@ const esc = x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const BAN_ALL = Object.fromEntries([...new Set([...Object.keys(BC.banned || {}), ...Object.keys(BC.banned_filter || {})])].filter(k => k !== 'note').map(k => [k, [...((BC.banned || {})[k] || []), ...((BC.banned_filter || {})[k] || [])]]));
 const BANNED = Object.fromEntries(Object.entries(BAN_ALL).filter(([k, v]) => Array.isArray(v) && v.length).map(([k, b]) => [k, new RegExp('\\b(?:' + b.map(esc).join('|') + ')s?\\b', 'i')]));
 const worldOk = (world, en) => !BANNED[world] || !BANNED[world].test(en || '');
+/* 코스프레 칸의 글(작품 · 캐릭터 이름 · 재단 옷 · 옷 후보) — 그 세계 banned 만 본다(banned_filter 는 안 본다, 2026-12-21 사용자 「1번은 안빼도 돼. 관리하기 힘들어.」 —
+   코스프레는 표 그대로 쓰니 kimono · Japanese 같은 낱말에 걸려 캐릭터 · 옷이 빠지거나 지시문이 깨지면 안 된다).
+   다만 지시문 Avoid 줄(lib/casual-card.js AVOID — 화풍 avoid)에 든 거르는 낱말(corset 등)은 코스프레도 거른다 — 옷 글과 Avoid 가 부딪혀 지시문이 깨진다 */
+const AVOID_RE = w => new RegExp('\\b(?:' + String((require(path.join(ROOT, 'lib', 'casual-card.js')).AVOID[w] || '')).split(/,\s*/).filter(Boolean).map(esc).join('|') + ')', 'i');   /* 앞머리만 맞으면(corsetry) */
+const COS_BAN_WORDS = Object.fromEntries([...new Set([...Object.keys(BC.banned || {}), ...Object.keys(BC.banned_filter || {})])].filter(k => k !== 'note')
+  .map(k => [k, [...((BC.banned || {})[k] || []), ...((BC.banned_filter || {})[k] || []).filter(x => AVOID_RE(k).test(x))]]));
+const COS_BANNED = Object.fromEntries(Object.entries(COS_BAN_WORDS).filter(([k, v]) => v.length).map(([k, b]) => [k, new RegExp('\\b(?:' + b.map(esc).join('|') + ')s?\\b', 'i')]));
+const cosWorldOk = (world, en) => !COS_BANNED[world] || !COS_BANNED[world].test(en || '');
 /* 사건 글에만 쓰는 금지 낱말(2026-12-12 — 옛 장소에 「빠진 인이어 모니터」, data/anagram-casual.json banned_event) — banned 는 옷 · 장소 · 색에도 쓰여 따로 둔다 */
 const EV_BANNED = Object.fromEntries(Object.entries(BC.banned_event || {}).filter(([k, v]) => Array.isArray(v) && v.length).map(([k, b]) => [k, new RegExp('\\b(?:' + b.map(esc).join('|') + ')s?\\b', 'i')]));
 /* 등 덮는 옷(2026-12-14 — data/anagram-casual.json back_cover): 전승 세계는 날개 · 꼬리가 늘 보이니 그런 신수의 전승 컷엔 망토 · 긴 코트 · 로브 · 배낭을 안 입힌다 */
@@ -440,8 +458,10 @@ function pickPlace(r, card, kind, { cut = '', taken = new Set(), others = [], U 
   }
   const lifeFirst = kind === 'life' || r() < LIFE_FIRST;
   let pool = lifeFirst ? (L.length ? L : G) : (G.length ? G : L);
+  const own = L.filter(p => isOwnPlace(card, p));   /* 고유 장소(2026-12-21) — 필수 칸은 늘, 다른 칸은 묶음에 OWN_PLACE_WANT 곳이 찰 때까지 OWN_PLACE_RATE 확률로 */
+  if (own.length && (kind === 'life' || ([...taken].filter(p => isOwnPlace(card, p)).length < OWN_PLACE_WANT && r() < OWN_PLACE_RATE))) pool = own;
   if ((kind === 'life' || kind === 'plain') && !hide) {
-    const EP = freshEventPlaces(card, others), pe = [...L, ...G].filter(p => EP.has(p));
+    const EP = freshEventPlaces(card, others), pe = (pool === own ? own : [...L, ...G]).filter(p => EP.has(p));
     if (pe.length && ![...taken].some(p => EP.has(p)) && r() < CITY_EVENT_PLACE) pool = pe;
   }
   const nZ = pool.filter(p => ZG_PLACES.has(p)).length;
@@ -577,7 +597,7 @@ function slot(r, card, kind = 'plain', { frame = '', wantSig = false, usage = {}
     if (!sig.length) return null;
     sc = { ...sc, use: pick(r, sig) };
   }
-  const items0 = C2.choices(T2, sc, 'item', g).filter(k => worldOk(bw, (C2.item(T2, sc.ofam, k) || {}).en) && (kind === 'cosplay' || hide || !backTraits(card.key, world) || !backCovered((C2.item(T2, sc.ofam, k) || {}).en)) && herOk(card.city, k) && (!VENUE_ITEMS.has(k) || sportVenue(sc.place, g).includes(k)));
+  const items0 = C2.choices(T2, sc, 'item', g).filter(k => (kind === 'cosplay' ? cosWorldOk : worldOk)(bw, (C2.item(T2, sc.ofam, k) || {}).en) && (kind === 'cosplay' || hide || !backTraits(card.key, world) || !backCovered((C2.item(T2, sc.ofam, k) || {}).en)) && herOk(card.city, k) && (!VENUE_ITEMS.has(k) || sportVenue(sc.place, g).includes(k)));
   const items = prune && kind !== 'cosplay' ? items0.filter(k => !prune.outfits.has(sc.ofam + '/' + k)) : items0;   /* prune — 다른 세계 · 묶음이 입은 옷은 처음부터 안 고른다(check 와 같은 규칙) */
   if (prune && items0.length && !items.length) return null;
   if (!items.length && (!worldOk(bw, (C2.family(T2, sc.ofam) || {}).en) || !famHerOk(card.city, sc.ofam))) return null;
@@ -596,7 +616,7 @@ function slot(r, card, kind = 'plain', { frame = '', wantSig = false, usage = {}
   }
   if (wantSig && !sigProp(sc)) return null;
   if (sc.use && noUse.includes(sc.use)) return null;   /* 그 세계에서 어색한 소품 동작(화면을 보는 · 셀카) */
-  if (!worldOk(bw, outfitEn(sc))) return null;
+  if (!(kind === 'cosplay' ? cosWorldOk : worldOk)(bw, outfitEn(sc))) return null;
   if (hide && (isGear(sc) || kidsAt(sc.place) || C2.companionAt(T2, sc.place))) return null;   /* 숨기 컷 — 무기 손질 · 놀이터 · 동물 돌봄 없음 */
   const body = by(tree2.body, sc.body), head = by(tree2.head, sc.head);
   if (onceOf(sc).some(x => onceUsed.has(x))) return null;   /* 한 묶음 한 장까지(once_groups) */
@@ -666,7 +686,7 @@ function check(cuts, card, base = [], others = [], { size = CASUAL_N, noChar = f
     if (c.event || c.situ || isGear(c)) errs.push(`칸 ${c.n || '?'}: 숨기 컷엔 사건 · 상황 노출 · 무기 손질이 없다`);
   }
   /* 표지(2026-12-05 결정 6) — signize 가 정한다. 코스프레엔 없다 · 무기 손질 컷은 진짜 무기(장신구 없음) · 장신구 자리는 그 컷이 받는 곳 · 입는 장비는 받는 컷의 반 */
-  over('표지 장신구 자리', c => c.charm, Math.ceil((size + 1) / P.CHARM_SPOTS.length), all, base);   /* 신수 공방 열한 장 묶음의 한도(셋)를 그대로 — 열 장이면 ceil(10/5)=2 라 맨살 컷(목 · 귀 · 손목만) 넷 이상에서 막혔다 */
+  over('표지 장신구 자리', c => c.charm, Math.ceil(size / P.CHARM_SPOTS.length), all, base);   /* 신수 공방 그대로(열한 장 → 셋). 열 장 판엔 (size + 1) 로 셋을 맞췄었다 */
   for (const c of cuts) {
     if (isCosplay(c) && (c.charm || c.worn)) errs.push(`칸 ${c.n || '?'}: 코스프레 컷엔 표지(charm · worn)가 없다`);
     else if (isGear(c) && c.charm) errs.push(`칸 ${c.n || '?'}: 무기 손질 컷은 진짜 무기 — 장신구 자리(charm) 없음`);
@@ -687,7 +707,7 @@ function check(cuts, card, base = [], others = [], { size = CASUAL_N, noChar = f
   }
   /* 필수 — 코스프레 한 장(원소 2026-11-15 에서 옮김 · 2026-12-01 게임 / 애니 · 만화 번갈아) */
   over('게임 코스프레', c => isCosplay(c) && 'cosplay', 1);
-  if (complete && kindsOf(size).includes('cosplay') && !sAll.some(isCosplay)) errs.push('게임 코스프레 컷이 없다 — 필수');   /* 이 저장소엔 코스프레 칸이 없다(KINDS) — 칸이 있을 때만 필수 */
+  if (complete && !sAll.some(isCosplay)) errs.push('게임 코스프레 컷이 없다 — 필수');
   for (const c of cuts) {
     if (!isCosplay(c)) continue;
     const cs = c.cosplay || {}, src = cosSrc(cs), sk = COS_SOURCE_KO[src], gm = cosGame(cs), cut = cutOfItem(c.item), ch = cosChar(gm, cs.character), modest = !!(ch && ch.modest);
@@ -695,7 +715,7 @@ function check(cuts, card, base = [], others = [], { size = CASUAL_N, noChar = f
     if (COS_NO_FRAME.includes(c.frame)) errs.push(`칸 ${c.n || '?'}: ${sk} 코스프레 컷의 프레이밍 ${c.frame} — 코스튬이 안 보인다`);
     if (c.color || c.denier) errs.push(`칸 ${c.n || '?'}: ${sk} 코스프레 컷엔 옷 색 · 데니어를 얹지 않는다`);
     if (!gm) errs.push(`칸 ${c.n || '?'}: ${sk} 코스프레의 ${src === 'anime' ? '작품' : '게임'} ${cs.game || '없음'} 이 목록에 없다`);
-    else if (!worldOk(card.world || '', [gm.en, gm.character, gm.outfit].join(' '))) errs.push(`칸 ${c.n || '?'}: ${sk} 코스프레 ${gm.key} 의 글에 ${card.world} 금지 낱말`);
+    else if (!cosWorldOk(card.world || '', [gm.en, gm.character, gm.outfit].join(' '))) errs.push(`칸 ${c.n || '?'}: ${sk} 코스프레 ${gm.key} 의 글에 ${card.world} 금지 낱말`);
     else if (!gm.many && cs.character !== gm.character) errs.push(`칸 ${c.n || '?'}: ${gm.key} 의 캐릭터는 ${gm.character}`);
     else if (gm.many && !String(cs.character || '').trim()) errs.push(`칸 ${c.n || '?'}: ${sk} 코스프레의 캐릭터가 비었다 — 계획기가 정한다`);
     if (!cs.cut || cs.cut !== cut) errs.push(`칸 ${c.n || '?'}: ${sk} 코스프레의 재단 ${cs.cut || '없음'} 이 옷 ${c.item || '없음'} 과 다르다`);
@@ -750,7 +770,7 @@ function check(cuts, card, base = [], others = [], { size = CASUAL_N, noChar = f
     if (c.placeParts && (!(c.placeParts.core || '').trim() || !(c.placeParts.details || []).length)) errs.push(`칸 ${c.n || '?'}: 장소 조각(placeParts)에 core · details 가 없다`);
     else if (c.placeParts && !worldOk(bw, P.partsText(c.placeParts))) errs.push(`칸 ${c.n || '?'}: 장소 조각 글에 ${bw} 금지 낱말`);   /* 2026-12-17 5단계 */
     if (ls && ls.outfits && !ls.outfits.includes(c.ofam)) errs.push(`칸 ${c.n || '?'}: 장면 ${ls.key} 에서 의상 계열 ${c.ofam} 은 안 고른다(장면표 outfits)`);
-    if (!worldOk(bw, outfitEn(c))) errs.push(`칸 ${c.n || '?'}: 옷 「${outfitEn(c)}」 에 ${world} 금지 낱말`);
+    if (!(isCosplay(c) ? cosWorldOk : worldOk)(bw, outfitEn(c))) errs.push(`칸 ${c.n || '?'}: 옷 「${outfitEn(c)}」 에 ${world} 금지 낱말`);
     if (c.shade && !((COLOR_ROW(c.color) || {}).shades || []).some(x => x.key === c.shade)) errs.push(`칸 ${c.n || '?'}: shade ${c.shade} 는 옷 색 묶음 ${c.color || '없음'} 의 것이 아니다`);   /* 여러 색 조합(2026-12-07) */
     if (!herOk(card.city, c.item) || (!c.item && !c.outfit && !famHerOk(card.city, c.ofam))) errs.push(`칸 ${c.n || '?'}: 전통 의상 ${c.item || c.ofam} 은 ${card.city} 것이 아니다(data/anagram-casual.json heritage)`);
     if (c.use && noUse.includes(c.use)) errs.push(`칸 ${c.n || '?'}: 소품 동작 ${c.use} 는 ${world} 에서 안 쓴다(세계 소품 사전 not_uses)`);
@@ -1645,9 +1665,9 @@ function capFits(old, cuts) {
    그 세계에서 쓸 것만: 게임 · 작품 · 캐릭터 이름 · 재단 옷 글(일반 · 성인판 둘 다)에 그 세계 금지 낱말이 없고, 그 재단을 받을 장소가 그 세계 그 도시에 있다 */
 function planCosplay(card, used, mine, r) {
   const w = card.world || '', first = cosplaySource(card, mine);
-  const gameOk = g => worldOk(w, [g.en, g.character, g.outfit].join(' ')), charOk = ch => worldOk(w, ch.name);
-  const itemOk = it => !C2.item(T2, COS_FAM, it) || worldOk(w, (C2.item(T2, COS_FAM, it) || {}).en);
-  const outfitOk = o => worldOk(w, o.en);
+  const gameOk = g => cosWorldOk(w, [g.en, g.character, g.outfit].join(' ')), charOk = ch => cosWorldOk(w, ch.name);   /* banned_filter 는 안 본다(cosWorldOk) */
+  const itemOk = it => !C2.item(T2, COS_FAM, it) || cosWorldOk(w, (C2.item(T2, COS_FAM, it) || {}).en);
+  const outfitOk = o => cosWorldOk(w, o.en);
   // 같은 카드와 세계에서 재단별 장소·의상 검사는 한 번만 한다. 인물별 허용 여부는 따로 본다.
   const allowedCuts = new Map();
   const cutOk = k => {
@@ -2089,7 +2109,11 @@ function main(argv) {
   const readDirs = w => [...new Set([recDir, path.join(imgRecords, key), ...(opt.out ? [path.resolve(opt.out), path.join(path.resolve(opt.out), 'plan-' + w)] : [])])];
   const extra = (opt.others || '').split(',').filter(Boolean).flatMap(f => JSON.parse(fs.readFileSync(f, 'utf8')).cuts || []);
   /* 게임 코스프레의 쓴 것 — 이 공방 그림 저장소의 그린 기록 + 아직 안 그린 계획의 예약(원소 2026-11-16). 저장소가 없으면 멈춘다. 지금 짜는 도시 · 세계의 옛 계획은 빼고, --cosplay-usage none 이면 비운다 */
-  const cosUsed = [];   /* 코스프레 칸이 없다 */
+  /* 코스프레 쓴 것 — 그림 저장소 기록 + 계획 예약(신수 공방 그대로). 그림 저장소에 일상컷 기록이 아직 하나도 없으면(cosFirst) 0 으로 */
+  const cosFirst = !opt['cosplay-usage'] && COSPLAY_ROOTS.every(d => fs.existsSync(path.join(d, 'records')) && !recordFiles(d));
+  if (cosFirst) console.error('알림 — 그림 저장소에 일상컷 기록이 아직 없다 — 코스프레 쓴 것 0 으로 짠다');
+  else { try { cosplayReposOk(opt); } catch (e) { console.error(e.message); return 2; } }
+  const cosUsed = opt['cosplay-usage'] === 'none' || cosFirst ? [] : cosplayUsage(opt['cosplay-usage'] ? opt['cosplay-usage'].split(',') : COSPLAY_ROOTS, { skip: worlds.map(w => key + '|' + w) });
   const planned = [];
   /* 다른 세계 = 등록된 세계 ∪ 그림 저장소에 이 화풍 일상컷 기록이 있는 세계(2026-12-17 — 세션의 등록부가 오래되면 앞 세계를 통째로 못 보고 짰다) */
   const seenWorlds = otherWorldList(card, [recDir, path.join(imgRecords, key)]), unreg = seenWorlds.filter(w => !card.worlds.includes(w));
@@ -2123,7 +2147,7 @@ function main(argv) {
         fs.writeFileSync(path.join(out, `${world}-casual${c.n}.${STYLE}-ui.json`), JSON.stringify(rec, null, 1) + '\n');
         fs.writeFileSync(path.join(out, `${world}-casual${c.n}-prompt.txt`), rec.prompt);
       }
-      fs.writeFileSync(path.join(out, 'plan.json'), JSON.stringify({ card: key, world, seed, tree: 2, style: STYLE, size, ...(VARY ? { vary: VARY } : {}), required: res.required, slots, fresh, 
+      fs.writeFileSync(path.join(out, 'plan.json'), JSON.stringify({ card: key, world, seed, tree: 2, style: STYLE, size, ...(VARY ? { vary: VARY } : {}), required: res.required, slots, fresh, cosplayRead: opt['cosplay-usage'] || COSPLAY_ROOTS.map(d => path.basename(d)).join(','),
         /* 무엇을 읽고 짰나(2026-12-09) — 다른 세계 컷 · 사용 횟수에 센 컷 · 안 그린 다른 신수 계획 */
         read: { otherWorlds: readNote.otherWorlds, ...(unreg.length ? { unregistered: unreg } : {}), usage: usageDir ? { dir: path.relative(path.join(ROOT, '..'), usageDir), cuts: usage.cuts } : 'none', pending: { roots: roots.map(d => path.relative(path.join(ROOT, '..'), d) || '.'), cuts: pend.length } },
         cuts: res.cuts }, null, 1) + '\n');
@@ -2134,7 +2158,7 @@ function main(argv) {
   }
   return 0;
 }
-module.exports = { PARTS, PARTS_FROM, partize, partNeeds, partBag, partWords, FEAT_RE, wordCount, STG, STAGING, stageable, stageCombos, stagize, poseKey, readGaps, recordFiles, sceneFiles, otherWorldList, VARY_READ, auxKept, auxClashFree, VARY, VAR, SIMILAR, placeSibs, looksSame, shapeKey, shapeOfCut, SHAPE_OF, SHAPE_MEMBERS, BIAS, CAPS, varyRoom, capExempt, auxize, auxClash, auxCands, AUX_AXES, AUX_AVOID, sibPlaceW, sibShapeW, eventWordOk, EV_BANNED, stylize, worldize, wcolOk, wdetOk, WCOL_N, WDET_N, isCosplay, refSha, IMG_REPO, tree2raw, signize, charmSpots, wornKind, missingFor, EVENT_NEED, isGear, EV_GEAR, BC, T2, IMG_FILE, temperText, freeScenes, oftenMotifs, freeOften, OFTEN_N, OFTEN_MIN, OFTEN_MAX, OUTFIT_EVENT_RATE, FAM_EVENT_RATE, OUTFIT_CUT_LEAN, OF_TAGS, isItemEvent, isFamEvent, isTagEvent, tagEventsFit, CLOSE_EVENT_FRAMES, CLOSE_EVENT_MAX, isCloseEvent, eventCosOk, COS_EVENT_PROP_SKIP, momentSituOk, SITU_MOMENT_RATE, MOMENT_RATE, MOMENT_MAX, momentize, isReq, CASUAL_N_OLD, OLD_SIZE_STYLES, casualSize, KINDS_OLD, kindsOf, kindsLeft, isCharEvent, charEventCands, EVENT_N, EVENT_MIN, REQ_EVENT_MAX, TYPE_EVENT_MAX, EVENT_FRAMES, EVENT_KINDS, EV_WEATHER_HEAVY, evRow, evFamily, eventKind, eventSubject, eventFits, eventsAt, eventize, eventAmbience, eventKinds, aspectOf, BPLACES, PROPS, lifeOf, lifePlaces, lifeAmbience, placeRules, BANNED, worldOk, NOT_USES, famsAt, plainFams, placeCands, openPlaces, GEN, KINDS, kindOf, LIFE_FIRST, ownCut, ownRow, OWN_N, OWN_LEVELS, ambient, POSE_WEIGHT, cardOf, plan, colorize, denierize, situate, makeFree, sceneText, freeText, recentScenes, SITUS, DENIERS, outfitEn, COLORS, isMulti, shadeize, check, record, recordRel, oldCuts, freeSlots, registered, requiredType, propUsage, sceneUsage, CASUAL_N, STYLE, WEIGHT_UNUSED, EXPOSE_TYPES,
+module.exports = { isOwnPlace, OWN_PLACE_RATE, OWN_PLACE_WANT, cosWorldOk, COS_BANNED, PARTS, PARTS_FROM, partize, partNeeds, partBag, partWords, FEAT_RE, wordCount, STG, STAGING, stageable, stageCombos, stagize, poseKey, readGaps, recordFiles, sceneFiles, otherWorldList, VARY_READ, auxKept, auxClashFree, VARY, VAR, SIMILAR, placeSibs, looksSame, shapeKey, shapeOfCut, SHAPE_OF, SHAPE_MEMBERS, BIAS, CAPS, varyRoom, capExempt, auxize, auxClash, auxCands, AUX_AXES, AUX_AVOID, sibPlaceW, sibShapeW, eventWordOk, EV_BANNED, stylize, worldize, wcolOk, wdetOk, WCOL_N, WDET_N, isCosplay, refSha, IMG_REPO, tree2raw, signize, charmSpots, wornKind, missingFor, EVENT_NEED, isGear, EV_GEAR, BC, T2, IMG_FILE, temperText, freeScenes, oftenMotifs, freeOften, OFTEN_N, OFTEN_MIN, OFTEN_MAX, OUTFIT_EVENT_RATE, FAM_EVENT_RATE, OUTFIT_CUT_LEAN, OF_TAGS, isItemEvent, isFamEvent, isTagEvent, tagEventsFit, CLOSE_EVENT_FRAMES, CLOSE_EVENT_MAX, isCloseEvent, eventCosOk, COS_EVENT_PROP_SKIP, momentSituOk, SITU_MOMENT_RATE, MOMENT_RATE, MOMENT_MAX, momentize, isReq, CASUAL_N_OLD, OLD_SIZE_STYLES, casualSize, KINDS_OLD, kindsOf, kindsLeft, isCharEvent, charEventCands, EVENT_N, EVENT_MIN, REQ_EVENT_MAX, TYPE_EVENT_MAX, EVENT_FRAMES, EVENT_KINDS, EV_WEATHER_HEAVY, evRow, evFamily, eventKind, eventSubject, eventFits, eventsAt, eventize, eventAmbience, eventKinds, aspectOf, BPLACES, PROPS, lifeOf, lifePlaces, lifeAmbience, placeRules, BANNED, worldOk, NOT_USES, famsAt, plainFams, placeCands, openPlaces, GEN, KINDS, kindOf, LIFE_FIRST, ownCut, ownRow, OWN_N, OWN_LEVELS, ambient, POSE_WEIGHT, cardOf, plan, colorize, denierize, situate, makeFree, sceneText, freeText, recentScenes, SITUS, DENIERS, outfitEn, COLORS, isMulti, shadeize, check, record, recordRel, oldCuts, freeSlots, registered, requiredType, propUsage, sceneUsage, CASUAL_N, STYLE, WEIGHT_UNUSED, EXPOSE_TYPES,
   COSPLAY, ANIME, COS_LISTS, COS_SOURCES, COS_FAM, COS_SWIM, COS_COVERED, COS_WATER_ONLY, COS_ADULT_ITEMS, cosCutW, cosSrc, cosList, cosGame, cosChar, cosModest, cutsFor, isAdultItem, isWater, cosPlace, situKind,
   COSPLAY_ROOTS, cosplayReposOk, isCosplay, cosItem, cutOfItem, cosCutOk, cosplayRow, cosplayUsage, cosplayTally, cosplayOpen, cosplayFull, cosplayAgain, cosplayPool, pickCosplay, cosplaySource, planCosplay, cosplayKo, normName };
 if (require.main === module) process.exit(main(process.argv.slice(2)));

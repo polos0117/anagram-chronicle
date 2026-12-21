@@ -73,24 +73,25 @@ python3 tools/register.py pack/<열쇠>/fantasy-ultimate-1.png --id <열쇠> --c
 - **이 저장소**: `data/img.json` **한 파일만** 커밋한다(「등록 — 관우 판타지 세 장」). 다른 파일은 고치지 않는다(AGENTS.md). push 전에 `node tools/check.cjs` 가 PASS 인지 본다.
 - 끝에 알린다: 고른 번호와 안 · 올린 그림 이름 · 비운 컷과 까닭 · 사람이 봐야 할 것.
 
-## 7. 일상컷 — 세계마다 열 장 + 90번(2026-12-21 — 신수 공방 일상컷 장치를 옮김, 규칙은 IMAGE_RULES.md 9)
+## 7. 일상컷 — 세계마다 열한 장 + 90번(2026-12-21 — 신수 공방 일상컷 장치를 옮김, 규칙은 IMAGE_RULES.md 9)
 **대표를 고른 세계만**, 사람이 말한 인물 · 세계만 그린다. 일상컷은 **고르지 않는다** — 다 그리면 그린 것 전부 올리고 시트로 알린다.
 ```bash
 git pull; (cd ../anagram-chronicle-img && git pull)          # 쓴 횟수 · 다른 세계 컷을 그림 저장소 기록에서 읽는다
 node tools/casual-plan.cjs <인물> --world <세계> --out pack/<열쇠>/casual
 ```
-- `pack/<열쇠>/casual/`: `<세계>-casualN-prompt.txt`(1 ~ 10 · 90) · `<세계>-casualN.<화풍>-ui.json`(기록 바탕) · `plan.json` · `outfit-catalog.md`. 「표가 비었다」(끝 코드 3)면 그리지 않고 알린다 — 표는 Claude 세션이 채운다.
+- `pack/<열쇠>/casual/`: `<세계>-casualN-prompt.txt`(1 ~ 11 · 90 — 5번이 게임 / 애니 코스프레) · `<세계>-casualN.<화풍>-ui.json`(기록 바탕) · `plan.json` · `outfit-catalog.md`. 「표가 비었다」(끝 코드 3)면 그리지 않고 알린다 — 표는 Claude 세션이 채운다.
 - 그리기: 지시문을 그대로 붙이고 **고른 대표 그림(그림 저장소 `img/<열쇠>_<세계>_<화풍>_main.webp`)을 참고 그림으로 붙인다.** 크기는 지시문 Output 줄(1024×1536 · 1024×1024 · 1536×1024). PNG 는 `pack/<열쇠>/casual/<세계>-casualN.png`.
-- **자유 설계 9 · 10**: `Place: …` · `Activity: …` · `Pose: …` · `Framing: …` · `Outfit: …` 줄의 「…」 만 채운 글을 `<세계>-casualN-filled.txt` 로 두고(옷은 `outfit-catalog.md` 에 없는 것), `node tools/casual-plan.cjs --submit pack/<열쇠>/casual/<세계>-casualN-filled.txt` 가 만든 `-submit.txt` 를 그린다. 올릴 때 `--generation` 에 `{"free_prompt": "<채운 글 통째>", "free_design": "<채운 다섯 줄>", "submitted_prompt": "<제출본>"}`.
-- 같은 사람인지 본다(얼굴 · 머리색 · 종족 표지 — 귀 · 꼬리 · 지느러미 귀 …). 무기를 손에 들거나(무기 손질 컷 말고) 중국 · 동아시아풍 · 읽히는 글자 · 얼굴 또렷한 둘째 인물이 나오면 한 번 더.
+- **코스프레(5번)**: 지시문이 정한 캐릭터 · 재단 · 옷 그대로 그린다(쓴 캐릭터는 계획 기록 `scene.cosplay` 에 이미 있다 — 따로 적을 것 없음). 빼는 목록은 없다 — 삼국지 바탕 작품 · 기모노 · 한복 같은 동아시아 옷도 그 칸에선 그대로 그린다(사용자 2026-12-21 「1번은 안빼도 돼. 관리하기 힘들어.」). 얼굴 · 머리색 · 몸 · 종족 표지는 참고 그림 그대로, 원작 캐릭터의 얼굴로 그리지 않는다.
+- **자유 설계 10 · 11**: `Place: …` · `Activity: …` · `Pose: …` · `Framing: …` · `Outfit: …` 줄의 「…」 만 채운 글을 `<세계>-casualN-filled.txt` 로 두고(옷은 `outfit-catalog.md` 에 없는 것), `node tools/casual-plan.cjs --submit pack/<열쇠>/casual/<세계>-casualN-filled.txt` 가 만든 `-submit.txt` 를 그린다. 올릴 때 `--generation` 에 `{"free_prompt": "<채운 글 통째>", "free_design": "<채운 다섯 줄>", "submitted_prompt": "<제출본>"}`.
+- 같은 사람인지 본다(얼굴 · 머리색 · 종족 표지 — 귀 · 꼬리 · 지느러미 귀 …). 무기를 손에 들거나(무기 손질 컷 말고) 중국 · 동아시아풍(코스프레 칸의 옷은 빼고) · 읽히는 글자 · 얼굴 또렷한 둘째 인물이 나오면 한 번 더.
 - 막히면: ① 같은 글로 한 번 더(90번은 두 번 더) ② `node tools/casual-plan.cjs <인물> --world <세계> --lower <칸>=moderate --plan pack/<열쇠>/casual` → 그래도면 `=low`(단계마다 한 번, 90번은 세 번) ③ low 에서도 막히면 그 칸만 한 번 다시 짠다 — `--slots <칸> --seed <다른 수> --out pack/<열쇠>/casual`. 그래도 막히면 비우고 알린다(90번은 ③ 없이). 노출을 스스로 낮추거나 글을 고치지 않는다.
 ```bash
 python3 tools/register.py pack/<열쇠>/casual/<세계>-casual3.png --plan pack/<열쇠>/casual/<세계>-casual3.kr_game_gloss-ui.json --model <그린 모델> --by gpt-session
-python3 tools/register.py pack/<열쇠>/casual/<세계>-casual9.png --plan pack/<열쇠>/casual/<세계>-casual9.kr_game_gloss-ui.json --model <그린 모델> --by gpt-session --generation pack/<열쇠>/casual/<세계>-casual9-generation.json
+python3 tools/register.py pack/<열쇠>/casual/<세계>-casual10.png --plan pack/<열쇠>/casual/<세계>-casual10.kr_game_gloss-ui.json --model <그린 모델> --by gpt-session --generation pack/<열쇠>/casual/<세계>-casual10-generation.json
 node tools/casual-plan.cjs <인물> --world <세계> --check ../anagram-chronicle-img/records/<열쇠>   # 올린 묶음 검사 — 「통과」 일 때 커밋
 python3 tools/sheet.py pack/<열쇠>/casual/<세계>-sheet.jpg pack/<열쇠>/casual/<세계>-casual*.png
 ```
-- 커밋: 그림 저장소 「유비(layadrel) 판타지 일상컷 열 장 · 90번」, 이 저장소는 `data/img.json` 한 파일(「등록 — 유비 판타지 일상컷」). 끝에 시트 · 비운 칸과 까닭 · 낮춘 칸을 알린다.
+- 커밋: 그림 저장소 「유비(layadrel) 판타지 일상컷 열한 장 · 90번」, 이 저장소는 `data/img.json` 한 파일(「등록 — 유비 판타지 일상컷」). 끝에 시트 · 비운 칸과 까닭 · 낮춘 칸을 알린다.
 
 ## 여러 명을 한 번에
 사람이 여러 명을 말하면 인물마다 0 ~ 3 을 먼저 다 하고(시트를 한꺼번에 보인다) 사람이 인물마다 번호를 말한 뒤 4 ~ 6 으로 간다.

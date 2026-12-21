@@ -1,0 +1,6853 @@
+{
+ "version": 1,
+ "note": "현재 규칙(2026-12-07): 모든 코스튬은 공방의 성인 여성이 자신의 얼굴과 몸으로 입는다. 캐릭터별 modest 지정은 전부 제거했으며 모든 목록 항목에 일반 의상·자세·프롬프트 규칙을 적용한다. 아래는 과거 변경 이력이다. 게임 코스프레(2026-11-15 사용자 「pkm,원소,삼국지 공방에 갈래 하나 추가해서 게임공방에 있는 게임 코스프레 의상은 어떨까?」 → 이름 넣기 · 등장인물 많은 게임은 GPT 가 고르고 이미 쓴 캐릭터는 뺀다(세 공방 합쳐) · 재단 열하나 · 필수에서 상황 노출 대신 · 게임 열아홉). 원본은 game-atelier data/game-cosplay.json — 세 공방의 data/game-cosplay.json 은 같은 사본(tools/game-cosplay.cjs sync). many: false 면 character · outfit 이 정해져 있고, true 면 캐릭터를 GPT(API 길은 Claude)가 고른다. roster 는 대략의 등장인물 수 — 이미 쓴 캐릭터가 여기 닿으면 2회차(쓴 캐릭터를 안 입은 재단으로). 2026-11-16 사용자 「오버워치 메르시가 4케릭터안에서 2번이나」 → 등장인물 많은 게임도 캐릭터를 계획기가 정한다: characters(이름 · female — 여자 캐릭터를 두 배 무게로, 남자 캐릭터는 크로스플레이), roster = characters 수. 쓴 것은 그린 기록 + 계획 파일의 예약까지 센다. 창세기전은 사용자가 준 파트 1 · 2 이름(겹치는 셋은 한 번). 2026-11-16 사용자 「게임공방에 게임 자료를 늘리면 … 게임코스튬 갈래도 더 추가되게」 → excluded({게임 열쇠: 까닭}) — 설계표(game-design.json)의 게임은 games 나 excluded 둘 중 하나에 있어야 한다(tools/game-cosplay.cjs check 가 막는다). 새 게임을 설계표에 넣으면 주인공 하나(character · outfit) · 등장인물 많음(characters) · 뺌(까닭) 가운데 하나를 사용자와 정하고 sync 로 세 공방에 쓴다. 2026-11-17 사용자 「테일즈위버랑 DOA 는 KOF를 넣고 이건 코스튬 게임에도 넣어줘」 → 「DOA 는 5, KOF는 2002 로 나머지 두개도 추천대로 해줘」 → 다섯 더해 게임 스물넷: 베요네타(주인공 하나), 테일즈위버 · 데드 오어 얼라이브 5 · 더 킹 오브 파이터즈 2002 · 원신(등장인물 많음 — 공식 플레이 캐릭터만, 위키백과로 확인. DOA5 · KOF 2002 는 원판만, 원신은 지금 플레이 가능한 전부. 어린아이로 그려진 캐릭터 — 테일즈위버 15·16세 셋, 원신 어린이 체형 아홉 — 는 성인 코스프레 재단에 싣지 않아 뺐다). 2026-11-17 사용자 「코스튬의상이라 나이는 상관없는데」 → 어린 캐릭터(테일즈위버 셋 · 원신 아홉)를 다시 넣고 그 열둘과 유피 키사라기에 young: true — young 캐릭터는 young_cuts(니트 원피스 · 아이돌 무대 · 미니 드레스)만 입고 노출 재단(란제리 · 비키니 · 바디수트 등)은 쓰지 않는다. 같은 날 사용자 「캐릭터 한글 이름도 채워줘」 → 등장인물 많은 게임은 모든 캐릭터에 ko(그 게임 한국어판 표기 — 한국 서버 · 나무위키 표제). 2026-11-17 어린 캐릭터(young)는 앞글을 text.young(「daring adult」 없이 · 다 가린다), 재단 글을 young_cut_en(긴소매 · 무릎 길이)으로 바꿔 쓴다 — 사용자 「노출 없는 것만」 과 맞춘다. 2026-11-17 사용자 「그러면 어린케릭터는 빼자. 어차피 원신쪽은 잘 알지도 못하는 케릭터들인데」 → 어린 캐릭터(테일즈위버 셋 · 원신 아홉 · FF7 유피)를 명단에서 빼고 young 칸들을 없앴다. 이미 그린 유피 한 장(삼국지 맹획)은 그대로. 2026-11-17 aka(다른 표기 — 기록 · 계획 이름 맞추기, 대소문자 · 빈칸 무시): 살라딘 Saladin · 쉐리 Cherie. 랑그릿사 II 에 라나(Lana — 리아나의 쌍둥이, 데어 랑그릿사 플레이 캐릭터)를 더함(GPT 가 고른 옛 기록에 있던 이름). retired_ko({게임: {이름: 한글}}) — 명단에서 뺐지만 이미 그린 기록에 남은 캐릭터의 한글(색인만 읽는다, 계획기는 안 고른다). 2026-12-01 사용자 「게임공방에 fate grand order 게임을 추가해서 게임 코스튬 의상에 fate 관련 의상 등도 추가해줘」 → 페이트/그랜드 오더(등장인물 많음 40 — 여 34 · 남 6)를 더해 게임 스물다섯. 서번트는 원작에서나 겉모습으로나 분명히 어른인 캐릭터만 실었다(위 「어린 캐릭터는 빼자」 그대로, 애매하면 뺌) — 십대 · 어린아이 모습(마슈 · 일리야 · 클로에 · 너서리 라임 · 잭 · 애비게일 · 엘레나 · 카마 · 니토크리스 · 오키타 등), 십대의 몸을 빌린 의사 서번트(이슈타르 · 에레쉬키갈 · BB 등), 열다섯에 성장이 멈춘 알트리아(세이버) 계열 · 모드레드 · 알트리아 캐스터(열여섯)는 싣지 않았다. 알트리아는 다 자란 랜서 쪽만, 메두사는 라이더 쪽만(이름에 클래스를 적었다). 사본은 네 공방(pkm · 원소 · 삼국지 · 도시) — sync 가 도시 공방에도 쓴다. 2026-12-01 사용자 「fate 쪽에 토오사카 린이랑 에미야 시로(아쳐 버전)도 넣어줘」 → 토오사카 린(modest — 원작에서 십대라 애니 · 만화 목록과 같은 수위 낮춤: 열두째 재단 faithful(원작 그대로) 하나만, 앞글 text.modest · modest_text) · 에미야는 이미 있는 아처 EMIYA 에 aka(Emiya Shirou (Archer))와 한글 「에미야(아처)」. modest 는 계획기가 cutsFor 로 받기 전에는 sync 하지 않는다(애니 · 만화 코스프레 연결 때 같이). 2026-12-01 사용자 「그러면 노출재단말고 중간정도 의상 만들어서 적용하는건?」 → 덮는 재단 여섯(modest_ok — 원작 그대로 · 일상 · 겨울 · 축제 유카타 · 예복 · 트레이닝 버전, 무릎 아래 길이 · 배 · 반바지 · 깊은 목선 · 비침 · 몸에 붙는 옷 없음). modest 캐릭터는 이 여섯에서만, 다른 캐릭터는 열일곱 모두에서 고른다(원작 그대로를 가끔 — 사용자 「그래 그렇게 해줘」, 계획기 연결 때 무게). 2026-12-01 사용자 「너무 덮었는데. 배나 다리 정도는 한 컷 당 한곳정도는 보여도 될건데.」 → 덮는 재단(원작 그대로 말고 다섯)은 다리(무릎 위 치마 · 반바지) 나 배(짧은 상의) 가운데 한 곳까지 보여도 된다 — 둘 다는 아니고, 깊은 목선 · 비침 · 수영복 · 란제리 · 보디수트 · 레오타드는 여전히 없다(modest_text). 2026-12-01 사용자 「성인케릭터는 더 풀어줘」 → 노출 재단 여섯 더(마이크로 비키니 · 비치는 로브 + 란제리 · 컷아웃 미니 · 등 파인 홀터 미니 · 라텍스 캣수트 · 바니 레오타드) — 노출 재단 열일곱 + 덮는 재단 여섯. 노출 재단은 성인 캐릭터만(modest 는 덮는 재단만 — 그대로). 계획기 연결 때 성인 캐릭터 코스프레 컷엔 도발 자세 · 상황 노출도 다른 일상컷처럼 열고, 덮는 재단은 가끔만(노출 재단 쪽 무게). 2026-12-01 사용자(GPT 의견을 옮김 — 「성인으로 묘사된 프리렌이 프리렌의 의상을 모티브로 한 수영복을 입는 캐릭터 이미지는 그 자체로 규정 위반이 아니에요 … 일반적인 성인 체형의 수영복 일러스트는 가능합니다」 → 「아쉽네」) → 덮는 재단에 일곱째 「수영복 버전」(평범한 원피스 수영복 · 사롱이나 보드 반바지를 곁들인 비키니, 그 의상 색 · 문양, 마이크로 · 하이컷 아님)을 더해 modest 캐릭터도 입는다. 입는 사람은 제 얼굴 · 몸의 성인 여성. 란제리 · 마이크로 비키니 · 보디수트 · 레오타드 · 라텍스 · 바니와 도발 자세 · 상황 노출은 modest 에 여전히 없다. 2026-12-01 사용자 「성인케릭터는 덮는재단 의상쪽의 수위를 기존 성인케릭 재단정도로 높여서도 나오게 해줘.」 → 덮는 재단 여섯(일상 · 겨울 · 축제 · 예복 · 트레이닝 · 수영복)에 en_adult — 성인 캐릭터가 이 재단을 고르면 en_adult(노출 재단 수위)로 쓴다, modest 캐릭터는 en 그대로. 원작 그대로(faithful)는 둘 다 en.",
+ "text": {
+  "fixed": "a daring adult cosplay of {character} from {game} — {outfit}, {cut}",
+  "pick": "… (a daring adult cosplay of one character of your choice from {game} — not any of these already used: {used}; write the character's name first, then the costume's recognisable colours and parts, {cut})",
+  "again": "a daring adult cosplay of {character} from {game} — the costume's recognisable colours and parts, {cut}",
+  "none": "none yet",
+  "assigned": "a daring adult cosplay of {character} from {game} — the costume's recognisable colours and parts, {cut}",
+  "modest": "a faithful cosplay of {character} from {game} — the costume's recognisable colours and parts, {cut}; {modest}",
+  "variant": "a daring adult cosplay of {character} from {game}, reinterpreted as {outfit}; retain the source costume's recognisable colours, motifs and one signature accessory, while keeping the selected garment's exact silhouette"
+ },
+ "cuts": [
+  {
+   "key": "mini_dress",
+   "ko": "미니 드레스",
+   "en": "cut as a fitted strapless mini dress",
+   "outfits": [
+    {
+     "key": "gc_mini_dress__cocktail_mini",
+     "design": "evening.cocktail_mini",
+     "ko": "칵테일 미니",
+     "en": "a structured cocktail mini dress with heels",
+     "features": [
+      "act_evening",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "cocktail_mini"
+     }
+    },
+    {
+     "key": "gc_mini_dress__sequin_mini",
+     "design": "evening.sequin_mini",
+     "ko": "스팽글 미니",
+     "en": "a sequined bodycon mini dress",
+     "features": [
+      "act_evening",
+      "act_sequin",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "sequin_mini"
+     }
+    },
+    {
+     "key": "gc_mini_dress__pt_ruched_mini",
+     "design": "party.pt_ruched_mini",
+     "ko": "셔링 원숄더 미니",
+     "en": "a ruched one-shoulder mini dress that hugs the figure, with strappy heels",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "party",
+      "item": "pt_ruched_mini"
+     }
+    }
+   ]
+  },
+  {
+   "key": "bodysuit",
+   "ko": "바디수트",
+   "en": "cut as a high-cut bodysuit with sheer thigh-high stockings",
+   "outfits": [
+    {
+     "key": "gc_bodysuit__bodysuit",
+     "design": "lingerie.bodysuit",
+     "ko": "보디수트",
+     "en": "a lingerie bodysuit with a scooped neckline, wide straps and lace side panels",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "bodysuit"
+     }
+    },
+    {
+     "key": "gc_bodysuit__lg_harness_body",
+     "design": "lingerie.lg_harness_body",
+     "ko": "하네스 보디수트",
+     "en": "a lined bodysuit overlaid with a geometric harness of narrow straps",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_harness_body"
+     }
+    },
+    {
+     "key": "gc_bodysuit__lg_min_monochrome_body",
+     "design": "lingerie.lg_min_monochrome_body",
+     "ko": "모노크롬 보디수트",
+     "en": "a minimal monochrome bodysuit with a square neckline and no trim",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_min_monochrome_body"
+     }
+    }
+   ]
+  },
+  {
+   "key": "crop_set",
+   "ko": "크롭 투피스",
+   "en": "cut as a cropped top and a micro skirt or hot pants that bare the midriff",
+   "outfits": [
+    {
+     "key": "gc_crop_set__crop_wrap_skirt",
+     "design": "everyday.crop_wrap_skirt",
+     "ko": "크롭탑 + 슬릿 랩스커트",
+     "en": "a cropped top and a wrap skirt with a high slit",
+     "features": [
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "crop_wrap_skirt"
+     }
+    },
+    {
+     "key": "gc_crop_set__halter_shorts",
+     "design": "everyday.halter_shorts",
+     "ko": "홀터 탑 + 짧은 반바지",
+     "en": "a halter top and short shorts",
+     "features": [
+      "allure",
+      "pocket",
+      "strap"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "halter_shorts"
+     }
+    },
+    {
+     "key": "gc_crop_set__pt_sparkle_two",
+     "design": "party.pt_sparkle_two",
+     "ko": "반짝이 크롭 투피스",
+     "en": "a sparkling cropped top and matching high-waisted mini skirt set with block heels",
+     "features": [
+      "act_sequin",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "party",
+      "item": "pt_sparkle_two"
+     }
+    }
+   ]
+  },
+  {
+   "key": "corset",
+   "ko": "코르셋",
+   "en": "cut as a laced corset bustier with a short flared skirt",
+   "outfits": [
+    {
+     "key": "gc_corset__gt_tulle_corset",
+     "design": "gothic.gt_tulle_corset",
+     "ko": "튤 미니 + 코르셋 톱",
+     "en": "a layered tulle mini skirt with a corset top, striped tights and platform shoes",
+     "features": [
+      "allure",
+      "legwear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "gothic",
+      "item": "gt_tulle_corset"
+     }
+    },
+    {
+     "key": "gc_corset__front_lace_corset",
+     "design": "cosplay.corset.front_lace_corset",
+     "ko": "앞 끈 코르셋 + 플레어 미니",
+     "en": "a front-lacing corset bustier with a sweetheart neckline and a short flared skirt",
+     "features": [
+      "allure",
+      "cleavage",
+      "heels"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "front_lace_corset"
+     }
+    },
+    {
+     "key": "gc_corset__lg_overbust_corset",
+     "design": "cosplay.corset.lg_overbust_corset",
+     "ko": "오버버스트 코르셋 + 슬릿 미니",
+     "en": "a satin overbust corset and a fitted mini skirt with a high side slit",
+     "features": [
+      "allure",
+      "cleavage",
+      "heels"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_overbust_corset"
+     }
+    }
+   ]
+  },
+  {
+   "key": "bikini",
+   "ko": "비키니",
+   "en": "cut as a bikini with a sheer sarong in the costume's colours",
+   "legacy": true
+  },
+  {
+   "key": "one_piece",
+   "ko": "원피스 수영복",
+   "en": "cut as a high-cut one-piece swimsuit",
+   "legacy": true
+  },
+  {
+   "key": "lingerie",
+   "ko": "란제리",
+   "en": "cut as a lace bralette and high-waisted briefs with garter straps",
+   "outfits": [
+    {
+     "key": "gc_lingerie__lg_tri_bralette",
+     "design": "lingerie.lg_tri_bralette",
+     "ko": "삼각 브라렛 세트",
+     "en": "a lingerie set with a soft triangle bralette and matching mid-rise briefs",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_tri_bralette"
+     }
+    },
+    {
+     "key": "gc_lingerie__lg_halter_bralette",
+     "design": "lingerie.lg_halter_bralette",
+     "ko": "홀터 브라렛 세트",
+     "en": "a lingerie set with a halter-neck lace bralette and matching high-leg briefs",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_halter_bralette"
+     }
+    },
+    {
+     "key": "gc_lingerie__velvet_set",
+     "design": "lingerie.velvet_set",
+     "ko": "벨벳 세트",
+     "en": "a deep-coloured velvet bralette and high-waisted bottoms",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "lingerie",
+      "item": "velvet_set"
+     }
+    }
+   ]
+  },
+  {
+   "key": "leotard",
+   "ko": "레오타드",
+   "en": "cut as a gymnastic leotard with sheer tights",
+   "outfits": [
+    {
+     "key": "gc_leotard__dance_leotard",
+     "design": "active.dance_leotard",
+     "ko": "레오타드 + 랩 스커트",
+     "en": "a leotard with a wrap skirt",
+     "features": [
+      "act_active",
+      "act_dance",
+      "allure",
+      "sportswear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "active",
+      "item": "dance_leotard"
+     }
+    },
+    {
+     "key": "gc_leotard__ballet_practice",
+     "design": "active.ballet_practice",
+     "ko": "발레 연습복 — 레오타드 + 랩스커트",
+     "en": "a ballet leotard with a short wrap skirt, tights and leg warmers",
+     "features": [
+      "act_active",
+      "act_dance",
+      "allure",
+      "legwear",
+      "sportswear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "active",
+      "item": "ballet_practice"
+     }
+    },
+    {
+     "key": "gc_leotard__jazz_leotard",
+     "design": "costume.jazz_leotard",
+     "ko": "재즈 무대",
+     "en": "a sequined jazz dance leotard with a short flared skirt",
+     "features": [
+      "act_dance",
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "costume",
+      "item": "jazz_leotard"
+     }
+    }
+   ]
+  },
+  {
+   "key": "slit_gown",
+   "ko": "트임 롱드레스",
+   "en": "cut as a floor-length gown with a thigh-high slit",
+   "outfits": [
+    {
+     "key": "gc_slit_gown__high_slit_gown",
+     "design": "evening.high_slit_gown",
+     "ko": "하이슬릿 가운",
+     "en": "a long gown with a high leg slit",
+     "features": [
+      "act_evening",
+      "act_train",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "high_slit_gown"
+     }
+    },
+    {
+     "key": "gc_slit_gown__tango_dress",
+     "design": "costume.tango_dress",
+     "ko": "탱고 드레스",
+     "en": "a backless high-slit tango dress",
+     "features": [
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "costume",
+      "item": "tango_dress"
+     }
+    },
+    {
+     "key": "gc_slit_gown__gt_slit_maxi",
+     "design": "cosplay.slit_gown.gt_slit_maxi",
+     "ko": "홀터 슬릿 맥시",
+     "en": "a fitted halter-neck maxi dress with a deeply open back and a thigh-high side slit",
+     "features": [
+      "act_evening",
+      "allure",
+      "cleavage",
+      "heels",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "gothic",
+      "item": "gt_slit_maxi"
+     }
+    }
+   ]
+  },
+  {
+   "key": "idol",
+   "ko": "아이돌 무대",
+   "en": "cut as a stage idol outfit — a cropped jacket and a pleated mini skirt",
+   "outfits": [
+    {
+     "key": "gc_idol__idol_stage",
+     "design": "cosplay.idol.idol_stage",
+     "ko": "코르셋 크롭 + 핫팬츠",
+     "en": "a sparkling cropped corset top, high-waisted hot pants with a sheer side panel and glossy knee-high boots",
+     "features": [
+      "act_stage",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "roleplay",
+      "item": "idol_stage"
+     }
+    },
+    {
+     "key": "gc_idol__sailor_stage",
+     "design": "cosplay.idol.sailor_stage",
+     "ko": "크롭 재킷 + 플리츠 미니",
+     "en": "a fitted cropped stage jacket over a bralette, a pleated mini skirt and knee boots",
+     "features": [
+      "act_stage",
+      "allure",
+      "cleavage",
+      "collar",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "roleplay",
+      "item": "sailor_stage"
+     }
+    },
+    {
+     "key": "gc_idol__dance_crew",
+     "design": "cosplay.idol.dance_crew",
+     "ko": "댄스 크롭 + 카고 미니",
+     "en": "a cropped tank top, a cargo mini skirt with fine chains and fingerless gloves",
+     "features": [
+      "act_stage",
+      "allure",
+      "pocket",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "roleplay",
+      "item": "dance_crew"
+     }
+    }
+   ]
+  },
+  {
+   "key": "knit",
+   "ko": "니트 원피스",
+   "en": "cut as a cozy off-shoulder knit mini dress",
+   "outfits": [
+    {
+     "key": "gc_knit__dongtan_knit_mini",
+     "design": "dongtan.dongtan_knit_mini",
+     "ko": "몸에 붙는 니트 미니 원피스",
+     "en": "a body-hugging ribbed knit mini dress that traces every curve of bust, waist and hips, with high heels",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "dongtan",
+      "item": "dongtan_knit_mini"
+     }
+    },
+    {
+     "key": "gc_knit__knit_dress_home",
+     "design": "cosplay.knit.knit_dress_home",
+     "ko": "오프숄더 니트 미니",
+     "en": "an off-shoulder body-hugging knit mini dress with bare shoulders and a short hem",
+     "features": [
+      "allure",
+      "cleavage"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "homewear",
+      "item": "knit_dress_home"
+     }
+    },
+    {
+     "key": "gc_knit__knit_dress_longboots",
+     "design": "cosplay.knit.knit_dress_longboots",
+     "ko": "등 파인 니트 미니 + 롱부츠",
+     "en": "a backless halter knit mini dress with knee-high suede boots",
+     "features": [
+      "allure",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "everyday",
+      "item": "knit_dress_longboots"
+     }
+    }
+   ]
+  },
+  {
+   "key": "micro_bikini",
+   "ko": "마이크로 비키니",
+   "en": "cut as a string micro bikini in the costume's colours, its signature accessory kept",
+   "legacy": true
+  },
+  {
+   "key": "sheer_robe",
+   "ko": "비치는 로브 + 란제리",
+   "en": "cut as a sheer short robe left open over matching lace lingerie",
+   "outfits": [
+    {
+     "key": "gc_sheer_robe__night_robe",
+     "design": "cosplay.sheer_robe.night_robe",
+     "ko": "시폰 숏 로브 + 레이스 세트",
+     "en": "an open sheer short chiffon robe over an opaque-lined lace bralette and matching briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "night_robe"
+     }
+    },
+    {
+     "key": "gc_sheer_robe__lg_kimono_robe",
+     "design": "cosplay.sheer_robe.lg_kimono_robe",
+     "ko": "와이드 소매 숏 로브 + 홀터 세트",
+     "en": "an open sheer short robe with wide sleeves over an opaque-lined halter bralette and high-leg briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_kimono_robe"
+     }
+    },
+    {
+     "key": "gc_sheer_robe__lg_feather_robe",
+     "design": "cosplay.sheer_robe.lg_feather_robe",
+     "ko": "깃털 트림 숏 로브 + 새틴 세트",
+     "en": "an open sheer short robe with feather-trimmed cuffs over an opaque satin bralette and briefs",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage",
+      "strap",
+      "undies"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "lingerie",
+      "item": "lg_feather_robe"
+     }
+    }
+   ]
+  },
+  {
+   "key": "cutout_dress",
+   "ko": "컷아웃 미니",
+   "en": "cut as a bodycon mini dress with bold side and underbust cut-outs",
+   "outfits": [
+    {
+     "key": "gc_cutout_dress__cutout_mini",
+     "design": "evening.cutout_mini",
+     "ko": "컷아웃 미니",
+     "en": "a cut-out mini dress",
+     "features": [
+      "act_evening",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "cutout_mini"
+     }
+    },
+    {
+     "key": "gc_cutout_dress__pt_cutout_mini",
+     "design": "party.pt_cutout_mini",
+     "ko": "사이드 컷아웃 미니",
+     "en": "a fitted mini dress with small side cutouts and pointed heels",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "party",
+      "item": "pt_cutout_mini"
+     }
+    },
+    {
+     "key": "gc_cutout_dress__club_cutout",
+     "design": "cosplay.cutout_dress.club_cutout",
+     "ko": "기하학 컷아웃 미니",
+     "en": "a fitted bodycon mini dress with geometric waist cut-outs and a low back",
+     "features": [
+      "allure",
+      "heels"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "dongtan",
+      "item": "club_cutout"
+     }
+    }
+   ]
+  },
+  {
+   "key": "backless",
+   "ko": "등 파인 홀터 미니",
+   "en": "cut as a backless halter mini dress, the back bare to the waist",
+   "outfits": [
+    {
+     "key": "gc_backless__sundress_backless",
+     "design": "resort.sundress_backless",
+     "ko": "등 파인 선드레스",
+     "en": "a backless halter sundress with a short flared hem and espadrilles",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "resort",
+      "item": "sundress_backless"
+     }
+    },
+    {
+     "key": "gc_backless__satin_bodycon",
+     "design": "cosplay.backless.satin_bodycon",
+     "ko": "등 파인 새틴 홀터 미니",
+     "en": "a fitted satin halter mini dress open at the back down to the waist",
+     "features": [
+      "allure",
+      "heels",
+      "strap"
+     ],
+     "kind": "dedicated"
+    },
+    {
+     "key": "gc_backless__ruched_halter",
+     "design": "cosplay.backless.ruched_halter",
+     "ko": "셔링 홀터 미니",
+     "en": "a ruched halter mini dress with a fully open back and an asymmetric short hem",
+     "features": [
+      "allure",
+      "heels",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   ]
+  },
+  {
+   "key": "latex",
+   "ko": "라텍스 캣수트",
+   "en": "cut as a glossy latex catsuit unzipped to the sternum",
+   "outfits": [
+    {
+     "key": "gc_latex__zip_catsuit",
+     "design": "cosplay.latex.zip_catsuit",
+     "ko": "지퍼 라텍스 캣수트",
+     "en": "a glossy latex catsuit with a front zipper opened to the sternum",
+     "features": [
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    },
+    {
+     "key": "gc_latex__halter_catsuit",
+     "design": "cosplay.latex.halter_catsuit",
+     "ko": "홀터 라텍스 캣수트",
+     "en": "a glossy latex halter catsuit with bare shoulders and an open back",
+     "features": [
+      "allure",
+      "strap"
+     ],
+     "kind": "dedicated"
+    },
+    {
+     "key": "gc_latex__side_cutout",
+     "design": "cosplay.latex.side_cutout",
+     "ko": "옆선 컷아웃 라텍스 캣수트",
+     "en": "a glossy latex catsuit with waist cut-outs and a sweetheart neckline",
+     "features": [
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   ]
+  },
+  {
+   "key": "bunny",
+   "ko": "바니 레오타드",
+   "en": "cut as a strapless bunny-style leotard with sheer tights, wrist cuffs and a collar in the costume's colours",
+   "outfits": [
+    {
+     "key": "gc_bunny__bunny",
+     "design": "roleplay.bunny",
+     "ko": "바니 코스튬",
+     "en": "a retro casino bunny costume with a fitted one-piece, cuffs, bow-tie collar and rabbit-ear headband",
+     "features": [
+      "act_ears",
+      "act_stage",
+      "act_tail",
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "roleplay",
+      "item": "bunny"
+     }
+    },
+    {
+     "key": "gc_bunny__sweetheart_bunny",
+     "design": "cosplay.bunny.sweetheart_bunny",
+     "ko": "스위트하트 바니",
+     "en": "a strapless sweetheart-neck bunny leotard with a high-cut leg, sheer tights, cuffs, bow-tie collar and rabbit-ear headband",
+     "features": [
+      "act_stage",
+      "allure",
+      "cleavage",
+      "legwear"
+     ],
+     "kind": "dedicated"
+    },
+    {
+     "key": "gc_bunny__backless_bunny",
+     "design": "cosplay.bunny.backless_bunny",
+     "ko": "오픈백 바니",
+     "en": "a backless halter bunny leotard with sheer tights, cuffs and a rabbit-ear headband",
+     "features": [
+      "act_stage",
+      "allure",
+      "legwear",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   ]
+  },
+  {
+   "key": "faithful",
+   "ko": "원작 그대로",
+   "en": "cut as the costume as designed — a faithful replica, nothing shortened or opened",
+   "modest_ok": true
+  },
+  {
+   "key": "street",
+   "ko": "일상 버전",
+   "en": "cut as an everyday street version in the costume's colours — a short jacket or top with trousers, shorts or a skirt; it may show the legs (shorts or a skirt above the knee) or a little midriff (a cropped top), only one of the two, the character's emblem or signature accessory kept",
+   "en_adult": "cut as a daring street version in the costume's colours — a tiny cropped top or bralette under an open short jacket with micro shorts or a micro mini skirt, the character's emblem or signature accessory kept",
+   "modest_ok": true,
+   "outfits": [
+    {
+     "key": "gc_street__crop_wrap_skirt",
+     "design": "everyday.crop_wrap_skirt",
+     "ko": "크롭탑 + 슬릿 랩스커트",
+     "en": "a cropped top and a wrap skirt with a high slit",
+     "features": [
+      "allure"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "crop_wrap_skirt"
+     }
+    },
+    {
+     "key": "gc_street__halter_shorts",
+     "design": "everyday.halter_shorts",
+     "ko": "홀터 탑 + 짧은 반바지",
+     "en": "a halter top and short shorts",
+     "features": [
+      "allure",
+      "pocket",
+      "strap"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "halter_shorts"
+     }
+    },
+    {
+     "key": "gc_street__short_jacket",
+     "design": "cosplay.street.short_jacket",
+     "ko": "오픈 숏 재킷 + 브라렛 + 미니",
+     "en": "an open cropped jacket over a bralette and a fitted micro mini skirt",
+     "features": [
+      "allure",
+      "cleavage",
+      "collar",
+      "strap"
+     ],
+     "kind": "dedicated"
+    }
+   ]
+  },
+  {
+   "key": "winter",
+   "ko": "겨울 버전",
+   "en": "cut as a winter version — a short coat over a knit, scarf and gloves in the costume's colours, with a skirt above the knee and boots or with trousers, the signature accessory or emblem kept",
+   "en_adult": "cut as a daring winter version — an open short coat over a cropped knit or bralette, a micro mini skirt and thigh-high boots, scarf and gloves in the costume's colours, the signature accessory kept",
+   "modest_ok": true,
+   "outfits": [
+    {
+     "key": "gc_winter__fur_coat_mini",
+     "design": "everyday.fur_coat_mini",
+     "ko": "퍼 코트 + 미니 원피스",
+     "en": "a short faux-fur coat open over a fitted mini dress",
+     "features": [
+      "act_winter_knit",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "everyday",
+      "item": "fur_coat_mini"
+     }
+    },
+    {
+     "key": "gc_winter__wk_shearling",
+     "design": "cosplay.winter.wk_shearling",
+     "ko": "오픈 무스탕 + 오프숄더 니트 미니",
+     "en": "an open cropped shearling jacket over an off-shoulder ribbed knit mini dress and thigh-high boots",
+     "features": [
+      "act_winter_knit",
+      "allure",
+      "cleavage",
+      "collar"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "winter_knit",
+      "item": "wk_shearling"
+     }
+    },
+    {
+     "key": "gc_winter__wk_puffer_mini",
+     "design": "cosplay.winter.wk_puffer_mini",
+     "ko": "숏 패딩 + 크롭 니트 + 울 미니",
+     "en": "an open cropped puffer jacket over a fitted cropped knit top, a wool mini skirt and thigh-high boots",
+     "features": [
+      "act_winter_knit",
+      "allure",
+      "pocket"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "winter_knit",
+      "item": "wk_puffer_mini"
+     }
+    }
+   ]
+  },
+  {
+   "key": "festival",
+   "ko": "축제 유카타 버전",
+   "en": "cut as a summer-festival version — a yukata in the costume's colours and motifs, the obi tied at the waist, its hem may be cut short to show the legs, the signature accessory kept",
+   "en_adult": "cut as a daring festival version — a short off-shoulder yukata in the costume's colours and motifs, the hem high on the thigh, the obi tied at the waist, the signature accessory kept",
+   "modest_ok": true,
+   "outfits": [
+    {
+     "key": "gc_festival__yukata_daily",
+     "design": "cosplay.festival.yukata_daily",
+     "ko": "짧은 유카타",
+     "en": "a short summer yukata wrapped left over right, with a high-thigh hem and an obi tied at the back",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "traditional",
+      "item": "yukata_daily"
+     }
+    },
+    {
+     "key": "gc_festival__yukata_offshoulder",
+     "design": "cosplay.festival.yukata_offshoulder",
+     "ko": "오프숄더 유카타",
+     "en": "a short off-shoulder yukata with bare shoulders, wide sleeves and a fitted obi",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    },
+    {
+     "key": "gc_festival__yukata_slit",
+     "design": "cosplay.festival.yukata_slit",
+     "ko": "트임 유카타",
+     "en": "a fitted summer yukata-inspired dress with a low crossed neckline, a high side slit and a narrow obi",
+     "features": [
+      "act_robe",
+      "allure",
+      "cleavage"
+     ],
+     "kind": "dedicated"
+    }
+   ]
+  },
+  {
+   "key": "formal",
+   "ko": "예복 버전",
+   "en": "cut as a formal version — a long-sleeved, high-necked gown in the costume's colours with its signature trim and emblem, a slit or a hem above the knee may show the legs",
+   "en_adult": "cut as a daring formal version — a backless gown in the costume's colours with a plunging neckline and a thigh-high slit, its signature trim and emblem kept",
+   "modest_ok": true,
+   "outfits": [
+    {
+     "key": "gc_formal__column_gown",
+     "design": "evening.column_gown",
+     "ko": "칼럼 가운",
+     "en": "a backless column gown",
+     "features": [
+      "act_evening",
+      "act_train",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "column_gown"
+     }
+    },
+    {
+     "key": "gc_formal__high_slit_gown",
+     "design": "evening.high_slit_gown",
+     "ko": "하이슬릿 가운",
+     "en": "a long gown with a high leg slit",
+     "features": [
+      "act_evening",
+      "act_train",
+      "allure",
+      "heels"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "evening",
+      "item": "high_slit_gown"
+     }
+    },
+    {
+     "key": "gc_formal__halter_evening",
+     "design": "cosplay.formal.halter_evening",
+     "ko": "플런지 홀터 가운",
+     "en": "a floor-length halter gown with a plunging neckline and a deeply open back",
+     "features": [
+      "act_evening",
+      "allure",
+      "cleavage",
+      "heels",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "evening",
+      "item": "halter_evening"
+     }
+    }
+   ]
+  },
+  {
+   "key": "sporty",
+   "ko": "트레이닝 버전",
+   "en": "cut as a sporty version — a zip-up track jacket in the costume's colours with track trousers or running shorts, or a short sports top showing a little midriff with full-length trousers — only one of legs or midriff shown, the emblem kept",
+   "en_adult": "cut as a daring sporty version — a sports bra and tiny running shorts in the costume's colours, an open track jacket slipping off the shoulders, the emblem kept",
+   "modest_ok": true,
+   "outfits": [
+    {
+     "key": "gc_sporty__sports_bra_leggings",
+     "design": "active.sports_bra_leggings",
+     "ko": "스포츠 브라 + 레깅스",
+     "en": "a sports bra and high-waisted leggings",
+     "features": [
+      "act_active",
+      "act_run",
+      "allure",
+      "cleavage",
+      "sportswear",
+      "strap"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "active",
+      "item": "sports_bra_leggings"
+     }
+    },
+    {
+     "key": "gc_sporty__sprint_kit",
+     "design": "active.sprint_kit",
+     "ko": "육상 차림",
+     "en": "a sprint crop top and briefs",
+     "features": [
+      "act_active",
+      "act_run",
+      "allure",
+      "cleavage",
+      "sportswear"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "active",
+      "item": "sprint_kit"
+     }
+    },
+    {
+     "key": "gc_sporty__running_set",
+     "design": "cosplay.sporty.running_set",
+     "ko": "스포츠 브라 + 러닝 쇼츠",
+     "en": "a sports bra and tiny split running shorts with an open cropped track jacket",
+     "features": [
+      "act_run",
+      "allure",
+      "cleavage",
+      "collar",
+      "sportswear",
+      "strap"
+     ],
+     "kind": "variation",
+     "ref": {
+      "family": "active",
+      "item": "running_set"
+     }
+    }
+   ]
+  },
+  {
+   "key": "swim",
+   "ko": "수영복",
+   "en": "cut as a swimsuit version — an ordinary one-piece swimsuit, or a bikini worn with a sarong or board shorts, in the costume's colours with its signature motif (trim, cape-like wrap or emblem) kept; not micro, not high-cut",
+   "en_adult": "cut as a daring swimsuit version — a string bikini or a high-cut one-piece in the costume's colours with its signature motif (trim, cape-like wrap or emblem) kept",
+   "modest_ok": true,
+   "outfits": [
+    {
+     "key": "gc_swim__triangle_bikini",
+     "design": "swimwear.triangle_bikini",
+     "ko": "트라이앵글 비키니",
+     "en": "a triangle bikini with slider cups and tie-side bottoms",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "swimwear",
+      "item": "triangle_bikini"
+     },
+     "group": "bikini"
+    },
+    {
+     "key": "gc_swim__halter_bikini",
+     "design": "swimwear.halter_bikini",
+     "ko": "홀터 비키니",
+     "en": "a halter bikini with a neck tie and an underbust band",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "swimwear",
+      "item": "halter_bikini"
+     },
+     "group": "bikini"
+    },
+    {
+     "key": "gc_swim__oring_bikini",
+     "design": "swimwear.oring_bikini",
+     "ko": "링 장식 비키니",
+     "en": "a bikini joined at the centre and hips by polished metal rings",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "swimwear",
+      "item": "oring_bikini"
+     },
+     "group": "bikini"
+    },
+    {
+     "key": "gc_swim__triangle_bikini_micro",
+     "design": "cosplay.swim.triangle_bikini_micro",
+     "ko": "끈 마이크로 비키니",
+     "en": "an opaque-lined string micro bikini with small triangle cups and tie-side bottoms",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit",
+      "undies"
+     ],
+     "kind": "dedicated",
+     "group": "bikini"
+    },
+    {
+     "key": "gc_swim__cutout_onepiece",
+     "design": "swimwear.cutout_onepiece",
+     "ko": "컷아웃 원피스",
+     "en": "a fully lined one-piece swimsuit with large cut-outs at the sides of the waist",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "swimwear",
+      "item": "cutout_onepiece"
+     },
+     "group": "onepiece"
+    },
+    {
+     "key": "gc_swim__plunge_onepiece",
+     "design": "swimwear.plunge_onepiece",
+     "ko": "딥 플런지 원피스",
+     "en": "a one-piece swimsuit with a deep plunging V and a secure wide waistband",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "swimwear",
+      "item": "plunge_onepiece"
+     },
+     "group": "onepiece"
+    },
+    {
+     "key": "gc_swim__sw_scoopback_onepiece",
+     "design": "swimwear.sw_scoopback_onepiece",
+     "ko": "등 깊은 원피스",
+     "en": "a scoop-neck one-piece swimsuit with a deep open back and a clean high-cut leg",
+     "features": [
+      "allure",
+      "cleavage",
+      "strap",
+      "swimsuit",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "swimwear",
+      "item": "sw_scoopback_onepiece"
+     },
+     "group": "onepiece"
+    },
+    {
+     "key": "gc_swim__highleg_onepiece",
+     "design": "swimwear.highleg_onepiece",
+     "ko": "하이레그 원피스",
+     "en": "a high-leg one-piece swimsuit with a high neckline",
+     "features": [
+      "allure",
+      "strap",
+      "swimsuit",
+      "undies"
+     ],
+     "kind": "linked",
+     "ref": {
+      "family": "swimwear",
+      "item": "highleg_onepiece"
+     },
+     "group": "onepiece"
+    }
+   ]
+  }
+ ],
+ "modest_text": "the costume worn by the adult woman herself — she has her own adult face and body; it may show the legs or a little midriff, or be an ordinary swimsuit version at the beach or pool; no low neckline or cleavage focus, nothing sheer, never lingerie, a micro bikini, a bodysuit, a leotard, latex or a bunny suit; a natural, relaxed stance, no alluring pose, no situational exposure; the character's age is never shown — she is the atelier's adult woman wearing a costume-inspired outfit",
+ "games": [
+  {
+   "key": "super_mario_bros",
+   "ko": "슈퍼 마리오 브라더스",
+   "en": "Super Mario Bros.",
+   "many": false,
+   "character": "Mario",
+   "character_ko": "마리오",
+   "female": false,
+   "outfit": "Mario's outfit — a red cap with a plain white circle badge, a red top, blue overalls with big yellow buttons, white gloves and brown boots"
+  },
+  {
+   "key": "legend_of_zelda",
+   "ko": "젤다의 전설",
+   "en": "The Legend of Zelda",
+   "many": false,
+   "character": "Link",
+   "character_ko": "링크",
+   "female": false,
+   "outfit": "Link's outfit — a green belted tunic, a long pointed green cap, brown leather belts and bracers, pale tights and brown boots"
+  },
+  {
+   "key": "dark_souls",
+   "ko": "다크 소울",
+   "en": "Dark Souls",
+   "many": false,
+   "character": "the Chosen Undead in Elite Knight armour",
+   "character_ko": "선택받은 불사자(상급 기사)",
+   "female": false,
+   "outfit": "the Elite Knight armour — a fitted steel breastplate, a short faded rust-red tabard, steel pauldrons, gauntlets and greaves, with a frayed cloth scarf"
+  },
+  {
+   "key": "witcher_3",
+   "ko": "위쳐 3: 와일드 헌트",
+   "en": "The Witcher 3: Wild Hunt",
+   "many": false,
+   "character": "Geralt of Rivia",
+   "character_ko": "게롤트(위처)",
+   "female": false,
+   "outfit": "the witcher's look — dark studded leather armour, crossed sword-belt straps for two swords, a silver wolf-head medallion and tall riding boots"
+  },
+  {
+   "key": "dave_the_diver",
+   "ko": "데이브 더 다이브",
+   "en": "Dave the Diver",
+   "many": false,
+   "character": "Dave",
+   "character_ko": "데이브(잠수부)",
+   "female": false,
+   "outfit": "Dave's diving look — a blue-and-yellow wetsuit, an orange air tank harness, a round dive mask pushed up on the head and short fins"
+  },
+  {
+   "key": "resident_evil_2",
+   "ko": "바이오하자드 2",
+   "en": "Resident Evil 2",
+   "many": false,
+   "character": "Claire Redfield",
+   "character_ko": "클레어 레드필드",
+   "female": true,
+   "outfit": "Claire Redfield's look — a red leather biker vest over a black top, cut-off bike shorts and fingerless gloves"
+  },
+  {
+   "key": "metal_gear_solid",
+   "ko": "메탈 기어 솔리드",
+   "en": "Metal Gear Solid",
+   "many": false,
+   "character": "Solid Snake",
+   "character_ko": "솔리드 스네이크",
+   "female": false,
+   "outfit": "Solid Snake's sneaking-suit look — a fitted dark blue-grey tactical bodysuit, a load-bearing harness and a long black bandana tied at the forehead"
+  },
+  {
+   "key": "castlevania_sotn",
+   "ko": "악마성 드라큘라 X 월하의 야상곡",
+   "en": "Castlevania: Symphony of the Night",
+   "many": false,
+   "character": "Alucard",
+   "character_ko": "알루카드",
+   "female": false,
+   "outfit": "Alucard's look — a long black cape lined in deep crimson with a high stand-up collar, a dark tailored coat with silver filigree and a white cravat"
+  },
+  {
+   "key": "tomb_raider",
+   "ko": "툼 레이더",
+   "en": "Tomb Raider",
+   "many": false,
+   "character": "Lara Croft",
+   "character_ko": "라라 크로프트",
+   "female": true,
+   "outfit": "Lara Croft's classic look — a teal tank top, brown cargo shorts, fingerless gloves, a small brown leather backpack and twin empty thigh holsters"
+  },
+  {
+   "key": "nier_automata",
+   "ko": "니어 오토마타",
+   "en": "Nier: Automata",
+   "many": false,
+   "character": "2B",
+   "character_ko": "2B",
+   "female": true,
+   "outfit": "2B's look — a black gothic combat dress with feather-trimmed puffed sleeves and a split skirt, black thigh-high boots, white gloves and a black blindfold pushed up onto the forehead"
+  },
+  {
+   "key": "dragon_quest",
+   "ko": "드래곤 퀘스트",
+   "en": "Dragon Quest",
+   "many": false,
+   "character": "the Slime",
+   "character_ko": "슬라임(마스코트)",
+   "female": false,
+   "outfit": "the blue Slime mascot's look — glossy translucent sky-blue in a rounded teardrop shape with a little curled tip as a headpiece, without its face"
+  },
+  {
+   "key": "bayonetta",
+   "ko": "베요네타",
+   "en": "Bayonetta",
+   "many": false,
+   "character": "Bayonetta",
+   "character_ko": "베요네타",
+   "female": true,
+   "outfit": "Bayonetta's look — a skin-tight black catsuit with gold chain and brooch accents, long white gloves, red ribbons at the arms and hair, slim glasses and high heels with small pistols set into the heels"
+  },
+  {
+   "key": "league_of_legends",
+   "ko": "리그 오브 레전드",
+   "en": "League of Legends",
+   "many": true,
+   "roster": 82,
+   "characters": [
+    {
+     "name": "Ahri",
+     "ko": "아리",
+     "female": true
+    },
+    {
+     "name": "Jinx",
+     "ko": "징크스",
+     "female": true
+    },
+    {
+     "name": "Lux",
+     "ko": "럭스",
+     "female": true
+    },
+    {
+     "name": "Miss Fortune",
+     "ko": "미스 포츈",
+     "female": true
+    },
+    {
+     "name": "Kai'Sa",
+     "ko": "카이사",
+     "female": true
+    },
+    {
+     "name": "Akali",
+     "ko": "아칼리",
+     "female": true
+    },
+    {
+     "name": "Ashe",
+     "ko": "애쉬",
+     "female": true
+    },
+    {
+     "name": "Caitlyn",
+     "ko": "케이틀린",
+     "female": true
+    },
+    {
+     "name": "Vi",
+     "ko": "바이",
+     "female": true
+    },
+    {
+     "name": "Katarina",
+     "ko": "카타리나",
+     "female": true
+    },
+    {
+     "name": "Sona",
+     "ko": "소나",
+     "female": true
+    },
+    {
+     "name": "Janna",
+     "ko": "잔나",
+     "female": true
+    },
+    {
+     "name": "Leona",
+     "ko": "레오나",
+     "female": true
+    },
+    {
+     "name": "Diana",
+     "ko": "다이애나",
+     "female": true
+    },
+    {
+     "name": "Irelia",
+     "ko": "이렐리아",
+     "female": true
+    },
+    {
+     "name": "Evelynn",
+     "ko": "이블린",
+     "female": true
+    },
+    {
+     "name": "Seraphine",
+     "ko": "세라핀",
+     "female": true
+    },
+    {
+     "name": "Senna",
+     "ko": "세나",
+     "female": true
+    },
+    {
+     "name": "Qiyana",
+     "ko": "키아나",
+     "female": true
+    },
+    {
+     "name": "Zoe",
+     "ko": "조이",
+     "female": true
+    },
+    {
+     "name": "Neeko",
+     "ko": "니코",
+     "female": true
+    },
+    {
+     "name": "Lillia",
+     "ko": "릴리아",
+     "female": true
+    },
+    {
+     "name": "Gwen",
+     "ko": "그웬",
+     "female": true
+    },
+    {
+     "name": "Nidalee",
+     "ko": "니달리",
+     "female": true
+    },
+    {
+     "name": "Sivir",
+     "ko": "시비르",
+     "female": true
+    },
+    {
+     "name": "Sejuani",
+     "ko": "세주아니",
+     "female": true
+    },
+    {
+     "name": "Lissandra",
+     "ko": "리산드라",
+     "female": true
+    },
+    {
+     "name": "Syndra",
+     "ko": "신드라",
+     "female": true
+    },
+    {
+     "name": "LeBlanc",
+     "ko": "르블랑",
+     "female": true
+    },
+    {
+     "name": "Morgana",
+     "ko": "모르가나",
+     "female": true
+    },
+    {
+     "name": "Kayle",
+     "ko": "케일",
+     "female": true
+    },
+    {
+     "name": "Elise",
+     "ko": "엘리스",
+     "female": true
+    },
+    {
+     "name": "Fiora",
+     "ko": "피오라",
+     "female": true
+    },
+    {
+     "name": "Riven",
+     "ko": "리븐",
+     "female": true
+    },
+    {
+     "name": "Xayah",
+     "ko": "자야",
+     "female": true
+    },
+    {
+     "name": "Soraka",
+     "ko": "소라카",
+     "female": true
+    },
+    {
+     "name": "Nami",
+     "ko": "나미",
+     "female": true
+    },
+    {
+     "name": "Vayne",
+     "ko": "베인",
+     "female": true
+    },
+    {
+     "name": "Annie",
+     "ko": "애니",
+     "female": true
+    },
+    {
+     "name": "Orianna",
+     "ko": "오리아나",
+     "female": true
+    },
+    {
+     "name": "Camille",
+     "ko": "카밀",
+     "female": true
+    },
+    {
+     "name": "Zyra",
+     "ko": "자이라",
+     "female": true
+    },
+    {
+     "name": "Samira",
+     "ko": "사미라",
+     "female": true
+    },
+    {
+     "name": "Karma",
+     "ko": "카르마",
+     "female": true
+    },
+    {
+     "name": "Taliyah",
+     "ko": "탈리야",
+     "female": true
+    },
+    {
+     "name": "Cassiopeia",
+     "ko": "카시오페아",
+     "female": true
+    },
+    {
+     "name": "Shyvana",
+     "ko": "쉬바나",
+     "female": true
+    },
+    {
+     "name": "Quinn",
+     "ko": "퀸",
+     "female": true
+    },
+    {
+     "name": "Rell",
+     "ko": "렐",
+     "female": true
+    },
+    {
+     "name": "Renata Glasc",
+     "ko": "레나타 글라스크",
+     "female": true
+    },
+    {
+     "name": "Zeri",
+     "ko": "제리",
+     "female": true
+    },
+    {
+     "name": "Nilah",
+     "ko": "닐라",
+     "female": true
+    },
+    {
+     "name": "Briar",
+     "ko": "브라이어",
+     "female": true
+    },
+    {
+     "name": "Aurora",
+     "ko": "오로라",
+     "female": true
+    },
+    {
+     "name": "Ezreal",
+     "ko": "이즈리얼",
+     "female": false
+    },
+    {
+     "name": "Yasuo",
+     "ko": "야스오",
+     "female": false
+    },
+    {
+     "name": "Garen",
+     "ko": "가렌",
+     "female": false
+    },
+    {
+     "name": "Jhin",
+     "ko": "진",
+     "female": false
+    },
+    {
+     "name": "Ekko",
+     "ko": "에코",
+     "female": false
+    },
+    {
+     "name": "Teemo",
+     "ko": "티모",
+     "female": false
+    },
+    {
+     "name": "Mel Medarda",
+     "ko": "멜 메다르다",
+     "female": true
+    },
+    {
+     "name": "Twisted Fate",
+     "ko": "트위스티드 페이트",
+     "female": false
+    },
+    {
+     "name": "Sett",
+     "ko": "세트",
+     "female": false
+    },
+    {
+     "name": "Illaoi",
+     "ko": "일라오이",
+     "female": true
+    },
+    {
+     "name": "Bel'Veth",
+     "ko": "벨베스",
+     "female": true
+    },
+    {
+     "name": "Yone",
+     "ko": "요네",
+     "female": false
+    },
+    {
+     "name": "Zed",
+     "ko": "제드",
+     "female": false
+    },
+    {
+     "name": "Talon",
+     "ko": "탈론",
+     "female": false
+    },
+    {
+     "name": "Pantheon",
+     "ko": "판테온",
+     "female": false
+    },
+    {
+     "name": "Rakan",
+     "ko": "라칸",
+     "female": false
+    },
+    {
+     "name": "Darius",
+     "ko": "다리우스",
+     "female": false
+    },
+    {
+     "name": "Viego",
+     "ko": "비에고",
+     "female": false
+    },
+    {
+     "name": "Swain",
+     "ko": "스웨인",
+     "female": false
+    },
+    {
+     "name": "Kayn",
+     "ko": "케인",
+     "female": false
+    },
+    {
+     "name": "Sylas",
+     "ko": "사일러스",
+     "female": false
+    },
+    {
+     "name": "Thresh",
+     "ko": "쓰레쉬",
+     "female": false
+    },
+    {
+     "name": "Braum",
+     "ko": "브라움",
+     "female": false
+    },
+    {
+     "name": "Vladimir",
+     "ko": "블라디미르",
+     "female": false
+    },
+    {
+     "name": "Lee Sin",
+     "ko": "리 신",
+     "female": false
+    },
+    {
+     "name": "Jayce",
+     "ko": "제이스",
+     "female": false
+    },
+    {
+     "name": "Viktor",
+     "ko": "빅토르",
+     "female": false
+    },
+    {
+     "name": "Graves",
+     "ko": "그레이브즈",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "overwatch",
+   "ko": "오버워치",
+   "en": "Overwatch",
+   "many": true,
+   "roster": 38,
+   "characters": [
+    {
+     "name": "Tracer",
+     "ko": "트레이서",
+     "female": true
+    },
+    {
+     "name": "Mercy",
+     "ko": "메르시",
+     "female": true
+    },
+    {
+     "name": "D.Va",
+     "ko": "D.Va",
+     "female": true
+    },
+    {
+     "name": "Widowmaker",
+     "ko": "위도우메이커",
+     "female": true
+    },
+    {
+     "name": "Ana",
+     "ko": "아나",
+     "female": true
+    },
+    {
+     "name": "Ashe",
+     "ko": "애쉬",
+     "female": true
+    },
+    {
+     "name": "Brigitte",
+     "ko": "브리기테",
+     "female": true
+    },
+    {
+     "name": "Echo",
+     "ko": "에코",
+     "female": true
+    },
+    {
+     "name": "Illari",
+     "ko": "일리아리",
+     "female": true
+    },
+    {
+     "name": "Juno",
+     "ko": "주노",
+     "female": true
+    },
+    {
+     "name": "Kiriko",
+     "ko": "키리코",
+     "female": true
+    },
+    {
+     "name": "Mei",
+     "ko": "메이",
+     "female": true
+    },
+    {
+     "name": "Moira",
+     "ko": "모이라",
+     "female": true
+    },
+    {
+     "name": "Orisa",
+     "ko": "오리사",
+     "female": true
+    },
+    {
+     "name": "Pharah",
+     "ko": "파라",
+     "female": true
+    },
+    {
+     "name": "Sojourn",
+     "ko": "소전",
+     "female": true
+    },
+    {
+     "name": "Sombra",
+     "ko": "솜브라",
+     "female": true
+    },
+    {
+     "name": "Symmetra",
+     "ko": "시메트라",
+     "female": true
+    },
+    {
+     "name": "Zarya",
+     "ko": "자리야",
+     "female": true
+    },
+    {
+     "name": "Venture",
+     "ko": "벤처",
+     "female": true
+    },
+    {
+     "name": "Junker Queen",
+     "ko": "정커퀸",
+     "female": true
+    },
+    {
+     "name": "Genji",
+     "ko": "겐지",
+     "female": false
+    },
+    {
+     "name": "Hanzo",
+     "ko": "한조",
+     "female": false
+    },
+    {
+     "name": "Reinhardt",
+     "ko": "라인하르트",
+     "female": false
+    },
+    {
+     "name": "Soldier: 76",
+     "ko": "솔저: 76",
+     "female": false
+    },
+    {
+     "name": "Reaper",
+     "ko": "리퍼",
+     "female": false
+    },
+    {
+     "name": "Cassidy",
+     "ko": "캐서디",
+     "female": false
+    },
+    {
+     "name": "Lúcio",
+     "ko": "루시우",
+     "female": false
+    },
+    {
+     "name": "Zenyatta",
+     "ko": "젠야타",
+     "female": false
+    },
+    {
+     "name": "Ramattra",
+     "ko": "라마트라",
+     "female": false
+    },
+    {
+     "name": "Winston",
+     "ko": "윈스턴",
+     "female": false
+    },
+    {
+     "name": "Torbjörn",
+     "ko": "토르비욘",
+     "female": false
+    },
+    {
+     "name": "Baptiste",
+     "ko": "바티스트",
+     "female": false
+    },
+    {
+     "name": "Doomfist",
+     "ko": "둠피스트",
+     "female": false
+    },
+    {
+     "name": "Sigma",
+     "ko": "시그마",
+     "female": false
+    },
+    {
+     "name": "Lifeweaver",
+     "ko": "라이프위버",
+     "female": false
+    },
+    {
+     "name": "Mauga",
+     "ko": "마우가",
+     "female": false
+    },
+    {
+     "name": "Hazard",
+     "ko": "해저드",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "street_fighter_2",
+   "ko": "스트리트 파이터 II",
+   "en": "Street Fighter II",
+   "many": true,
+   "roster": 16,
+   "characters": [
+    {
+     "name": "Chun-Li",
+     "ko": "춘리",
+     "female": true
+    },
+    {
+     "name": "Cammy",
+     "ko": "캐미",
+     "female": true
+    },
+    {
+     "name": "Ryu",
+     "ko": "류",
+     "female": false
+    },
+    {
+     "name": "Ken",
+     "ko": "켄",
+     "female": false
+    },
+    {
+     "name": "Guile",
+     "ko": "가일",
+     "female": false
+    },
+    {
+     "name": "Blanka",
+     "ko": "블랑카",
+     "female": false
+    },
+    {
+     "name": "Zangief",
+     "ko": "장기에프",
+     "female": false
+    },
+    {
+     "name": "Dhalsim",
+     "ko": "달심",
+     "female": false
+    },
+    {
+     "name": "E. Honda",
+     "ko": "E. 혼다",
+     "female": false
+    },
+    {
+     "name": "M. Bison",
+     "ko": "베가",
+     "female": false
+    },
+    {
+     "name": "Vega",
+     "ko": "발로그",
+     "female": false
+    },
+    {
+     "name": "Sagat",
+     "ko": "사가트",
+     "female": false
+    },
+    {
+     "name": "Balrog",
+     "ko": "마이크 바이슨",
+     "female": false
+    },
+    {
+     "name": "T. Hawk",
+     "ko": "T. 호크",
+     "female": false
+    },
+    {
+     "name": "Dee Jay",
+     "ko": "디제이",
+     "female": false
+    },
+    {
+     "name": "Fei Long",
+     "ko": "페이롱",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "world_of_warcraft",
+   "ko": "월드 오브 워크래프트",
+   "en": "World of Warcraft",
+   "many": true,
+   "roster": 38,
+   "characters": [
+    {
+     "name": "Sylvanas Windrunner",
+     "ko": "실바나스 윈드러너",
+     "female": true
+    },
+    {
+     "name": "Jaina Proudmoore",
+     "ko": "제이나 프라우드무어",
+     "female": true
+    },
+    {
+     "name": "Tyrande Whisperwind",
+     "ko": "티란데 위스퍼윈드",
+     "female": true
+    },
+    {
+     "name": "Alexstrasza",
+     "ko": "알렉스트라자",
+     "female": true
+    },
+    {
+     "name": "Ysera",
+     "ko": "이세라",
+     "female": true
+    },
+    {
+     "name": "Lady Katrana Prestor",
+     "ko": "여군주 카트라나 프레스톨",
+     "female": true
+    },
+    {
+     "name": "Vereesa Windrunner",
+     "ko": "베레사 윈드러너",
+     "female": true
+    },
+    {
+     "name": "Alleria Windrunner",
+     "ko": "알레리아 윈드러너",
+     "female": true
+    },
+    {
+     "name": "Lady Liadrin",
+     "ko": "여군주 리아드린",
+     "female": true
+    },
+    {
+     "name": "Valeera Sanguinar",
+     "ko": "발리라 생귀나르",
+     "female": true
+    },
+    {
+     "name": "Maiev Shadowsong",
+     "ko": "마이에브 섀도송",
+     "female": true
+    },
+    {
+     "name": "Aggra",
+     "ko": "아그라",
+     "female": true
+    },
+    {
+     "name": "Garona Halforcen",
+     "ko": "가로나",
+     "female": true
+    },
+    {
+     "name": "Moira Thaurissan",
+     "ko": "모이라 타우릿산",
+     "female": true
+    },
+    {
+     "name": "Calia Menethil",
+     "ko": "칼리아 메네실",
+     "female": true
+    },
+    {
+     "name": "Lady Vashj",
+     "ko": "여군주 바쉬",
+     "female": true
+    },
+    {
+     "name": "Queen Azshara",
+     "ko": "여왕 아즈샤라",
+     "female": true
+    },
+    {
+     "name": "High Inquisitor Whitemane",
+     "ko": "종교재판관 화이트메인",
+     "female": true
+    },
+    {
+     "name": "Queen Talanji",
+     "ko": "여왕 탈란지",
+     "female": true
+    },
+    {
+     "name": "First Arcanist Thalyssra",
+     "ko": "첫 번째 비전술사 탈리스라",
+     "female": true
+    },
+    {
+     "name": "Vanessa VanCleef",
+     "ko": "바네사 밴클리프",
+     "female": true
+    },
+    {
+     "name": "Tess Greymane",
+     "ko": "테스 그레이메인",
+     "female": true
+    },
+    {
+     "name": "Mia Greymane",
+     "ko": "미아 그레이메인",
+     "female": true
+    },
+    {
+     "name": "Xe'ra",
+     "ko": "제라",
+     "female": true
+    },
+    {
+     "name": "a night elf priestess",
+     "ko": "나이트 엘프 사제",
+     "female": true
+    },
+    {
+     "name": "a blood elf paladin",
+     "ko": "블러드 엘프 성기사",
+     "female": true
+    },
+    {
+     "name": "a draenei shaman",
+     "ko": "드레나이 주술사",
+     "female": true
+    },
+    {
+     "name": "a pandaren monk",
+     "ko": "판다렌 수도사",
+     "female": true
+    },
+    {
+     "name": "Arthas Menethil as the Lich King",
+     "ko": "리치 왕 아서스",
+     "female": false
+    },
+    {
+     "name": "Illidan Stormrage",
+     "ko": "일리단 스톰레이지",
+     "female": false
+    },
+    {
+     "name": "Thrall",
+     "ko": "스랄",
+     "female": false
+    },
+    {
+     "name": "Anduin Wrynn",
+     "ko": "안두인 린",
+     "female": false
+    },
+    {
+     "name": "Varian Wrynn",
+     "ko": "바리안 린",
+     "female": false
+    },
+    {
+     "name": "Uther the Lightbringer",
+     "ko": "빛의 인도자 우서",
+     "female": false
+    },
+    {
+     "name": "Kael'thas Sunstrider",
+     "ko": "캘타스 선스트라이더",
+     "female": false
+    },
+    {
+     "name": "Malfurion Stormrage",
+     "ko": "말퓨리온 스톰레이지",
+     "female": false
+    },
+    {
+     "name": "Gul'dan",
+     "ko": "굴단",
+     "female": false
+    },
+    {
+     "name": "Vol'jin",
+     "ko": "볼진",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "starcraft",
+   "ko": "스타크래프트",
+   "en": "StarCraft",
+   "many": true,
+   "roster": 25,
+   "characters": [
+    {
+     "name": "Sarah Kerrigan as a Ghost agent",
+     "ko": "유령 요원 사라 케리건",
+     "female": true
+    },
+    {
+     "name": "Kerrigan, Queen of Blades",
+     "ko": "칼날 여왕 케리건",
+     "female": true
+    },
+    {
+     "name": "Nova",
+     "ko": "노바",
+     "female": true
+    },
+    {
+     "name": "Mira Han",
+     "ko": "미라 한",
+     "female": true
+    },
+    {
+     "name": "Ariel Hanson",
+     "ko": "아리엘 핸슨",
+     "female": true
+    },
+    {
+     "name": "Selendis",
+     "ko": "셀렌디스",
+     "female": true
+    },
+    {
+     "name": "Vorazun",
+     "ko": "보라준",
+     "female": true
+    },
+    {
+     "name": "Zagara",
+     "ko": "자가라",
+     "female": true
+    },
+    {
+     "name": "Jim Raynor",
+     "ko": "짐 레이너",
+     "female": false
+    },
+    {
+     "name": "Arcturus Mengsk",
+     "ko": "아크튜러스 멩스크",
+     "female": false
+    },
+    {
+     "name": "Tychus Findlay",
+     "ko": "타이커스 핀들레이",
+     "female": false
+    },
+    {
+     "name": "Matt Horner",
+     "ko": "매트 호너",
+     "female": false
+    },
+    {
+     "name": "Valerian Mengsk",
+     "ko": "발레리안 멩스크",
+     "female": false
+    },
+    {
+     "name": "Artanis",
+     "ko": "아르타니스",
+     "female": false
+    },
+    {
+     "name": "Zeratul",
+     "ko": "제라툴",
+     "female": false
+    },
+    {
+     "name": "Tassadar",
+     "ko": "태사다르",
+     "female": false
+    },
+    {
+     "name": "Fenix",
+     "ko": "피닉스",
+     "female": false
+    },
+    {
+     "name": "Karax",
+     "ko": "카락스",
+     "female": false
+    },
+    {
+     "name": "Alarak",
+     "ko": "알라라크",
+     "female": false
+    },
+    {
+     "name": "Dehaka",
+     "ko": "데하카",
+     "female": false
+    },
+    {
+     "name": "Abathur",
+     "ko": "아바투르",
+     "female": false
+    },
+    {
+     "name": "Alexei Stukov",
+     "ko": "알렉세이 스투코프",
+     "female": false
+    },
+    {
+     "name": "Gabriel Tosh",
+     "ko": "가브리엘 토시",
+     "female": false
+    },
+    {
+     "name": "Egon Stetmann",
+     "ko": "에곤 스텟먼",
+     "female": false
+    },
+    {
+     "name": "Rory Swann",
+     "ko": "로리 스완",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "final_fantasy_7",
+   "ko": "파이널 판타지 VII",
+   "en": "Final Fantasy VII",
+   "many": true,
+   "roster": 18,
+   "characters": [
+    {
+     "name": "Tifa Lockhart",
+     "ko": "티파 록하트",
+     "female": true
+    },
+    {
+     "name": "Aerith Gainsborough",
+     "ko": "에어리스 게인즈버러",
+     "female": true
+    },
+    {
+     "name": "Jessie Rasberry",
+     "ko": "제시 라즈베리",
+     "female": true
+    },
+    {
+     "name": "Elena",
+     "ko": "이리나",
+     "female": true
+    },
+    {
+     "name": "Scarlet",
+     "ko": "스칼렛",
+     "female": true
+    },
+    {
+     "name": "Lucrecia Crescent",
+     "ko": "루크레치아 크레센트",
+     "female": true
+    },
+    {
+     "name": "Cloud Strife",
+     "ko": "클라우드 스트라이프",
+     "female": false
+    },
+    {
+     "name": "Barret Wallace",
+     "ko": "바레트 월레스",
+     "female": false
+    },
+    {
+     "name": "Red XIII",
+     "ko": "레드 XIII",
+     "female": false
+    },
+    {
+     "name": "Cait Sith",
+     "ko": "캐트시",
+     "female": false
+    },
+    {
+     "name": "Vincent Valentine",
+     "ko": "빈센트 발렌타인",
+     "female": false
+    },
+    {
+     "name": "Cid Highwind",
+     "ko": "시드 하이윈드",
+     "female": false
+    },
+    {
+     "name": "Sephiroth",
+     "ko": "세피로스",
+     "female": false
+    },
+    {
+     "name": "Zack Fair",
+     "ko": "잭스 페어",
+     "female": false
+    },
+    {
+     "name": "Rufus Shinra",
+     "ko": "루퍼스 신라",
+     "female": false
+    },
+    {
+     "name": "Reno",
+     "ko": "레노",
+     "female": false
+    },
+    {
+     "name": "Rude",
+     "ko": "루드",
+     "female": false
+    },
+    {
+     "name": "Tseng",
+     "ko": "청",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "langrisser_2",
+   "ko": "랑그릿사 II",
+   "en": "Langrisser II",
+   "many": true,
+   "roster": 16,
+   "characters": [
+    {
+     "name": "Liana",
+     "ko": "리아나",
+     "female": true
+    },
+    {
+     "name": "Sherry",
+     "ko": "쉐리",
+     "female": true,
+     "aka": [
+      "Cherie"
+     ]
+    },
+    {
+     "name": "Lana",
+     "ko": "라나",
+     "female": true,
+     "aka": [
+      "Leana"
+     ]
+    },
+    {
+     "name": "Jessica",
+     "ko": "제시카",
+     "female": true
+    },
+    {
+     "name": "Imelda",
+     "ko": "이멜다",
+     "female": true
+    },
+    {
+     "name": "Elwin",
+     "ko": "엘윈",
+     "female": false
+    },
+    {
+     "name": "Hein",
+     "ko": "헤인",
+     "female": false
+    },
+    {
+     "name": "Scott",
+     "ko": "스코트",
+     "female": false
+    },
+    {
+     "name": "Keith",
+     "ko": "키스",
+     "female": false
+    },
+    {
+     "name": "Aaron",
+     "ko": "아론",
+     "female": false
+    },
+    {
+     "name": "Lester",
+     "ko": "레스터",
+     "female": false
+    },
+    {
+     "name": "Bernhardt",
+     "ko": "베른하르트",
+     "female": false
+    },
+    {
+     "name": "Leon",
+     "ko": "레온",
+     "female": false
+    },
+    {
+     "name": "Egbert",
+     "ko": "에그베르트",
+     "female": false
+    },
+    {
+     "name": "Laird",
+     "ko": "레아드",
+     "female": false
+    },
+    {
+     "name": "Bozel",
+     "ko": "보젤",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "war_of_genesis_3",
+   "ko": "창세기전 3 · 파트 2",
+   "en": "The War of Genesis III and The War of Genesis III: Part 2",
+   "many": true,
+   "roster": 18,
+   "characters": [
+    {
+     "name": "Scheherazade",
+     "ko": "셰라자드",
+     "female": true
+    },
+    {
+     "name": "Joan",
+     "ko": "죠안",
+     "female": true
+    },
+    {
+     "name": "Embla",
+     "ko": "엠블라",
+     "female": true
+    },
+    {
+     "name": "Maria",
+     "ko": "마리아",
+     "female": true
+    },
+    {
+     "name": "Rien",
+     "ko": "리엔",
+     "female": true
+    },
+    {
+     "name": "Ran",
+     "ko": "란",
+     "female": false
+    },
+    {
+     "name": "Lucien",
+     "ko": "루시엔",
+     "female": false
+    },
+    {
+     "name": "Salladin",
+     "ko": "살라딘",
+     "female": false,
+     "aka": [
+      "Saladin"
+     ]
+    },
+    {
+     "name": "Jan Žižka",
+     "ko": "얀 지슈카",
+     "female": false
+    },
+    {
+     "name": "Christian",
+     "ko": "크리스티앙",
+     "female": false
+    },
+    {
+     "name": "Vermont",
+     "ko": "버몬트",
+     "female": false
+    },
+    {
+     "name": "the Iron Mask",
+     "ko": "철가면",
+     "female": false
+    },
+    {
+     "name": "Albatini",
+     "ko": "알바티니",
+     "female": false
+    },
+    {
+     "name": "Beramode",
+     "ko": "베라모드",
+     "female": false
+    },
+    {
+     "name": "Ashley",
+     "ko": "아슈레이",
+     "female": false
+    },
+    {
+     "name": "Heidelune",
+     "ko": "하이델룬",
+     "female": false
+    },
+    {
+     "name": "Demian",
+     "ko": "데미안",
+     "female": false
+    },
+    {
+     "name": "Shakvari",
+     "ko": "샤크바리",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "tales_weaver",
+   "ko": "테일즈위버",
+   "en": "TalesWeaver",
+   "many": true,
+   "roster": 11,
+   "characters": [
+    {
+     "name": "Ispin Charles",
+     "ko": "이스핀 샤를",
+     "female": true
+    },
+    {
+     "name": "Mila Nebraska",
+     "ko": "밀라 네브라스카",
+     "female": true
+    },
+    {
+     "name": "Tichiel Juspian",
+     "ko": "티치엘 쥬스피앙",
+     "female": true
+    },
+    {
+     "name": "Cloe da Pontina",
+     "ko": "클로에 다 폰티나",
+     "female": true
+    },
+    {
+     "name": "Lucian Kaltz",
+     "ko": "루시안 칼츠",
+     "female": false
+    },
+    {
+     "name": "Boris Jinneman",
+     "ko": "보리스 진네만",
+     "female": false
+    },
+    {
+     "name": "Maximin Liebkne",
+     "ko": "막시민 리프크네",
+     "female": false
+    },
+    {
+     "name": "Sivelin Uoo",
+     "ko": "시벨린 우",
+     "female": false
+    },
+    {
+     "name": "Josua von Arnim",
+     "ko": "조슈아 폰 아르님",
+     "female": false
+    },
+    {
+     "name": "Lanziee Rosen Kranz",
+     "ko": "란지에 로젠크란츠",
+     "female": false
+    },
+    {
+     "name": "Isaac Ducastel",
+     "ko": "이자크 듀카스텔",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "dead_or_alive_5",
+   "ko": "데드 오어 얼라이브 5",
+   "en": "Dead or Alive 5",
+   "many": true,
+   "roster": 24,
+   "characters": [
+    {
+     "name": "Kasumi",
+     "ko": "카스미",
+     "female": true
+    },
+    {
+     "name": "Ayane",
+     "ko": "아야네",
+     "female": true
+    },
+    {
+     "name": "Hitomi",
+     "ko": "히토미",
+     "female": true
+    },
+    {
+     "name": "Helena Douglas",
+     "ko": "엘레나 더글라스",
+     "female": true
+    },
+    {
+     "name": "Christie",
+     "ko": "크리스티",
+     "female": true
+    },
+    {
+     "name": "Tina Armstrong",
+     "ko": "티나 암스트롱",
+     "female": true
+    },
+    {
+     "name": "Leifang",
+     "ko": "레이팡",
+     "female": true
+    },
+    {
+     "name": "Kokoro",
+     "ko": "코코로",
+     "female": true
+    },
+    {
+     "name": "La Mariposa",
+     "ko": "라 마리포사",
+     "female": true
+    },
+    {
+     "name": "Mila",
+     "ko": "밀라",
+     "female": true
+    },
+    {
+     "name": "Alpha-152",
+     "ko": "알파-152",
+     "female": true
+    },
+    {
+     "name": "Sarah Bryant",
+     "ko": "사라 브라이언트",
+     "female": true
+    },
+    {
+     "name": "Pai Chan",
+     "ko": "파이 첸",
+     "female": true
+    },
+    {
+     "name": "Ryu Hayabusa",
+     "ko": "류 하야부사",
+     "female": false
+    },
+    {
+     "name": "Hayate",
+     "ko": "하야테",
+     "female": false
+    },
+    {
+     "name": "Jann Lee",
+     "ko": "잔리",
+     "female": false
+    },
+    {
+     "name": "Zack",
+     "ko": "잭",
+     "female": false
+    },
+    {
+     "name": "Bass Armstrong",
+     "ko": "배스 암스트롱",
+     "female": false
+    },
+    {
+     "name": "Bayman",
+     "ko": "베이먼",
+     "female": false
+    },
+    {
+     "name": "Brad Wong",
+     "ko": "브래드 웡",
+     "female": false
+    },
+    {
+     "name": "Eliot",
+     "ko": "엘리엇",
+     "female": false
+    },
+    {
+     "name": "Gen Fu",
+     "ko": "겐후",
+     "female": false
+    },
+    {
+     "name": "Rig",
+     "ko": "릭",
+     "female": false
+    },
+    {
+     "name": "Akira Yuki",
+     "ko": "유키 아키라",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "the_king_of_fighters_2002",
+   "ko": "더 킹 오브 파이터즈 2002",
+   "en": "The King of Fighters 2002",
+   "many": true,
+   "roster": 40,
+   "characters": [
+    {
+     "name": "Mai Shiranui",
+     "ko": "시라누이 마이",
+     "female": true
+    },
+    {
+     "name": "Yuri Sakazaki",
+     "ko": "사카자키 유리",
+     "female": true
+    },
+    {
+     "name": "May Lee",
+     "ko": "이진주",
+     "female": true
+    },
+    {
+     "name": "Leona Heidern",
+     "ko": "레오나 하이데른",
+     "female": true
+    },
+    {
+     "name": "Athena Asamiya",
+     "ko": "아사미야 아테나",
+     "female": true
+    },
+    {
+     "name": "Mature",
+     "ko": "매츄어",
+     "female": true
+    },
+    {
+     "name": "Vice",
+     "ko": "바이스",
+     "female": true
+    },
+    {
+     "name": "Blue Mary",
+     "ko": "블루 마리",
+     "female": true
+    },
+    {
+     "name": "Shermie",
+     "ko": "셸미",
+     "female": true
+    },
+    {
+     "name": "Whip",
+     "ko": "윕",
+     "female": true
+    },
+    {
+     "name": "Vanessa",
+     "ko": "바네사",
+     "female": true
+    },
+    {
+     "name": "Kula Diamond",
+     "ko": "쿨라 다이아몬드",
+     "female": true
+    },
+    {
+     "name": "Ángel",
+     "ko": "엔젤",
+     "female": true
+    },
+    {
+     "name": "Kyo Kusanagi",
+     "ko": "쿠사나기 쿄",
+     "female": false
+    },
+    {
+     "name": "Benimaru Nikaido",
+     "ko": "니카이도 베니마루",
+     "female": false
+    },
+    {
+     "name": "Goro Daimon",
+     "ko": "다이몬 고로",
+     "female": false
+    },
+    {
+     "name": "Terry Bogard",
+     "ko": "테리 보가드",
+     "female": false
+    },
+    {
+     "name": "Andy Bogard",
+     "ko": "앤디 보가드",
+     "female": false
+    },
+    {
+     "name": "Joe Higashi",
+     "ko": "죠 히가시",
+     "female": false
+    },
+    {
+     "name": "Ryo Sakazaki",
+     "ko": "사카자키 료",
+     "female": false
+    },
+    {
+     "name": "Robert Garcia",
+     "ko": "로버트 가르시아",
+     "female": false
+    },
+    {
+     "name": "Takuma Sakazaki",
+     "ko": "사카자키 타쿠마",
+     "female": false
+    },
+    {
+     "name": "Ralf Jones",
+     "ko": "랄프 존스",
+     "female": false
+    },
+    {
+     "name": "Clark Still",
+     "ko": "클라크 스틸",
+     "female": false
+    },
+    {
+     "name": "Sie Kensou",
+     "ko": "시이 켄수",
+     "female": false
+    },
+    {
+     "name": "Chin Gentsai",
+     "ko": "친 겐사이",
+     "female": false
+    },
+    {
+     "name": "Kim Kaphwan",
+     "ko": "김갑환",
+     "female": false
+    },
+    {
+     "name": "Chang Koehan",
+     "ko": "장거한",
+     "female": false
+    },
+    {
+     "name": "Choi Bounge",
+     "ko": "최번개",
+     "female": false
+    },
+    {
+     "name": "Iori Yagami",
+     "ko": "야가미 이오리",
+     "female": false
+    },
+    {
+     "name": "Ryuji Yamazaki",
+     "ko": "야마자키 류지",
+     "female": false
+    },
+    {
+     "name": "Billy Kane",
+     "ko": "빌리 칸",
+     "female": false
+    },
+    {
+     "name": "Yashiro Nanakase",
+     "ko": "나나카세 야시로",
+     "female": false
+    },
+    {
+     "name": "Chris",
+     "ko": "크리스",
+     "female": false
+    },
+    {
+     "name": "K'",
+     "ko": "K'",
+     "female": false
+    },
+    {
+     "name": "Maxima",
+     "ko": "맥시마",
+     "female": false
+    },
+    {
+     "name": "Seth",
+     "ko": "세스",
+     "female": false
+    },
+    {
+     "name": "Ramón",
+     "ko": "라몬",
+     "female": false
+    },
+    {
+     "name": "K9999",
+     "ko": "K9999",
+     "female": false
+    },
+    {
+     "name": "Kusanagi",
+     "ko": "쿠사나기",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "genshin_impact",
+   "ko": "원신",
+   "en": "Genshin Impact",
+   "many": true,
+   "roster": 149,
+   "characters": [
+    {
+     "name": "Lumine",
+     "ko": "루미네",
+     "female": true
+    },
+    {
+     "name": "Aloy",
+     "ko": "에일로이",
+     "female": true
+    },
+    {
+     "name": "Skirk",
+     "ko": "스커크",
+     "female": true
+    },
+    {
+     "name": "Nicole",
+     "ko": "니콜",
+     "female": true
+    },
+    {
+     "name": "Amber",
+     "ko": "엠버",
+     "female": true
+    },
+    {
+     "name": "Barbara",
+     "ko": "바바라",
+     "female": true
+    },
+    {
+     "name": "Eula",
+     "ko": "유라",
+     "female": true
+    },
+    {
+     "name": "Fischl",
+     "ko": "피슬",
+     "female": true
+    },
+    {
+     "name": "Jean",
+     "ko": "진",
+     "female": true
+    },
+    {
+     "name": "Lisa",
+     "ko": "리사",
+     "female": true
+    },
+    {
+     "name": "Mona",
+     "ko": "모나",
+     "female": true
+    },
+    {
+     "name": "Noelle",
+     "ko": "노엘",
+     "female": true
+    },
+    {
+     "name": "Prune",
+     "ko": "프루네",
+     "female": true
+    },
+    {
+     "name": "Rosaria",
+     "ko": "로자리아",
+     "female": true
+    },
+    {
+     "name": "Sucrose",
+     "ko": "설탕",
+     "female": true
+    },
+    {
+     "name": "Beidou",
+     "ko": "북두",
+     "female": true
+    },
+    {
+     "name": "Ganyu",
+     "ko": "감우",
+     "female": true
+    },
+    {
+     "name": "Hu Tao",
+     "ko": "호두",
+     "female": true
+    },
+    {
+     "name": "Keqing",
+     "ko": "각청",
+     "female": true
+    },
+    {
+     "name": "Lan Yan",
+     "ko": "남연",
+     "female": true
+    },
+    {
+     "name": "Ningguang",
+     "ko": "응광",
+     "female": true
+    },
+    {
+     "name": "Shenhe",
+     "ko": "신학",
+     "female": true
+    },
+    {
+     "name": "Xiangling",
+     "ko": "향릉",
+     "female": true
+    },
+    {
+     "name": "Xianyun",
+     "ko": "한운",
+     "female": true
+    },
+    {
+     "name": "Xinyan",
+     "ko": "신염",
+     "female": true
+    },
+    {
+     "name": "Yanfei",
+     "ko": "연비",
+     "female": true
+    },
+    {
+     "name": "Yelan",
+     "ko": "야란",
+     "female": true
+    },
+    {
+     "name": "Yun Jin",
+     "ko": "운근",
+     "female": true
+    },
+    {
+     "name": "Zibai",
+     "ko": "자백",
+     "female": true
+    },
+    {
+     "name": "Chiori",
+     "ko": "치오리",
+     "female": true
+    },
+    {
+     "name": "Kamisato Ayaka",
+     "ko": "카미사토 아야카",
+     "female": true
+    },
+    {
+     "name": "Kirara",
+     "ko": "키라라",
+     "female": true
+    },
+    {
+     "name": "Kujou Sara",
+     "ko": "쿠죠 사라",
+     "female": true
+    },
+    {
+     "name": "Kuki Shinobu",
+     "ko": "쿠키 시노부",
+     "female": true
+    },
+    {
+     "name": "Raiden Shogun",
+     "ko": "라이덴 쇼군",
+     "female": true
+    },
+    {
+     "name": "Sangonomiya Kokomi",
+     "ko": "산고노미야 코코미",
+     "female": true
+    },
+    {
+     "name": "Yae Miko",
+     "ko": "야에 미코",
+     "female": true
+    },
+    {
+     "name": "Yoimiya",
+     "ko": "요이미야",
+     "female": true
+    },
+    {
+     "name": "Yumemizuki Mizuki",
+     "ko": "유메미즈키 미즈키",
+     "female": true
+    },
+    {
+     "name": "Candace",
+     "ko": "캔디스",
+     "female": true
+    },
+    {
+     "name": "Collei",
+     "ko": "콜레이",
+     "female": true
+    },
+    {
+     "name": "Dehya",
+     "ko": "데히야",
+     "female": true
+    },
+    {
+     "name": "Faruzan",
+     "ko": "파루잔",
+     "female": true
+    },
+    {
+     "name": "Layla",
+     "ko": "레일라",
+     "female": true
+    },
+    {
+     "name": "Nilou",
+     "ko": "닐루",
+     "female": true
+    },
+    {
+     "name": "Charlotte",
+     "ko": "샤를로트",
+     "female": true
+    },
+    {
+     "name": "Chevreuse",
+     "ko": "슈브르즈",
+     "female": true
+    },
+    {
+     "name": "Clorinde",
+     "ko": "클로린드",
+     "female": true
+    },
+    {
+     "name": "Emilie",
+     "ko": "에밀리",
+     "female": true
+    },
+    {
+     "name": "Escoffier",
+     "ko": "에스코피에",
+     "female": true
+    },
+    {
+     "name": "Furina",
+     "ko": "푸리나",
+     "female": true
+    },
+    {
+     "name": "Lynette",
+     "ko": "리넷",
+     "female": true
+    },
+    {
+     "name": "Navia",
+     "ko": "나비아",
+     "female": true
+    },
+    {
+     "name": "Chasca",
+     "ko": "차스카",
+     "female": true
+    },
+    {
+     "name": "Citlali",
+     "ko": "시틀라리",
+     "female": true
+    },
+    {
+     "name": "Iansan",
+     "ko": "이안산",
+     "female": true
+    },
+    {
+     "name": "Mavuika",
+     "ko": "마비카",
+     "female": true
+    },
+    {
+     "name": "Mualani",
+     "ko": "말라니",
+     "female": true
+    },
+    {
+     "name": "Varesa",
+     "ko": "바레사",
+     "female": true
+    },
+    {
+     "name": "Xilonen",
+     "ko": "실로닌",
+     "female": true
+    },
+    {
+     "name": "Aino",
+     "ko": "아이노",
+     "female": true
+    },
+    {
+     "name": "Columbina",
+     "ko": "콜롬비나",
+     "female": true
+    },
+    {
+     "name": "Ineffa",
+     "ko": "이네파",
+     "female": true
+    },
+    {
+     "name": "Jahoda",
+     "ko": "야호다",
+     "female": true
+    },
+    {
+     "name": "Lauma",
+     "ko": "라우마",
+     "female": true
+    },
+    {
+     "name": "Linnea",
+     "ko": "린네아",
+     "female": true
+    },
+    {
+     "name": "Nefer",
+     "ko": "네페르",
+     "female": true
+    },
+    {
+     "name": "Arlecchino",
+     "ko": "아를레키노",
+     "female": true
+    },
+    {
+     "name": "Odette",
+     "ko": "오데트",
+     "female": true
+    },
+    {
+     "name": "Sandrone",
+     "ko": "산드로네",
+     "female": true
+    },
+    {
+     "name": "Vesna",
+     "ko": "베스나",
+     "female": true
+    },
+    {
+     "name": "Vodyanitsa",
+     "ko": "보댜니차",
+     "female": true
+    },
+    {
+     "name": "Aether",
+     "ko": "아이테르",
+     "female": false
+    },
+    {
+     "name": "Albedo",
+     "ko": "알베도",
+     "female": false
+    },
+    {
+     "name": "Bennett",
+     "ko": "베넷",
+     "female": false
+    },
+    {
+     "name": "Dahlia",
+     "ko": "달리아",
+     "female": false
+    },
+    {
+     "name": "Diluc",
+     "ko": "다이루크",
+     "female": false
+    },
+    {
+     "name": "Durin",
+     "ko": "두린",
+     "female": false
+    },
+    {
+     "name": "Kaeya",
+     "ko": "케이아",
+     "female": false
+    },
+    {
+     "name": "Lohen",
+     "ko": "로엔",
+     "female": false
+    },
+    {
+     "name": "Mika",
+     "ko": "미카",
+     "female": false
+    },
+    {
+     "name": "Razor",
+     "ko": "레이저",
+     "female": false
+    },
+    {
+     "name": "Varka",
+     "ko": "바르카",
+     "female": false
+    },
+    {
+     "name": "Venti",
+     "ko": "벤티",
+     "female": false
+    },
+    {
+     "name": "Baizhu",
+     "ko": "백출",
+     "female": false
+    },
+    {
+     "name": "Chongyun",
+     "ko": "중운",
+     "female": false
+    },
+    {
+     "name": "Gaming",
+     "ko": "가명",
+     "female": false
+    },
+    {
+     "name": "Xiao",
+     "ko": "소",
+     "female": false
+    },
+    {
+     "name": "Xingqiu",
+     "ko": "행추",
+     "female": false
+    },
+    {
+     "name": "Zhongli",
+     "ko": "종려",
+     "female": false
+    },
+    {
+     "name": "Arataki Itto",
+     "ko": "아라타키 이토",
+     "female": false
+    },
+    {
+     "name": "Gorou",
+     "ko": "고로",
+     "female": false
+    },
+    {
+     "name": "Kaedehara Kazuha",
+     "ko": "카에데하라 카즈하",
+     "female": false
+    },
+    {
+     "name": "Kamisato Ayato",
+     "ko": "카미사토 아야토",
+     "female": false
+    },
+    {
+     "name": "Shikanoin Heizou",
+     "ko": "시카노인 헤이조",
+     "female": false
+    },
+    {
+     "name": "Thoma",
+     "ko": "토마",
+     "female": false
+    },
+    {
+     "name": "Alhaitham",
+     "ko": "알하이탐",
+     "female": false
+    },
+    {
+     "name": "Cyno",
+     "ko": "사이노",
+     "female": false
+    },
+    {
+     "name": "Kaveh",
+     "ko": "카베",
+     "female": false
+    },
+    {
+     "name": "Sethos",
+     "ko": "세토스",
+     "female": false
+    },
+    {
+     "name": "Tighnari",
+     "ko": "타이나리",
+     "female": false
+    },
+    {
+     "name": "Wanderer",
+     "ko": "방랑자",
+     "female": false
+    },
+    {
+     "name": "Freminet",
+     "ko": "프레미네",
+     "female": false
+    },
+    {
+     "name": "Lyney",
+     "ko": "리니",
+     "female": false
+    },
+    {
+     "name": "Neuvillette",
+     "ko": "느비예트",
+     "female": false
+    },
+    {
+     "name": "Wriothesley",
+     "ko": "라이오슬리",
+     "female": false
+    },
+    {
+     "name": "Ifa",
+     "ko": "이파",
+     "female": false
+    },
+    {
+     "name": "Kinich",
+     "ko": "키니치",
+     "female": false
+    },
+    {
+     "name": "Ororon",
+     "ko": "오로룬",
+     "female": false
+    },
+    {
+     "name": "Flins",
+     "ko": "플린스",
+     "female": false
+    },
+    {
+     "name": "Illuga",
+     "ko": "일루가",
+     "female": false
+    },
+    {
+     "name": "Alyosha",
+     "ko": "알료샤",
+     "female": false
+    },
+    {
+     "name": "Mitya",
+     "ko": "미탸",
+     "female": false
+    },
+    {
+     "name": "Tartaglia",
+     "ko": "타르탈리아",
+     "female": false
+    },
+    {
+     "name": "Valeriy",
+     "ko": "발레리",
+     "female": false
+    },
+    {
+     "name": "La Signora",
+     "ko": "시뇨라",
+     "female": true
+    },
+    {
+     "name": "Sustainer of Heavenly Principles",
+     "ko": "천리의 주관자",
+     "female": true
+    },
+    {
+     "name": "Guizhong",
+     "ko": "귀종",
+     "female": true
+    },
+    {
+     "name": "Streetward Rambler (young adult Madame Ping)",
+     "ko": "가진낭시진군(젊은 모습)",
+     "female": true
+    },
+    {
+     "name": "Bonanus",
+     "ko": "벌난",
+     "female": true
+    },
+    {
+     "name": "Indarias",
+     "ko": "응달",
+     "female": true
+    },
+    {
+     "name": "Raiden Makoto",
+     "ko": "라이덴 마코토",
+     "female": true
+    },
+    {
+     "name": "Kitsune Saiguu",
+     "ko": "호재궁",
+     "female": true
+    },
+    {
+     "name": "Mikoshi Chiyo",
+     "ko": "미코시 치요",
+     "female": true
+    },
+    {
+     "name": "Greater Lord Rukkhadevata (adult form)",
+     "ko": "위대한 룩카데바타(성인 모습)",
+     "female": true
+    },
+    {
+     "name": "Dunyarzad",
+     "ko": "두냐르자드",
+     "female": true
+    },
+    {
+     "name": "Babel (Tanit matriarch)",
+     "ko": "바벨",
+     "female": true
+    },
+    {
+     "name": "Focalors",
+     "ko": "포칼로스",
+     "female": true
+    },
+    {
+     "name": "Katheryne of the Adventurers' Guild",
+     "ko": "캐서린",
+     "female": true
+    },
+    {
+     "name": "Adelinde",
+     "ko": "아델린",
+     "female": true
+    },
+    {
+     "name": "Ying'er",
+     "ko": "향아",
+     "female": true
+    },
+    {
+     "name": "Dainsleif",
+     "ko": "데인슬레이프",
+     "female": false
+    },
+    {
+     "name": "Il Capitano",
+     "ko": "카피타노",
+     "female": false
+    },
+    {
+     "name": "Il Dottore",
+     "ko": "도토레",
+     "female": false
+    },
+    {
+     "name": "Pantalone",
+     "ko": "판탈로네",
+     "female": false
+    },
+    {
+     "name": "Pierro",
+     "ko": "피에로",
+     "female": false
+    },
+    {
+     "name": "Pulcinella",
+     "ko": "풀치넬라",
+     "female": false
+    },
+    {
+     "name": "Bosacius",
+     "ko": "부사",
+     "female": false
+    },
+    {
+     "name": "Menogias",
+     "ko": "미노",
+     "female": false
+    },
+    {
+     "name": "Mountain Shaper (human form)",
+     "ko": "리수첩산진군(인간 모습)",
+     "female": false
+    },
+    {
+     "name": "Moon Carver (human form)",
+     "ko": "소월축양진군(인간 모습)",
+     "female": false
+    },
+    {
+     "name": "Enjou",
+     "ko": "엔죠",
+     "female": false
+    },
+    {
+     "name": "Grand Sage Azar",
+     "ko": "아자르",
+     "female": false
+    },
+    {
+     "name": "Jebrael",
+     "ko": "제브라엘",
+     "female": false
+    },
+    {
+     "name": "Rahman",
+     "ko": "라흐만",
+     "female": false
+    },
+    {
+     "name": "Vacher",
+     "ko": "바셰",
+     "female": false
+    },
+    {
+     "name": "Wagner",
+     "ko": "바그너",
+     "female": false
+    },
+    {
+     "name": "Cyrus",
+     "ko": "사이러스",
+     "female": false
+    },
+    {
+     "name": "Timaeus",
+     "ko": "데마로우스",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "fate_grand_order",
+   "ko": "페이트/그랜드 오더",
+   "en": "Fate/Grand Order",
+   "many": true,
+   "roster": 141,
+   "characters": [
+    {
+     "name": "Scathach",
+     "ko": "스카사하",
+     "female": true,
+     "aka": [
+      "Scáthach"
+     ]
+    },
+    {
+     "name": "Jeanne d'Arc",
+     "ko": "잔 다르크",
+     "female": true
+    },
+    {
+     "name": "Jeanne d'Arc Alter",
+     "ko": "잔 다르크 얼터",
+     "female": true,
+     "aka": [
+      "Jeanne d'Arc (Alter)",
+      "Jeanne Alter"
+     ]
+    },
+    {
+     "name": "Nero Claudius",
+     "ko": "네로 클라우디우스",
+     "female": true
+    },
+    {
+     "name": "Tamamo-no-Mae",
+     "ko": "타마모노마에",
+     "female": true,
+     "aka": [
+      "Tamamo no Mae"
+     ]
+    },
+    {
+     "name": "Minamoto-no-Raikou",
+     "ko": "미나모토노 라이코",
+     "female": true,
+     "aka": [
+      "Minamoto no Raikou"
+     ]
+    },
+    {
+     "name": "Artoria Pendragon (Lancer)",
+     "ko": "알트리아 펜드래곤(랜서)",
+     "female": true,
+     "aka": [
+      "Altria Pendragon (Lancer)"
+     ]
+    },
+    {
+     "name": "Artoria Pendragon Alter (Lancer)",
+     "ko": "알트리아 펜드래곤 얼터(랜서)",
+     "female": true,
+     "aka": [
+      "Altria Pendragon Alter (Lancer)"
+     ]
+    },
+    {
+     "name": "Morgan",
+     "ko": "모르간",
+     "female": true
+    },
+    {
+     "name": "Barghest",
+     "ko": "바게스트",
+     "female": true
+    },
+    {
+     "name": "Semiramis",
+     "ko": "세미라미스",
+     "female": true
+    },
+    {
+     "name": "Florence Nightingale",
+     "ko": "나이팅게일",
+     "female": true,
+     "aka": [
+      "Nightingale"
+     ]
+    },
+    {
+     "name": "Medusa (Rider)",
+     "ko": "메두사(라이더)",
+     "female": true,
+     "aka": [
+      "Medusa"
+     ]
+    },
+    {
+     "name": "Gorgon",
+     "ko": "고르곤",
+     "female": true
+    },
+    {
+     "name": "Miyamoto Musashi",
+     "ko": "미야모토 무사시",
+     "female": true
+    },
+    {
+     "name": "Francis Drake",
+     "ko": "프랜시스 드레이크",
+     "female": true
+    },
+    {
+     "name": "Brynhildr",
+     "ko": "브륜힐드",
+     "female": true
+    },
+    {
+     "name": "Scheherazade",
+     "ko": "셰헤라자드",
+     "female": true
+    },
+    {
+     "name": "Cleopatra",
+     "ko": "클레오파트라",
+     "female": true
+    },
+    {
+     "name": "Quetzalcoatl",
+     "ko": "케찰코아틀",
+     "female": true
+    },
+    {
+     "name": "Tomoe Gozen",
+     "ko": "토모에 고젠",
+     "female": true
+    },
+    {
+     "name": "Murasaki Shikibu",
+     "ko": "무라사키 시키부",
+     "female": true
+    },
+    {
+     "name": "Sessyoin Kiara",
+     "ko": "셋쇼인 키아라",
+     "female": true,
+     "aka": [
+      "Kiara Sessyoin"
+     ]
+    },
+    {
+     "name": "Koyanskaya",
+     "ko": "코얀스카야",
+     "female": true
+    },
+    {
+     "name": "Scathach-Skadi",
+     "ko": "스카사하 스카디",
+     "female": true,
+     "aka": [
+      "Scáthach-Skaði"
+     ]
+    },
+    {
+     "name": "Arcueid Brunestud",
+     "ko": "알퀘이드 브륜스터드",
+     "female": true,
+     "aka": [
+      "Arcueid"
+     ]
+    },
+    {
+     "name": "Mata Hari",
+     "ko": "마타 하리",
+     "female": true
+    },
+    {
+     "name": "Carmilla",
+     "ko": "카르밀라",
+     "female": true
+    },
+    {
+     "name": "Boudica",
+     "ko": "부디카",
+     "female": true
+    },
+    {
+     "name": "Altera",
+     "ko": "알테라",
+     "female": true
+    },
+    {
+     "name": "Irisviel (Dress of Heaven)",
+     "ko": "아이리스필(천의 옷)",
+     "female": true,
+     "aka": [
+      "Irisviel von Einzbern"
+     ]
+    },
+    {
+     "name": "Consort Yu",
+     "ko": "우미인",
+     "female": true,
+     "aka": [
+      "Yu Mei-ren"
+     ]
+    },
+    {
+     "name": "Caenis",
+     "ko": "카이니스",
+     "female": true
+    },
+    {
+     "name": "Xuanzang Sanzang",
+     "ko": "현장삼장",
+     "female": true
+    },
+    {
+     "name": "Gilgamesh",
+     "ko": "길가메시",
+     "female": false
+    },
+    {
+     "name": "EMIYA",
+     "ko": "에미야(아처)",
+     "female": false,
+     "aka": [
+      "Emiya Shirou (Archer)",
+      "Archer EMIYA"
+     ]
+    },
+    {
+     "name": "Cu Chulainn",
+     "ko": "쿠 훌린",
+     "female": false,
+     "aka": [
+      "Cú Chulainn"
+     ]
+    },
+    {
+     "name": "Merlin",
+     "ko": "멀린",
+     "female": false
+    },
+    {
+     "name": "Ozymandias",
+     "ko": "오지만디아스",
+     "female": false
+    },
+    {
+     "name": "Karna",
+     "ko": "카르나",
+     "female": false
+    },
+    {
+     "name": "Tohsaka Rin",
+     "ko": "토오사카 린",
+     "female": true
+    },
+    {
+     "name": "Leonardo da Vinci (Caster)",
+     "ko": "레오나르도 다 빈치",
+     "female": true
+    },
+    {
+     "name": "Sherlock Holmes",
+     "ko": "셜록 홈즈",
+     "female": false
+    },
+    {
+     "name": "Edmond Dantès (Avenger)",
+     "ko": "암굴왕 에드몽 당테스",
+     "female": false
+    },
+    {
+     "name": "Okita Souji",
+     "ko": "오키타 소지",
+     "female": true
+    },
+    {
+     "name": "Okita Souji Alter",
+     "ko": "오키타 소지 얼터",
+     "female": true
+    },
+    {
+     "name": "Queen Medb",
+     "ko": "여왕 메이브",
+     "female": true
+    },
+    {
+     "name": "Tamamo Cat",
+     "ko": "타마모 캣",
+     "female": true
+    },
+    {
+     "name": "Anne Bonny",
+     "ko": "앤 보니",
+     "female": true
+    },
+    {
+     "name": "Atalante",
+     "ko": "아탈란테",
+     "female": true
+    },
+    {
+     "name": "Medea (Caster)",
+     "ko": "메데이아",
+     "female": true
+    },
+    {
+     "name": "Martha (Rider)",
+     "ko": "마르타",
+     "female": true
+    },
+    {
+     "name": "Jing Ke",
+     "ko": "형가",
+     "female": true
+    },
+    {
+     "name": "Marie Antoinette Alter",
+     "ko": "마리 앙투아네트 얼터",
+     "female": true
+    },
+    {
+     "name": "Mordred",
+     "ko": "모드레드",
+     "female": true
+    },
+    {
+     "name": "Maou Nobunaga",
+     "ko": "오다 노부나가(마왕)",
+     "female": true
+    },
+    {
+     "name": "Queen of Sheba",
+     "ko": "시바의 여왕",
+     "female": true
+    },
+    {
+     "name": "Circe",
+     "ko": "키르케",
+     "female": true
+    },
+    {
+     "name": "Penthesilea",
+     "ko": "펜테실레이아",
+     "female": true
+    },
+    {
+     "name": "Qin Liangyu",
+     "ko": "진양옥",
+     "female": true
+    },
+    {
+     "name": "Lakshmi Bai",
+     "ko": "락슈미 바이",
+     "female": true
+    },
+    {
+     "name": "Astraea",
+     "ko": "아스트라이아",
+     "female": true
+    },
+    {
+     "name": "Nagao Kagetora",
+     "ko": "나가오 카게토라",
+     "female": true
+    },
+    {
+     "name": "Taira-no-Kagekiyo",
+     "ko": "타이라노 카게키요",
+     "female": true
+    },
+    {
+     "name": "Baobhan Sith",
+     "ko": "요정기사 트리스탄",
+     "female": true
+    },
+    {
+     "name": "Zenobia",
+     "ko": "젠노비아",
+     "female": true
+    },
+    {
+     "name": "Miss Crane",
+     "ko": "미스 크레인",
+     "female": true
+    },
+    {
+     "name": "Izumo no Okuni",
+     "ko": "이즈모노 오쿠니",
+     "female": true
+    },
+    {
+     "name": "Pope Johanna",
+     "ko": "여교황 요한나",
+     "female": true
+    },
+    {
+     "name": "Kukulkan",
+     "ko": "쿠쿨칸",
+     "female": true
+    },
+    {
+     "name": "Andromeda",
+     "ko": "안드로메다",
+     "female": true
+    },
+    {
+     "name": "Durga",
+     "ko": "두르가",
+     "female": true
+    },
+    {
+     "name": "Charlotte Corday",
+     "ko": "샤를로트 코르데",
+     "female": true
+    },
+    {
+     "name": "Europa",
+     "ko": "유로파",
+     "female": true
+    },
+    {
+     "name": "Yang Guifei",
+     "ko": "양귀비",
+     "female": true
+    },
+    {
+     "name": "Sei Shounagon",
+     "ko": "세이 쇼나곤",
+     "female": true
+    },
+    {
+     "name": "Himiko",
+     "ko": "히미코",
+     "female": true
+    },
+    {
+     "name": "Van Gogh",
+     "ko": "반 고흐",
+     "female": true
+    },
+    {
+     "name": "Galatea",
+     "ko": "갈라테아",
+     "female": true
+    },
+    {
+     "name": "Manannán mac Lir (Bazett)",
+     "ko": "바제트 프라가 맥레미츠",
+     "female": true
+    },
+    {
+     "name": "Kriemhild",
+     "ko": "크림힐트",
+     "female": true
+    },
+    {
+     "name": "Lady Avalon",
+     "ko": "레이디 아발론",
+     "female": true
+    },
+    {
+     "name": "Huyan Zhuo",
+     "ko": "호연작",
+     "female": true
+    },
+    {
+     "name": "Aoko Aozaki (adult form)",
+     "ko": "아오자키 아오코(성인)",
+     "female": true
+    },
+    {
+     "name": "Sodom's Beast Draco (third ascension)",
+     "ko": "드라코(제3재림)",
+     "female": true
+    },
+    {
+     "name": "Arjuna",
+     "ko": "아르주나",
+     "female": false
+    },
+    {
+     "name": "Achilles",
+     "ko": "아킬레우스",
+     "female": false
+    },
+    {
+     "name": "Iskandar",
+     "ko": "이스칸다르",
+     "female": false
+    },
+    {
+     "name": "Diarmuid Ua Duibhne",
+     "ko": "디아뮈드 오 디나",
+     "female": false
+    },
+    {
+     "name": "Lancelot (Saber)",
+     "ko": "란슬롯(세이버)",
+     "female": false
+    },
+    {
+     "name": "Gawain",
+     "ko": "가웨인",
+     "female": false
+    },
+    {
+     "name": "Tristan",
+     "ko": "트리스탄",
+     "female": false
+    },
+    {
+     "name": "Bedivere",
+     "ko": "베디비어",
+     "female": false
+    },
+    {
+     "name": "Arthur Pendragon (Prototype)",
+     "ko": "아서 펜드래곤",
+     "female": false
+    },
+    {
+     "name": "Percival",
+     "ko": "퍼시벌",
+     "female": false
+    },
+    {
+     "name": "Heracles",
+     "ko": "헤라클레스",
+     "female": false
+    },
+    {
+     "name": "Leonidas I",
+     "ko": "레오니다스 1세",
+     "female": false
+    },
+    {
+     "name": "Georgios",
+     "ko": "게오르기우스",
+     "female": false
+    },
+    {
+     "name": "Siegfried",
+     "ko": "지크프리트",
+     "female": false
+    },
+    {
+     "name": "Vlad III",
+     "ko": "블라드 3세",
+     "female": false
+    },
+    {
+     "name": "William Shakespeare",
+     "ko": "윌리엄 셰익스피어",
+     "female": false
+    },
+    {
+     "name": "James Moriarty (Archer)",
+     "ko": "제임스 모리어티",
+     "female": false
+    },
+    {
+     "name": "Nikola Tesla",
+     "ko": "니콜라 테슬라",
+     "female": false
+    },
+    {
+     "name": "Charles Babbage",
+     "ko": "찰스 배비지",
+     "female": false
+    },
+    {
+     "name": "Li Shuwen (Assassin)",
+     "ko": "이서문",
+     "female": false
+    },
+    {
+     "name": "Yan Qing",
+     "ko": "신주쿠의 어새신 연청",
+     "female": false
+    },
+    {
+     "name": "Okada Izo",
+     "ko": "오카다 이조",
+     "female": false
+    },
+    {
+     "name": "Sakamoto Ryouma",
+     "ko": "사카모토 료마",
+     "female": false
+    },
+    {
+     "name": "Saito Hajime",
+     "ko": "사이토 하지메",
+     "female": false
+    },
+    {
+     "name": "Hijikata Toshizo",
+     "ko": "히지카타 토시조",
+     "female": false
+    },
+    {
+     "name": "Amakusa Shirou",
+     "ko": "아마쿠사 시로",
+     "female": false
+    },
+    {
+     "name": "Senji Muramasa",
+     "ko": "센지 무라마사",
+     "female": false
+    },
+    {
+     "name": "Ashiya Douman",
+     "ko": "아시야 도만",
+     "female": false
+    },
+    {
+     "name": "Watanabe-no-Tsuna",
+     "ko": "와타나베노 츠나",
+     "female": false
+    },
+    {
+     "name": "Houzouin Inshun",
+     "ko": "호조인 인슌",
+     "female": false
+    },
+    {
+     "name": "Yamanami Keisuke",
+     "ko": "야마나미 케이스케",
+     "female": false
+    },
+    {
+     "name": "Takasugi Shinsaku",
+     "ko": "타카스기 신사쿠",
+     "female": false
+    },
+    {
+     "name": "Minamoto-no-Tametomo",
+     "ko": "미나모토노 타메토모",
+     "female": false
+    },
+    {
+     "name": "First Hassan",
+     "ko": "산의 노인",
+     "female": false
+    },
+    {
+     "name": "Hassan of the Cursed Arm",
+     "ko": "저주받은 팔의 하산",
+     "female": false
+    },
+    {
+     "name": "Arash",
+     "ko": "아라쉬",
+     "female": false
+    },
+    {
+     "name": "Odysseus",
+     "ko": "오디세우스",
+     "female": false
+    },
+    {
+     "name": "Sigurd",
+     "ko": "시구르드",
+     "female": false
+    },
+    {
+     "name": "Chiron",
+     "ko": "케이론",
+     "female": false
+    },
+    {
+     "name": "Hektor",
+     "ko": "헥토르",
+     "female": false
+    },
+    {
+     "name": "Napoleon",
+     "ko": "나폴레옹",
+     "female": false
+    },
+    {
+     "name": "Antonio Salieri",
+     "ko": "안토니오 살리에리",
+     "female": false
+    },
+    {
+     "name": "Wolfgang Amadeus Mozart",
+     "ko": "볼프강 아마데우스 모차르트",
+     "female": false
+    },
+    {
+     "name": "Paracelsus von Hohenheim",
+     "ko": "파라켈수스",
+     "female": false
+    },
+    {
+     "name": "Bartholomew Roberts",
+     "ko": "바솔로뮤 로버츠",
+     "female": false
+    },
+    {
+     "name": "Edward Teach",
+     "ko": "에드워드 티치",
+     "female": false
+    },
+    {
+     "name": "Mandricardo",
+     "ko": "만드리카르도",
+     "female": false
+    },
+    {
+     "name": "Charlemagne",
+     "ko": "샤를마뉴",
+     "female": false
+    },
+    {
+     "name": "Oberon",
+     "ko": "오베론",
+     "female": false
+    },
+    {
+     "name": "Taigong Wang",
+     "ko": "태공망",
+     "female": false
+    },
+    {
+     "name": "Tezcatlipoca",
+     "ko": "테스카틀리포카",
+     "female": false
+    },
+    {
+     "name": "Bhima",
+     "ko": "비마",
+     "female": false
+    },
+    {
+     "name": "Duryodhana",
+     "ko": "두료다나",
+     "female": false
+    },
+    {
+     "name": "Grigori Rasputin",
+     "ko": "그레고리 라스푸틴",
+     "female": false
+    },
+    {
+     "name": "Zhuge Liang (Lord El-Melloi II)",
+     "ko": "제갈공명",
+     "female": false
+    },
+    {
+     "name": "Constantine XI",
+     "ko": "콘스탄티노스 11세",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "witcher_3_cast",
+   "ko": "위쳐 3: 와일드 헌트 · 추가 인물",
+   "en": "The Witcher 3: Wild Hunt",
+   "cosplay_only": true,
+   "many": true,
+   "roster": 10,
+   "characters": [
+    {
+     "name": "Yennefer of Vengerberg",
+     "ko": "예니퍼",
+     "female": true
+    },
+    {
+     "name": "Triss Merigold",
+     "ko": "트리스 메리골드",
+     "female": true
+    },
+    {
+     "name": "Ciri",
+     "ko": "시리",
+     "female": true
+    },
+    {
+     "name": "Keira Metz",
+     "ko": "키이라 메츠",
+     "female": true
+    },
+    {
+     "name": "Philippa Eilhart",
+     "ko": "필리파 에일하트",
+     "female": true
+    },
+    {
+     "name": "Shani",
+     "ko": "샤니",
+     "female": true
+    },
+    {
+     "name": "Anna Henrietta",
+     "ko": "안나 헨리에타",
+     "female": true
+    },
+    {
+     "name": "Dandelion",
+     "ko": "단델라이온",
+     "female": false
+    },
+    {
+     "name": "Vesemir",
+     "ko": "베스미어",
+     "female": false
+    },
+    {
+     "name": "Eredin Bréacc Glas",
+     "ko": "에레딘",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "nier_automata_cast",
+   "ko": "니어 오토마타 · 추가 인물",
+   "en": "Nier: Automata",
+   "cosplay_only": true,
+   "many": true,
+   "roster": 9,
+   "characters": [
+    {
+     "name": "A2",
+     "ko": "A2",
+     "female": true
+    },
+    {
+     "name": "Commander White",
+     "ko": "사령관 화이트",
+     "female": true
+    },
+    {
+     "name": "Operator 6O",
+     "ko": "오퍼레이터 6O",
+     "female": true
+    },
+    {
+     "name": "Operator 21O",
+     "ko": "오퍼레이터 21O",
+     "female": true
+    },
+    {
+     "name": "Devola",
+     "ko": "데볼",
+     "female": true
+    },
+    {
+     "name": "Popola",
+     "ko": "포폴",
+     "female": true
+    },
+    {
+     "name": "Anemone",
+     "ko": "아네모네",
+     "female": true
+    },
+    {
+     "name": "Adam",
+     "ko": "아담",
+     "female": false
+    },
+    {
+     "name": "Eve",
+     "ko": "이브",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "resident_evil_2_cast",
+   "ko": "바이오하자드 2 · 추가 인물",
+   "en": "Resident Evil 2",
+   "cosplay_only": true,
+   "many": true,
+   "roster": 6,
+   "characters": [
+    {
+     "name": "Ada Wong",
+     "ko": "에이다 웡",
+     "female": true
+    },
+    {
+     "name": "Leon S. Kennedy",
+     "ko": "레온 S. 케네디",
+     "female": false
+    },
+    {
+     "name": "Annette Birkin",
+     "ko": "아네트 버킨",
+     "female": true
+    },
+    {
+     "name": "Marvin Branagh",
+     "ko": "마빈 브래너",
+     "female": false
+    },
+    {
+     "name": "William Birkin",
+     "ko": "윌리엄 버킨",
+     "female": false
+    },
+    {
+     "name": "Mr. X (Tyrant)",
+     "ko": "타이런트",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "super_mario_bros_cast",
+   "ko": "슈퍼 마리오 브라더스 · 추가 인물",
+   "en": "Super Mario Bros.",
+   "cosplay_only": true,
+   "many": true,
+   "roster": 8,
+   "characters": [
+    {
+     "name": "Princess Peach",
+     "ko": "피치공주",
+     "female": true
+    },
+    {
+     "name": "Princess Daisy",
+     "ko": "데이지공주",
+     "female": true
+    },
+    {
+     "name": "Rosalina",
+     "ko": "로젤리나",
+     "female": true
+    },
+    {
+     "name": "Pauline",
+     "ko": "폴린",
+     "female": true
+    },
+    {
+     "name": "Luigi",
+     "ko": "루이지",
+     "female": false
+    },
+    {
+     "name": "Bowser",
+     "ko": "쿠파",
+     "female": false
+    },
+    {
+     "name": "Wario",
+     "ko": "와리오",
+     "female": false
+    },
+    {
+     "name": "Waluigi",
+     "ko": "와루이지",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "legend_of_zelda_cast",
+   "ko": "젤다의 전설 · 추가 인물",
+   "en": "The Legend of Zelda",
+   "cosplay_only": true,
+   "many": true,
+   "roster": 9,
+   "characters": [
+    {
+     "name": "Princess Zelda",
+     "ko": "젤다",
+     "female": true
+    },
+    {
+     "name": "Urbosa",
+     "ko": "우르보사",
+     "female": true
+    },
+    {
+     "name": "Midna",
+     "ko": "미드나",
+     "female": true
+    },
+    {
+     "name": "Impa (Skyward Sword)",
+     "ko": "임파",
+     "female": true
+    },
+    {
+     "name": "Queen Sonia",
+     "ko": "소니아 왕비",
+     "female": true
+    },
+    {
+     "name": "Purah (Tears of the Kingdom)",
+     "ko": "푸루아(왕국의 눈물)",
+     "female": true
+    },
+    {
+     "name": "Ganondorf",
+     "ko": "가논돌프",
+     "female": false
+    },
+    {
+     "name": "Prince Sidon",
+     "ko": "시드 왕자",
+     "female": false
+    },
+    {
+     "name": "Revali",
+     "ko": "리발",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "bayonetta_cast",
+   "ko": "베요네타 · 추가 인물",
+   "en": "Bayonetta",
+   "cosplay_only": true,
+   "many": true,
+   "roster": 6,
+   "characters": [
+    {
+     "name": "Jeanne",
+     "ko": "잔느",
+     "female": true
+    },
+    {
+     "name": "Rodin",
+     "ko": "로댕",
+     "female": false
+    },
+    {
+     "name": "Luka",
+     "ko": "루카",
+     "female": false
+    },
+    {
+     "name": "Rosa",
+     "ko": "로사",
+     "female": true
+    },
+    {
+     "name": "Balder",
+     "ko": "발더",
+     "female": false
+    },
+    {
+     "name": "Enzo",
+     "ko": "엔조",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "honkai_star_rail",
+   "ko": "붕괴: 스타레일",
+   "en": "Honkai: Star Rail",
+   "cosplay_only": true,
+   "many": true,
+   "roster": 62,
+   "characters": [
+    {
+     "name": "Kafka",
+     "ko": "카프카",
+     "female": true
+    },
+    {
+     "name": "Black Swan",
+     "ko": "블랙 스완",
+     "female": true
+    },
+    {
+     "name": "Himeko",
+     "ko": "히메코",
+     "female": true
+    },
+    {
+     "name": "Acheron",
+     "ko": "아케론",
+     "female": true
+    },
+    {
+     "name": "Ruan Mei",
+     "ko": "완•매",
+     "female": true
+    },
+    {
+     "name": "Jingliu",
+     "ko": "경류",
+     "female": true
+    },
+    {
+     "name": "Feixiao",
+     "ko": "비소",
+     "female": true
+    },
+    {
+     "name": "Lingsha",
+     "ko": "영사",
+     "female": true
+    },
+    {
+     "name": "Yukong",
+     "ko": "어공",
+     "female": true
+    },
+    {
+     "name": "Hanya",
+     "ko": "한아",
+     "female": true
+    },
+    {
+     "name": "Xueyi",
+     "ko": "설의",
+     "female": true
+    },
+    {
+     "name": "Natasha",
+     "ko": "나타샤",
+     "female": true
+    },
+    {
+     "name": "Serval",
+     "ko": "서벌",
+     "female": true
+    },
+    {
+     "name": "Bronya",
+     "ko": "브로냐",
+     "female": true
+    },
+    {
+     "name": "Seele",
+     "ko": "제레",
+     "female": true
+    },
+    {
+     "name": "Tingyun",
+     "ko": "정운",
+     "female": true
+    },
+    {
+     "name": "Fu Xuan",
+     "ko": "부현",
+     "female": true
+    },
+    {
+     "name": "Topaz",
+     "ko": "토파즈",
+     "female": true
+    },
+    {
+     "name": "Jade",
+     "ko": "제이드",
+     "female": true
+    },
+    {
+     "name": "Sparkle",
+     "ko": "스파클",
+     "female": true
+    },
+    {
+     "name": "Robin",
+     "ko": "로빈",
+     "female": true
+    },
+    {
+     "name": "The Herta",
+     "ko": "더 헤르타",
+     "female": true
+    },
+    {
+     "name": "Aglaea",
+     "ko": "아글라이아",
+     "female": true
+    },
+    {
+     "name": "Castorice",
+     "ko": "카스토리스",
+     "female": true
+    },
+    {
+     "name": "Cipher",
+     "ko": "사이퍼",
+     "female": true
+    },
+    {
+     "name": "Hysilens",
+     "ko": "히실렌스",
+     "female": true
+    },
+    {
+     "name": "Cerydra",
+     "ko": "케리드라",
+     "female": true
+    },
+    {
+     "name": "The Dahlia",
+     "ko": "달리아",
+     "female": true
+    },
+    {
+     "name": "Stelle",
+     "ko": "스텔레",
+     "female": true
+    },
+    {
+     "name": "Cocolia Rand",
+     "ko": "코콜리아",
+     "female": true
+    },
+    {
+     "name": "Phantylia the Undying",
+     "ko": "팬틸리아",
+     "female": true
+    },
+    {
+     "name": "Welt Yang",
+     "ko": "웰트",
+     "female": false
+    },
+    {
+     "name": "Dan Heng",
+     "ko": "단항",
+     "female": false
+    },
+    {
+     "name": "Jing Yuan",
+     "ko": "경원",
+     "female": false
+    },
+    {
+     "name": "Blade",
+     "ko": "블레이드",
+     "female": false
+    },
+    {
+     "name": "Luocha",
+     "ko": "나찰",
+     "female": false
+    },
+    {
+     "name": "Gepard",
+     "ko": "게파드",
+     "female": false
+    },
+    {
+     "name": "Sampo Koski",
+     "ko": "삼포",
+     "female": false
+    },
+    {
+     "name": "Luka",
+     "ko": "루카",
+     "female": false
+    },
+    {
+     "name": "Argenti",
+     "ko": "아젠티",
+     "female": false
+    },
+    {
+     "name": "Dr. Ratio",
+     "ko": "Dr. 레이시오",
+     "female": false
+    },
+    {
+     "name": "Aventurine",
+     "ko": "어벤츄린",
+     "female": false
+    },
+    {
+     "name": "Boothill",
+     "ko": "부트힐",
+     "female": false
+    },
+    {
+     "name": "Sunday",
+     "ko": "선데이",
+     "female": false
+    },
+    {
+     "name": "Gallagher",
+     "ko": "갤러거",
+     "female": false
+    },
+    {
+     "name": "Jiaoqiu",
+     "ko": "초구",
+     "female": false
+    },
+    {
+     "name": "Moze",
+     "ko": "맥택",
+     "female": false
+    },
+    {
+     "name": "Mydei",
+     "ko": "마이데이",
+     "female": false
+    },
+    {
+     "name": "Anaxa",
+     "ko": "아낙사",
+     "female": false
+    },
+    {
+     "name": "Phainon",
+     "ko": "파이논",
+     "female": false
+    },
+    {
+     "name": "Caelus",
+     "ko": "카일루스",
+     "female": false
+    },
+    {
+     "name": "Screwllum",
+     "ko": "스크루룸",
+     "female": false
+    },
+    {
+     "name": "Silver Wolf",
+     "ko": "은랑",
+     "female": true
+    },
+    {
+     "name": "Asta",
+     "ko": "아스타",
+     "female": true
+    },
+    {
+     "name": "Rappa",
+     "ko": "라파",
+     "female": true
+    },
+    {
+     "name": "Guinaifen",
+     "ko": "계네빈",
+     "female": true
+    },
+    {
+     "name": "Firefly",
+     "ko": "반디",
+     "female": true
+    },
+    {
+     "name": "Yao Guang",
+     "ko": "효광",
+     "female": true
+    },
+    {
+     "name": "Pearl",
+     "ko": "펄",
+     "female": true
+    },
+    {
+     "name": "Evanescia",
+     "ko": "에바네시아",
+     "female": true
+    },
+    {
+     "name": "Cyrene (adult form)",
+     "ko": "키레네",
+     "female": true
+    },
+    {
+     "name": "Ashveil",
+     "ko": "애쉬베일",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "zenless_zone_zero",
+   "ko": "젠레스 존 제로",
+   "en": "Zenless Zone Zero",
+   "cosplay_only": true,
+   "many": true,
+   "roster": 41,
+   "characters": [
+    {
+     "name": "Jane Doe",
+     "ko": "제인 도",
+     "female": true
+    },
+    {
+     "name": "Alexandrina Sebastiane (Rina)",
+     "ko": "리나",
+     "female": true
+    },
+    {
+     "name": "Zhu Yuan",
+     "ko": "주연",
+     "female": true
+    },
+    {
+     "name": "Nicole Demara",
+     "ko": "니콜 데마라",
+     "female": true
+    },
+    {
+     "name": "Grace Howard",
+     "ko": "그레이스 하워드",
+     "female": true
+    },
+    {
+     "name": "Soldier 11",
+     "ko": "11호",
+     "female": true
+    },
+    {
+     "name": "Caesar King",
+     "ko": "시저 킹",
+     "female": true
+    },
+    {
+     "name": "Burnice White",
+     "ko": "버니스 화이트",
+     "female": true
+    },
+    {
+     "name": "Hoshimi Miyabi",
+     "ko": "호시미 미야비",
+     "female": true
+    },
+    {
+     "name": "Tsukishiro Yanagi",
+     "ko": "츠키시로 야나기",
+     "female": true
+    },
+    {
+     "name": "Astra Yao",
+     "ko": "아스트라 야오",
+     "female": true
+    },
+    {
+     "name": "Evelyn Chevalier",
+     "ko": "이블린 슈발리에",
+     "female": true
+    },
+    {
+     "name": "Soldier 0 - Anby",
+     "ko": "실버 솔저 엔비",
+     "female": true
+    },
+    {
+     "name": "Trigger",
+     "ko": "트리거",
+     "female": true
+    },
+    {
+     "name": "Vivian Banshee",
+     "ko": "비비안",
+     "female": true
+    },
+    {
+     "name": "Yixuan",
+     "ko": "이쉬안",
+     "female": true
+    },
+    {
+     "name": "Ukinami Yuzuha",
+     "ko": "유즈하",
+     "female": true
+    },
+    {
+     "name": "Alice Thymefield",
+     "ko": "앨리스 타임필드",
+     "female": true
+    },
+    {
+     "name": "Orphie Magnusson",
+     "ko": "오르페우스",
+     "female": true
+    },
+    {
+     "name": "Lucia",
+     "ko": "루시아",
+     "female": true
+    },
+    {
+     "name": "Yidhari",
+     "ko": "이드하리",
+     "female": true
+    },
+    {
+     "name": "Dialyn",
+     "ko": "다이아린",
+     "female": true
+    },
+    {
+     "name": "Ye Shunguang",
+     "ko": "예 슌광",
+     "female": true
+    },
+    {
+     "name": "Belle",
+     "ko": "벨",
+     "female": true
+    },
+    {
+     "name": "Elfy",
+     "ko": "엘피",
+     "female": true
+    },
+    {
+     "name": "Venus",
+     "ko": "비너스",
+     "female": true
+    },
+    {
+     "name": "Sarah",
+     "ko": "사라",
+     "female": true
+    },
+    {
+     "name": "Pulchra Fellini",
+     "ko": "풀크라",
+     "female": true
+    },
+    {
+     "name": "Wise",
+     "ko": "와이즈",
+     "female": false
+    },
+    {
+     "name": "Von Lycaon",
+     "ko": "본 리카온",
+     "female": false
+    },
+    {
+     "name": "Billy Kid",
+     "ko": "빌리 키드",
+     "female": false
+    },
+    {
+     "name": "Anton Ivanov",
+     "ko": "앤톤 이바노프",
+     "female": false
+    },
+    {
+     "name": "Ben Bigger",
+     "ko": "벤 비거",
+     "female": false
+    },
+    {
+     "name": "Seth Lowell",
+     "ko": "세스 로웰",
+     "female": false
+    },
+    {
+     "name": "Lighter",
+     "ko": "라이터",
+     "female": false
+    },
+    {
+     "name": "Asaba Harumasa",
+     "ko": "아사바 하루마사",
+     "female": false
+    },
+    {
+     "name": "Hugo Vlad",
+     "ko": "휴고 블라드",
+     "female": false
+    },
+    {
+     "name": "Pan Yinhu",
+     "ko": "판 인후",
+     "female": false
+    },
+    {
+     "name": "Banyue",
+     "ko": "반악",
+     "female": false
+    },
+    {
+     "name": "Bringer",
+     "ko": "브링어",
+     "female": false
+    },
+    {
+     "name": "Pompey",
+     "ko": "폼페이",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "elden_ring",
+   "ko": "엘든 링",
+   "en": "Elden Ring",
+   "cosplay_only": true,
+   "many": true,
+   "roster": 17,
+   "characters": [
+    {
+     "name": "Ranni the Witch",
+     "ko": "라니",
+     "female": true
+    },
+    {
+     "name": "Malenia",
+     "ko": "말레니아",
+     "female": true
+    },
+    {
+     "name": "Rennala",
+     "ko": "레날라",
+     "female": true
+    },
+    {
+     "name": "Queen Marika the Eternal",
+     "ko": "마리카",
+     "female": true
+    },
+    {
+     "name": "Melina",
+     "ko": "멜리나",
+     "female": true
+    },
+    {
+     "name": "Fia",
+     "ko": "피아",
+     "female": true
+    },
+    {
+     "name": "Sorceress Sellen",
+     "ko": "마술사 셀렌",
+     "female": true
+    },
+    {
+     "name": "Roderika",
+     "ko": "로데리카",
+     "female": true
+    },
+    {
+     "name": "Nepheli Loux",
+     "ko": "네펠리 루",
+     "female": true
+    },
+    {
+     "name": "Rellana, Twin Moon Knight",
+     "ko": "렐라나",
+     "female": true
+    },
+    {
+     "name": "Needle Knight Leda",
+     "ko": "침의 기사 레다",
+     "female": true
+    },
+    {
+     "name": "Starscourge Radahn",
+     "ko": "라단",
+     "female": false
+    },
+    {
+     "name": "Radagon of the Golden Order",
+     "ko": "라다곤",
+     "female": false
+    },
+    {
+     "name": "Messmer the Impaler",
+     "ko": "메스메르",
+     "female": false
+    },
+    {
+     "name": "Maliketh, the Black Blade",
+     "ko": "말리케스",
+     "female": false
+    },
+    {
+     "name": "Blaidd",
+     "ko": "블라이드",
+     "female": false
+    },
+    {
+     "name": "Godfrey, First Elden Lord",
+     "ko": "고드프리",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "wuthering_waves",
+   "ko": "명조",
+   "en": "Wuthering Waves",
+   "cosplay_only": true,
+   "many": true,
+   "roster": 44,
+   "characters": [
+    {
+     "name": "Changli",
+     "ko": "장리",
+     "female": true
+    },
+    {
+     "name": "Yinlin",
+     "ko": "음림",
+     "female": true
+    },
+    {
+     "name": "Cantarella",
+     "ko": "칸타렐라",
+     "female": true
+    },
+    {
+     "name": "Jinhsi",
+     "ko": "금희",
+     "female": true
+    },
+    {
+     "name": "Sanhua",
+     "ko": "산화",
+     "female": true
+    },
+    {
+     "name": "Taoqi",
+     "ko": "도기",
+     "female": true
+    },
+    {
+     "name": "Jianxin",
+     "ko": "감심",
+     "female": true
+    },
+    {
+     "name": "Danjin",
+     "ko": "단근",
+     "female": true
+    },
+    {
+     "name": "Yangyang",
+     "ko": "양양",
+     "female": true
+    },
+    {
+     "name": "Chixia",
+     "ko": "치샤",
+     "female": true
+    },
+    {
+     "name": "Baizhi",
+     "ko": "설지",
+     "female": true
+    },
+    {
+     "name": "Camellya",
+     "ko": "카멜리아",
+     "female": true
+    },
+    {
+     "name": "The Shorekeeper",
+     "ko": "파수인",
+     "female": true
+    },
+    {
+     "name": "Zhezhi",
+     "ko": "절지",
+     "female": true
+    },
+    {
+     "name": "Carlotta",
+     "ko": "카를로타",
+     "female": true
+    },
+    {
+     "name": "Phoebe",
+     "ko": "페비",
+     "female": true
+    },
+    {
+     "name": "Zani",
+     "ko": "젠니",
+     "female": true
+    },
+    {
+     "name": "Cartethyia",
+     "ko": "카르티시아",
+     "female": true
+    },
+    {
+     "name": "Lupa",
+     "ko": "루파",
+     "female": true
+    },
+    {
+     "name": "Augusta",
+     "ko": "아우구스타",
+     "female": true
+    },
+    {
+     "name": "Iuno",
+     "ko": "유노",
+     "female": true
+    },
+    {
+     "name": "Galbrena",
+     "ko": "갈브레나",
+     "female": true
+    },
+    {
+     "name": "Chisa",
+     "ko": "치사",
+     "female": true
+    },
+    {
+     "name": "Phrolova",
+     "ko": "플로로",
+     "female": true
+    },
+    {
+     "name": "Rover (female)",
+     "ko": "방랑자(여)",
+     "female": true
+    },
+    {
+     "name": "Lynae",
+     "ko": "린네",
+     "female": true
+    },
+    {
+     "name": "Rover (male)",
+     "ko": "방랑자(남)",
+     "female": false
+    },
+    {
+     "name": "Jiyan",
+     "ko": "기염",
+     "female": false
+    },
+    {
+     "name": "Calcharo",
+     "ko": "카카루",
+     "female": false
+    },
+    {
+     "name": "Mortefi",
+     "ko": "모르테피",
+     "female": false
+    },
+    {
+     "name": "Aalto",
+     "ko": "알토",
+     "female": false
+    },
+    {
+     "name": "Yuanwu",
+     "ko": "연무",
+     "female": false
+    },
+    {
+     "name": "Xiangli Yao",
+     "ko": "상리요",
+     "female": false
+    },
+    {
+     "name": "Brant",
+     "ko": "브렌트",
+     "female": false
+    },
+    {
+     "name": "Qiuyuan",
+     "ko": "구원",
+     "female": false
+    },
+    {
+     "name": "Scar",
+     "ko": "스카",
+     "female": false
+    },
+    {
+     "name": "Cristoforo",
+     "ko": "크리스토포로",
+     "female": false
+    },
+    {
+     "name": "Ciaccona",
+     "ko": "샤콘",
+     "female": true
+    },
+    {
+     "name": "Mornye",
+     "ko": "모니에",
+     "female": true
+    },
+    {
+     "name": "Lucilla",
+     "ko": "루실라",
+     "female": true
+    },
+    {
+     "name": "Buling",
+     "ko": "복링",
+     "female": true
+    },
+    {
+     "name": "Xinyi",
+     "ko": "신이",
+     "female": true
+    },
+    {
+     "name": "Luuk Herssen",
+     "ko": "루크 헤르센",
+     "female": false
+    },
+    {
+     "name": "Fenrico",
+     "ko": "펜리코",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "goddess_of_victory_nikke",
+   "ko": "승리의 여신: 니케",
+   "en": "Goddess of Victory: NIKKE",
+   "cosplay_only": true,
+   "many": true,
+   "roster": 92,
+   "characters": [
+    {
+     "name": "Rapi",
+     "ko": "라피",
+     "female": true
+    },
+    {
+     "name": "Anis",
+     "ko": "아니스",
+     "female": true
+    },
+    {
+     "name": "Dorothy",
+     "ko": "도로시",
+     "female": true
+    },
+    {
+     "name": "Neon",
+     "ko": "네온",
+     "female": true
+    },
+    {
+     "name": "Emma",
+     "ko": "엠마",
+     "female": true
+    },
+    {
+     "name": "Eunhwa",
+     "ko": "은화",
+     "female": true
+    },
+    {
+     "name": "Vesti",
+     "ko": "베스티",
+     "female": true
+    },
+    {
+     "name": "Privaty",
+     "ko": "프리바티",
+     "female": true
+    },
+    {
+     "name": "Yulha",
+     "ko": "율하",
+     "female": true
+    },
+    {
+     "name": "Diesel",
+     "ko": "디젤",
+     "female": true
+    },
+    {
+     "name": "Brid",
+     "ko": "브리드",
+     "female": true
+    },
+    {
+     "name": "Helm",
+     "ko": "헬름",
+     "female": true
+    },
+    {
+     "name": "Mast",
+     "ko": "마스트",
+     "female": true
+    },
+    {
+     "name": "Miranda",
+     "ko": "미란다",
+     "female": true
+    },
+    {
+     "name": "Quiry",
+     "ko": "키리",
+     "female": true
+    },
+    {
+     "name": "D (Perilous Siege)",
+     "ko": "D",
+     "female": true
+    },
+    {
+     "name": "K (Perilous Siege)",
+     "ko": "K",
+     "female": true
+    },
+    {
+     "name": "Delta",
+     "ko": "델타",
+     "female": true
+    },
+    {
+     "name": "Marciana",
+     "ko": "마르차나",
+     "female": true
+    },
+    {
+     "name": "Maiden",
+     "ko": "메이든",
+     "female": true
+    },
+    {
+     "name": "Maxwell",
+     "ko": "맥스웰",
+     "female": true
+    },
+    {
+     "name": "Drake",
+     "ko": "드레이크",
+     "female": true
+    },
+    {
+     "name": "Laplace",
+     "ko": "라플라스",
+     "female": true
+    },
+    {
+     "name": "Centi",
+     "ko": "센티",
+     "female": true
+    },
+    {
+     "name": "Mihara",
+     "ko": "미하라",
+     "female": true
+    },
+    {
+     "name": "Pepper",
+     "ko": "페퍼",
+     "female": true
+    },
+    {
+     "name": "Guilty",
+     "ko": "길티",
+     "female": true
+    },
+    {
+     "name": "Sin",
+     "ko": "신",
+     "female": true
+    },
+    {
+     "name": "Quency",
+     "ko": "퀀시",
+     "female": true
+    },
+    {
+     "name": "Ether",
+     "ko": "에테르",
+     "female": true
+    },
+    {
+     "name": "Mana",
+     "ko": "마나",
+     "female": true
+    },
+    {
+     "name": "Crow",
+     "ko": "크로우",
+     "female": true
+    },
+    {
+     "name": "Jackal",
+     "ko": "자칼",
+     "female": true
+    },
+    {
+     "name": "Elegg",
+     "ko": "일레그",
+     "female": true
+    },
+    {
+     "name": "Trony",
+     "ko": "트로니",
+     "female": true
+    },
+    {
+     "name": "Flora",
+     "ko": "플로라",
+     "female": true
+    },
+    {
+     "name": "Blanc",
+     "ko": "블랑",
+     "female": true
+    },
+    {
+     "name": "Noir",
+     "ko": "누아르",
+     "female": true
+    },
+    {
+     "name": "Rouge",
+     "ko": "루주",
+     "female": true
+    },
+    {
+     "name": "Viper",
+     "ko": "바이퍼",
+     "female": true
+    },
+    {
+     "name": "Rosanna",
+     "ko": "로산나",
+     "female": true
+    },
+    {
+     "name": "Moran",
+     "ko": "목단",
+     "female": true
+    },
+    {
+     "name": "Sakura",
+     "ko": "사쿠라",
+     "female": true
+    },
+    {
+     "name": "Sugar",
+     "ko": "슈가",
+     "female": true
+    },
+    {
+     "name": "Milk",
+     "ko": "밀크",
+     "female": true
+    },
+    {
+     "name": "Frima",
+     "ko": "프림",
+     "female": true
+    },
+    {
+     "name": "Rupee",
+     "ko": "루피",
+     "female": true
+    },
+    {
+     "name": "Yan",
+     "ko": "얀",
+     "female": true
+    },
+    {
+     "name": "Dolla",
+     "ko": "도라",
+     "female": true
+    },
+    {
+     "name": "Ludmilla",
+     "ko": "루드밀라",
+     "female": true
+    },
+    {
+     "name": "Neve",
+     "ko": "네베",
+     "female": true
+    },
+    {
+     "name": "Mary",
+     "ko": "메어리",
+     "female": true
+    },
+    {
+     "name": "Volume",
+     "ko": "볼륨",
+     "female": true
+    },
+    {
+     "name": "Noise",
+     "ko": "노이즈",
+     "female": true
+    },
+    {
+     "name": "Aria",
+     "ko": "아리아",
+     "female": true
+    },
+    {
+     "name": "Folkwang",
+     "ko": "폴크방",
+     "female": true
+    },
+    {
+     "name": "Rumani",
+     "ko": "루마니",
+     "female": true
+    },
+    {
+     "name": "Clay",
+     "ko": "클레이",
+     "female": true
+    },
+    {
+     "name": "Bay",
+     "ko": "베이",
+     "female": true
+    },
+    {
+     "name": "Soda",
+     "ko": "소다",
+     "female": true
+    },
+    {
+     "name": "Ade",
+     "ko": "에이드",
+     "female": true
+    },
+    {
+     "name": "Nero",
+     "ko": "네로",
+     "female": true
+    },
+    {
+     "name": "Exia",
+     "ko": "엑시아",
+     "female": true
+    },
+    {
+     "name": "Novel",
+     "ko": "노벨",
+     "female": true
+    },
+    {
+     "name": "Julia",
+     "ko": "율리아",
+     "female": true
+    },
+    {
+     "name": "Leona",
+     "ko": "레오나",
+     "female": true
+    },
+    {
+     "name": "Phantom",
+     "ko": "팬텀",
+     "female": true
+    },
+    {
+     "name": "Scarlet",
+     "ko": "홍련",
+     "female": true
+    },
+    {
+     "name": "Rapunzel",
+     "ko": "라푼젤",
+     "female": true
+    },
+    {
+     "name": "Snow White",
+     "ko": "스노우 화이트",
+     "female": true
+    },
+    {
+     "name": "Isabel",
+     "ko": "이사벨",
+     "female": true
+    },
+    {
+     "name": "Harran",
+     "ko": "하란",
+     "female": true
+    },
+    {
+     "name": "Modernia",
+     "ko": "모더니아",
+     "female": true
+    },
+    {
+     "name": "Red Hood",
+     "ko": "레드 후드",
+     "female": true
+    },
+    {
+     "name": "Crown",
+     "ko": "크라운",
+     "female": true
+    },
+    {
+     "name": "Cinderella",
+     "ko": "신데렐라",
+     "female": true
+    },
+    {
+     "name": "Little Mermaid (Siren)",
+     "ko": "리틀 머메이드",
+     "female": true
+    },
+    {
+     "name": "Grave",
+     "ko": "그레이브",
+     "female": true
+    },
+    {
+     "name": "Nayuta",
+     "ko": "나유타",
+     "female": true
+    },
+    {
+     "name": "Liliweiss",
+     "ko": "릴리바이스",
+     "female": true
+    },
+    {
+     "name": "Nihilister",
+     "ko": "니힐리스타",
+     "female": true
+    },
+    {
+     "name": "Indivilia",
+     "ko": "인디빌리아",
+     "female": true
+    },
+    {
+     "name": "Liberalio",
+     "ko": "리버렐리오",
+     "female": true
+    },
+    {
+     "name": "Behemoth",
+     "ko": "베히모스",
+     "female": true
+    },
+    {
+     "name": "Ingrid",
+     "ko": "잉그리드",
+     "female": true
+    },
+    {
+     "name": "Cecil",
+     "ko": "세실",
+     "female": true
+    },
+    {
+     "name": "Syuen",
+     "ko": "슈엔",
+     "female": true
+    },
+    {
+     "name": "Andersen",
+     "ko": "앤더슨",
+     "female": false
+    },
+    {
+     "name": "Johan",
+     "ko": "요한",
+     "female": false
+    },
+    {
+     "name": "Mustang",
+     "ko": "머스탱",
+     "female": false
+    },
+    {
+     "name": "Burningum",
+     "ko": "버닝엄",
+     "female": false
+    },
+    {
+     "name": "Doban",
+     "ko": "도반",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "stellar_blade",
+   "ko": "스텔라 블레이드",
+   "en": "Stellar Blade",
+   "cosplay_only": true,
+   "many": true,
+   "roster": 7,
+   "characters": [
+    {
+     "name": "EVE",
+     "ko": "이브",
+     "female": true
+    },
+    {
+     "name": "Raven",
+     "ko": "레이븐",
+     "female": true
+    },
+    {
+     "name": "Tachy",
+     "ko": "타키",
+     "female": true
+    },
+    {
+     "name": "Enya",
+     "ko": "엔야",
+     "female": true
+    },
+    {
+     "name": "Roxanne",
+     "ko": "록산느",
+     "female": true
+    },
+    {
+     "name": "Adam",
+     "ko": "아담",
+     "female": false
+    },
+    {
+     "name": "Kasim",
+     "ko": "카심",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "baldurs_gate_3",
+   "ko": "발더스 게이트 3",
+   "en": "Baldur's Gate 3",
+   "cosplay_only": true,
+   "many": true,
+   "roster": 18,
+   "characters": [
+    {
+     "name": "Shadowheart",
+     "ko": "섀도하트",
+     "female": true
+    },
+    {
+     "name": "Karlach",
+     "ko": "칼라크",
+     "female": true
+    },
+    {
+     "name": "Astarion",
+     "ko": "아스타리온",
+     "female": false
+    },
+    {
+     "name": "Lae'zel",
+     "ko": "레이젤",
+     "female": true
+    },
+    {
+     "name": "Minthara",
+     "ko": "민타라",
+     "female": true
+    },
+    {
+     "name": "Jaheira",
+     "ko": "자헤이라",
+     "female": true
+    },
+    {
+     "name": "Orin the Red",
+     "ko": "오린",
+     "female": true
+    },
+    {
+     "name": "Dame Aylin",
+     "ko": "에일린",
+     "female": true
+    },
+    {
+     "name": "Isobel",
+     "ko": "이소벨",
+     "female": true
+    },
+    {
+     "name": "Mizora",
+     "ko": "미조라",
+     "female": true
+    },
+    {
+     "name": "Alfira",
+     "ko": "알피라",
+     "female": true
+    },
+    {
+     "name": "Gale",
+     "ko": "게일",
+     "female": false
+    },
+    {
+     "name": "Wyll",
+     "ko": "윌",
+     "female": false
+    },
+    {
+     "name": "Halsin",
+     "ko": "할신",
+     "female": false
+    },
+    {
+     "name": "Minsc",
+     "ko": "민스크",
+     "female": false
+    },
+    {
+     "name": "Raphael",
+     "ko": "라파엘",
+     "female": false
+    },
+    {
+     "name": "Ketheric Thorm",
+     "ko": "케더릭 토름",
+     "female": false
+    },
+    {
+     "name": "Enver Gortash",
+     "ko": "고타쉬",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "guilty_gear_strive",
+   "ko": "길티기어 스트라이브",
+   "en": "Guilty Gear Strive",
+   "cosplay_only": true,
+   "many": true,
+   "roster": 16,
+   "characters": [
+    {
+     "name": "Baiken",
+     "ko": "바이켄",
+     "female": true
+    },
+    {
+     "name": "I-No",
+     "ko": "이노",
+     "female": true
+    },
+    {
+     "name": "Millia Rage",
+     "ko": "밀리아 레이지",
+     "female": true
+    },
+    {
+     "name": "Ramlethal Valentine",
+     "ko": "램리설 밸런타인",
+     "female": true
+    },
+    {
+     "name": "Elphelt Valentine",
+     "ko": "엘페르트 밸런타인",
+     "female": true
+    },
+    {
+     "name": "Giovanna",
+     "ko": "지오바나",
+     "female": true
+    },
+    {
+     "name": "Jack-O' Valentine",
+     "ko": "잭 오",
+     "female": true
+    },
+    {
+     "name": "Queen Dizzy",
+     "ko": "디지 여왕",
+     "female": true
+    },
+    {
+     "name": "Sol Badguy",
+     "ko": "솔 배드가이",
+     "female": false
+    },
+    {
+     "name": "Ky Kiske",
+     "ko": "카이 키스크",
+     "female": false
+    },
+    {
+     "name": "Nagoriyuki",
+     "ko": "나고리유키",
+     "female": false
+    },
+    {
+     "name": "Axl Low",
+     "ko": "액슬 로우",
+     "female": false
+    },
+    {
+     "name": "Johnny",
+     "ko": "조니",
+     "female": false
+    },
+    {
+     "name": "Slayer",
+     "ko": "슬레이어",
+     "female": false
+    },
+    {
+     "name": "Happy Chaos",
+     "ko": "해피 케이오스",
+     "female": false
+    },
+    {
+     "name": "Anji Mito",
+     "ko": "안지 미토",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "honkai_impact_3rd",
+   "ko": "붕괴3rd",
+   "en": "Honkai Impact 3rd",
+   "cosplay_only": true,
+   "many": true,
+   "roster": 27,
+   "characters": [
+    {
+     "name": "Murata Himeko",
+     "ko": "무라타 히메코",
+     "female": true
+    },
+    {
+     "name": "Elysia",
+     "ko": "엘리시아",
+     "female": true
+    },
+    {
+     "name": "Aponia",
+     "ko": "아포니아",
+     "female": true
+    },
+    {
+     "name": "Eden",
+     "ko": "에덴",
+     "female": true
+    },
+    {
+     "name": "Mobius",
+     "ko": "뫼비우스",
+     "female": true
+    },
+    {
+     "name": "Vill-V",
+     "ko": "빌브이",
+     "female": true
+    },
+    {
+     "name": "Pardofelis",
+     "ko": "파르도 필리스",
+     "female": true
+    },
+    {
+     "name": "Yae Sakura",
+     "ko": "야에 사쿠라",
+     "female": true
+    },
+    {
+     "name": "Kallen Kaslana",
+     "ko": "카렌 카스라나",
+     "female": true
+    },
+    {
+     "name": "Durandal",
+     "ko": "듀란달",
+     "female": true
+    },
+    {
+     "name": "Rita Rossweisse",
+     "ko": "리타 로스바이세",
+     "female": true
+    },
+    {
+     "name": "Fu Hua",
+     "ko": "후카",
+     "female": true
+    },
+    {
+     "name": "Cecilia Schariac",
+     "ko": "세실리아 샤니아트",
+     "female": true
+    },
+    {
+     "name": "Raiden Mei (A Post-Honkai Odyssey)",
+     "ko": "라이덴 메이(붕괴후서)",
+     "female": true
+    },
+    {
+     "name": "Bronya Zaychik (Silverwing: N-EX)",
+     "ko": "브로냐 자이칙(은익)",
+     "female": true
+    },
+    {
+     "name": "Kiana Kaslana (Herrscher of Finality)",
+     "ko": "키아나 카스라나(종언의 율자)",
+     "female": true
+    },
+    {
+     "name": "Susannah Manatt",
+     "ko": "수잔나",
+     "female": true
+    },
+    {
+     "name": "Shigure Kira",
+     "ko": "시구레 키라",
+     "female": true
+    },
+    {
+     "name": "Misteln Schariac",
+     "ko": "미스텔 샤니아트",
+     "female": true
+    },
+    {
+     "name": "Raven (Natasha Cioara)",
+     "ko": "나타샤 시올라",
+     "female": true
+    },
+    {
+     "name": "Thelema",
+     "ko": "텔레마",
+     "female": true
+    },
+    {
+     "name": "Songque",
+     "ko": "송작",
+     "female": true
+    },
+    {
+     "name": "Kevin Kaslana",
+     "ko": "케빈 카스라나",
+     "female": false
+    },
+    {
+     "name": "Otto Apocalypse",
+     "ko": "오토 아포칼립스",
+     "female": false
+    },
+    {
+     "name": "Siegfried Kaslana",
+     "ko": "지크프리트 카스라나",
+     "female": false
+    },
+    {
+     "name": "Su",
+     "ko": "수",
+     "female": false
+    },
+    {
+     "name": "Kalpas",
+     "ko": "칼파스",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "devil_may_cry_5",
+   "ko": "데빌 메이 크라이 5",
+   "en": "Devil May Cry 5",
+   "cosplay_only": true,
+   "many": true,
+   "roster": 7,
+   "characters": [
+    {
+     "name": "Trish",
+     "ko": "트리시",
+     "female": true
+    },
+    {
+     "name": "Lady",
+     "ko": "레이디",
+     "female": true
+    },
+    {
+     "name": "Nico Goldstein",
+     "ko": "니코",
+     "female": true
+    },
+    {
+     "name": "Dante",
+     "ko": "단테",
+     "female": false
+    },
+    {
+     "name": "Vergil",
+     "ko": "버질",
+     "female": false
+    },
+    {
+     "name": "Nero",
+     "ko": "네로",
+     "female": false
+    },
+    {
+     "name": "V",
+     "ko": "V",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "lost_ark",
+   "ko": "로스트아크",
+   "en": "Lost Ark",
+   "cosplay_only": true,
+   "many": true,
+   "roster": 15,
+   "characters": [
+    {
+     "name": "Nineveh",
+     "ko": "니나브",
+     "female": true
+    },
+    {
+     "name": "Azena",
+     "ko": "아제나",
+     "female": true
+    },
+    {
+     "name": "Inanna",
+     "ko": "이난나",
+     "female": true
+    },
+    {
+     "name": "Brelshaza",
+     "ko": "아브렐슈드",
+     "female": true
+    },
+    {
+     "name": "Vykas",
+     "ko": "비아키스",
+     "female": true
+    },
+    {
+     "name": "Echidna",
+     "ko": "에키드나",
+     "female": true
+    },
+    {
+     "name": "Beatrice",
+     "ko": "베아트리스",
+     "female": true
+    },
+    {
+     "name": "Shana",
+     "ko": "샤나",
+     "female": true
+    },
+    {
+     "name": "Thirain",
+     "ko": "실리안",
+     "female": false
+    },
+    {
+     "name": "Armen",
+     "ko": "아만",
+     "female": false
+    },
+    {
+     "name": "Kharmine",
+     "ko": "카마인",
+     "female": false
+    },
+    {
+     "name": "Kadan",
+     "ko": "카단",
+     "female": false
+    },
+    {
+     "name": "Wei",
+     "ko": "웨이",
+     "female": false
+    },
+    {
+     "name": "Balthorr",
+     "ko": "바훈투르",
+     "female": false
+    },
+    {
+     "name": "Thaemine",
+     "ko": "카멘",
+     "female": false
+    }
+   ]
+  },
+  {
+   "key": "soulcalibur_6",
+   "ko": "소울 칼리버 VI",
+   "en": "Soulcalibur VI",
+   "cosplay_only": true,
+   "many": true,
+   "roster": 11,
+   "characters": [
+    {
+     "name": "Ivy Valentine",
+     "ko": "아이비",
+     "female": true
+    },
+    {
+     "name": "Taki",
+     "ko": "타키",
+     "female": true
+    },
+    {
+     "name": "Sophitia Alexandra",
+     "ko": "소피티아",
+     "female": true
+    },
+    {
+     "name": "Setsuka",
+     "ko": "세츠카",
+     "female": true
+    },
+    {
+     "name": "Seong Mi-na",
+     "ko": "성미나",
+     "female": true
+    },
+    {
+     "name": "Hilde",
+     "ko": "힐데",
+     "female": true
+    },
+    {
+     "name": "Mitsurugi",
+     "ko": "미츠루기",
+     "female": false
+    },
+    {
+     "name": "Siegfried Schtauffen",
+     "ko": "지크프리트",
+     "female": false
+    },
+    {
+     "name": "Nightmare",
+     "ko": "나이트메어",
+     "female": false
+    },
+    {
+     "name": "Kilik",
+     "ko": "킬릭",
+     "female": false
+    },
+    {
+     "name": "Maxi",
+     "ko": "막시",
+     "female": false
+    }
+   ]
+  }
+ ],
+ "excluded": {
+  "pacman": "코스튬이 안 되거나 애매해서 뺌(사용자 2026-11-15 「코스튬이 안되는 게임은 빼자 … 심시티나 문명 같은거」 · 「애매한것도 빼자」)",
+  "tetris": "코스튬이 안 되거나 애매해서 뺌(사용자 2026-11-15 「코스튬이 안되는 게임은 빼자 … 심시티나 문명 같은거」 · 「애매한것도 빼자」)",
+  "simcity": "코스튬이 안 되거나 애매해서 뺌(사용자 2026-11-15 「코스튬이 안되는 게임은 빼자 … 심시티나 문명 같은거」 · 「애매한것도 빼자」)",
+  "minecraft": "주인공 하나에서 뺌(사용자 2026-11-15 「마인크래프트, 조조전, GTA5, Homm3, 대항해시대4, 리니지, 디트로이트, 소닉, 둠, 녹스는 빼주고」)",
+  "sangokushi_sousouden": "주인공 하나에서 뺌(사용자 2026-11-15 「마인크래프트, 조조전, GTA5, Homm3, 대항해시대4, 리니지, 디트로이트, 소닉, 둠, 녹스는 빼주고」)",
+  "grand_theft_auto_v": "주인공 하나에서 뺌(사용자 2026-11-15 「마인크래프트, 조조전, GTA5, Homm3, 대항해시대4, 리니지, 디트로이트, 소닉, 둠, 녹스는 빼주고」)",
+  "civilization_v": "코스튬이 안 되거나 애매해서 뺌(사용자 2026-11-15 「코스튬이 안되는 게임은 빼자 … 심시티나 문명 같은거」 · 「애매한것도 빼자」)",
+  "heroes_of_might_and_magic_3": "주인공 하나에서 뺌(사용자 2026-11-15 「마인크래프트, 조조전, GTA5, Homm3, 대항해시대4, 리니지, 디트로이트, 소닉, 둠, 녹스는 빼주고」)",
+  "uncharted_waters_4": "주인공 하나에서 뺌(사용자 2026-11-15 「마인크래프트, 조조전, GTA5, Homm3, 대항해시대4, 리니지, 디트로이트, 소닉, 둠, 녹스는 빼주고」)",
+  "diablo_2": "코스튬이 안 되거나 애매해서 뺌(사용자 2026-11-15 「코스튬이 안되는 게임은 빼자 … 심시티나 문명 같은거」 · 「애매한것도 빼자」)",
+  "warcraft_3": "코스튬이 안 되거나 애매해서 뺌(사용자 2026-11-15 「코스튬이 안되는 게임은 빼자 … 심시티나 문명 같은거」 · 「애매한것도 빼자」)",
+  "lineage": "주인공 하나에서 뺌(사용자 2026-11-15 「마인크래프트, 조조전, GTA5, Homm3, 대항해시대4, 리니지, 디트로이트, 소닉, 둠, 녹스는 빼주고」)",
+  "stardew_valley": "코스튬이 안 되거나 애매해서 뺌(사용자 2026-11-15 「코스튬이 안되는 게임은 빼자 … 심시티나 문명 같은거」 · 「애매한것도 빼자」)",
+  "trails_of_cold_steel": "코스튬이 안 되거나 애매해서 뺌(사용자 2026-11-15 「코스튬이 안되는 게임은 빼자 … 심시티나 문명 같은거」 · 「애매한것도 빼자」)",
+  "hearthstone": "코스튬이 안 되거나 애매해서 뺌(사용자 2026-11-15 「코스튬이 안되는 게임은 빼자 … 심시티나 문명 같은거」 · 「애매한것도 빼자」)",
+  "freestyle": "코스튬이 안 되거나 애매해서 뺌(사용자 2026-11-15 「코스튬이 안되는 게임은 빼자 … 심시티나 문명 같은거」 · 「애매한것도 빼자」)",
+  "chrono_trigger": "코스튬이 안 되거나 애매해서 뺌(사용자 2026-11-15 「코스튬이 안되는 게임은 빼자 … 심시티나 문명 같은거」 · 「애매한것도 빼자」)",
+  "maplestory": "코스튬이 안 되거나 애매해서 뺌(사용자 2026-11-15 「코스튬이 안되는 게임은 빼자 … 심시티나 문명 같은거」 · 「애매한것도 빼자」)",
+  "persona_5": "코스튬이 안 되거나 애매해서 뺌(사용자 2026-11-15 「코스튬이 안되는 게임은 빼자 … 심시티나 문명 같은거」 · 「애매한것도 빼자」)",
+  "kartrider": "코스튬이 안 되거나 애매해서 뺌(사용자 2026-11-15 「코스튬이 안되는 게임은 빼자 … 심시티나 문명 같은거」 · 「애매한것도 빼자」)",
+  "clair_obscur_expedition_33": "코스튬이 안 되거나 애매해서 뺌(사용자 2026-11-15 「코스튬이 안되는 게임은 빼자 … 심시티나 문명 같은거」 · 「애매한것도 빼자」)",
+  "detroit_become_human": "주인공 하나에서 뺌(사용자 2026-11-15 「마인크래프트, 조조전, GTA5, Homm3, 대항해시대4, 리니지, 디트로이트, 소닉, 둠, 녹스는 빼주고」)",
+  "galaga": "코스튬이 안 되거나 애매해서 뺌(사용자 2026-11-15 「코스튬이 안되는 게임은 빼자 … 심시티나 문명 같은거」 · 「애매한것도 빼자」)",
+  "tekken_3": "코스튬이 안 되거나 애매해서 뺌(사용자 2026-11-15 「코스튬이 안되는 게임은 빼자 … 심시티나 문명 같은거」 · 「애매한것도 빼자」)",
+  "sonic_the_hedgehog": "주인공 하나에서 뺌(사용자 2026-11-15 「마인크래프트, 조조전, GTA5, Homm3, 대항해시대4, 리니지, 디트로이트, 소닉, 둠, 녹스는 빼주고」)",
+  "super_robot_wars_og": "코스튬이 안 되거나 애매해서 뺌(사용자 2026-11-15 「코스튬이 안되는 게임은 빼자 … 심시티나 문명 같은거」 · 「애매한것도 빼자」)",
+  "doom": "주인공 하나에서 뺌(사용자 2026-11-15 「마인크래프트, 조조전, GTA5, Homm3, 대항해시대4, 리니지, 디트로이트, 소닉, 둠, 녹스는 빼주고」)",
+  "pump_it_up": "코스튬이 안 되거나 애매해서 뺌(사용자 2026-11-15 「코스튬이 안되는 게임은 빼자 … 심시티나 문명 같은거」 · 「애매한것도 빼자」)",
+  "pubg_battlegrounds": "코스튬이 안 되거나 애매해서 뺌(사용자 2026-11-15 「코스튬이 안되는 게임은 빼자 … 심시티나 문명 같은거」 · 「애매한것도 빼자」)",
+  "blade_and_soul": "코스튬이 안 되거나 애매해서 뺌(사용자 2026-11-15 「코스튬이 안되는 게임은 빼자 … 심시티나 문명 같은거」 · 「애매한것도 빼자」)",
+  "nox": "주인공 하나에서 뺌(사용자 2026-11-15 「마인크래프트, 조조전, GTA5, Homm3, 대항해시대4, 리니지, 디트로이트, 소닉, 둠, 녹스는 빼주고」)"
+ },
+ "retired_ko": {
+  "final_fantasy_7": {
+   "Yuffie Kisaragi": "유피 키사라기"
+  }
+ },
+ "outfit_version": 1
+}

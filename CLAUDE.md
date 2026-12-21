@@ -10,4 +10,5 @@
 일상컷을 고쳤을 때만(바꾼 만큼):
 - 일상컷 표(`data/anagram-casual.json` characters · `data/casual-own.json`) — `node tests/casual-tables.cjs [열쇠 …]`, 90번 직업컷 글 · 자세 추천을 바꿨으면 `node tests/own-check.cjs` 도.
 - 계획기 · 조립기 · 일상컷 글(`tools/casual-plan.cjs` · `lib/prompt-casual.js` · `lib/casual-card.js` · `lib/casual-text.js`) · 트리 표 — `node tests/casual-plan.cjs`(몇 초).
+- 코스프레 표(`data/game-cosplay.json` · `data/anime-cosplay.json` — 신수 공방 사본을 새로 받았을 때) — `node tests/cosplay-catalog.cjs` · `node tests/casual-plan.cjs`.
 - 상황 노출 · 소품 동작 · 자세 추천에 새 줄 — `node tests/pose-scan.cjs layadrel dachryn tamenda`(대표가 등록된 세계만 본다 — 등록부 사본은 `ANAGRAM_IMG_FILE`).
