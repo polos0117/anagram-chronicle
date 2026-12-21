@@ -26,6 +26,7 @@ Anatomy: one head, two arms and two legs, each joined at its natural joint; natu
 
 3. COSTUME AND EQUIPMENT — HIGH FANTASY
 Costume: ${L.costume}.
+${ST.ornament}
 Colours: ${L.colours}.
 Signature gear: ${L.weapon}. Full scale: each object whole, drawn once.
 Exposure (bold): ${L.exposure}

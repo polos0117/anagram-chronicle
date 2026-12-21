@@ -1,6 +1,6 @@
 {
  "version": 1,
- "note": "화풍 — 사용자 2026-12-21 「반실사 유화로 정하고」. 화풍공방 후보 kr_semi_oil_rim(조합 km2-sp3-og4-rg2-x01)의 글 그대로. 조운 · 제갈량 · 손권 · 관우 판타지 대표를 2장씩 그려 보고 정했다(원소 · 포켓몬 · 삼국 공방 화풍과 후보 다섯도 견줌). 시험 그림은 올리지 않았다.",
+ "note": "화풍 — 사용자 2026-12-21 「반실사 유화로 정하고」. 화풍공방 후보 kr_semi_oil_rim(조합 km2-sp3-og4-rg2-x01)의 글 그대로. 조운 · 제갈량 · 손권 · 관우 판타지 대표를 2장씩 그려 보고 정했다(원소 · 포켓몬 · 삼국 공방 화풍과 후보 다섯도 견줌). 시험 그림은 올리지 않았다. ornament — 사용자 2026-12-21 「의상이 너무 밋밋한거 같네. 갑옷 장식등을 화려하게」: 모든 인물의 옷 · 갑옷 글 뒤에 붙는 장식 줄.",
  "key": "kr_semi_oil_rim",
  "recipe": "km2-sp3-og4-rg2-x01",
  "ko": "한국 MMORPG · 반실사 유화 · 림 라이트",
@@ -11,5 +11,6 @@
  "constraints": {
   "fantasy": "One figure only — no second character or creature. No captions, floating or frame text, no logo, watermark, speech bubble or frame border; no readable words anywhere. A Western medieval high-fantasy setting and dress only — stone castles, Romanesque or Gothic architecture, plate, mail, gowns and mantles — with no Chinese or East Asian architecture, tiled pagoda roofs, robes, sashes or hanzi.",
   "note": "관우를 그려 보니 초록 겉옷 · 초승달 대도 · 관문 성벽이 모여 중국풍 누각과 옷이 나왔다 — 이름의 비밀을 열어야 원래 인물이 드러나야 하므로 판타지는 서양 중세로 못박는다(삼국 공방 판타지와 같은 줄)."
- }
+ },
+ "ornament": "Ornament: richly decorated — engraved and gilded armour edges, filigree, raised scrollwork, embroidery in metal thread, set gemstones, fine chains and tassels; every piece of armour and cloth carries crafted detail, ornate rather than plain, while the overall silhouette stays clear."
 }
