@@ -166,6 +166,110 @@ CLASS = dict(x.split('|') for x in """
 장각|계시의 대현자 · 뇌전 주술사
 화타|떠돌이 신의 · 치유 연금술사
 """.strip().split('\n'))
+# ── 세계 편(2026-12-21 첫 판 — 사용자 「세계 편 진행해줘」) ──
+# 땅(본적): 열쇠 | 원본 주 | 풀이 | 규칙 | 영어 조각 | 이름 | 한글 | 종족 열쇠 | 한 줄
+REGIONS = """
+you|幽州|幽 = 그윽하다 · 외지다|2|REMOTE|Tomere|토메레|beastkin|북쪽 끝의 추운 초원과 숲
+ji|冀州|冀 = 바라다|2|ASPIRE|Sapire|사피레|beastkin|넓은 북쪽 들판, 기도와 계시의 땅
+bing|幷州|幷 = 아우르다|2|ALLIED|Dellia|델리아|beastkin|북쪽 변방의 말 달리는 고원
+liang|涼州|西 + 涼(서늘하다)|2|WEST+COOL|Costwole|코스트월|beastkin|서쪽 황야 — 세력 코스트월 변경의 본거지
+sili|司隸|司隸 = 맡아 살피는 벼슬|2|STEWARD|Wardest|워데스트|human|옛 황실의 도읍을 둘러싼 한가운데 땅
+yu|豫州|豫 = 큰 코끼리(본뜻)|2|ELEPHANT|Phalente|팔렌테|human|사람이 가장 많이 사는 너른 들
+yan|兗州|兗 = 바르고 미덥다|2|HONEST|Thenos|테노스|human|강과 나루가 얽힌 들판
+xu|徐州|徐 = 천천히 · 부드럽다|2|GENTLE|Elgent|엘젠트|elf|동쪽 바닷가의 오래된 숲
+qing|靑州|靑 = 生 + 丹|1|LIFE+RED|Feldrie|펠드리|elf|동쪽 반도의 푸른 곶
+jing|荊州|荊 = 가시나무|2|BRIAR|Arbir|아르비르|sylvan|강과 호수 사이의 가시나무 숲
+yang|揚州|揚 = 들어 올리다|2|RAISE|Reisa|레이사|merfolk|큰 강 어귀와 섬들 — 세력 리쿠르드 군도의 본거지
+yi|益州|益 = 넉넉하다 · 넘치다|2|PLENTY|Plynte|플린테|drakin|구름 위 산맥에 둘러싸인 분지
+"""
+# 종족: 열쇠 | 이름 | 판타지의 표지(얼굴은 사람) | 메카의 대응(강화 계통)
+RACES = """
+human|인간|표지 없음 — 수가 가장 많고 제도와 기록에 밝다|비강화 — 표준 조종 규격
+beastkin|수인|짐승 귀와 꼬리(늑대 · 말 · 사자 갈래) — 초원과 황야의 기마 일족|야수형 강화 — 반사 신경과 균형 감각
+elf|엘프|길고 뾰족한 귀 — 오래 살고 별과 글에 밝다|장수형 신경 강화 — 긴 동조 시간
+sylvan|가시 일족|머리에 돋는 잎과 꽃, 살갗의 나뭇결 무늬 — 숲과 호수의 사람|생체 재생 강화
+merfolk|해인|지느러미 귀와 목 · 팔의 옅은 비늘 — 물과 배의 사람|수중 · 고압 적응
+drakin|용인|작은 뿔과 눈가 · 손등의 비늘 — 산과 불의 사람|내열 · 고중력 적응
+"""
+# 결(속성): 열쇠 | 이름 | 판타지의 마법 | 메카의 핵심 기술
+ELEMENTS = """
+fire|불빛|불과 빛, 새벽|열 · 광학 병기
+water|물|비와 물길|유체 제어 · 냉각
+wind|바람|날개와 질주|비행 · 추진
+earth|땅|길과 지붕, 가득 채움|장갑 · 지형 제어
+wood|나무|풀과 가시|생체 · 재생
+metal|쇠|날과 보석|합금 · 실체탄
+voice|소리|말과 부름, 명령|음파 · 통신 · 전자전
+mind|마음|넋과 뜻|신경 링크 · 인공 지능
+beast|짐승|뿔과 가죽, 비늘|야수형 프레임
+thread|인연|실과 손, 사람과 사람|와이어 · 편대 링크
+shadow|그림자|어둠과 징조, 가림|은폐 · 교란
+"""
+# 조각 낱말 → 결. 이름의 조각에서 그 인물의 결이 나온다(첫 조각이 주, 둘째가 부)
+PART_ELEMENT = {k: e for e, ks in {
+ 'fire': 'SHINE FIRE SUN RAY DAWN', 'water': 'RAIN', 'wind': 'WING FLY SOAR BIRD RUN',
+ 'earth': 'MID ROAD HALT ROOF FULL READY', 'wood': 'CANE BARB HERB', 'metal': 'GEM EDGE',
+ 'voice': 'SAY CALL CRY HAIL NOD ADMIRE MANDATE', 'mind': 'HEART MIND SOUL SOLE FEAST ALL ONE',
+ 'beast': 'WORM ADDER HORN HIDE TAN', 'thread': 'TIE CORD CLOTH LINES MAN PAIR HEIR HAND ARM',
+ 'shadow': 'DARK OMEN VEIL ALONE OR'}.items() for k in ks.split()}
+# 직업 갈래: 열쇠 | 판타지 | 메카 병과 | 한 줄
+ROLES = """
+guardian|수호|방패기|앞에서 막고 지킨다
+vanguard|선봉|강습기|가장 먼저 부딪친다
+lancer|기창|기동기|빠르게 돌아 들어가 꿰뚫는다
+marksman|사수|저격기|멀리서 한 발로 끝낸다
+strategist|책사|지휘 · 전자전기|판을 읽고 판을 짠다
+sovereign|군주|기함|이끌고 북돋운다
+mystic|술사|특수 간섭기|홀리고 뒤흔든다
+healer|치유|의무 · 정비기|고치고 살린다
+steward|재상|보급 · 관제기|나라 살림을 맡는다
+"""
+# 인물의 본적 · 갈래: 원본 | 땅 열쇠 | 갈래 열쇠 | 본적(기록)
+HOMES = """
+유비|you|guardian|탁군 탁현
+관우|sili|vanguard|하동군 해현
+장비|you|vanguard|탁군
+제갈량|xu|strategist|낭야군 양도현
+조운|ji|lancer|상산군 진정현
+마초|sili|lancer|우부풍 무릉현(양주에서 자랐다)
+황충|jing|marksman|남양군
+강유|liang|lancer|천수군 기현
+방통|jing|strategist|양양군
+법정|sili|strategist|우부풍 미현
+조조|yu|sovereign|패국 초현
+사마의|sili|strategist|하내군 온현
+하후돈|yu|vanguard|패국 초현
+장료|bing|lancer|안문군 마읍현
+순욱|yu|strategist|영천군 영음현
+곽가|yu|strategist|영천군 양책현
+허저|yu|guardian|패국 초현
+전위|yan|guardian|진류군 기오현
+조인|yu|guardian|패국 초현
+서황|sili|vanguard|하동군 양현
+손권|yang|sovereign|오군 부춘현
+손책|yang|vanguard|오군 부춘현
+주유|yang|strategist|여강군 서현
+육손|yang|strategist|오군 오현
+여몽|yu|strategist|여남군 부피현
+감녕|yi|vanguard|파군 임강현
+태사자|qing|marksman|동래군 황현
+장소|xu|steward|팽성국
+여포|bing|vanguard|오원군 구원현
+동탁|liang|sovereign|농서군 임조현
+원소|yu|sovereign|여남군 여양현
+초선|bing|mystic|기록에 없음(전승은 병주)
+장각|ji|mystic|거록군
+화타|yu|healer|패국 초현
+"""
+# 세력의 두 모습: 열쇠 | 판타지 | 메카
+FACTION_FORMS = """
+shu|맹세로 묶인 기사단과 떠돌이들이 세운 산속의 왕국|민병과 망명 기술자들이 맺은 협약군
+wei|법과 군율로 중원을 다시 묶는 철의 제국|중원의 공장 지대를 쥔 중공업 제국군
+wu|강과 바다의 길을 쥔 섬과 항구의 나라|해운 가문들의 함대 연합
+west|말과 창으로 사는 변경의 무리|변경의 기동 용병단
+han|이름만 남은 옛 황실과 대대로 벼슬한 가문들|힘을 잃은 옛 연방 정부와 명문가
+turban|하늘이 바뀐다는 계시를 따르는 교단|계시 통신망으로 묶인 교단
+"""
 motto = {l.split('|')[0]: l.split('|')[1:] for l in MOTTOS.strip().split('\n')}
 fam = {}
 for line in FAMILIES.strip().split('\n'):
@@ -180,6 +284,21 @@ wp, owner = [], {}
 for line in WEAPONS.strip().split('\n'):
     key, who, src, split, parts, name, ko, kind = line.split('|')
     wp.append({'key': key, 'owner': who, 'source': src, 'split': split, 'parts': parts.split('+'), 'name': name, 'ko': ko, 'kind': kind}); owner[who] = key
+T = lambda txt: [l.split('|') for l in txt.strip().split('\n')]
+regions = [{'key': k, 'hanzi': h, 'split': sp, 'rule': int(r), 'parts': pa.split('+'), 'name': n, 'ko': ko, 'race': rc, 'note': nt} for k, h, sp, r, pa, n, ko, rc, nt in T(REGIONS)]
+races = [{'key': k, 'ko': ko, 'fantasy': f, 'mecha': m} for k, ko, f, m in T(RACES)]
+elements = [{'key': k, 'ko': ko, 'fantasy': f, 'mecha': m} for k, ko, f, m in T(ELEMENTS)]
+roles = [{'key': k, 'ko': ko, 'mecha': m, 'note': nt} for k, ko, m, nt in T(ROLES)]
+home = {src: (rg, rl, rec) for src, rg, rl, rec in T(HOMES)}
+forms = {k: (f, m) for k, f, m in T(FACTION_FORMS)}
+for f in fac: f['fantasy'], f['mecha'] = forms[f['key']]
+RG = {r['key']: r for r in regions}
+def elems(parts):
+    e = []
+    for p in parts:
+        x = PART_ELEMENT.get(p)
+        if x and x not in e: e.append(x)
+    return e
 out = []
 for line in ROWS.strip().split('\n'):
     src, han, zi, fc, fk, rule, split, parts, given, gko, mecha, mko, mparts = line.split('|')
@@ -187,13 +306,15 @@ for line in ROWS.strip().split('\n'):
     out.append({'source': src, 'hanzi': han, 'courtesy': None if zi == '—' else zi, 'faction': fc, 'family': fk, 'rule': int(rule), 'split': split,
                 'parts': parts.split('+'), 'given': given, 'given_ko': gko, 'fantasy': given + ' ' + F['name'], 'fantasy_ko': gko + ' ' + F['ko'],
                 'initials': given[0] + '.' + F['name'][0] + '.', 'class': CLASS[src], 'weapon': owner.get(src),
+                'home': home[src][0], 'home_record': home[src][2], 'race': RG[home[src][0]]['race'], 'role': home[src][1], 'elements': elems(parts.split('+')),
                 'mecha': mecha, 'mecha_ko': mko, 'mecha_parts': (mparts or parts).split('+')})
-D = {'version': 3, 'note': '아나그램 크로니클 설정 표 — tools/build.py 가 짓는다(손으로 고치지 않는다). 규칙은 docs/RULES.md, 검사는 node tools/check.cjs',
-     'factions': fac, 'families': list(fam.values()), 'weapons': wp, 'characters': out}
+D = {'version': 4, 'note': '아나그램 크로니클 설정 표 — tools/build.py 가 짓는다(손으로 고치지 않는다). 규칙은 docs/RULES.md, 검사는 node tools/check.cjs',
+     'factions': fac, 'regions': regions, 'races': races, 'elements': elements, 'part_element': PART_ELEMENT, 'roles': roles, 'families': list(fam.values()), 'weapons': wp, 'characters': out}
 json.dump(D, open('data/characters.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 open('data/characters.json', 'a').write('\n')
 # 도감 — 사람이 읽는 판
 W = {w['key']: w for w in wp}
+RL = {r['key']: r for r in roles}; RC = {r['key']: r for r in races}; EL = {e['key']: e for e in elements}
 L = ['# 아나그램 크로니클 — 도감', '', '> `tools/build.py` 가 짓는다(손으로 고치지 않는다). 이름은 조각 낱말의 글자를 하나도 더하거나 빼지 않고 재배열한 것 — 규칙은 [RULES.md](RULES.md).', '']
 for f in fac:
     L += ['## ' + f['title'], '*' + f['note'] + '* — 이름의 비밀: ' + f['hanzi'] + ' · ' + f['split'] + ' → `' + ' + '.join(f['parts']) + '` → ' + f['name'], '']
@@ -201,7 +322,9 @@ for f in fac:
         F = fam[c['family']]
         L += ['### ' + c['fantasy'] + ' · ' + c['fantasy_ko'],
               '- **원본:** ' + c['source'] + ' (' + c['hanzi'] + (' · 자 ' + c['courtesy'] if c['courtesy'] else '') + ') | **인장:** `' + c['initials'] + '` | **메카 호출명:** ' + c['mecha'] + ' (' + c['mecha_ko'] + ')',
-              '- **클래스:** ' + c['class'],
+              '- **클래스:** ' + c['class'] + ' (' + RL[c['role']]['ko'] + ' · 메카 ' + RL[c['role']]['mecha'] + ')',
+              '- **본적 · 종족:** ' + RG[c['home']]['name'] + ' · ' + RG[c['home']]['ko'] + ' (' + c['home_record'] + ') · ' + RC[c['race']]['ko'],
+              '- **결:** ' + ' · '.join(EL[e]['ko'] for e in c['elements']),
               '- **이름 `' + c['given'] + '`:** ' + c['split'] + ' → `' + ' + '.join(c['parts']) + '`' + ('' if c['mecha_parts'] == c['parts'] else ' (메카는 `' + ' + '.join(c['mecha_parts']) + '`)'),
               '- **성 `' + F['name'] + '`:** ' + F['split'] + ' → `' + ' + '.join(F['parts']) + '`',
               '- **가문 모토:** *' + F['motto'] + '* — ' + F['motto_ko']]
@@ -215,4 +338,24 @@ for c in out:
     L.append('| ' + ' | '.join([fk[c['faction']], '**' + c['fantasy'] + '**', c['fantasy_ko'], '`' + c['initials'] + '`', c['mecha'], c['source'] + ' (' + c['hanzi'] + ')',
                                '`' + '+'.join(c['parts']) + '` / `' + '+'.join(fam[c['family']]['parts']) + '`']) + ' |')
 open('docs/CODEX.md', 'w', encoding='utf-8').write('\n'.join(L) + '\n')
+import collections
+Wd = ['# 아나그램 크로니클 — 세계 편', '', '> `tools/build.py` 가 짓는다(손으로 고치지 않는다). 첫 판(2026-12-21) — 이름 짓는 법은 [RULES.md](RULES.md), 인물은 [CODEX.md](CODEX.md).', '',
+      '## 1. 세력', '', '| 세력 | 이름의 비밀 | 판타지 | 메카 |', '|---|---|---|---|']
+for f in fac: Wd.append('| **' + f['title'] + '** | ' + f['hanzi'] + ' → `' + ' + '.join(f['parts']) + '` | ' + f['fantasy'] + ' | ' + f['mecha'] + ' |')
+Wd += ['', '## 2. 땅(본적)과 종족', '', '인물의 종족은 **본적**이 정한다 — 섬기는 세력과는 따로다(북쪽 초원에서 난 수인이 산속 왕국의 왕이 된다).', '',
+       '| 땅 | 읽는 법 | 원본 | 이름의 비밀 | 종족 | 모습 | 이 땅에서 난 인물 |', '|---|---|---|---|---|---|---|']
+for r in regions:
+    who = [c['given'] + '(' + c['source'] + ')' for c in out if c['home'] == r['key']]
+    Wd.append('| **' + r['name'] + '** | ' + r['ko'] + ' | ' + r['hanzi'] + ' | ' + r['split'] + ' → `' + ' + '.join(r['parts']) + '` | ' + RC[r['race']]['ko'] + ' | ' + r['note'] + ' | ' + ' · '.join(who) + ' |')
+Wd += ['', '| 종족 | 판타지의 표지 | 메카의 대응 | 인물 수 |', '|---|---|---|---|']
+for r in races: Wd.append('| **' + r['ko'] + '** | ' + r['fantasy'] + ' | ' + r['mecha'] + ' | ' + str(sum(1 for c in out if c['race'] == r['key'])) + ' |')
+Wd += ['', '## 3. 결(속성)', '', '인물의 결은 **이름의 조각**에서 나온다 — 첫 조각이 주, 둘째 조각이 부(雲 = RAIN + SAY → 물 · 소리). 판타지에서는 마법, 메카에서는 핵심 기술이다.', '',
+       '| 결 | 판타지 | 메카 | 조각 낱말 | 주로 가진 인물 |', '|---|---|---|---|---|']
+for e in elements:
+    ks = [k for k, v in PART_ELEMENT.items() if v == e['key']]
+    who = [c['given'] for c in out if c['elements'] and c['elements'][0] == e['key']]
+    Wd.append('| **' + e['ko'] + '** | ' + e['fantasy'] + ' | ' + e['mecha'] + ' | ' + ' '.join(ks) + ' | ' + ' · '.join(who) + ' |')
+Wd += ['', '## 4. 직업 갈래', '', '| 갈래 | 메카 병과 | 하는 일 | 인물 |', '|---|---|---|---|']
+for r in roles: Wd.append('| **' + r['ko'] + '** | ' + r['mecha'] + ' | ' + r['note'] + ' | ' + ' · '.join(c['given'] + '(' + c['source'] + ')' for c in out if c['role'] == r['key']) + ' |')
+open('docs/WORLD.md', 'w', encoding='utf-8').write('\n'.join(Wd) + '\n')
 print('세력', len(fac), '· 가문', len(fam), '· 무기', len(wp), '· 인물', len(out))

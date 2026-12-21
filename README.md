@@ -5,6 +5,7 @@
 이름과 성의 글자를 쪼개고(羽 = 날개, 關 = 빗장 + 줄), 영어로 옮기고(WING · ROD + WIRE), 글자를 섞어 이름을 짓는다 — 판타지의 **Gwin Dorwier**, 메카의 **AETHER-F**. 도감에서는 「이름의 비밀」 을 열어야 원래 인물이 드러난다.
 
 - 도감: [docs/CODEX.md](docs/CODEX.md)
+- 세계 편: [docs/WORLD.md](docs/WORLD.md)
 - 규칙: [docs/RULES.md](docs/RULES.md)
 - 인물 표: `data/characters.json`(`python3 tools/build.py` 가 짓는다)
 - 검사: `node tools/check.cjs`

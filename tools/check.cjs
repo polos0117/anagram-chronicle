@@ -34,7 +34,7 @@ const ini = {};
 for (const c of D.characters) { (ini[c.initials] = ini[c.initials] || []).push(c.source); if (!c.class) err.push(c.source + ' 클래스가 없다'); if (c.weapon && !D.weapons.some(w => w.key === c.weapon)) err.push(c.source + ' 무기 열쇠 ' + c.weapon + ' 가 무기 표에 없다'); }
 /* 인장은 겹쳐도 된다(사용자 2026-12-18 「인장은 그냥 겹쳐도 무시하게」) */
 for (const f of D.families) if (!f.motto || !f.motto_ko) err.push('가문 ' + f.hanzi + '(' + f.key + ') 모토가 없다');
-for (const [what, list] of [['세력', D.factions], ['무기', D.weapons]]) for (const x of list) {
+for (const [what, list] of [['세력', D.factions], ['무기', D.weapons], ['땅', D.regions.filter(r => !D.factions.some(f => f.name === r.name))]]) for (const x of list) {
   const at = what + ' ' + (x.hanzi || x.source);
   if (sort(x.name) !== sort(x.parts.join(''))) err.push(at + ' ' + x.name + ' ≠ ' + x.parts.join(' + '));
   if (shows(x.name, x.parts)) warn.push(at + ' ' + x.name + ' 에 조각 낱말이 그대로 보인다');
@@ -52,6 +52,14 @@ for (const f of D.factions) for (const p of f.parts) (by[p] = by[p] || []).push(
 for (const w of D.weapons) for (const p of w.parts) (by[p] = by[p] || []).push('무기 ' + w.source);
 for (const p in by) by[p] = [...new Set(by[p])];   /* 같은 성씨의 갈래는 조각을 나눠 쓴다 */
 for (const p in by) if (by[p].length > 2) warn.push('조각 ' + p + ' 를 ' + by[p].length + '곳이 쓴다(' + by[p].join(' · ') + ')');
+/* 세계 편 — 땅 · 종족 · 결 · 갈래 */
+for (const r of D.regions) { if (sort(r.name) !== sort(r.parts.join(''))) err.push('땅 ' + r.hanzi + ' ' + r.name + ' ≠ ' + r.parts.join(' + ')); if (!D.races.some(x => x.key === r.race)) err.push('땅 ' + r.hanzi + ' 종족 ' + r.race + ' 가 없다'); }
+for (const c of D.characters) {
+  if (!D.regions.some(r => r.key === c.home)) err.push(c.source + ' 본적 ' + c.home + ' 가 땅 표에 없다');
+  if (!D.roles.some(r => r.key === c.role)) err.push(c.source + ' 갈래 ' + c.role + ' 가 없다');
+  for (const p of c.parts) if (!D.part_element[p]) err.push(c.source + ' 조각 ' + p + ' 의 결이 없다(PART_ELEMENT)');
+  if (!c.elements.length) err.push(c.source + ' 결이 없다');
+}
 for (const w of warn) console.log('알림 ' + w);
 for (const e of err) console.log('오류 ' + e);
 console.log((err.length ? 'FAIL' : 'PASS') + ' 세력 ' + D.factions.length + ' · 무기 ' + D.weapons.length + ' · 가문 ' + D.families.length + ' · 인물 ' + D.characters.length + ' · 오류 ' + err.length + ' · 알림 ' + warn.length);

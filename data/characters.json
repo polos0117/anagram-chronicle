@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "note": "아나그램 크로니클 설정 표 — tools/build.py 가 짓는다(손으로 고치지 않는다). 규칙은 docs/RULES.md, 검사는 node tools/check.cjs",
  "factions": [
   {
@@ -14,7 +14,9 @@
    "name": "Meyrowe",
    "ko": "메이로웨",
    "title": "메이로웨 맹약 (The Covenant of Meyrowe)",
-   "note": "신의로 묶인 기사들의 맹약"
+   "note": "신의로 묶인 기사들의 맹약",
+   "fantasy": "맹세로 묶인 기사단과 떠돌이들이 세운 산속의 왕국",
+   "mecha": "민병과 망명 기술자들이 맺은 협약군"
   },
   {
    "key": "wei",
@@ -27,7 +29,9 @@
    "name": "Wintergo",
    "ko": "윈터고",
    "title": "윈터고 제국 (The Empire of Wintergo)",
-   "note": "규율과 지략으로 대륙을 하나로 묶으려는 제국"
+   "note": "규율과 지략으로 대륙을 하나로 묶으려는 제국",
+   "fantasy": "법과 군율로 중원을 다시 묶는 철의 제국",
+   "mecha": "중원의 공장 지대를 쥔 중공업 제국군"
   },
   {
    "key": "wu",
@@ -41,7 +45,9 @@
    "name": "Lycourd",
    "ko": "리쿠르드",
    "title": "리쿠르드 군도 (The Isles of Lycourd)",
-   "note": "해류와 불을 다루는 바다의 나라"
+   "note": "해류와 불을 다루는 바다의 나라",
+   "fantasy": "강과 바다의 길을 쥔 섬과 항구의 나라",
+   "mecha": "해운 가문들의 함대 연합"
   },
   {
    "key": "west",
@@ -55,7 +61,9 @@
    "name": "Costwole",
    "ko": "코스트월",
    "title": "코스트월 변경 (The Marches of Costwole)",
-   "note": "어느 나라에도 묶이지 않는 변경의 무리"
+   "note": "어느 나라에도 묶이지 않는 변경의 무리",
+   "fantasy": "말과 창으로 사는 변경의 무리",
+   "mecha": "변경의 기동 용병단"
   },
   {
    "key": "han",
@@ -69,7 +77,9 @@
    "name": "Valricery",
    "ko": "발리세리",
    "title": "발리세리 옛 황실 (The Old Court of Valricery)",
-   "note": "기울어 가는 옛 황실과 그 귀족들"
+   "note": "기울어 가는 옛 황실과 그 귀족들",
+   "fantasy": "이름만 남은 옛 황실과 대대로 벼슬한 가문들",
+   "mecha": "힘을 잃은 옛 연방 정부와 명문가"
   },
   {
    "key": "turban",
@@ -83,7 +93,388 @@
    "name": "Dalwynbole",
    "ko": "달윈볼",
    "title": "달윈볼 교단 (The Order of Dalwynbole)",
-   "note": "계시를 따라 일어선 교단"
+   "note": "계시를 따라 일어선 교단",
+   "fantasy": "하늘이 바뀐다는 계시를 따르는 교단",
+   "mecha": "계시 통신망으로 묶인 교단"
+  }
+ ],
+ "regions": [
+  {
+   "key": "you",
+   "hanzi": "幽州",
+   "split": "幽 = 그윽하다 · 외지다",
+   "rule": 2,
+   "parts": [
+    "REMOTE"
+   ],
+   "name": "Tomere",
+   "ko": "토메레",
+   "race": "beastkin",
+   "note": "북쪽 끝의 추운 초원과 숲"
+  },
+  {
+   "key": "ji",
+   "hanzi": "冀州",
+   "split": "冀 = 바라다",
+   "rule": 2,
+   "parts": [
+    "ASPIRE"
+   ],
+   "name": "Sapire",
+   "ko": "사피레",
+   "race": "beastkin",
+   "note": "넓은 북쪽 들판, 기도와 계시의 땅"
+  },
+  {
+   "key": "bing",
+   "hanzi": "幷州",
+   "split": "幷 = 아우르다",
+   "rule": 2,
+   "parts": [
+    "ALLIED"
+   ],
+   "name": "Dellia",
+   "ko": "델리아",
+   "race": "beastkin",
+   "note": "북쪽 변방의 말 달리는 고원"
+  },
+  {
+   "key": "liang",
+   "hanzi": "涼州",
+   "split": "西 + 涼(서늘하다)",
+   "rule": 2,
+   "parts": [
+    "WEST",
+    "COOL"
+   ],
+   "name": "Costwole",
+   "ko": "코스트월",
+   "race": "beastkin",
+   "note": "서쪽 황야 — 세력 코스트월 변경의 본거지"
+  },
+  {
+   "key": "sili",
+   "hanzi": "司隸",
+   "split": "司隸 = 맡아 살피는 벼슬",
+   "rule": 2,
+   "parts": [
+    "STEWARD"
+   ],
+   "name": "Wardest",
+   "ko": "워데스트",
+   "race": "human",
+   "note": "옛 황실의 도읍을 둘러싼 한가운데 땅"
+  },
+  {
+   "key": "yu",
+   "hanzi": "豫州",
+   "split": "豫 = 큰 코끼리(본뜻)",
+   "rule": 2,
+   "parts": [
+    "ELEPHANT"
+   ],
+   "name": "Phalente",
+   "ko": "팔렌테",
+   "race": "human",
+   "note": "사람이 가장 많이 사는 너른 들"
+  },
+  {
+   "key": "yan",
+   "hanzi": "兗州",
+   "split": "兗 = 바르고 미덥다",
+   "rule": 2,
+   "parts": [
+    "HONEST"
+   ],
+   "name": "Thenos",
+   "ko": "테노스",
+   "race": "human",
+   "note": "강과 나루가 얽힌 들판"
+  },
+  {
+   "key": "xu",
+   "hanzi": "徐州",
+   "split": "徐 = 천천히 · 부드럽다",
+   "rule": 2,
+   "parts": [
+    "GENTLE"
+   ],
+   "name": "Elgent",
+   "ko": "엘젠트",
+   "race": "elf",
+   "note": "동쪽 바닷가의 오래된 숲"
+  },
+  {
+   "key": "qing",
+   "hanzi": "靑州",
+   "split": "靑 = 生 + 丹",
+   "rule": 1,
+   "parts": [
+    "LIFE",
+    "RED"
+   ],
+   "name": "Feldrie",
+   "ko": "펠드리",
+   "race": "elf",
+   "note": "동쪽 반도의 푸른 곶"
+  },
+  {
+   "key": "jing",
+   "hanzi": "荊州",
+   "split": "荊 = 가시나무",
+   "rule": 2,
+   "parts": [
+    "BRIAR"
+   ],
+   "name": "Arbir",
+   "ko": "아르비르",
+   "race": "sylvan",
+   "note": "강과 호수 사이의 가시나무 숲"
+  },
+  {
+   "key": "yang",
+   "hanzi": "揚州",
+   "split": "揚 = 들어 올리다",
+   "rule": 2,
+   "parts": [
+    "RAISE"
+   ],
+   "name": "Reisa",
+   "ko": "레이사",
+   "race": "merfolk",
+   "note": "큰 강 어귀와 섬들 — 세력 리쿠르드 군도의 본거지"
+  },
+  {
+   "key": "yi",
+   "hanzi": "益州",
+   "split": "益 = 넉넉하다 · 넘치다",
+   "rule": 2,
+   "parts": [
+    "PLENTY"
+   ],
+   "name": "Plynte",
+   "ko": "플린테",
+   "race": "drakin",
+   "note": "구름 위 산맥에 둘러싸인 분지"
+  }
+ ],
+ "races": [
+  {
+   "key": "human",
+   "ko": "인간",
+   "fantasy": "표지 없음 — 수가 가장 많고 제도와 기록에 밝다",
+   "mecha": "비강화 — 표준 조종 규격"
+  },
+  {
+   "key": "beastkin",
+   "ko": "수인",
+   "fantasy": "짐승 귀와 꼬리(늑대 · 말 · 사자 갈래) — 초원과 황야의 기마 일족",
+   "mecha": "야수형 강화 — 반사 신경과 균형 감각"
+  },
+  {
+   "key": "elf",
+   "ko": "엘프",
+   "fantasy": "길고 뾰족한 귀 — 오래 살고 별과 글에 밝다",
+   "mecha": "장수형 신경 강화 — 긴 동조 시간"
+  },
+  {
+   "key": "sylvan",
+   "ko": "가시 일족",
+   "fantasy": "머리에 돋는 잎과 꽃, 살갗의 나뭇결 무늬 — 숲과 호수의 사람",
+   "mecha": "생체 재생 강화"
+  },
+  {
+   "key": "merfolk",
+   "ko": "해인",
+   "fantasy": "지느러미 귀와 목 · 팔의 옅은 비늘 — 물과 배의 사람",
+   "mecha": "수중 · 고압 적응"
+  },
+  {
+   "key": "drakin",
+   "ko": "용인",
+   "fantasy": "작은 뿔과 눈가 · 손등의 비늘 — 산과 불의 사람",
+   "mecha": "내열 · 고중력 적응"
+  }
+ ],
+ "elements": [
+  {
+   "key": "fire",
+   "ko": "불빛",
+   "fantasy": "불과 빛, 새벽",
+   "mecha": "열 · 광학 병기"
+  },
+  {
+   "key": "water",
+   "ko": "물",
+   "fantasy": "비와 물길",
+   "mecha": "유체 제어 · 냉각"
+  },
+  {
+   "key": "wind",
+   "ko": "바람",
+   "fantasy": "날개와 질주",
+   "mecha": "비행 · 추진"
+  },
+  {
+   "key": "earth",
+   "ko": "땅",
+   "fantasy": "길과 지붕, 가득 채움",
+   "mecha": "장갑 · 지형 제어"
+  },
+  {
+   "key": "wood",
+   "ko": "나무",
+   "fantasy": "풀과 가시",
+   "mecha": "생체 · 재생"
+  },
+  {
+   "key": "metal",
+   "ko": "쇠",
+   "fantasy": "날과 보석",
+   "mecha": "합금 · 실체탄"
+  },
+  {
+   "key": "voice",
+   "ko": "소리",
+   "fantasy": "말과 부름, 명령",
+   "mecha": "음파 · 통신 · 전자전"
+  },
+  {
+   "key": "mind",
+   "ko": "마음",
+   "fantasy": "넋과 뜻",
+   "mecha": "신경 링크 · 인공 지능"
+  },
+  {
+   "key": "beast",
+   "ko": "짐승",
+   "fantasy": "뿔과 가죽, 비늘",
+   "mecha": "야수형 프레임"
+  },
+  {
+   "key": "thread",
+   "ko": "인연",
+   "fantasy": "실과 손, 사람과 사람",
+   "mecha": "와이어 · 편대 링크"
+  },
+  {
+   "key": "shadow",
+   "ko": "그림자",
+   "fantasy": "어둠과 징조, 가림",
+   "mecha": "은폐 · 교란"
+  }
+ ],
+ "part_element": {
+  "SHINE": "fire",
+  "FIRE": "fire",
+  "SUN": "fire",
+  "RAY": "fire",
+  "DAWN": "fire",
+  "RAIN": "water",
+  "WING": "wind",
+  "FLY": "wind",
+  "SOAR": "wind",
+  "BIRD": "wind",
+  "RUN": "wind",
+  "MID": "earth",
+  "ROAD": "earth",
+  "HALT": "earth",
+  "ROOF": "earth",
+  "FULL": "earth",
+  "READY": "earth",
+  "CANE": "wood",
+  "BARB": "wood",
+  "HERB": "wood",
+  "GEM": "metal",
+  "EDGE": "metal",
+  "SAY": "voice",
+  "CALL": "voice",
+  "CRY": "voice",
+  "HAIL": "voice",
+  "NOD": "voice",
+  "ADMIRE": "voice",
+  "MANDATE": "voice",
+  "HEART": "mind",
+  "MIND": "mind",
+  "SOUL": "mind",
+  "SOLE": "mind",
+  "FEAST": "mind",
+  "ALL": "mind",
+  "ONE": "mind",
+  "WORM": "beast",
+  "ADDER": "beast",
+  "HORN": "beast",
+  "HIDE": "beast",
+  "TAN": "beast",
+  "TIE": "thread",
+  "CORD": "thread",
+  "CLOTH": "thread",
+  "LINES": "thread",
+  "MAN": "thread",
+  "PAIR": "thread",
+  "HEIR": "thread",
+  "HAND": "thread",
+  "ARM": "thread",
+  "DARK": "shadow",
+  "OMEN": "shadow",
+  "VEIL": "shadow",
+  "ALONE": "shadow",
+  "OR": "shadow"
+ },
+ "roles": [
+  {
+   "key": "guardian",
+   "ko": "수호",
+   "mecha": "방패기",
+   "note": "앞에서 막고 지킨다"
+  },
+  {
+   "key": "vanguard",
+   "ko": "선봉",
+   "mecha": "강습기",
+   "note": "가장 먼저 부딪친다"
+  },
+  {
+   "key": "lancer",
+   "ko": "기창",
+   "mecha": "기동기",
+   "note": "빠르게 돌아 들어가 꿰뚫는다"
+  },
+  {
+   "key": "marksman",
+   "ko": "사수",
+   "mecha": "저격기",
+   "note": "멀리서 한 발로 끝낸다"
+  },
+  {
+   "key": "strategist",
+   "ko": "책사",
+   "mecha": "지휘 · 전자전기",
+   "note": "판을 읽고 판을 짠다"
+  },
+  {
+   "key": "sovereign",
+   "ko": "군주",
+   "mecha": "기함",
+   "note": "이끌고 북돋운다"
+  },
+  {
+   "key": "mystic",
+   "ko": "술사",
+   "mecha": "특수 간섭기",
+   "note": "홀리고 뒤흔든다"
+  },
+  {
+   "key": "healer",
+   "ko": "치유",
+   "mecha": "의무 · 정비기",
+   "note": "고치고 살린다"
+  },
+  {
+   "key": "steward",
+   "ko": "재상",
+   "mecha": "보급 · 관제기",
+   "note": "나라 살림을 맡는다"
   }
  ],
  "families": [
@@ -693,6 +1084,14 @@
    "initials": "L.A.",
    "class": "맹약의 수호자 · 쌍검 성기사",
    "weapon": "mersaide",
+   "home": "you",
+   "home_record": "탁군 탁현",
+   "race": "beastkin",
+   "role": "guardian",
+   "elements": [
+    "earth",
+    "mind"
+   ],
    "mecha": "DELLARY-A",
    "mecha_ko": "델라리 A",
    "mecha_parts": [
@@ -718,6 +1117,13 @@
    "initials": "G.D.",
    "class": "성기사단장 · 대도의 수호자",
    "weapon": "karmodeon",
+   "home": "sili",
+   "home_record": "하동군 해현",
+   "race": "human",
+   "role": "vanguard",
+   "elements": [
+    "wind"
+   ],
    "mecha": "AETHER-F",
    "mecha_ko": "에테르 F",
    "mecha_parts": [
@@ -743,6 +1149,13 @@
    "initials": "F.G.",
    "class": "폭풍의 선봉 · 광전사",
    "weapon": "radelcande",
+   "home": "you",
+   "home_record": "탁군",
+   "race": "beastkin",
+   "role": "vanguard",
+   "elements": [
+    "wind"
+   ],
    "mecha": "SOLFAR-Y",
    "mecha_ko": "솔파르 Y",
    "mecha_parts": [
@@ -768,6 +1181,13 @@
    "initials": "S.A.",
    "class": "천체 대마법사 · 예언자",
    "weapon": "fenwaith",
+   "home": "xu",
+   "home_record": "낭야군 양도현",
+   "race": "elf",
+   "role": "strategist",
+   "elements": [
+    "fire"
+   ],
    "mecha": "RIANDA-T",
    "mecha_ko": "리안다 T",
    "mecha_parts": [
@@ -793,6 +1213,14 @@
    "initials": "A.L.",
    "class": "은빛 용기사 · 창술사",
    "weapon": "morrhin",
+   "home": "ji",
+   "home_record": "상산군 진정현",
+   "race": "beastkin",
+   "role": "lancer",
+   "elements": [
+    "water",
+    "voice"
+   ],
    "mecha": "RAYSIA-N",
    "mecha_ko": "레이시아 N",
    "mecha_parts": [
@@ -819,6 +1247,14 @@
    "initials": "C.T.",
    "class": "초원의 기병대장 · 창기사",
    "weapon": null,
+   "home": "sili",
+   "home_record": "우부풍 무릉현(양주에서 자랐다)",
+   "race": "human",
+   "role": "lancer",
+   "elements": [
+    "wind",
+    "voice"
+   ],
    "mecha": "LUNAR-CL",
    "mecha_ko": "루나 CL",
    "mecha_parts": [
@@ -845,6 +1281,14 @@
    "initials": "M.E.",
    "class": "호박빛 신궁 · 노장 명사수",
    "weapon": null,
+   "home": "jing",
+   "home_record": "남양군",
+   "race": "sylvan",
+   "role": "marksman",
+   "elements": [
+    "earth",
+    "mind"
+   ],
    "mecha": "ALLOY-TY",
    "mecha_ko": "얼로이 TY",
    "mecha_parts": [
@@ -870,6 +1314,14 @@
    "initials": "T.W.",
    "class": "계승자 · 창술 마법사",
    "weapon": null,
+   "home": "liang",
+   "home_record": "천수군 기현",
+   "race": "beastkin",
+   "role": "lancer",
+   "elements": [
+    "thread",
+    "wind"
+   ],
    "mecha": "TRIBE-ID",
    "mecha_ko": "트라이브 ID",
    "mecha_parts": [
@@ -896,6 +1348,14 @@
    "initials": "L.W.",
    "class": "봉황의 책사 · 사슬 주술사",
    "weapon": null,
+   "home": "jing",
+   "home_record": "양양군",
+   "race": "sylvan",
+   "role": "strategist",
+   "elements": [
+    "thread",
+    "earth"
+   ],
    "mecha": "FLUITE-L",
    "mecha_ko": "플루이트 L",
    "mecha_parts": [
@@ -922,6 +1382,14 @@
    "initials": "T.W.",
    "class": "율법 마도사 · 냉혹한 책사",
    "weapon": null,
+   "home": "sili",
+   "home_record": "우부풍 미현",
+   "race": "human",
+   "role": "strategist",
+   "elements": [
+    "mind",
+    "earth"
+   ],
    "mecha": "LETHAN-O",
    "mecha_ko": "레탄 O",
    "mecha_parts": [
@@ -948,6 +1416,14 @@
    "initials": "D.D.",
    "class": "제국의 여제 · 암흑 성기사",
    "weapon": "kelsyan",
+   "home": "yu",
+   "home_record": "패국 초현",
+   "race": "human",
+   "role": "sovereign",
+   "elements": [
+    "thread",
+    "voice"
+   ],
    "mecha": "HYDRAN-C",
    "mecha_ko": "하이드란 C",
    "mecha_parts": [
@@ -974,6 +1450,13 @@
    "initials": "M.A.",
    "class": "그림자 재상 · 암흑 주술사",
    "weapon": null,
+   "home": "sili",
+   "home_record": "하내군 온현",
+   "race": "human",
+   "role": "strategist",
+   "elements": [
+    "mind"
+   ],
    "mecha": "MELODIN-S",
    "mecha_ko": "멜로딘 S",
    "mecha_parts": [
@@ -1000,6 +1483,13 @@
    "initials": "F.M.",
    "class": "외눈의 군단장 · 심연 기사",
    "weapon": null,
+   "home": "yu",
+   "home_record": "패국 초현",
+   "race": "human",
+   "role": "vanguard",
+   "elements": [
+    "mind"
+   ],
    "mecha": "ASTREN-E",
    "mecha_ko": "아스트렌 E",
    "mecha_parts": [
@@ -1025,6 +1515,14 @@
    "initials": "F.B.",
    "class": "돌격 기병대장 · 쌍월 기사",
    "weapon": null,
+   "home": "bing",
+   "home_record": "안문군 마읍현",
+   "race": "beastkin",
+   "role": "lancer",
+   "elements": [
+    "earth",
+    "fire"
+   ],
    "mecha": "FEDORIA-R",
    "mecha_ko": "페도리아 R",
    "mecha_parts": [
@@ -1051,6 +1549,14 @@
    "initials": "S.B.",
    "class": "제국의 설계자 · 왕좌의 조언자",
    "weapon": null,
+   "home": "yu",
+   "home_record": "영천군 영음현",
+   "race": "human",
+   "role": "strategist",
+   "elements": [
+    "shadow",
+    "thread"
+   ],
    "mecha": "NEROLI-S",
    "mecha_ko": "네롤리 S",
    "mecha_parts": [
@@ -1076,6 +1582,13 @@
    "initials": "M.S.",
    "class": "요절한 천재 · 점성 책사",
    "weapon": null,
+   "home": "yu",
+   "home_record": "영천군 양책현",
+   "race": "human",
+   "role": "strategist",
+   "elements": [
+    "voice"
+   ],
    "mecha": "DREAM-I",
    "mecha_ko": "드림 I",
    "mecha_parts": [
@@ -1101,6 +1614,14 @@
    "initials": "C.W.",
    "class": "여제의 호위 · 괴력 투사",
    "weapon": null,
+   "home": "yu",
+   "home_record": "패국 초현",
+   "race": "human",
+   "role": "guardian",
+   "elements": [
+    "thread",
+    "mind"
+   ],
    "mecha": "OBERON-E",
    "mecha_ko": "오베론 E",
    "mecha_parts": [
@@ -1127,6 +1648,13 @@
    "initials": "T.M.",
    "class": "쌍극의 호위 · 문지기",
    "weapon": "ardoulin",
+   "home": "yan",
+   "home_record": "진류군 기오현",
+   "race": "human",
+   "role": "guardian",
+   "elements": [
+    "beast"
+   ],
    "mecha": "THALER-E",
    "mecha_ko": "탈러 E",
    "mecha_parts": [
@@ -1152,6 +1680,13 @@
    "initials": "P.D.",
    "class": "철벽의 방패 기사",
    "weapon": null,
+   "home": "yu",
+   "home_record": "패국 초현",
+   "race": "human",
+   "role": "guardian",
+   "elements": [
+    "thread"
+   ],
    "mecha": "AIRMAN-P",
    "mecha_ko": "에어맨 P",
    "mecha_parts": [
@@ -1178,6 +1713,13 @@
    "initials": "R.E.",
    "class": "도끼 기사 · 규율의 장수",
    "weapon": null,
+   "home": "sili",
+   "home_record": "하동군 양현",
+   "race": "human",
+   "role": "vanguard",
+   "elements": [
+    "fire"
+   ],
    "mecha": "LUSTHIN-G",
    "mecha_ko": "러스틴 G",
    "mecha_parts": [
@@ -1203,6 +1745,13 @@
    "initials": "T.S.",
    "class": "군도의 여제 · 폭풍술사",
    "weapon": null,
+   "home": "yang",
+   "home_record": "오군 부춘현",
+   "race": "merfolk",
+   "role": "sovereign",
+   "elements": [
+    "voice"
+   ],
    "mecha": "TANDEM-A",
    "mecha_ko": "탠덤 A",
    "mecha_parts": [
@@ -1228,6 +1777,13 @@
    "initials": "B.S.",
    "class": "작은 패왕 · 돌격 창기사",
    "weapon": null,
+   "home": "yang",
+   "home_record": "오군 부춘현",
+   "race": "merfolk",
+   "role": "vanguard",
+   "elements": [
+    "wood"
+   ],
    "mecha": "ANCHOR-TEN",
    "mecha_ko": "앵커 TEN",
    "mecha_parts": [
@@ -1254,6 +1810,14 @@
    "initials": "M.R.",
    "class": "화염 마도사 · 전장의 선율사",
    "weapon": null,
+   "home": "yang",
+   "home_record": "여강군 서현",
+   "race": "merfolk",
+   "role": "strategist",
+   "elements": [
+    "metal",
+    "voice"
+   ],
    "mecha": "MAGNET-ESS",
    "mecha_ko": "마그넷 ESS",
    "mecha_parts": [
@@ -1280,6 +1844,14 @@
    "initials": "R.S.",
    "class": "숲불꽃 마도사 · 젊은 지략가",
    "weapon": null,
+   "home": "yang",
+   "home_record": "오군 오현",
+   "race": "merfolk",
+   "role": "strategist",
+   "elements": [
+    "earth",
+    "thread"
+   ],
    "mecha": "HAYWIR-E",
    "mecha_ko": "헤이와이어 E",
    "mecha_parts": [
@@ -1306,6 +1878,14 @@
    "initials": "B.W.",
    "class": "학구의 장수 · 기습 전술가",
    "weapon": null,
+   "home": "yu",
+   "home_record": "여남군 부피현",
+   "race": "human",
+   "role": "strategist",
+   "elements": [
+    "wood",
+    "shadow"
+   ],
    "mecha": "DELIVER-E",
    "mecha_ko": "딜리버 E",
    "mecha_parts": [
@@ -1332,6 +1912,14 @@
    "initials": "D.T.",
    "class": "방울의 해적 · 기습 암살자",
    "weapon": "lourgeld",
+   "home": "yi",
+   "home_record": "파군 임강현",
+   "race": "drakin",
+   "role": "vanguard",
+   "elements": [
+    "earth",
+    "mind"
+   ],
    "mecha": "DOMINO-FR",
    "mecha_ko": "도미노 FR",
    "mecha_parts": [
@@ -1358,6 +1946,14 @@
    "initials": "K.V.",
    "class": "쌍극의 궁기사 · 약속의 수호자",
    "weapon": null,
+   "home": "qing",
+   "home_record": "동래군 황현",
+   "race": "elf",
+   "role": "marksman",
+   "elements": [
+    "shadow",
+    "mind"
+   ],
    "mecha": "SKALDOR-U",
    "mecha_ko": "스칼도르 U",
    "mecha_parts": [
@@ -1384,6 +1980,14 @@
    "initials": "S.C.",
    "class": "군도의 원로 · 내정 대신",
    "weapon": null,
+   "home": "xu",
+   "home_record": "팽성국",
+   "race": "elf",
+   "role": "steward",
+   "elements": [
+    "fire",
+    "voice"
+   ],
    "mecha": "INHAUL-S",
    "mecha_ko": "인홀 S",
    "mecha_parts": [
@@ -1410,6 +2014,13 @@
    "initials": "M.L.",
    "class": "신살의 광전사 · 전쟁군주",
    "weapon": "wyrdask",
+   "home": "bing",
+   "home_record": "오원군 구원현",
+   "race": "beastkin",
+   "role": "vanguard",
+   "elements": [
+    "thread"
+   ],
    "mecha": "TORCHAL-M",
    "mecha_ko": "토르칼 M",
    "mecha_parts": [
@@ -1436,6 +2047,14 @@
    "initials": "D.E.",
    "class": "폭압의 마왕 · 요새의 군주",
    "weapon": null,
+   "home": "liang",
+   "home_record": "농서군 임조현",
+   "race": "beastkin",
+   "role": "sovereign",
+   "elements": [
+    "shadow",
+    "fire"
+   ],
    "mecha": "NOMAD-WEN",
    "mecha_ko": "노매드 WEN",
    "mecha_parts": [
@@ -1462,6 +2081,14 @@
    "initials": "C.B.",
    "class": "황금 관의 대귀족",
    "weapon": null,
+   "home": "yu",
+   "home_record": "여남군 여양현",
+   "race": "human",
+   "role": "sovereign",
+   "elements": [
+    "thread",
+    "voice"
+   ],
    "mecha": "ORCHID-AL",
    "mecha_ko": "오키드 AL",
    "mecha_parts": [
@@ -1488,6 +2115,14 @@
    "initials": "L.T.",
    "class": "환영의 무희 · 황혼의 암살자",
    "weapon": null,
+   "home": "bing",
+   "home_record": "기록에 없음(전승은 병주)",
+   "race": "beastkin",
+   "role": "mystic",
+   "elements": [
+    "beast",
+    "shadow"
+   ],
    "mecha": "MELROW-ON",
    "mecha_ko": "멜로우 ON",
    "mecha_parts": [
@@ -1514,6 +2149,14 @@
    "initials": "G.C.",
    "class": "계시의 대현자 · 뇌전 주술사",
    "weapon": "malgarect",
+   "home": "ji",
+   "home_record": "거록군",
+   "race": "beastkin",
+   "role": "mystic",
+   "elements": [
+    "beast",
+    "metal"
+   ],
    "mecha": "ANGEL-S",
    "mecha_ko": "에인절 S",
    "mecha_parts": [
@@ -1539,6 +2182,14 @@
    "initials": "M.W.",
    "class": "떠돌이 신의 · 치유 연금술사",
    "weapon": "kelbusca",
+   "home": "yu",
+   "home_record": "패국 초현",
+   "race": "human",
+   "role": "healer",
+   "elements": [
+    "thread",
+    "beast"
+   ],
    "mecha": "ANADEM-DR",
    "mecha_ko": "아나뎀 DR",
    "mecha_parts": [
