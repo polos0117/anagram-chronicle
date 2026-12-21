@@ -9,7 +9,7 @@ function build(id, world = 'fantasy', cut = 'main') {
   if (!X) throw new Error(id + ' ' + world + ' 외형 설계가 없다');
   const L = X.en, c = cut === 'main' ? null : (X.cuts || {})[cut];
   if (cut !== 'main' && !c) throw new Error(id + ' ' + world + ' ' + cut + ' 컷의 장면 글이 없다(looks.json fantasy.cuts)');
-  const head = `A full-body character image, vertical 2:3 (1024×1536): an original high-fantasy heroine, an adult woman — ${X.who}.`
+  const head = `A full-body character image, vertical 2:3 (1024×1536): an original high-fantasy heroine, an adult woman — ${X.who}.${ST.lead ? ' ' + ST.lead : ''}`
     + (c ? '\nThe attached image shows this same woman. Keep her exactly: the same face, hair, ears and other marks of her people, the same costume, colours and signature gear. Only the scene, pose, light and expression below are new.' : '');
   return `${head}
 
@@ -22,7 +22,7 @@ Face — her own: ${L.person}.
 Hair: ${L.hair}.
 Her people: ${L.race_mark}; her face is fully human.
 Expression: ${c ? c.expression : L.expression}.
-Anatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.
+Anatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers${ST.anatomy ? '; ' + ST.anatomy : ''}.
 
 3. COSTUME AND EQUIPMENT — HIGH FANTASY
 Costume: ${L.costume}.
@@ -34,8 +34,8 @@ Exposure (bold): ${L.exposure}
 4. SCENE
 Scene: ${c ? c.scene : L.scene}.
 Pose: ${c ? c.pose : L.pose}.
-${c ? 'Light: ' + c.light + '; a clear rim of light along her hair, shoulders and armour.' : ST.light}
-Composition: her whole figure from the top of her head, ears or headpiece to both feet inside the frame with clear margins, about ${c ? 'two-thirds' : 'four-fifths'} of the image height; camera at chest height with natural portrait perspective.
+Light: ${c ? c.light : L.light}; a clear rim of light along her hair, shoulders and armour.
+Composition: her whole figure from the top of her head, ears or headpiece to both feet inside the frame with clear margins, about ${c ? 'two-thirds' : 'four-fifths'} of the image height, the figure sharp and the background softer; camera slightly below chest height with natural perspective.
 
 5. CONSTRAINTS
 ${c ? ST.constraints.fantasy.replace('One figure only — no second character or creature.', 'One main figure only — any other people are small, distant background figures without detail; no creature.') : ST.constraints.fantasy}

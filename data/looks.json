@@ -1,6 +1,6 @@
 {
- "version": 2,
- "note": "외형 설계 — 그림에 쓰는 글(en)과 사람이 읽는 요약(ko). 2026-12-21 화풍 시험용 네 명의 판타지 대표부터(사용자 「외형 설계 써줘」). 두 세계의 외형은 다른 사람으로 쓴다(docs/RULES.md 7절). 설정에서 끌어오는 것: 종족 표지(races) · 결의 색과 무늬(elements) · 세력 색 · 무기(weapons) · 클래스. 모두 성인 여성, 얼굴은 사람. 노출은 다른 공방처럼 과감하게(사용자 2026-12-21 「노출은 다른 공방처럼 과감하게 하고」) — exposure 칸: 옷이 설계로 살을 드러내되 은밀한 부위는 가린다. 2026-12-21 서른네 명 판타지 대표 모두 — who(지시문 첫 줄의 구절) · beast(수인 열 명의 짐승). 능력 · 궁극기 컷의 장면 글은 인물마다 fantasy.cuts(ability · ultimate — scene · pose · light · expression)에 — 대표 그림을 참고 그림으로 넣어 같은 사람으로 그린다. 유비부터(2026-12-21).",
+ "version": 3,
+ "note": "외형 설계 — 그림에 쓰는 글(en)과 사람이 읽는 요약(ko). 2026-12-21 화풍 시험용 네 명의 판타지 대표부터(사용자 「외형 설계 써줘」). 두 세계의 외형은 다른 사람으로 쓴다(docs/RULES.md 7절). 설정에서 끌어오는 것: 종족 표지(races) · 결의 색과 무늬(elements) · 세력 색 · 무기(weapons) · 클래스. 모두 성인 여성, 얼굴은 사람. 노출은 다른 공방처럼 과감하게(사용자 2026-12-21 「노출은 다른 공방처럼 과감하게 하고」) — exposure 칸: 옷이 설계로 살을 드러내되 은밀한 부위는 가린다. 2026-12-21 서른네 명 판타지 대표 모두 — who(지시문 첫 줄의 구절) · beast(수인 열 명의 짐승). 능력 · 궁극기 컷의 장면 글은 인물마다 fantasy.cuts(ability · ultimate — scene · pose · light · expression)에 — 대표 그림을 참고 그림으로 넣어 같은 사람으로 그린다. 유비부터(2026-12-21). 2026-12-21 유비 2판 — 게임 캐릭터처럼 예쁘고 화려하게(더 또렷한 미인 얼굴 · 층 많은 의상 · 빛나는 무기 · 움직이는 자세 · 결의 빛 입자). 나머지 서른셋도 이 결로 다시 쓴다.",
  "faction_colours": {
   "shu": "비취 초록 · 금",
   "wei": "남청 · 은",
@@ -13,31 +13,31 @@
   "layadrel": {
    "fantasy": {
     "ko": {
-     "한 줄": "큰 늑대 귀의 수인 수호기사 — 초록 덧옷과 쇠미늘, 암수 쌍검을 든 북쪽 숲의 맹약 기사",
-     "얼굴": "둥글고 부드러운 얼굴, 처진 듯 다정한 눈매, 도톰한 입술의 편안한 미소",
-     "머리": "허리까지 오는 따뜻한 밤색 머리, 한쪽 어깨로 넘긴 느슨한 굵은 땋은 머리, 금 고리 하나",
-     "몸": "보통 키, 부드러운 곡선, 무릎께까지 닿을 듯 긴 팔(원본의 긴 팔)",
-     "종족": "수인(늑대 갈래) — 머리 위 유난히 큰 회갈색 늑대 귀(원본의 큰 귀), 숱 많은 늑대 꼬리",
-     "옷": "금실 자수 가득한 비취 초록 덧옷(앞판에 큰 나무, 단마다 달리는 늑대 매듭 무늬) 아래 은빛 쇠미늘, 참나무 잎 덩굴과 금 세공을 새긴 겹 어깨 갑, 에메랄드 박은 목 갑, 금 상감 팔 갑, 무릎 갑 달린 가죽 장화, 늑대 머리 버클의 보석 칼띠와 금칠 칼집 둘, 한쪽 어깨에 금 브로케이드 안감의 짧은 크림색 반 망토, 허리의 금 사슬과 초록 술",
-     "색": "비취 초록 · 따뜻한 금 · 크림색, 눈은 부드러운 개암빛",
-     "무기": "Mersaide — 한 쌍의 곧은 장검(암수 쌍검), 손잡이에 금 · 은 보석",
-     "자세": "한 손은 검을 낮게 쥐고 다른 손은 다른 검을 손잡이 쪽으로 내밀어 건네는 몸짓, 따뜻하게 웃음",
-     "장면": "북쪽 숲가의 꽃 핀 과수원, 뒤로 허물어진 로마네스크 돌 예배당",
-     "빛": "부드러운 봄 아침빛, 칼날과 보석에 반짝이는 빛",
-     "노출": "옆이 트인 덧옷 사이 맨 옆구리와 허리, 깊은 목선, 맨 위팔, 덧옷 자락의 높은 앞트임으로 드러난 허벅지"
+     "한 줄": "큰 늑대 귀의 수인 수호기사 — 금 생명나무를 새긴 초록 가슴 갑과 늑대 머리 어깨 갑, 빛나는 쌍검을 든 북쪽 숲의 맹약 기사",
+     "얼굴": "또렷한 하트형 얼굴, 크고 맑은 개암빛 눈과 긴 속눈썹, 장밋빛 입술의 따뜻하고 당당한 미소(20대 중반)",
+     "머리": "허리까지 오는 풍성한 밤색 물결 머리(꿀빛 하이라이트), 금 고리와 작은 에메랄드를 꿴 굵은 옆 땋은 머리, 이마에 에메랄드가 달린 금 월계관",
+     "몸": "가는 허리의 모래시계 몸, 긴 다리",
+     "종족": "수인(늑대 갈래) — 금 귀걸이와 사슬을 단 큰 회갈색 늑대 귀, 끝이 크림색인 풍성한 꼬리",
+     "옷": "금 생명나무 상감의 비취 초록 가슴 갑, 보석 목 갑, 에메랄드 눈의 늑대 머리 모양 큰 왼쪽 어깨 갑, 비치는 초록 비단 소매, 금 사슬 · 메달 · 술이 달린 보석 허리띠, 금실 자수의 갈라진 긴 치맛자락, 에메랄드 무릎 갑의 긴 장화, 털 깃 달린 크림색 · 금 망토",
+     "색": "비취 초록 · 밝은 금 · 크림색, 에메랄드 덧색",
+     "무기": "Mersaide — 금칠 손잡이의 가는 장검 한 쌍, 한 자루는 금빛 룬 · 다른 한 자루는 은빛 룬이 빛난다",
+     "자세": "걸어 나오며 몸을 트는 순간 — 한 검은 크게 휘두르고 다른 검은 어깨 옆에, 머리 · 망토 · 꼬리가 날림",
+     "장면": "북쪽 숲가의 꽃 핀 과수원, 뒤로 흐릿한 로마네스크 돌 예배당, 꽃잎과 금빛 입자 · 얇은 쇠비늘이 떠다님",
+     "빛": "밝은 봄빛과 강한 림 라이트, 룬과 금 상감의 옅은 마법 빛",
+     "노출": "깊게 파인 가슴 갑, 어깨 갑 아래 맨 어깨, 가슴 갑과 허리띠 사이 맨 허리, 갈라진 치맛자락 사이 허벅지"
     },
     "en": {
-     "person": "an adult woman around thirty with a soft rounded face, gentle slightly downturned hazel eyes, full lips in an easy, welcoming smile and an open, kindly look; medium height with soft curves and unusually long arms that reach nearly to her knees",
-     "hair": "waist-length warm chestnut-brown hair in a loose, thick braid swept over one shoulder, a single small gold ring threaded near its end",
-     "race_mark": "a pair of unusually large grey-brown wolf ears on top of her head and a full, bushy wolf tail",
-     "costume": "a jade-green tabard richly embroidered in gold thread — a tall tree on the front panel and a knotwork border of running wolves along every hem — worn over bright silver mail with gilded edge links; ornate parade half-plate: layered pauldrons chased with oak-leaf scrollwork and gold filigree, a gorget set with an emerald cabochon, engraved vambraces with gold inlay, armoured knee-cops on tall tooled-leather boots, a jewelled sword-belt with a wolf's-head buckle carrying two matching gilded scabbards, a short cream half-cape lined with gold brocade falling from one shoulder on a jewelled chain, fine gold chains and green silk tassels at the waist; a Western knight-commander's richly decorated dress armour",
-     "colours": "jade green, warm gold and cream, with soft hazel eyes and chestnut hair",
-     "weapon": "a matched pair of straight longswords, one hilt set with a gold stone and the other with a silver one",
-     "pose": "holding one sword low at her side and offering the other out hilt-first with an open hand, as if giving it to a trusted friend, smiling warmly",
-     "scene": "a blossoming orchard at the edge of a northern forest, the ruins of a small Romanesque stone chapel behind her",
-     "light": "soft spring morning light, bright glints along the blades and the gemmed hilts",
-     "expression": "warm, kind and quietly steadfast",
-     "exposure": "her knight's dress opens to show skin — the tabard is cut away at the sides over a short sleeveless mail shirt, baring her waist and the sides of her ribs, a deep open neckline with natural cleavage, bare upper arms between pauldron and vambrace, and a high front slit in the tabard's skirt showing her thighs above tall boots; the armour pieces stay on. Intimate areas covered; no corset."
+     "person": "an adult woman in her mid-twenties with a strikingly beautiful heart-shaped face, large luminous hazel eyes with long lashes and softly winged liner, gently arched brows, a small straight nose and full rose-tinted lips in a warm, confident smile; slender with an hourglass figure — a full bust, a narrow waist and long legs",
+     "hair": "voluminous waist-length chestnut-brown hair with soft honey highlights, worn in loose glossy waves with one thick side braid threaded with gold rings and tiny emeralds, long face-framing locks; a delicate gold laurel circlet with an emerald drop on her brow",
+     "race_mark": "a pair of large grey-brown wolf ears on top of her head, each with a gold ear cuff and a fine hanging chain, and a full, fluffy wolf tail with a cream tip and a gold ring near its base",
+     "costume": "a fitted bodice-cuirass of jade-green enamelled plate with a glowing gold tree-of-life inlay, a high jewelled gorget, an oversized left pauldron sculpted as a wolf's head with emerald eyes and a smaller layered right pauldron, long detached sleeves of translucent green silk gathered into gold cuffs, a jewelled hip belt hung with gold chains, medallions and green tassels, long split panels of green silk skirt with glowing gold embroidery, thigh-high armoured boots with gold filigree and emerald knee caps, and a long cream-and-gold cape with a pale fur collar streaming behind her; a Western high-fantasy knight-commander's dress armour",
+     "colours": "jade green, bright gold and cream, with emerald accents, hazel eyes and chestnut hair",
+     "weapon": "a matched pair of slender longswords with ornate gilded hilts, one blade traced with softly glowing gold runes and the other with silver runes",
+     "pose": "striding forward in mid-turn, one glowing sword swept out wide and the other raised beside her shoulder, her cape, hair and tail streaming with the motion, chin lifted as she looks at the viewer",
+     "scene": "a blossoming orchard at the edge of a northern forest, the ruins of a small Romanesque stone chapel softly out of focus behind her; drifting petals, motes of gold light and a few thin steel scales glimmering in the air around her",
+     "light": "bright spring light with a strong warm rim light along her hair, ears and armour, and a soft magical glow from the sword runes and the gold inlay",
+     "expression": "warm, radiant and confident",
+     "exposure": "her dress armour opens to show skin — the bodice-cuirass has a deep plunging neckline with natural cleavage and leaves her shoulders bare under the pauldrons, a bare midriff shows between the cuirass and the hip belt, and the split skirt panels show both thighs above the tall boots; the armour pieces stay on. Intimate areas covered; no corset."
     },
     "who": "a wolf-eared knight-protector of the cold northern woods, who carries a pair of sister swords and gives one away to those she trusts",
     "cuts": {
