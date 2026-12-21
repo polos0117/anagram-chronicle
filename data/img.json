@@ -75,6 +75,22 @@
      "casual11": "layadrel_mecha_kr_game_gloss_25_casual11.webp"
     }
    }
+  },
+  "gwin": {
+   "fantasy": {
+    "kr_game_gloss": {
+     "main": "gwin_fantasy_kr_game_gloss_main.webp",
+     "ability": "gwin_fantasy_kr_game_gloss_ability.webp",
+     "ultimate": "gwin_fantasy_kr_game_gloss_ultimate.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss": {
+     "main": "gwin_mecha_kr_game_gloss_main.webp",
+     "ability": "gwin_mecha_kr_game_gloss_ability.webp",
+     "ultimate": "gwin_mecha_kr_game_gloss_ultimate.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -94,6 +110,25 @@
      "scene": "a high maintenance gantry above a geothermal plant at night in the rain, softly out of focus: steam columns, floodlights, pipework and catwalks far below, rain streaking through the light and hexagonal sparks scattering from her shield",
      "pose": "sliding to a stop sideways on the wet gantry with her knees bent and her weight low, the tower-shield arm braced forward as its emitters flare, the other hand sweeping one blade out behind her, her hair and tail thrown forward by the stop",
      "light": "cold white floodlight from above through rain, with teal-white light from the shield emitters and gold reflections on the wet steel"
+    }
+   }
+  },
+  "gwin": {
+   "fantasy": {
+    "design": "ours1"
+   },
+   "mecha": {
+    "design": "gpt2",
+    "look": {
+     "person": "an adult woman in her early thirties with a softly squared face, bright sky-blue eyes, long gently curved brows, a small straight nose and deep coral lips; tall and slender with long legs and a narrow waist",
+     "hair": "mint-green curls gathered in a low side ponytail with a gold segmented cable clasp, short curls framing both cheeks",
+     "expression": "a focused half-smile with steady eyes",
+     "costume": "a cream and dark-jade fitted pilot suit inside an open gold-and-steel exoskeleton, two broad circular ducted thrusters mounted low behind the hips rather than wings, forked mechanical forearm braces, external articulated knee struts and slim ankle jet assemblies, a split geometric jade chest plate attached to the frame, a small golden dorsal gyroscope and thick visible power cables following the outer limbs; embossed abstract feather symbols without letters",
+     "colours": "cream and dark jade with champagne-gold machinery, sky-blue eyes and mint-green hair, cyan thruster illumination",
+     "exposure": "the pilot suit leaves both shoulders bare above the chest plate, an oval midriff opening and bare upper thighs between the high-cut suit and external leg assemblies; the frame stays securely attached. Intimate areas covered; no corset.",
+     "scene": "a vast industrial suspension bridge above a cloud-filled canyon at night, illuminated freight lanes and suspended maintenance cranes softly out of focus",
+     "pose": "launching sideways from the deck with both boots clear of the ground, the single heat glaive held upright and diagonally forward in both hands as the circular thrusters flare",
+     "light": "cyan bridge navigation lamps rim her silhouette while the orange-white crescent blade illuminates her face and gold machinery"
     }
    }
   }
