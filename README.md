@@ -6,9 +6,10 @@
 
 - 도감: [docs/CODEX.md](docs/CODEX.md)
 - 세계 편: [docs/WORLD.md](docs/WORLD.md)
-- 그림: [anagram-chronicle-img](https://github.com/polos0117/anagram-chronicle-img)(화풍을 시험해 정한 뒤 올린다)
+- 작업 안내: [AGENTS.md](AGENTS.md) · 그림 규칙 [IMAGE_RULES.md](IMAGE_RULES.md) · GPT 세션 차례 [docs/GPT_IMAGE.md](docs/GPT_IMAGE.md)
+- 그림: [anagram-chronicle-img](https://github.com/polos0117/anagram-chronicle-img)
 - 규칙: [docs/RULES.md](docs/RULES.md)
 - 인물 표: `data/characters.json`(`python3 tools/build.py` 가 짓는다)
 - 검사: `node tools/check.cjs`
 
-지금은 설정집을 만드는 단계다 — 그림은 아직 없다. 비상업 팬작업.
+설정집 초안이 한 바퀴 돌았고 그림을 그리기 시작했다. 비상업 팬작업.

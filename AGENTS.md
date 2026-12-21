@@ -1,0 +1,23 @@
+# anagram-chronicle 작업 안내
+
+삼국지 인물 서른네 명(모두 여성 의인화)을 판타지 · 메카 두 세계의 인물로 옮기는 설정집과 그림. 이름은 전부 **한자 파자 → 영어 조각 → 애너그램**. 규칙은 [docs/RULES.md](docs/RULES.md), 그림은 [IMAGE_RULES.md](IMAGE_RULES.md).
+
+## 저장소
+- `tools/build.py` — **설정의 원본.** 인물 · 성씨 · 세력 · 땅 · 무기 · 이명 · 능력 · 관계 · 역사 표가 여기 있고, `python3 tools/build.py` 가 `data/characters.json` · `docs/CODEX.md` · `docs/WORLD.md` 를 짓는다(이 셋은 손으로 고치지 않는다).
+- `data/looks.json`(외형 설계) · `data/style.json`(화풍) — 손으로 쓰는 표.
+- `data/img.json` — 그림 등록부(`tools/register.py` 가 쓴다).
+- `tools/check.cjs` — 검사. 무엇이든 고친 뒤 `python3 tools/build.py && node tools/check.cjs` 가 PASS(오류 0 · 알림 0)여야 한다.
+- 그림 도구: `tools/prompt.cjs`(지시문) · `tools/pack.cjs`(묶음) · `tools/sheet.py`(시트) · `tools/register.py`(등록) · `tools/draw.cjs`(API 그리기).
+- 그림은 따로 된 저장소 [anagram-chronicle-img](https://github.com/polos0117/anagram-chronicle-img)(옆 폴더 `../anagram-chronicle-img`).
+
+## 지켜야 할 것
+1. 사용자에게 하는 말은 언제나 **한국어 반말**. 그림 지시문(영어) · 코드는 그대로.
+2. **이름은 사용자가 하나씩 굳힌 것이다 — 함부로 바꾸지 않는다.** 새 이름은 docs/RULES.md 1절의 규칙(정직한 조각 · 온전한 낱말 · 정확한 애너그램 · 유려한 소리)대로, 파이썬으로 철자를 확인하고.
+3. 그림은 사용자가 말한 인물 · 컷만. 지시문을 고쳐 그리지 않는다. 이미 올린 그림을 덮지 않는다(IMAGE_RULES.md).
+4. 새 저장소라 `main` 에 바로 올린다(PR 없음). 커밋 글은 한국어로 무엇을 왜.
+
+## GPT 세션이 손대면 안 되는 것
+GPT 세션의 일은 **그림을 그리고 올리고 등록하는 것**이다([docs/GPT_IMAGE.md](docs/GPT_IMAGE.md)).
+- 이 저장소에서 커밋하는 파일은 **`data/img.json` 하나뿐**(등록 도구가 쓴 그대로).
+- `tools/build.py` · `data/characters.json` · `data/looks.json` · `data/style.json` · `docs/` · 도구 코드는 고치지 않는다. 이름 · 설정 · 외형 설계 · 화풍 글이 어긋나 보이면 고치지 말고 사용자에게 알린다(Claude 세션이 고친다).
+- 지시문 묶음(`pack/`)은 커밋하지 않는다.
