@@ -92,6 +92,11 @@ for (const c of D.characters) {
   if (LK) { for (const c of D.characters) if (!LK.looks[c.id] || !LK.looks[c.id].fantasy) err.push(c.source + ' 판타지 외형 설계가 없다'); for (const c of D.characters) if (c.race === 'beastkin' && !(LK.beast || {})[c.id]) err.push(c.source + ' 수인인데 짐승이 안 정해졌다'); }
   if (LK) for (const id in LK.looks) { if (!D.characters.some(c => c.id === id)) err.push('외형 ' + id + ' 가 인물 표에 없다');
     for (const w in LK.looks[id]) for (const k of ['person', 'hair', 'race_mark', 'costume', 'colours', 'weapon', 'pose', 'scene', 'light', 'expression']) if (!((LK.looks[id][w].en || {})[k])) err.push('외형 ' + id + ' ' + w + ' en.' + k + ' 가 없다'); } }
+/* 그림 등록부(data/img.json) — 열쇠가 인물 표 · 화풍 표에 있나 */
+{ let IM = null, ST = null; try { IM = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'img.json'), 'utf8')); ST = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'style.json'), 'utf8')); } catch (e) {}
+  if (IM && ST) { const keys = Object.values(ST.models).filter(v => v && v.style_key).map(v => v.style_key);
+    for (const id in IM.img) { if (!D.characters.some(c => c.id === id)) err.push('등록부 ' + id + ' 가 인물 표에 없다');
+      for (const w in IM.img[id]) for (const st in IM.img[id][w]) { if (!keys.includes(st)) err.push('등록부 ' + id + ' ' + w + ' 화풍 열쇠 ' + st + ' 가 화풍 표에 없다'); for (const c in IM.img[id][w][st]) if (IM.img[id][w][st][c] !== `${id}_${w}_${st}_${c}.webp`) err.push('등록부 ' + id + ' ' + c + ' 파일 이름이 규칙과 다르다'); } } } }
 for (const w of warn) console.log('알림 ' + w);
 for (const e of err) console.log('오류 ' + e);
 console.log((err.length ? 'FAIL' : 'PASS') + ' 세력 ' + D.factions.length + ' · 무기 ' + D.weapons.length + ' · 가문 ' + D.families.length + ' · 인물 ' + D.characters.length + ' · 오류 ' + err.length + ' · 알림 ' + warn.length);

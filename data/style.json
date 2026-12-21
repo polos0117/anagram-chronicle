@@ -1,6 +1,6 @@
 {
  "version": 2,
- "note": "화풍 — 한국형 글로시 게임 일러스트 + 피부 광택(사용자 2026-12-21 「응 이 조합으로 바꿔줘」). 포켓몬 공방의 옛 화풍 glossy_kr_game 글에 원소 공방 화풍(anime_25d_paint)의 피부 광택 줄을 더한 것. 앞서 정했던 반실사 유화는 history 에. light 가 비어 있으면 인물 설계의 빛 글을 쓴다. ornament — 「의상이 너무 밋밋한거 같네. 갑옷 장식등을 화려하게」: 모든 인물의 옷 글 뒤에 붙는 장식 줄. 시험 그림은 올리지 않았다.",
+ "note": "화풍 — 한국형 글로시 게임 일러스트 + 피부 광택(사용자 2026-12-21 「응 이 조합으로 바꿔줘」). 포켓몬 공방의 옛 화풍 glossy_kr_game 글에 원소 공방 화풍(anime_25d_paint)의 피부 광택 줄을 더한 것. 앞서 정했던 반실사 유화는 history 에. light 가 비어 있으면 인물 설계의 빛 글을 쓴다. ornament — 「의상이 너무 밋밋한거 같네. 갑옷 장식등을 화려하게」: 모든 인물의 옷 글 뒤에 붙는 장식 줄. 시험 그림은 올리지 않았다. models — 그림 모델 판(사용자 2026-12-21 「기본은 2.6으로 하고,2.5도 등록할 수 있게 해줘」): 화풍 글은 같고 그림 이름의 화풍 열쇠만 다르다(kr_game_gloss · kr_game_gloss_25) — 한 인물 · 세계 · 컷에 두 판이 나란히 등록된다.",
  "key": "kr_game_gloss",
  "recipe": null,
  "ko": "한국형 글로시 게임 일러스트 · 피부 광택",
@@ -26,5 +26,18 @@
   }
  ],
  "lead": "A glamorous game character illustration.",
- "anatomy": "smooth, slender limbs without heavy muscle"
+ "anatomy": "smooth, slender limbs without heavy muscle",
+ "models": {
+  "default": "26",
+  "26": {
+   "model": "gpt-image-2.6-sunburst",
+   "style_key": "kr_game_gloss",
+   "ko": "2.6(기본)"
+  },
+  "25": {
+   "model": "gpt-image-2.5-sunburst",
+   "style_key": "kr_game_gloss_25",
+   "ko": "2.5"
+  }
+ }
 }
