@@ -1,6 +1,6 @@
 {
  "version": 1,
- "note": "외형 설계 — 그림에 쓰는 글(en)과 사람이 읽는 요약(ko). 2026-12-21 화풍 시험용 네 명의 판타지 대표부터(사용자 「외형 설계 써줘」). 두 세계의 외형은 다른 사람으로 쓴다(docs/RULES.md 7절). 설정에서 끌어오는 것: 종족 표지(races) · 결의 색과 무늬(elements) · 세력 색 · 무기(weapons) · 클래스. 모두 성인 여성, 얼굴은 사람.",
+ "note": "외형 설계 — 그림에 쓰는 글(en)과 사람이 읽는 요약(ko). 2026-12-21 화풍 시험용 네 명의 판타지 대표부터(사용자 「외형 설계 써줘」). 두 세계의 외형은 다른 사람으로 쓴다(docs/RULES.md 7절). 설정에서 끌어오는 것: 종족 표지(races) · 결의 색과 무늬(elements) · 세력 색 · 무기(weapons) · 클래스. 모두 성인 여성, 얼굴은 사람. 노출은 다른 공방처럼 과감하게(사용자 2026-12-21 「노출은 다른 공방처럼 과감하게 하고」) — exposure 칸: 옷이 설계로 살을 드러내되 은밀한 부위는 가린다.",
  "faction_colours": {
   "shu": "비취 초록 · 금",
   "wei": "남청 · 은",
@@ -23,7 +23,8 @@
      "무기": "Karmodeon — 초승달 대도, 날 등에 푸른 용 새김",
      "자세": "대도를 세워 짚고 서서 먼 곳을 봄, 옷자락과 머리가 바람에 날림",
      "장면": "Wardest 의 관문 성벽 위, 구름 낀 하늘",
-     "빛": "흐린 낮의 맑은 빛, 뒤에서 드는 옅은 림 라이트"
+     "빛": "흐린 낮의 맑은 빛, 뒤에서 드는 옅은 림 라이트",
+     "노출": "겉옷을 벗은 쪽 어깨와 팔, 깊게 트인 목선, 옷자락의 높은 옆트임"
     },
     "en": {
      "person": "a tall adult woman in her late twenties with long upturned phoenix eyes of deep amber, straight dark brows, a faint russet flush drawn along the outer eyelids, a composed closed mouth and a calm, unbending gaze; broad straight shoulders and a strong, upright build",
@@ -35,7 +36,8 @@
      "pose": "standing with the glaive planted upright beside her, one hand on its shaft, looking into the distance as the wind lifts her surcoat and hair",
      "scene": "on the wall of a mountain gate fortress, banners and low drifting cloud behind her",
      "light": "clear overcast daylight with a thin rim of light from behind",
-     "expression": "calm, proud and steady"
+     "expression": "calm, proud and steady",
+     "exposure": "her regalia opens to show skin — the surcoat slipped off one side leaves that shoulder and upper arm bare, a deep open neckline under the gorget with natural cleavage, the skirts of the surcoat cut with a high side slit that shows the side line of one leg as she stands; the armour pieces stay on. Intimate areas covered; no corset."
     }
    }
   },
@@ -52,7 +54,8 @@
      "무기": "Fenwaith — 흰 깃 부채",
      "자세": "부채를 가슴 앞에 들고 한 손은 뒤로, 살짝 고개를 기울여 봄",
      "장면": "밤의 관측대, 바닥에 여덟 문의 별진이 옅게 빛남",
-     "빛": "별빛과 발밑 진의 따뜻한 빛"
+     "빛": "별빛과 발밑 진의 따뜻한 빛",
+     "노출": "소매 없는 겉옷으로 드러난 어깨와 팔, 깊은 목선, 높은 옆트임"
     },
     "en": {
      "person": "a slender adult woman with a narrow oval face, long calm eyes of pale gold, fine level brows and a faint knowing smile; tall and fine-boned with a straight, unhurried bearing",
@@ -64,7 +67,8 @@
      "pose": "standing with the feather fan raised before her chest and the other hand behind her back, head tilted slightly as she looks ahead",
      "scene": "an open stone observatory at night, a faint eight-gated star diagram glowing on the floor beneath her feet",
      "light": "cool starlight from above and a soft warm glow from the diagram below",
-     "expression": "serene, clear-sighted and gently amused"
+     "expression": "serene, clear-sighted and gently amused",
+     "exposure": "her robes open to show skin — the sleeveless outer coat leaves her shoulders and arms bare, the robe beneath has a deep open neckline with natural cleavage and a high side slit that shows the side line of one leg as she stands. Intimate areas covered; no corset."
     }
    }
   },
@@ -81,7 +85,8 @@
      "무기": "Morrhin — 은빛 긴 창, 창날 아래 푸른 술",
      "자세": "창을 비껴 들고 한 발 내디딘 채 돌아봄, 망토와 꼬리가 흐름",
      "장면": "Sapire 의 넓은 들판, 발밑으로 얕은 물길이 열림",
-     "빛": "이른 아침의 맑고 서늘한 빛"
+     "빛": "이른 아침의 맑고 서늘한 빛",
+     "노출": "어깨 갑 아래 맨 팔, 깊은 목선, 가슴 갑과 허리띠 사이 맨 허리, 짧은 허리 갑 아래 맨 허벅지"
     },
     "en": {
      "person": "a young adult woman in her early twenties with clear bright blue eyes, softly rounded cheeks, a firm closed mouth and an earnest, open face; lithe and long-legged with a light, ready stance",
@@ -93,7 +98,8 @@
      "pose": "one foot forward with the spear held aslant across her body, looking back over her shoulder as her cape and tail stream behind her",
      "scene": "a wide northern plain at dawn, a shallow ribbon of water opening along the ground at her feet",
      "light": "clear, cool early-morning light",
-     "expression": "earnest, alert and steadfast"
+     "expression": "earnest, alert and steadfast",
+     "exposure": "her armour opens to show skin — bare upper arms below the pauldrons, a deep open neckline under the gorget with natural cleavage, a bare midriff between the breastplate and the belt, and short armoured tassets over bare thighs above the tall greaves; the armour pieces stay on and symmetrical. Intimate areas covered; no corset."
     }
    }
   },
@@ -110,7 +116,8 @@
      "무기": "Marcelet — 한쪽 모서리가 베여 나간 검은 나무 탁자와 그 위에 얹은 장검",
      "자세": "탁자에 한 손을 짚고 서서 다른 손으로 장검 손잡이를 쥠, 정면을 봄",
      "장면": "Baltrose 의 기함 선실, 큰 창 너머로 항구와 돛",
-     "빛": "창으로 드는 낮은 금빛 햇살과 물에 비친 일렁임"
+     "빛": "창으로 드는 낮은 금빛 햇살과 물에 비친 일렁임",
+     "노출": "어깨에 걸친 겉옷 아래 짧은 흰 옷, 깊은 목선, 비늘이 보이는 맨 팔뚝, 높은 옆트임"
     },
     "en": {
      "person": "an adult woman in her mid-twenties with large clear sea-blue eyes, defined brows, the corners of her mouth lifted in an easy assured smile and a confident, open face; well-balanced build with a relaxed, commanding posture",
@@ -122,7 +129,8 @@
      "pose": "standing with one hand flat on the table and the other closed around the hilt of the sword, facing the viewer",
      "scene": "the stern cabin of a flagship, a harbour full of masts and sails beyond the wide windows",
      "light": "low golden sunlight through the windows with rippling reflections from the water",
-     "expression": "assured, warm and commanding"
+     "expression": "assured, warm and commanding",
+     "exposure": "her regalia opens to show skin — the admiral's coat hangs open from her shoulders over a short white tunic with a deep open neckline and natural cleavage, her forearms bare to show the pearl-pale scales, the tunic cut with a high side slit that shows the side line of one leg as she stands. Intimate areas covered; no corset."
     }
    }
   }
