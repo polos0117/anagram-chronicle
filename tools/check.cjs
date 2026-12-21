@@ -87,6 +87,10 @@ for (const c of D.characters) {
   for (const p of c.parts) if (!D.part_element[p]) err.push(c.source + ' 조각 ' + p + ' 의 결이 없다(PART_ELEMENT)');
   if (!c.elements.length) err.push(c.source + ' 결이 없다');
 }
+/* 외형 설계(data/looks.json) — 있는 인물만: 열쇠가 인물 표에 있나 · 글 칸이 다 있나 */
+{ let LK = null; try { LK = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'looks.json'), 'utf8')); } catch (e) {}
+  if (LK) for (const id in LK.looks) { if (!D.characters.some(c => c.id === id)) err.push('외형 ' + id + ' 가 인물 표에 없다');
+    for (const w in LK.looks[id]) for (const k of ['person', 'hair', 'race_mark', 'costume', 'colours', 'weapon', 'pose', 'scene', 'light', 'expression']) if (!((LK.looks[id][w].en || {})[k])) err.push('외형 ' + id + ' ' + w + ' en.' + k + ' 가 없다'); } }
 for (const w of warn) console.log('알림 ' + w);
 for (const e of err) console.log('오류 ' + e);
 console.log((err.length ? 'FAIL' : 'PASS') + ' 세력 ' + D.factions.length + ' · 무기 ' + D.weapons.length + ' · 가문 ' + D.families.length + ' · 인물 ' + D.characters.length + ' · 오류 ' + err.length + ' · 알림 ' + warn.length);
