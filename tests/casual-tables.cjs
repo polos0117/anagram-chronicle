@@ -3,6 +3,8 @@
    표가 다 찬 인물만 본다 — 표가 없는 인물은 「표 없음」 으로 이름만 알린다(실패가 아니다, 2026-12-21 본보기 세 명 · 나머지 서른하나는 작업자가 채운다).
    node tests/casual-tables.cjs [열쇠 …]   (안 주면 표가 있는 인물 전부) */
 'use strict';
+const WEAR = /\bher (?:own |very |long |short |silk |heavy |silver |leather |officer's |racing |flight |field |pilot |rolled |camouflage )*(?:skirts?|sleeves?|jacket|coat|coat tails|cloak|mantle|gown|apron|hood|train|smock|cape(?: panels)?|shawl|boots?|suit|visor|headset|headphones|gauntlets?|pauldron|armou?r|chest plate|circlet|crown|exo\w*|heel jets)\b|\b(?:skirts?|sleeves|jacket) (?:hitched|rolled|flying|gathered|splashed|off)\b|\b(?:black|white|crimson|red|lilac|blonde|silver|blue|green|pink|\w+-red) (?:hair|ponytail|braid)\b|\bponytail\b/i;
+const ARMS = /\b(?:her|the) (?:\w+ )?(?:spear|lance|halberd|axe|longbow|bow|rifle|glaive|key-rod|wire-blade|rod of office)\b|\btower shield\b|\b(?:loosed|drawn) (?:\w+ ){0,3}arrow\b|\blongsword\b/i;
 const fs = require('node:fs'), path = require('node:path');
 const ROOT = path.join(__dirname, '..'), R = f => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', f), 'utf8'));
 const D = R('characters.json'), BC = R('anagram-casual.json'), OWN = R('casual-own.json'), T1 = R('casual-tree.json'), T2 = R('casual-tree-v2.json'), LK = R('looks.json');
@@ -27,6 +29,7 @@ for (const id of want) {
   for (const w of WORLDS) {
     const W = (B.worlds || {})[w] || {}, here = `${at} ${w}`;
     for (const k of ['head', 'worn']) if (!String(W[k] || '').trim()) errs.push(`${here}.${k} 가 없다`); else words(w, w + '.' + k, W[k]);
+    for (const k of ['head', 'worn']) if (!String((W.alt || {})[k] || '').trim()) errs.push(`${here}.alt.${k} 가 없다(2안의 것)`); else words(w, w + '.alt.' + k, W.alt[k]);
     if (!human) {
       if (!String(W.traits_label || '').trim()) errs.push(`${here}.traits_label 가 없다(종족 표지 이름)`);
       if (!(W.hide && String(W.hide.conceal || '').trim() && String(W.hide.giveaway || '').trim())) errs.push(`${here}.hide.conceal · giveaway 가 없다`);
@@ -75,6 +78,10 @@ for (const id of want) {
       if (!good) errs.push(`${here}: 장소 ${p} 가 없다(@<그 세계 인물 장소> · wd_${w}_* · ul_* · dr_* · 트리 장소)`);
     }
     words(w, '사건 ' + e.key, [e.en, e.world].join(' '));
+    /* 옷은 묶음이 따로 고른다 — 사건 글이 그녀의 옷 · 장갑 · 머리색을 못박으면 옷 줄 · 「장갑은 두고 온다」 줄과 부딪힌다(2026-12-21 검수). 사건이 들고 오는 천(a cloak …)은 된다 */
+    const g = WEAR.exec(e.en); if (g) errs.push(`${here}: 그녀가 입은 옷 · 장갑 · 머리색을 못박는다 「${g[0]}」`);
+    if (e.weapon && !['own', 'item'].includes(e.weapon)) errs.push(`${here}: weapon 은 own | item`);
+    const wp = ARMS.exec(e.en); if (wp && !e.weapon) errs.push(`${here}: 무기 「${wp[0]}」 가 나오는데 weapon(own | item) 표시가 없다`);
   }
   if (errs.length === before) ok.push(id);
 }

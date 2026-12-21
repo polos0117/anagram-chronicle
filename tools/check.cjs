@@ -113,6 +113,11 @@ for (const c of D.characters) {
       for (const w in IM.img[id]) for (const st in IM.img[id][w]) { if (!keys.includes(st)) err.push('등록부 ' + id + ' ' + w + ' 화풍 열쇠 ' + st + ' 가 화풍 표에 없다'); for (const c in IM.img[id][w][st]) if (IM.img[id][w][st][c] !== `${id}_${w}_${st}_${c}.webp`) err.push('등록부 ' + id + ' ' + c + ' 파일 이름이 규칙과 다르다'); } } } }
 for (const w of warn) console.log('알림 ' + w);
 for (const e of err) console.log('오류 ' + e);
+/* 능력 · 궁극기 글 — 고를 수 있는 안(고른 뒤면 그 안) 모두에 있는 옷 · 머리만 말한다(2026-12-21 검수: 1안의 긴 옷자락 · 망토가 박혀 2안과 어긋났다) */
+{ const LKJ = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'looks.json'), 'utf8')).looks, PK = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'img.json'), 'utf8')).picked || {};
+  for (const id in LKJ) for (const w in LKJ[id]) { const X = LKJ[id][w], p = (PK[id] || {})[w], two = [X.en, { ...X.en, ...((X.alt || {}).en || {}) }];
+    const looks = (!p ? two : p.look ? [{ ...X.en, ...p.look }] : [two[p.design === 'ours2' ? 1 : 0]]).map(l => [l.hair, l.costume, l.race_mark].join(' ').toLowerCase());
+    for (const c in X.cuts || {}) for (const m of X.cuts[c].pose.toLowerCase().matchAll(/\bher (?:[\w-]+,? (?:and )?){0,4}?(half-cape|cape|cloak|mantle|train|gown|coat|sleeves|skirts?|skirt panels|ponytail|topknot|braid|veil)\b/g)) if (looks.some(l => !l.includes(m[1]) && !(m[1] === 'half-cape' && l.includes('half-mantle')))) err.push(id + ' ' + w + ' ' + c + ' 자세 글의 「' + m[1] + '」 가 고를 수 있는 안에 없다'); } }
 /* 컷 정보 — 등록된 일상컷마다 도감 크게 보기의 한 줄이 있나(node tools/cut-info.cjs 가 쓴다) */
 { let CI = {}; try { CI = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'cut-info.json'), 'utf8')).info || {}; } catch (e) {}
   let IMJ = {}; try { IMJ = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'img.json'), 'utf8')).img || {}; } catch (e) {}

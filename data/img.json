@@ -110,6 +110,10 @@
      "scene": "a high maintenance gantry above a geothermal plant at night in the rain, softly out of focus: steam columns, floodlights, pipework and catwalks far below, rain streaking through the light and hexagonal sparks scattering from her shield",
      "pose": "sliding to a stop sideways on the wet gantry with her knees bent and her weight low, the tower-shield arm braced forward as its emitters flare, the other hand sweeping one blade out behind her, her hair and tail thrown forward by the stop",
      "light": "cold white floodlight from above through rain, with teal-white light from the shield emitters and gold reflections on the wet steel"
+    },
+    "signs": {
+     "head": "a gold antenna pin and a thin ribbon of green optical fibre worn like a headband",
+     "worn": "a tall tower-shield unit of layered jade plates with a gold wolf's-head boss"
     }
    }
   },
@@ -129,6 +133,10 @@
      "scene": "a vast industrial suspension bridge above a cloud-filled canyon at night, illuminated freight lanes and suspended maintenance cranes softly out of focus",
      "pose": "launching sideways from the deck with both boots clear of the ground, the single heat glaive held upright and diagonally forward in both hands as the circular thrusters flare",
      "light": "cyan bridge navigation lamps rim her silhouette while the orange-white crescent blade illuminates her face and gold machinery"
+    },
+    "signs": {
+     "head": "a gold segmented cable clasp",
+     "worn": "a split geometric jade chest plate with embossed feather symbols"
     }
    }
   }

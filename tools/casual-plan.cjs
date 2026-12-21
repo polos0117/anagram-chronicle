@@ -932,6 +932,7 @@ function missingFor(card, worlds) {
     if ((W.places || []).length < OWN_PLACE_NEED) out.push(`${at}.places — 인물 장소 ${OWN_PLACE_NEED} 곳 이상(지금 ${(W.places || []).length})`);
     if (!String(W.head || '').trim()) out.push(`${at}.head — 머리 장식 글(HEAD ORNAMENT 줄)`);
     if (!String(W.worn || '').trim()) out.push(`${at}.worn — 입는 장비 글(WORN SIGN 줄)`);
+    if (!String((W.alt || {}).head || '').trim() || !String((W.alt || {}).worn || '').trim()) out.push(`${at}.alt.head · worn — 2안의 머리 장식 · 입는 장비`);
     if (!human && !String(W.traits_label || '').trim()) out.push(`${at}.traits_label — 종족 표지 이름(BODY 줄)`);
     if (!human && !(W.hide && String(W.hide.conceal || '').trim() && String(W.hide.giveaway || '').trim())) out.push(`${at}.hide.conceal · giveaway — 숨기 컷 글`);
     if (!ownRow(card, w)) out.push(`data/casual-own.json cards.${card.key}.worlds.${w} — 90번 컷 줄`);

@@ -58,7 +58,12 @@ for (const id of want) {
       if (human) { assert(/fully human/.test(p), id + ' 인간 — 몸은 사람 줄'); assert(!/^BODY: /m.test(p), id + ' 인간 — BODY 줄 없음'); }
       else { assert(/^(?:BODY: |HIDING AMONG PEOPLE: )/m.test(p), id + ' ' + w + '#' + c.n + ' 몸 표지 줄'); assert(!/fully human/.test(p), id + ' 종족 — 몸은 사람 줄 없음'); }
       if (C.isCosplay(c)) { assert(/^Costume: /m.test(p) && /Her own signs stay out of this cosplay/.test(p), id + '#' + c.n + ' 코스프레 줄'); assert(!/^SIGNATURE ACCESSORY: /m.test(p), id + '#' + c.n + ' 코스프레엔 무기 표지 없음'); }
-      else if (!c.sfree) assert(/^SIGNATURE ACCESSORY: |^OFF-DUTY GEAR CARE: /m.test(p), id + '#' + c.n + ' 무기 표지');
+      else if (!c.sfree) {   /* 무기가 나오는 인물 사건(events[].weapon) — own 은 제 무기 줄만(장신구 줄 없음), item 은 장신구 줄 + 사건 속 물건 예외, 나머지는 장신구 줄에 예외 없음(2026-12-21) */
+        const wk = ((((BC.characters || {})[id] || {}).events || []).find(e => e.key === c.event) || {}).weapon || '', acc = /^SIGNATURE ACCESSORY: .*/m.exec(p), own = /^HER OWN WEAPON IN THIS EVENT: /m.test(p), care = /^OFF-DUTY GEAR CARE: /m.test(p);
+        if (care) assert(!acc && !own, id + '#' + c.n + ' 무기 손질 컷은 그 줄 하나');
+        else if (wk === 'own') assert(own && !acc, id + '#' + c.n + ' 제 무기 사건 — 무기 줄 하나');
+        else { assert(acc && !own, id + '#' + c.n + ' 무기 표지'); assert.strictEqual(/The one exception is the object the EVENT line names/.test(acc[0]), wk === 'item', id + '#' + c.n + ' 사건 물건 예외'); }
+      }
     }
     others.push(...a.cuts);
   }

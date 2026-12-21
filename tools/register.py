@@ -70,7 +70,7 @@ for png in args:
     json.dump(rec, open(os.path.join(rd, f'{w}-{c}.{st}-ui.json' if c.startswith('casual') else f'{w}-{c}.{st}.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)   # 일상컷 기록은 -ui.json(계획기가 읽는 꼴)
     R['img'].setdefault(i, {}).setdefault(w, {}).setdefault(st, {})[c] = name
     if c == 'main' and st == S['models'][S['models']['default']]['style_key']:   # 고른 안 — 능력 · 궁극기가 이 안으로 지어진다
-        R.setdefault('picked', {}).setdefault(i, {})[w] = {'design': rec.get('design') or 'ours1', **({'look': rec['look']} if rec.get('look') else {})}
+        R.setdefault('picked', {}).setdefault(i, {})[w] = {'design': rec.get('design') or 'ours1', **({'look': rec['look']} if rec.get('look') else {}), **({'signs': {'head': FLAGS['head'], 'worn': FLAGS['worn']}} if FLAGS.get('head') and FLAGS.get('worn') else {})}   # signs — GPT 설계의 머리 장식 · 입는 장비 이름(일상컷 표지 줄이 쓴다)
     print('등록', name, os.path.getsize(dst) // 1024, 'KB')
 json.dump(R, open(os.path.join(ROOT, 'data', 'img.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1); open(os.path.join(ROOT, 'data', 'img.json'), 'a').write('\n')
 subprocess.run(['node', os.path.join(ROOT, 'tools', 'cut-info.cjs')], check=False)   # 도감 크게 보기의 일상컷 한 줄(data/cut-info.json) — 등록부와 같이 커밋한다
