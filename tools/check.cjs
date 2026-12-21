@@ -63,6 +63,12 @@ for (const c of D.characters) { const e = c.epithet; if (!e) { if (c.courtesy) e
 }
 for (const c of D.characters) if (!c.weapon) err.push(c.source + ' 무기가 없다');
 for (const w of D.weapons) if (!w.fantasy || !w.mecha) err.push('무기 ' + w.name + ' 설명이 없다');
+/* 능력 · 궁극기 · 관계 */
+{ const src = new Set(D.characters.map(c => c.source)), ult = {}, deg = {};
+  for (const c of D.characters) { for (const k of ['ability', 'ultimate']) for (const f of ['name', 'fantasy', 'mecha']) if (!(c[k] || {})[f]) err.push(c.source + ' ' + k + '.' + f + ' 가 없다');
+    const u = (c.ultimate || {}).source; if (u) { if (ult[u]) err.push(c.source + ' 궁극기 일화 ' + u + ' 가 ' + ult[u] + ' 와 겹친다'); ult[u] = c.source; } }
+  for (const r of D.relations) { for (const x of [r.a, r.b]) { if (!src.has(x)) err.push('관계 ' + r.a + ' — ' + r.b + ': ' + x + ' 가 인물 표에 없다'); deg[x] = (deg[x] || 0) + 1; } if (!D.relation_kinds[r.kind]) err.push('관계 갈래 ' + r.kind + ' 가 없다'); }
+  for (const x of src) if (!deg[x]) warn.push(x + ' 관계가 하나도 없다'); }
 /* 세계 편 — 땅 · 종족 · 결 · 갈래 */
 for (const r of D.regions) { if (sort(r.name) !== sort(r.parts.join(''))) err.push('땅 ' + r.hanzi + ' ' + r.name + ' ≠ ' + r.parts.join(' + ')); if (!D.races.some(x => x.key === r.race)) err.push('땅 ' + r.hanzi + ' 종족 ' + r.race + ' 가 없다'); }
 for (const c of D.characters) {
