@@ -269,14 +269,38 @@
     "kr_game_gloss": {
      "main": "shien_fantasy_kr_game_gloss_main.webp",
      "ability": "shien_fantasy_kr_game_gloss_ability.webp",
-     "ultimate": "shien_fantasy_kr_game_gloss_ultimate.webp"
+     "ultimate": "shien_fantasy_kr_game_gloss_ultimate.webp",
+     "casual1": "shien_fantasy_kr_game_gloss_casual1.webp",
+     "casual2": "shien_fantasy_kr_game_gloss_casual2.webp",
+     "casual3": "shien_fantasy_kr_game_gloss_casual3.webp",
+     "casual4": "shien_fantasy_kr_game_gloss_casual4.webp",
+     "casual5": "shien_fantasy_kr_game_gloss_casual5.webp",
+     "casual6": "shien_fantasy_kr_game_gloss_casual6.webp",
+     "casual7": "shien_fantasy_kr_game_gloss_casual7.webp",
+     "casual8": "shien_fantasy_kr_game_gloss_casual8.webp",
+     "casual9": "shien_fantasy_kr_game_gloss_casual9.webp",
+     "casual10": "shien_fantasy_kr_game_gloss_casual10.webp",
+     "casual11": "shien_fantasy_kr_game_gloss_casual11.webp",
+     "casual90": "shien_fantasy_kr_game_gloss_casual90.webp"
     }
    },
    "mecha": {
     "kr_game_gloss": {
      "main": "shien_mecha_kr_game_gloss_main.webp",
      "ability": "shien_mecha_kr_game_gloss_ability.webp",
-     "ultimate": "shien_mecha_kr_game_gloss_ultimate.webp"
+     "ultimate": "shien_mecha_kr_game_gloss_ultimate.webp",
+     "casual1": "shien_mecha_kr_game_gloss_casual1.webp",
+     "casual2": "shien_mecha_kr_game_gloss_casual2.webp",
+     "casual3": "shien_mecha_kr_game_gloss_casual3.webp",
+     "casual4": "shien_mecha_kr_game_gloss_casual4.webp",
+     "casual5": "shien_mecha_kr_game_gloss_casual5.webp",
+     "casual6": "shien_mecha_kr_game_gloss_casual6.webp",
+     "casual7": "shien_mecha_kr_game_gloss_casual7.webp",
+     "casual8": "shien_mecha_kr_game_gloss_casual8.webp",
+     "casual9": "shien_mecha_kr_game_gloss_casual9.webp",
+     "casual10": "shien_mecha_kr_game_gloss_casual10.webp",
+     "casual11": "shien_mecha_kr_game_gloss_casual11.webp",
+     "casual90": "shien_mecha_kr_game_gloss_casual90.webp"
     }
    }
   }
