@@ -347,6 +347,22 @@
      "casual90": "shien_mecha_kr_game_gloss_25_casual90.webp"
     }
    }
+  },
+  "arsiyan": {
+   "fantasy": {
+    "kr_game_gloss": {
+     "main": "arsiyan_fantasy_kr_game_gloss_main.webp",
+     "ability": "arsiyan_fantasy_kr_game_gloss_ability.webp",
+     "ultimate": "arsiyan_fantasy_kr_game_gloss_ultimate.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss": {
+     "main": "arsiyan_mecha_kr_game_gloss_main.webp",
+     "ability": "arsiyan_mecha_kr_game_gloss_ability.webp",
+     "ultimate": "arsiyan_mecha_kr_game_gloss_ultimate.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -496,6 +512,18 @@
      "design": "ours2"
     },
     "kr_game_gloss_25": {
+     "design": "ours1"
+    }
+   }
+  },
+  "arsiyan": {
+   "fantasy": {
+    "kr_game_gloss": {
+     "design": "ours1"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss": {
      "design": "ours1"
     }
    }
