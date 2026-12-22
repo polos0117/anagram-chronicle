@@ -196,6 +196,23 @@
      "main": "dachryn_fantasy_kr_game_gloss_main.webp",
      "ability": "dachryn_fantasy_kr_game_gloss_ability.webp",
      "ultimate": "dachryn_fantasy_kr_game_gloss_ultimate.webp"
+    },
+    "kr_game_gloss_25": {
+     "main": "dachryn_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "dachryn_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "dachryn_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "dachryn_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "dachryn_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "dachryn_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "dachryn_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "dachryn_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "dachryn_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "dachryn_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "dachryn_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "dachryn_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual10": "dachryn_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "dachryn_fantasy_kr_game_gloss_25_casual11.webp",
+     "casual90": "dachryn_fantasy_kr_game_gloss_25_casual90.webp"
     }
    },
    "mecha": {
@@ -319,6 +336,9 @@
   "dachryn": {
    "fantasy": {
     "kr_game_gloss": {
+     "design": "ours1"
+    },
+    "kr_game_gloss_25": {
      "design": "ours1"
     }
    },
