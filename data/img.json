@@ -96,7 +96,21 @@
      "casual11": "gwin_fantasy_kr_game_gloss_casual11.webp"
     },
     "kr_game_gloss_25": {
-     "main": "gwin_fantasy_kr_game_gloss_25_main.webp"
+     "main": "gwin_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "gwin_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "gwin_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "gwin_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "gwin_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "gwin_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "gwin_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "gwin_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "gwin_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "gwin_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "gwin_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "gwin_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual10": "gwin_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "gwin_fantasy_kr_game_gloss_25_casual11.webp",
+     "casual90": "gwin_fantasy_kr_game_gloss_25_casual90.webp"
     }
    },
    "mecha": {
