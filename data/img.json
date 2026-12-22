@@ -708,6 +708,11 @@
      "casual10": "martloch_fantasy_kr_game_gloss_25_casual10.webp",
      "casual11": "martloch_fantasy_kr_game_gloss_25_casual11.webp",
      "casual90": "martloch_fantasy_kr_game_gloss_25_casual90.webp"
+    },
+    "kr_game_gloss": {
+     "main": "martloch_fantasy_kr_game_gloss_main.webp",
+     "ability": "martloch_fantasy_kr_game_gloss_ability.webp",
+     "ultimate": "martloch_fantasy_kr_game_gloss_ultimate.webp"
     }
    },
    "mecha": {
@@ -727,6 +732,11 @@
      "casual10": "martloch_mecha_kr_game_gloss_25_casual10.webp",
      "casual11": "martloch_mecha_kr_game_gloss_25_casual11.webp",
      "casual90": "martloch_mecha_kr_game_gloss_25_casual90.webp"
+    },
+    "kr_game_gloss": {
+     "main": "martloch_mecha_kr_game_gloss_main.webp",
+     "ability": "martloch_mecha_kr_game_gloss_ability.webp",
+     "ultimate": "martloch_mecha_kr_game_gloss_ultimate.webp"
     }
    }
   },
@@ -1036,10 +1046,16 @@
    "fantasy": {
     "kr_game_gloss_25": {
      "design": "ours2"
+    },
+    "kr_game_gloss": {
+     "design": "ours2"
     }
    },
    "mecha": {
     "kr_game_gloss_25": {
+     "design": "ours2"
+    },
+    "kr_game_gloss": {
      "design": "ours2"
     }
    }
