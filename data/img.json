@@ -168,6 +168,11 @@
      "casual10": "falyros_fantasy_kr_game_gloss_25_casual10.webp",
      "casual11": "falyros_fantasy_kr_game_gloss_25_casual11.webp",
      "casual90": "falyros_fantasy_kr_game_gloss_25_casual90.webp"
+    },
+    "kr_game_gloss": {
+     "main": "falyros_fantasy_kr_game_gloss_main.webp",
+     "ability": "falyros_fantasy_kr_game_gloss_ability.webp",
+     "ultimate": "falyros_fantasy_kr_game_gloss_ultimate.webp"
     }
    },
    "mecha": {
@@ -187,6 +192,11 @@
      "casual10": "falyros_mecha_kr_game_gloss_25_casual10.webp",
      "casual11": "falyros_mecha_kr_game_gloss_25_casual11.webp",
      "casual90": "falyros_mecha_kr_game_gloss_25_casual90.webp"
+    },
+    "kr_game_gloss": {
+     "main": "falyros_mecha_kr_game_gloss_main.webp",
+     "ability": "falyros_mecha_kr_game_gloss_ability.webp",
+     "ultimate": "falyros_mecha_kr_game_gloss_ultimate.webp"
     }
    }
   },
@@ -406,10 +416,16 @@
    "fantasy": {
     "kr_game_gloss_25": {
      "design": "ours1"
+    },
+    "kr_game_gloss": {
+     "design": "ours2"
     }
    },
    "mecha": {
     "kr_game_gloss_25": {
+     "design": "ours2"
+    },
+    "kr_game_gloss": {
      "design": "ours2"
     }
    }
