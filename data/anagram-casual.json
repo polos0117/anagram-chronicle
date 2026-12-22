@@ -1052,7 +1052,7 @@
   "mecha": []
  },
  "banned_filter": {
-  "note": "거르기만 하는 낱말(2026-12-21 이 저장소에서 더함) — 동아시아 표지(원래 인물이 그림으로 드러나지 않게)와 corset(화풍 avoid · 세계컷 노출 칸 「no corset」). 계획기가 장소 · 옷 · 색 · 사건 글에서 banned 와 같이 거르되 지시문에는 싣지 않는다(낱말을 적으면 그림에 끌려 나온다). 두 세계 같다",
+  "note": "거르기만 하는 낱말(2026-12-21 이 저장소에서 더함) — 동아시아 표지(원래 인물이 그림으로 드러나지 않게)와 corset(화풍 avoid · 세계컷 노출 칸 「no corset」). 계획기가 장소 · 옷 · 색 · 사건 글에서 banned 와 같이 거르되 지시문에는 싣지 않는다(낱말을 적으면 그림에 끌려 나온다). 두 세계 같다 2026-12-22 무도복 · 무도장 낱말(judo · dobok · kendo …)을 더했다 — 관우 메카 묶음에 유도복이 뽑혔다.",
   "fantasy": [
    "Chinese",
    "Japanese",
@@ -1109,7 +1109,22 @@
    "jjimjil",
    "corset",
    "corsetry",
-   "bustier"
+   "bustier",
+   "judo",
+   "jiu-jitsu",
+   "karate",
+   "taekwondo",
+   "dobok",
+   "dojo",
+   "dojang",
+   "kendo",
+   "keikogi",
+   "hakama",
+   "shinai",
+   "tenugui",
+   "futon",
+   "geta",
+   "martial-arts"
   ],
   "mecha": [
    "Chinese",
@@ -1167,7 +1182,22 @@
    "jjimjil",
    "corset",
    "corsetry",
-   "bustier"
+   "bustier",
+   "judo",
+   "jiu-jitsu",
+   "karate",
+   "taekwondo",
+   "dobok",
+   "dojo",
+   "dojang",
+   "kendo",
+   "keikogi",
+   "hakama",
+   "shinai",
+   "tenugui",
+   "futon",
+   "geta",
+   "martial-arts"
   ]
  },
  "banned_event": {
