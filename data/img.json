@@ -729,6 +729,27 @@
      "casual90": "martloch_mecha_kr_game_gloss_25_casual90.webp"
     }
    }
+  },
+  "lowenamor": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "lowenamor_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "lowenamor_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "lowenamor_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "lowenamor_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "lowenamor_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "lowenamor_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "lowenamor_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "lowenamor_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "lowenamor_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "lowenamor_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "lowenamor_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "lowenamor_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual10": "lowenamor_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "lowenamor_fantasy_kr_game_gloss_25_casual11.webp",
+     "casual90": "lowenamor_fantasy_kr_game_gloss_25_casual90.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -981,6 +1002,13 @@
    "mecha": {
     "kr_game_gloss_25": {
      "design": "ours2"
+    }
+   }
+  },
+  "lowenamor": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
     }
    }
   }
