@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """그림 등록 — tools/draw.cjs 가 그린 그림(png + 기록 json)을 그림 저장소에 넣고 등록부(data/img.json)에 적는다.
 python3 tools/register.py <그림.png> [<그림.png> …] [--replace]
-python3 tools/register.py <그림.png> --id <인물 열쇠> --cut main --design <ours1|ours2|gpt1|gpt2> [--free <GPT 가 채운 글>] --model <그린 모델> [--by gpt-session]
+python3 tools/register.py <그림.png> --id <인물 열쇠> --cut main --design <ours1|ours2|gpt1|gpt2> [--free <GPT 가 채운 글> --head … --worn … --ko "<도감 모습 한 줄>"] --model <그린 모델> [--by gpt-session]
 python3 tools/register.py <그림.png> --id <인물 열쇠> --cut <ability|ultimate> --model <그린 모델> [--by gpt-session] [--ref <참고로 붙인 대표 파일 이름>] [--edition 26|25]
 python3 tools/register.py <그림.png> --plan <계획 기록 <세계>-casualN.<화풍>-ui.json> --model <그린 모델> [--by gpt-session] [--generation <json>]
   — 일상컷(2026-12-21): 계획기(tools/casual-plan.cjs --out)가 쓴 그 칸의 기록을 그대로 옮긴다(장면 · 지시문 · 참고 그림 · 이름). 자유 설계 칸은 --generation 에
@@ -74,7 +74,7 @@ for png in args:
     json.dump(rec, open(os.path.join(rd, f'{w}-{c}.{st}-ui.json' if c.startswith('casual') else f'{w}-{c}.{st}.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)   # 일상컷 기록은 -ui.json(계획기가 읽는 꼴)
     R['img'].setdefault(i, {}).setdefault(w, {}).setdefault(st, {})[c] = name
     if c == 'main':   # 고른 안 — 화풍마다 따로(2026-12-22). 그 화풍의 능력 · 궁극기 · 일상컷이 이 안으로 지어진다
-        R.setdefault('picked', {}).setdefault(i, {}).setdefault(w, {})[st] = {'design': rec['design'], **({'look': rec['look']} if rec.get('look') else {}), **({'signs': {'head': FLAGS['head'], 'worn': FLAGS['worn']}} if FLAGS.get('head') and FLAGS.get('worn') else {})}   # signs — GPT 설계의 머리 장식 · 입는 장비 이름(일상컷 표지 줄이 쓴다)
+        R.setdefault('picked', {}).setdefault(i, {}).setdefault(w, {})[st] = {'design': rec['design'], **({'look': rec['look']} if rec.get('look') else {}), **({'signs': {'head': FLAGS['head'], 'worn': FLAGS['worn']}} if FLAGS.get('head') and FLAGS.get('worn') else {}), **({'ko': FLAGS['ko']} if FLAGS.get('ko') and rec['design'].startswith('gpt') else {})}   # ko — 도감 「모습」 에 뜰 한국어 한 줄(GPT 설계만, 우리 안은 설계표에 있다) · signs — GPT 설계의 머리 장식 · 입는 장비 이름(일상컷 표지 줄이 쓴다)
     print('등록', name, os.path.getsize(dst) // 1024, 'KB')
 json.dump(R, open(os.path.join(ROOT, 'data', 'img.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1); open(os.path.join(ROOT, 'data', 'img.json'), 'a').write('\n')
 subprocess.run(['node', os.path.join(ROOT, 'tools', 'cut-info.cjs')], check=False)   # 도감 크게 보기의 일상컷 한 줄(data/cut-info.json) — 등록부와 같이 커밋한다

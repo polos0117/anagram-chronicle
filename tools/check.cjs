@@ -110,7 +110,7 @@ for (const c of D.characters) {
   if (IM && ST) { const keys = Object.values(ST.models).filter(v => v && v.style_key).map(v => v.style_key);
     for (const id in IM.img) { if (!D.characters.some(c => c.id === id)) err.push('등록부 ' + id + ' 가 인물 표에 없다');
       for (const w in IM.img[id]) for (const st in IM.img[id][w]) if (IM.img[id][w][st].main) { const p = ((((IM.picked || {})[id] || {})[w]) || {})[st];   /* 고른 안은 화풍마다 따로(2026-12-22) */
-        if (!p) err.push('등록부 ' + id + ' ' + w + ' ' + st + ' 대표가 있는데 고른 안(picked)이 없다'); else if (!/^(ours[12]|gpt[12])$/.test(p.design || '') || (/^gpt/.test(p.design) && !p.look)) err.push('등록부 ' + id + ' ' + w + ' ' + st + ' 고른 안이 온전하지 않다(design · GPT 설계는 look)'); }
+        if (!p) err.push('등록부 ' + id + ' ' + w + ' ' + st + ' 대표가 있는데 고른 안(picked)이 없다'); else if (!/^(ours[12]|gpt[12])$/.test(p.design || '') || (/^gpt/.test(p.design) && !p.look)) err.push('등록부 ' + id + ' ' + w + ' ' + st + ' 고른 안이 온전하지 않다(design · GPT 설계는 look)'); else if (/^gpt/.test(p.design) && !p.ko) warn.push('등록부 ' + id + ' ' + w + ' ' + st + ' GPT 설계인데 도감 「모습」 한 줄(ko)이 없다 — 그 줄이 비어 보인다'); else if (p.ko && D.characters.some(x => p.ko.includes(x.source) || p.ko.includes(x.hanzi))) err.push('등록부 ' + id + ' ' + w + ' ' + st + ' 모습 한 줄에 원래 인물 이름이 보인다'); }
       for (const w in IM.img[id]) for (const st in IM.img[id][w]) { if (!keys.includes(st)) err.push('등록부 ' + id + ' ' + w + ' 화풍 열쇠 ' + st + ' 가 화풍 표에 없다'); for (const c in IM.img[id][w][st]) if (IM.img[id][w][st][c] !== `${id}_${w}_${st}_${c}.webp`) err.push('등록부 ' + id + ' ' + c + ' 파일 이름이 규칙과 다르다'); } } } }
 for (const w of warn) console.log('알림 ' + w);
 for (const e of err) console.log('오류 ' + e);

@@ -52,7 +52,7 @@ python3 tools/sheet.py pack/<열쇠>/fantasy-sheet.jpg pack/<열쇠>/fantasy-{1,
 | 5 | `gpt1 --free pack/<열쇠>/fantasy-gpt1.txt` |
 | 6 | `gpt2 --free pack/<열쇠>/fantasy-gpt2.txt` |
 
-5 · 6번을 올릴 때는 그림에 보이는 머리 장식과 입는 장비를 짧은 영어 명사구로 같이 적는다 — `--head "a gold antenna pin" --worn "a tall jade tower-shield unit"`(일상컷의 표지 줄이 이 이름을 쓴다).
+5 · 6번을 올릴 때는 그림에 보이는 머리 장식과 입는 장비를 짧은 영어 명사구로 같이 적는다 — `--head "a gold antenna pin" --worn "a tall jade tower-shield unit"`(일상컷의 표지 줄이 이 이름을 쓴다). 도감 인물 장의 「모습」 에 뜰 한국어 한 줄도 `--ko "<머리 · 눈 — 옷 · 무기, 원래 인물 이름 없이>"` 로 적는다(우리 1안 · 2안은 설계표의 글이 뜨니 안 적는다).
 
 ```bash
 python3 tools/register.py pack/<열쇠>/fantasy-<번호>.png --id <열쇠> --cut main --design <위 표> --model <그린 모델 이름> --by gpt-session

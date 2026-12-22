@@ -169,7 +169,9 @@ function sheet(c, cut, ed) {
   cut = p && p[cut] ? cut : 'main';
   /* 일상컷(2026-12-21 사용자 「도감에 일상컷 넣어줘」) — 등록부의 casualN 을 번호 순으로, 90 번은 직업컷. 작은 그림 줄에서 고르면 큰 그림 자리에 뜬다 */
   const cas = p ? Object.keys(p).filter(k => /^casual\d+$/.test(k)).sort((a, b) => a.slice(6) - b.slice(6)) : [], casName = k => k === 'casual90' ? '직업컷' : '일상 ' + k.slice(6);
-  const look = (((LK.looks[c.id] || {})[S.world]) || {}).ko || {}, rel = D.relations.filter(r => r.a === c.source || r.b === c.source);
+  /* 모습 — 지금 보는 화풍에서 고른 안의 한 줄(2026-12-22 사용자 「모습 줄 고치기」 — 어느 안이든 1안 글이 나왔다). GPT 설계는 등록부 picked 의 ko, 없으면 이 줄을 비운다. 그림이 없는 인물은 1안 */
+  const LX = ((LK.looks[c.id] || {})[S.world]) || {}, pk = p ? ((((IM.picked || {})[c.id] || {})[S.world]) || {})[p.key] : null, lookKo = !pk || pk.design === 'ours1' ? (LX.ko || {})['한 줄'] : pk.design === 'ours2' ? ((LX.alt || {}).ko || {})['한 줄'] : pk.ko;
+  const rel = D.relations.filter(r => r.a === c.source || r.b === c.source);
   $('#dlg').style.setProperty('--acc', `var(--${f.key})`);
   $('#dlg').innerHTML = `<button class="x" data-act="close" aria-label="닫기">✕</button><div class="wsw"><div class="seg">${[['fantasy', '판타지'], ['mecha', '메카']].map(([k, t]) => `<button data-w="${k}" aria-pressed="${k === S.world}">${t}</button>`).join('')}</div></div><div class="sheet"><div class="left"><div class="big">${p && p[cut] ? `<button class="zoom" data-act="zoom" aria-label="크게 보기">${imgTag(p[cut], nameOf(c))}</button>` : `<span class="seal" style="width:160px;height:160px;font-size:3.6rem">${esc(c.initials.replace(/\./g, ''))}</span>`}</div>
     ${p ? `<div class="tabs"><div class="cutg">${cuts.filter(([k]) => p[k]).map(([k, t]) => `<button data-cut="${k}" aria-pressed="${k === cut}">${t}</button>`).join('')}</div>${ps.length > 1 ? '<div class="edg">' + ps.map(x => `<button data-ed="${x.key}" aria-pressed="${x.key === p.key}">${x.key === ST.models[ST.models.default].style_key ? '기본 판' : '다른 판'}</button>`).join('') + '</div>' : ''}</div>${cas.length ? `<div class="strip"><span class="lab">일상컷 ${cas.length}</span>${cas.map(k => `<button data-cut="${k}" aria-pressed="${k === cut}" title="${casName(k)}" aria-label="${casName(k)}">${imgTag(p[k], nameOf(c) + ' ' + casName(k), true)}<span class="n">${k === 'casual90' ? '직' : k.slice(6)}</span></button>`).join('')}</div>` : ''}` : `<div class="tabs"><span class="note">${mecha ? '메카 그림은 아직 없다' : '그림은 아직 없다'}</span></div>`}</div>
@@ -177,7 +179,7 @@ function sheet(c, cut, ed) {
     <dl class="facts"><dt>${mecha ? '병과' : '클래스'}</dt><dd>${esc(mecha ? RL.mecha + ' (' + RL.ko + ')' : c.class + ' (' + RL.ko + ')')}</dd>
       <dt>세력</dt><dd>${esc(f.title.replace(/\s*\(.*$/, ''))}</dd><dt>본적 · 종족</dt><dd>${esc(RG.name)} (${esc(RG.ko)}) · ${esc(RC.name || '')} ${esc(RC.ko)}${mecha ? ' — ' + esc(RC.mecha) : ''}</dd>
       <dt>결</dt><dd>${c.elements.map(e => esc(EL[e].ko) + ' <span class="note">' + esc(mecha ? EL[e].mecha : EL[e].fantasy) + '</span>').join(' · ')}</dd>
-      ${c.epithet ? `<dt>${mecha ? '개발 프로젝트명' : '이명'}</dt><dd>${esc(c.epithet.name)} (${esc(c.epithet.ko)})</dd>` : ''}${look['한 줄'] ? `<dt>모습</dt><dd>${esc(look['한 줄'])}</dd>` : ''}</dl>
+      ${c.epithet ? `<dt>${mecha ? '개발 프로젝트명' : '이명'}</dt><dd>${esc(c.epithet.name)} (${esc(c.epithet.ko)})</dd>` : ''}${lookKo ? `<dt>모습</dt><dd>${esc(lookKo)}</dd>` : ''}</dl>
     <div class="blk"><h3>${esc(F.name)} 가문</h3><p class="motto">${esc(F.motto)}</p><p>${esc(F.motto_ko)}</p></div>
     ${W ? `<div class="blk"><h3>${esc(W.name)} <span class="note">${esc(W.ko)} · ${esc(W.kind)}</span></h3><p>${esc(tr(mecha ? W.mecha : W.fantasy))}</p></div>` : ''}
     <div class="blk"><h3>${esc(c.ability.name)}</h3><p><span class="lab">${mecha ? '고유 시스템' : '고유 마법'}</span>${esc(tr(mecha ? c.ability.mecha : c.ability.fantasy))}</p></div>

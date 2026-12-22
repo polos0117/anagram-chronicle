@@ -1,6 +1,6 @@
 {
  "version": 2,
- "note": "그림 등록부 — tools/register.py 가 쓴다(손으로 고치지 않는다). img[인물 열쇠][세계][화풍 열쇠][컷] = 그림 저장소 img/ 의 파일 이름. 그림은 anagram-chronicle-img. picked[인물 열쇠][세계][화풍 열쇠] = 그 화풍에서 고른 대표의 안(ours1 · ours2 · gpt1 · gpt2 — GPT 설계는 채운 칸 look 도) — 능력 · 궁극기 지시문이 이 안으로 지어진다. 화풍마다 다른 안을 고를 수 있다(lib/picked.js).",
+ "note": "그림 등록부 — tools/register.py 가 쓴다(손으로 고치지 않는다). img[인물 열쇠][세계][화풍 열쇠][컷] = 그림 저장소 img/ 의 파일 이름. 그림은 anagram-chronicle-img. picked[인물 열쇠][세계][화풍 열쇠] = 그 화풍에서 고른 대표의 안(ours1 · ours2 · gpt1 · gpt2 — GPT 설계는 채운 칸 look · 도감에 뜰 한국어 한 줄 ko 도) — 능력 · 궁극기 지시문이 이 안으로 지어진다. 화풍마다 다른 안을 고를 수 있다(lib/picked.js).",
  "img": {
   "layadrel": {
    "fantasy": {
@@ -161,7 +161,8 @@
      "signs": {
       "head": "a gold antenna pin and a thin ribbon of green optical fibre worn like a headband",
       "worn": "a tall tower-shield unit of layered jade plates with a gold wolf's-head boss"
-     }
+     },
+     "ko": "청록 단발과 보랏빛 눈의 검은 늑대 귀 수인 방패기 지휘관 — 왼팔에 금 늑대 머리를 단 탑 방패, 가벼운 비취 장갑에 쌍 고주파 블레이드를 든 협약군의 버팀목"
     },
     "kr_game_gloss_25": {
      "design": "gpt2",
@@ -179,7 +180,8 @@
      "signs": {
       "head": "a gold antenna pin and a thin ribbon of green optical fibre worn like a headband",
       "worn": "a tall tower-shield unit of layered jade plates with a gold wolf's-head boss"
-     }
+     },
+     "ko": "청록 단발과 보랏빛 눈의 검은 늑대 귀 수인 방패기 지휘관 — 왼팔에 금 늑대 머리를 단 탑 방패, 가벼운 비취 장갑에 쌍 고주파 블레이드를 든 협약군의 버팀목"
     }
    }
   },
@@ -200,7 +202,8 @@
       "scene": "the open inner gate of a mountain fortress at first light, pale mist, a huge stone arch with carved Gothic capitals softly out of focus and a fading moon above",
       "pose": "walking forward through the gate arch, the glaive planted upright beside her in one hand and the other hand holding her cloak aside",
       "light": "cool silver dawn light with a warm glow from the lamps behind"
-     }
+     },
+     "ko": "월계 빗을 꽂은 긴 눈빛 머리와 보랏빛 눈의 성기사단장 — 옅은 강철 흉갑과 은회색 드레스, 길게 끌리는 비취 망토, 푸른 용이 새겨진 초승달 대도를 세워 든 관문의 수호자"
     }
    },
    "mecha": {
@@ -220,7 +223,8 @@
      "signs": {
       "head": "a gold segmented cable clasp",
       "worn": "a split geometric jade chest plate with embossed feather symbols"
-     }
+     },
+     "ko": "옆으로 묶은 민트빛 곱슬머리와 하늘빛 눈의 강습기 지휘관 — 허리 뒤 둥근 추진기 둘을 단 금빛 외골격으로 떠올라 초승달 열 날을 휘두르는 호송단의 수호자"
     }
    }
   }

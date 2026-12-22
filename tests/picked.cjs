@@ -23,8 +23,8 @@ r = reg(['--cut', 'main', '--design', 'ours2']); assert.strictEqual(r.status, 0,
 assert.deepStrictEqual(Object.keys(J(F).picked[ID][W]), [K]); assert.strictEqual(J(F).picked[ID][W][K].design, 'ours2');
 assert(prompt('ability', '25').includes(hair.ours2), '2.5 에서 아직 안 골랐으면 2.6 의 안으로');
 r = reg(['--cut', 'ability', '--edition', '25']); assert(r.status !== 0 && /2.5 판이면/.test(r.stderr), '2.5 대표 없이 2.5 능력 컷이 올라갔다');
-r = reg(['--cut', 'main', '--design', 'gpt2', '--free', free, '--edition', '25', '--head', 'a plain silver band', '--worn', 'a layered silver coat']); assert.strictEqual(r.status, 0, r.stderr);
-const pk = J(F).picked[ID][W]; assert.strictEqual(pk[K].design, 'ours2', '2.5 를 고르자 2.6 의 안이 바뀌었다'); assert.strictEqual(pk[K25].design, 'gpt2'); assert.strictEqual(pk[K25].look.hair, look.hair); assert.strictEqual(pk[K25].signs.head, 'a plain silver band');
+r = reg(['--cut', 'main', '--design', 'gpt2', '--free', free, '--edition', '25', '--head', 'a plain silver band', '--worn', 'a layered silver coat', '--ko', '구릿빛 짧은 머리의 여제']); assert.strictEqual(r.status, 0, r.stderr);
+const pk = J(F).picked[ID][W]; assert.strictEqual(pk[K].design, 'ours2', '2.5 를 고르자 2.6 의 안이 바뀌었다'); assert.strictEqual(pk[K25].design, 'gpt2'); assert.strictEqual(pk[K25].look.hair, look.hair); assert.strictEqual(pk[K25].signs.head, 'a plain silver band'); assert.strictEqual(pk[K25].ko, '구릿빛 짧은 머리의 여제');
 /* 읽는 쪽 — 지시문 · 등록 기록 · 묶음 · 일상컷 카드 */
 assert(prompt('ultimate').includes(hair.ours2) && !prompt('ultimate').includes(look.hair), '2.6 궁극기 지시문'); assert(prompt('ultimate', '25').includes(look.hair) && prompt('ultimate', K25).includes(look.hair), '2.5 궁극기 지시문');
 r = reg(['--cut', 'ability', '--edition', '25']); assert.strictEqual(r.status, 0, r.stderr); const rec = J(path.join(G, 'records', ID, `${W}-ability.${K25}.json`)); assert.strictEqual(rec.design, 'gpt2'); assert(rec.prompt.includes(look.hair), '2.5 능력 기록의 지시문');

@@ -19,6 +19,14 @@ const srv = http.createServer((q, s) => { const f = path.join(ROOT, decodeURICom
   assert.strictEqual(await p.locator('.card').count(), D.characters.length, '카드 수');
   const hidden = async where => { const t = await p.evaluate(() => document.body.innerText + ' ' + document.body.innerHTML); for (const c of D.characters) { assert(!t.includes(c.source), where + ': 원본 이름이 보인다 — ' + c.source); assert(!t.includes(c.hanzi), where + ': 한자 이름이 보인다 — ' + c.hanzi); } for (const w of ['장판', '정군산', '소요진', '번성', '유수구', '적벽', '봉의정', '적토', '성도', '서천', '한중', '이릉', '형주', '하비', '강동', '관도', '동관', '오장원', '와룡', '봉추', '도원']) assert(!t.includes(w), where + ': 원작의 고유명사가 보인다 — ' + w); };
   await hidden('첫 화면');
+  /* 모습 — 보고 있는 화풍에서 고른 안의 글(설계표 · 등록부 그대로 견준다) */
+  { const LKJ = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'looks.json'), 'utf8')).looks; let two = 0;
+    for (const id in IMJ.picked) for (const w in IMJ.picked[id]) { await p.locator(`#world [data-w="${w}"]`).click(); await p.locator(`.card[data-id="${id}"]`).click(); await p.waitForSelector('dialog#dlg[open]');
+      const eds = Object.keys(IMJ.picked[id][w]), X = LKJ[id][w];
+      for (const st of eds) { if (eds.length > 1) await p.locator(`.tabs [data-ed="${st}"]`).click(); const k = IMJ.picked[id][w][st], want = k.design === 'ours1' ? X.ko['한 줄'] : k.design === 'ours2' ? X.alt.ko['한 줄'] : k.ko || null;
+        const got = await p.evaluate(() => { const t = [...document.querySelectorAll('#dlg dt')].find(e => e.textContent === '모습'); return t ? t.nextElementSibling.textContent : null; }); assert.strictEqual(got, want, id + ' ' + w + ' ' + st + ' 모습 줄'); two++; }
+      await p.locator('#dlg [data-act="close"]').click(); }
+    assert(two > 0); await p.locator('#world [data-w="fantasy"]').click(); }
   await p.locator('.card[data-id="layadrel"]').click(); await p.waitForSelector('dialog[open] .strip');
   assert.deepStrictEqual(await p.locator('.strip button').evaluateAll(b => b.map(x => x.dataset.cut)), Object.keys(slot).filter(k => /^casual\d+$/.test(k)).sort((x, y) => x.slice(6) - y.slice(6)), '일상컷 줄 — 번호 순 · 90 번이 끝');
   await p.locator('.strip [data-cut="casual90"]').click(); assert.strictEqual(await p.locator('dialog#dlg').getAttribute('data-cut'), 'casual90', '일상컷 고르기');
