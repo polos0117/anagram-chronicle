@@ -353,7 +353,19 @@
     "kr_game_gloss": {
      "main": "arsiyan_fantasy_kr_game_gloss_main.webp",
      "ability": "arsiyan_fantasy_kr_game_gloss_ability.webp",
-     "ultimate": "arsiyan_fantasy_kr_game_gloss_ultimate.webp"
+     "ultimate": "arsiyan_fantasy_kr_game_gloss_ultimate.webp",
+     "casual1": "arsiyan_fantasy_kr_game_gloss_casual1.webp",
+     "casual2": "arsiyan_fantasy_kr_game_gloss_casual2.webp",
+     "casual3": "arsiyan_fantasy_kr_game_gloss_casual3.webp",
+     "casual4": "arsiyan_fantasy_kr_game_gloss_casual4.webp",
+     "casual5": "arsiyan_fantasy_kr_game_gloss_casual5.webp",
+     "casual6": "arsiyan_fantasy_kr_game_gloss_casual6.webp",
+     "casual7": "arsiyan_fantasy_kr_game_gloss_casual7.webp",
+     "casual8": "arsiyan_fantasy_kr_game_gloss_casual8.webp",
+     "casual9": "arsiyan_fantasy_kr_game_gloss_casual9.webp",
+     "casual10": "arsiyan_fantasy_kr_game_gloss_casual10.webp",
+     "casual11": "arsiyan_fantasy_kr_game_gloss_casual11.webp",
+     "casual90": "arsiyan_fantasy_kr_game_gloss_casual90.webp"
     },
     "kr_game_gloss_25": {
      "main": "arsiyan_fantasy_kr_game_gloss_25_main.webp",
@@ -377,7 +389,19 @@
     "kr_game_gloss": {
      "main": "arsiyan_mecha_kr_game_gloss_main.webp",
      "ability": "arsiyan_mecha_kr_game_gloss_ability.webp",
-     "ultimate": "arsiyan_mecha_kr_game_gloss_ultimate.webp"
+     "ultimate": "arsiyan_mecha_kr_game_gloss_ultimate.webp",
+     "casual1": "arsiyan_mecha_kr_game_gloss_casual1.webp",
+     "casual2": "arsiyan_mecha_kr_game_gloss_casual2.webp",
+     "casual3": "arsiyan_mecha_kr_game_gloss_casual3.webp",
+     "casual4": "arsiyan_mecha_kr_game_gloss_casual4.webp",
+     "casual5": "arsiyan_mecha_kr_game_gloss_casual5.webp",
+     "casual6": "arsiyan_mecha_kr_game_gloss_casual6.webp",
+     "casual7": "arsiyan_mecha_kr_game_gloss_casual7.webp",
+     "casual8": "arsiyan_mecha_kr_game_gloss_casual8.webp",
+     "casual9": "arsiyan_mecha_kr_game_gloss_casual9.webp",
+     "casual10": "arsiyan_mecha_kr_game_gloss_casual10.webp",
+     "casual11": "arsiyan_mecha_kr_game_gloss_casual11.webp",
+     "casual90": "arsiyan_mecha_kr_game_gloss_casual90.webp"
     },
     "kr_game_gloss_25": {
      "main": "arsiyan_mecha_kr_game_gloss_25_main.webp",
