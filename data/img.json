@@ -539,6 +539,25 @@
      "casual11": "mithraed_fantasy_kr_game_gloss_25_casual11.webp",
      "casual90": "mithraed_fantasy_kr_game_gloss_25_casual90.webp"
     }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "mithraed_mecha_kr_game_gloss_25_main.webp",
+     "ability": "mithraed_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "mithraed_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "mithraed_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "mithraed_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "mithraed_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "mithraed_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "mithraed_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "mithraed_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "mithraed_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "mithraed_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "mithraed_mecha_kr_game_gloss_25_casual9.webp",
+     "casual10": "mithraed_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "mithraed_mecha_kr_game_gloss_25_casual11.webp",
+     "casual90": "mithraed_mecha_kr_game_gloss_25_casual90.webp"
+    }
    }
   }
  },
@@ -733,6 +752,11 @@
    "fantasy": {
     "kr_game_gloss_25": {
      "design": "ours1"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "ours2"
     }
    }
   }
