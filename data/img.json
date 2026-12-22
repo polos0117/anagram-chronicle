@@ -769,6 +769,26 @@
      "casual90": "lowenamor_mecha_kr_game_gloss_25_casual90.webp"
     }
    }
+  },
+  "domnawen": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "domnawen_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "domnawen_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "domnawen_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "domnawen_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "domnawen_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "domnawen_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "domnawen_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "domnawen_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "domnawen_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "domnawen_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "domnawen_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "domnawen_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual10": "domnawen_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual90": "domnawen_fantasy_kr_game_gloss_25_casual90.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -1049,6 +1069,13 @@
       "worn": "a charcoal and crimson powered suit with a sensor-ribbon back unit"
      },
      "ko": "짙은 청록 긴 머리 · 라일락빛 고양이 귀 · 보랏빛 눈 — 진홍 · 검정 전신 강화복과 금 비녀 단말"
+    }
+   }
+  },
+  "domnawen": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
     }
    }
   }
