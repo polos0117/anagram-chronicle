@@ -292,6 +292,23 @@
      "casual10": "shien_fantasy_kr_game_gloss_casual10.webp",
      "casual11": "shien_fantasy_kr_game_gloss_casual11.webp",
      "casual90": "shien_fantasy_kr_game_gloss_casual90.webp"
+    },
+    "kr_game_gloss_25": {
+     "main": "shien_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "shien_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "shien_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "shien_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "shien_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "shien_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "shien_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "shien_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "shien_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "shien_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "shien_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "shien_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual10": "shien_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "shien_fantasy_kr_game_gloss_25_casual11.webp",
+     "casual90": "shien_fantasy_kr_game_gloss_25_casual90.webp"
     }
    },
    "mecha": {
@@ -451,6 +468,9 @@
   "shien": {
    "fantasy": {
     "kr_game_gloss": {
+     "design": "ours1"
+    },
+    "kr_game_gloss_25": {
      "design": "ours1"
     }
    },
