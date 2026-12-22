@@ -1117,6 +1117,46 @@
      "casual11": "faredior_mecha_kr_game_gloss_25_casual11.webp"
     }
    }
+  },
+  "lutfiel": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "lutfiel_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "lutfiel_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "lutfiel_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "lutfiel_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "lutfiel_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "lutfiel_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "lutfiel_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "lutfiel_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "lutfiel_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "lutfiel_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "lutfiel_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "lutfiel_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "lutfiel_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "lutfiel_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "lutfiel_fantasy_kr_game_gloss_25_casual11.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "lutfiel_mecha_kr_game_gloss_25_main.webp",
+     "ability": "lutfiel_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "lutfiel_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "lutfiel_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "lutfiel_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "lutfiel_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "lutfiel_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "lutfiel_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "lutfiel_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "lutfiel_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "lutfiel_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "lutfiel_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "lutfiel_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "lutfiel_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "lutfiel_mecha_kr_game_gloss_25_casual11.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -1509,6 +1549,18 @@
    "mecha": {
     "kr_game_gloss_25": {
      "design": "ours2"
+    }
+   }
+  },
+  "lutfiel": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
     }
    }
   }
