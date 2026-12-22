@@ -615,6 +615,27 @@
      "casual90": "mendosil_mecha_kr_game_gloss_25_casual90.webp"
     }
    }
+  },
+  "faustoles": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "faustoles_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "faustoles_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "faustoles_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "faustoles_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "faustoles_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "faustoles_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "faustoles_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "faustoles_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "faustoles_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "faustoles_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "faustoles_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "faustoles_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual10": "faustoles_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "faustoles_fantasy_kr_game_gloss_25_casual11.webp",
+     "casual90": "faustoles_fantasy_kr_game_gloss_25_casual90.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -837,6 +858,13 @@
    "mecha": {
     "kr_game_gloss_25": {
      "design": "ours2"
+    }
+   }
+  },
+  "faustoles": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
     }
    }
   }
