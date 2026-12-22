@@ -172,7 +172,19 @@
     "kr_game_gloss": {
      "main": "falyros_fantasy_kr_game_gloss_main.webp",
      "ability": "falyros_fantasy_kr_game_gloss_ability.webp",
-     "ultimate": "falyros_fantasy_kr_game_gloss_ultimate.webp"
+     "ultimate": "falyros_fantasy_kr_game_gloss_ultimate.webp",
+     "casual1": "falyros_fantasy_kr_game_gloss_casual1.webp",
+     "casual2": "falyros_fantasy_kr_game_gloss_casual2.webp",
+     "casual3": "falyros_fantasy_kr_game_gloss_casual3.webp",
+     "casual4": "falyros_fantasy_kr_game_gloss_casual4.webp",
+     "casual5": "falyros_fantasy_kr_game_gloss_casual5.webp",
+     "casual6": "falyros_fantasy_kr_game_gloss_casual6.webp",
+     "casual7": "falyros_fantasy_kr_game_gloss_casual7.webp",
+     "casual8": "falyros_fantasy_kr_game_gloss_casual8.webp",
+     "casual9": "falyros_fantasy_kr_game_gloss_casual9.webp",
+     "casual10": "falyros_fantasy_kr_game_gloss_casual10.webp",
+     "casual11": "falyros_fantasy_kr_game_gloss_casual11.webp",
+     "casual90": "falyros_fantasy_kr_game_gloss_casual90.webp"
     }
    },
    "mecha": {
@@ -196,7 +208,19 @@
     "kr_game_gloss": {
      "main": "falyros_mecha_kr_game_gloss_main.webp",
      "ability": "falyros_mecha_kr_game_gloss_ability.webp",
-     "ultimate": "falyros_mecha_kr_game_gloss_ultimate.webp"
+     "ultimate": "falyros_mecha_kr_game_gloss_ultimate.webp",
+     "casual1": "falyros_mecha_kr_game_gloss_casual1.webp",
+     "casual2": "falyros_mecha_kr_game_gloss_casual2.webp",
+     "casual3": "falyros_mecha_kr_game_gloss_casual3.webp",
+     "casual4": "falyros_mecha_kr_game_gloss_casual4.webp",
+     "casual5": "falyros_mecha_kr_game_gloss_casual5.webp",
+     "casual6": "falyros_mecha_kr_game_gloss_casual6.webp",
+     "casual7": "falyros_mecha_kr_game_gloss_casual7.webp",
+     "casual8": "falyros_mecha_kr_game_gloss_casual8.webp",
+     "casual9": "falyros_mecha_kr_game_gloss_casual9.webp",
+     "casual10": "falyros_mecha_kr_game_gloss_casual10.webp",
+     "casual11": "falyros_mecha_kr_game_gloss_casual11.webp",
+     "casual90": "falyros_mecha_kr_game_gloss_casual90.webp"
     }
    }
   },
