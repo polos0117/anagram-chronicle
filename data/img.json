@@ -769,6 +769,15 @@
      "casual90": "lowenamor_mecha_kr_game_gloss_25_casual90.webp"
     }
    }
+  },
+  "tamenda": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "tamenda_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "tamenda_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "tamenda_fantasy_kr_game_gloss_25_ultimate.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -1049,6 +1058,13 @@
       "worn": "a charcoal and crimson powered suit with a sensor-ribbon back unit"
      },
      "ko": "짙은 청록 긴 머리 · 라일락빛 고양이 귀 · 보랏빛 눈 — 진홍 · 검정 전신 강화복과 금 비녀 단말"
+    }
+   }
+  },
+  "tamenda": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
     }
    }
   }
