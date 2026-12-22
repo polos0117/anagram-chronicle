@@ -565,14 +565,38 @@
     "kr_game_gloss": {
      "main": "tiberid_fantasy_kr_game_gloss_main.webp",
      "ability": "tiberid_fantasy_kr_game_gloss_ability.webp",
-     "ultimate": "tiberid_fantasy_kr_game_gloss_ultimate.webp"
+     "ultimate": "tiberid_fantasy_kr_game_gloss_ultimate.webp",
+     "casual10": "tiberid_fantasy_kr_game_gloss_casual10.webp",
+     "casual11": "tiberid_fantasy_kr_game_gloss_casual11.webp",
+     "casual3": "tiberid_fantasy_kr_game_gloss_casual3.webp",
+     "casual5": "tiberid_fantasy_kr_game_gloss_casual5.webp",
+     "casual7": "tiberid_fantasy_kr_game_gloss_casual7.webp",
+     "casual8": "tiberid_fantasy_kr_game_gloss_casual8.webp",
+     "casual90": "tiberid_fantasy_kr_game_gloss_casual90.webp",
+     "casual6": "tiberid_fantasy_kr_game_gloss_casual6.webp",
+     "casual4": "tiberid_fantasy_kr_game_gloss_casual4.webp",
+     "casual9": "tiberid_fantasy_kr_game_gloss_casual9.webp",
+     "casual1": "tiberid_fantasy_kr_game_gloss_casual1.webp",
+     "casual2": "tiberid_fantasy_kr_game_gloss_casual2.webp"
     }
    },
    "mecha": {
     "kr_game_gloss": {
      "main": "tiberid_mecha_kr_game_gloss_main.webp",
      "ability": "tiberid_mecha_kr_game_gloss_ability.webp",
-     "ultimate": "tiberid_mecha_kr_game_gloss_ultimate.webp"
+     "ultimate": "tiberid_mecha_kr_game_gloss_ultimate.webp",
+     "casual10": "tiberid_mecha_kr_game_gloss_casual10.webp",
+     "casual11": "tiberid_mecha_kr_game_gloss_casual11.webp",
+     "casual1": "tiberid_mecha_kr_game_gloss_casual1.webp",
+     "casual4": "tiberid_mecha_kr_game_gloss_casual4.webp",
+     "casual5": "tiberid_mecha_kr_game_gloss_casual5.webp",
+     "casual6": "tiberid_mecha_kr_game_gloss_casual6.webp",
+     "casual7": "tiberid_mecha_kr_game_gloss_casual7.webp",
+     "casual8": "tiberid_mecha_kr_game_gloss_casual8.webp",
+     "casual90": "tiberid_mecha_kr_game_gloss_casual90.webp",
+     "casual3": "tiberid_mecha_kr_game_gloss_casual3.webp",
+     "casual9": "tiberid_mecha_kr_game_gloss_casual9.webp",
+     "casual2": "tiberid_mecha_kr_game_gloss_casual2.webp"
     }
    }
   },
