@@ -843,6 +843,86 @@
      "casual90": "domnawen_mecha_kr_game_gloss_25_casual90.webp"
     }
    }
+  },
+  "tamenda": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "tamenda_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "tamenda_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "tamenda_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "tamenda_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "tamenda_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "tamenda_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "tamenda_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "tamenda_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "tamenda_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "tamenda_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "tamenda_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "tamenda_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "tamenda_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "tamenda_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "tamenda_fantasy_kr_game_gloss_25_casual11.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "tamenda_mecha_kr_game_gloss_25_main.webp",
+     "ability": "tamenda_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "tamenda_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "tamenda_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "tamenda_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "tamenda_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "tamenda_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "tamenda_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "tamenda_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "tamenda_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "tamenda_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "tamenda_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "tamenda_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "tamenda_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "tamenda_mecha_kr_game_gloss_25_casual11.webp"
+    }
+   }
+  },
+  "mondeg": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "mondeg_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "mondeg_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "mondeg_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "mondeg_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "mondeg_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "mondeg_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "mondeg_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "mondeg_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "mondeg_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "mondeg_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "mondeg_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "mondeg_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "mondeg_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "mondeg_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "mondeg_fantasy_kr_game_gloss_25_casual11.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "mondeg_mecha_kr_game_gloss_25_main.webp",
+     "ability": "mondeg_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "mondeg_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "mondeg_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "mondeg_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "mondeg_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "mondeg_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "mondeg_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "mondeg_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "mondeg_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "mondeg_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "mondeg_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "mondeg_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "mondeg_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "mondeg_mecha_kr_game_gloss_25_casual11.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -1141,6 +1221,46 @@
    "mecha": {
     "kr_game_gloss_25": {
      "design": "ours1"
+    }
+   }
+  },
+  "tamenda": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "ours2"
+    }
+   }
+  },
+  "mondeg": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "gpt2",
+     "look": {
+      "person": "a long elegant oval face with high cheekbones and a defined jaw, narrow upswept emerald-green eyes with long lashes and a cool measuring gaze, sharp straight brows, a straight nose and thin plum lips, late twenties; a tall slim figure",
+      "hair": "long straight jet-black hair to the waist with a blunt fringe and two small gold hair rings on the side locks, a thin antenna pin behind one ear",
+      "expression": "a cool half-smile with a steady, appraising emerald gaze",
+      "costume": "form C pilot suit with an open exoskeleton: a glossy crimson high-cut leotard suit with gold trim, a short cream jacket worn off one shoulder, a slim graphite-and-gold exo-frame along the arms and legs with exposed pistons and braided cables, tall sealed boots with fin-shaped ankle vanes, a floating pair of curved speaker plates behind her shoulders, and a belt of linked gold panels; no letters or numbers",
+      "colours": "primary crimson with warm gold and graphite grey, cream jacket, small teal status lights; emerald eyes and jet-black hair",
+      "exposure": "a deep neckline, a bare shoulder where the jacket slips, and bare upper thighs between suit and boots; armour units stay in place. Intimate areas covered; no corset.",
+      "scene": "an open carrier flight deck at sunset with distant transport craft and signal masts softly out of focus, sea spray and floating light motes",
+      "pose": "standing in a relaxed contrapposto with one hand lightly strumming the harp cannon floating at her side and the other hand brushing her fringe, cable-tails and jacket stirring in the wind",
+      "light": "low orange sunset light from the side with cool cyan rim light and soft spray sparkles"
+     },
+     "signs": {
+      "head": "a thin gold antenna pin and two small gold hair rings",
+      "worn": "a crimson pilot suit with a slim graphite-and-gold exo-frame and floating speaker plates"
+     },
+     "ko": "허리까지 내려오는 검은 생머리와 에메랄드빛 눈 — 진홍 파일럿 슈트와 금 · 흑연 외골격, 어깨 뒤에 뜬 스피커 판과 하프 포"
     }
    }
   }
