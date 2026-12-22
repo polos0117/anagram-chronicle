@@ -1237,6 +1237,46 @@
      "casual11": "thaiden_mecha_kr_game_gloss_25_casual11.webp"
     }
    }
+  },
+  "thelona": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "thelona_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "thelona_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "thelona_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "thelona_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "thelona_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "thelona_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "thelona_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "thelona_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "thelona_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "thelona_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "thelona_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "thelona_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "thelona_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "thelona_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "thelona_fantasy_kr_game_gloss_25_casual11.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "thelona_mecha_kr_game_gloss_25_main.webp",
+     "ability": "thelona_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "thelona_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "thelona_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "thelona_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "thelona_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "thelona_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "thelona_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "thelona_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "thelona_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "thelona_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "thelona_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "thelona_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "thelona_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "thelona_mecha_kr_game_gloss_25_casual11.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -1665,6 +1705,18 @@
    "mecha": {
     "kr_game_gloss_25": {
      "design": "ours1"
+    }
+   }
+  },
+  "thelona": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "ours2"
     }
    }
   }
