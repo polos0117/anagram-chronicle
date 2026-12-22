@@ -169,6 +169,11 @@
      "casual11": "falyros_fantasy_kr_game_gloss_25_casual11.webp",
      "casual90": "falyros_fantasy_kr_game_gloss_25_casual90.webp"
     }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "falyros_mecha_kr_game_gloss_25_main.webp"
+    }
    }
   }
  },
@@ -273,6 +278,11 @@
    "fantasy": {
     "kr_game_gloss_25": {
      "design": "ours1"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "ours2"
     }
    }
   }
