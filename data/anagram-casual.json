@@ -1702,6 +1702,13 @@
      "mecha"
     ],
     "why": "링 공원 호수의 작은 배 · 버드나무"
+   },
+   "hill_car": {
+    "places": [
+     "travel_cablecar",
+     "funicular_car"
+    ],
+    "why": "산비탈을 오르며 창밖을 내려다보는 객차 — 케이블카 · 푸니쿨라"
    }
   }
  },
@@ -5643,6 +5650,60 @@
    "mecha": {
     "ko": "함선 연주홀 지휘대",
     "en": "a starship concert deck seen from the conductor's podium — a white railed podium with a score panel, a semicircle of empty chairs and stands, soft stage light and a curved viewport beyond"
+   }
+  },
+  "breakfast_corner": {
+   "mecha": {
+    "ko": "정착지 숙소 아침 식탁",
+    "en": "a bright breakfast corner of a colony residence in the early morning — a padded white bench under a wide curved window onto the dome gardens, a small round table laid with a teapot, toast and fruit, and a sliding door open to a little balcony"
+   }
+  },
+  "ferry_terminal": {
+   "mecha": {
+    "ko": "셔틀 페리 대합실",
+    "en": "a colony shuttle-ferry waiting hall — long white moulded benches, tall windows onto the docked shuttles, a waist-high rail by the boarding gate and a round status clock without readable text"
+   }
+  },
+  "puppet_theatre": {
+   "mecha": {
+    "ko": "정착지 인형극장",
+    "en": "a small colony puppet theatre — a few short rows of white benches facing a little curtained stage, little robot marionettes hanging from a rail at its side and small footlights along the stage lip"
+   }
+  },
+  "funicular_car": {
+   "mecha": {
+    "ko": "돔 사면 열차",
+    "en": "inside a white inclined rail car climbing the inner slope of a colony dome — stepped rows of padded bench seats, grab poles and wide windows looking down over the settlement rooftops and the reservoir"
+   }
+  },
+  "sea_pool": {
+   "mecha": {
+    "ko": "해안 정착지 바다 풀",
+    "en": "a tidal swimming pool on the shore of a coastal colony — calm clear sea water, a broad white deck with a low edge, steps with a handrail and small waves breaking beyond the curved outer wall"
+   }
+  },
+  "listening_room": {
+   "mecha": {
+    "ko": "함내 음악 감상실",
+    "en": "a hushed music lounge aboard a colony ship — deep padded armchairs and a long sofa facing a pair of tall white speakers, an old turntable on a low cabinet, a wall of record sleeves without readable text and soft amber lights"
+   }
+  },
+  "dining_car": {
+   "mecha": {
+    "ko": "궤도 순환 열차 식당칸",
+    "en": "the dining car of a colony ring train — small white tables beside wide panoramic windows, padded booth seats, a narrow aisle and a little service counter at the far end, dome gardens rushing past"
+   }
+  },
+  "mini_golf": {
+   "mecha": {
+    "ko": "휴게 갑판 미니 골프",
+    "en": "a playful miniature golf course on a colony recreation deck — winding strips of green turf with low white borders, a tiny radar-dish windmill and a little tunnel hazard, a waist-high rail and a bench under bright panels"
+   }
+  },
+  "sculpture_park": {
+   "mecha": {
+    "ko": "돔 조각 공원",
+    "en": "a sculpture park inside a colony garden dome — a wide lawn with tall white arches and curved hull-metal forms, a huge antenna-like listening bowl as high as a person that throws sound back, a pale path and a long moulded bench"
    }
   }
  },

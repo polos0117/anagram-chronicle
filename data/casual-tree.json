@@ -2108,6 +2108,71 @@
    "start_median": true
   },
   {
+   "key": "puppet_theatre",
+   "group": "play",
+   "ko": "인형극장",
+   "en": "a small puppet theatre — a few short rows of wooden benches facing a little curtained stage, marionettes hanging from a rail at its side and warm footlights along the stage lip",
+   "eras": [
+    "now"
+   ],
+   "outfits": [
+    "everyday",
+    "retro",
+    "evening",
+    "subculture",
+    "gothic",
+    "dongtan",
+    "streetwear"
+   ],
+   "worlds": {
+    "fantasy": {
+     "ko": "살아 있는 꼭두 극장",
+     "en": "a small high-fantasy puppet theatre — a few short rows of carved benches facing a little curtained stage, enchanted marionettes hanging from a rail at its side and tiny spirit footlights along the stage lip"
+    },
+    "steampunk": {
+     "ko": "태엽 인형극장",
+     "en": "a small clockwork puppet theatre — a few short rows of velvet benches facing a little curtained stage, brass-jointed marionettes hanging from a rail at its side and gas footlights along the stage lip"
+    },
+    "cyberpunk": {
+     "ko": "홀로 인형극장",
+     "en": "a small old-fashioned puppet theatre tucked inside the megacity — a few short rows of benches facing a little curtained stage, marionettes with softly lit joints hanging from a rail at its side and slim light strips along the stage lip"
+    }
+   },
+   "start_median": true
+  },
+  {
+   "key": "mini_golf",
+   "group": "play",
+   "ko": "미니 골프장",
+   "en": "a playful indoor miniature golf course — winding strips of green carpet with low wooden borders, a tiny windmill and a little tunnel hazard, a waist-high rail and a bench under warm lights",
+   "eras": [
+    "now"
+   ],
+   "outfits": [
+    "everyday",
+    "active",
+    "retro",
+    "streetwear",
+    "dongtan",
+    "subculture"
+   ],
+   "worlds": {
+    "fantasy": {
+     "ko": "요정 정원 미니 골프",
+     "en": "a playful high-fantasy miniature golf course inside a glass garden — winding strips of soft moss with low rune-carved borders, a tiny enchanted windmill and a little root tunnel hazard, a waist-high rail and a bench under spirit lights"
+    },
+    "steampunk": {
+     "ko": "태엽 미니 골프",
+     "en": "a playful indoor clockwork miniature golf course — winding strips of green felt with low polished wooden borders, a tiny brass windmill and a little tunnel hazard, a waist-high rail and a bench under gas globes"
+    },
+    "cyberpunk": {
+     "ko": "빛길 미니 골프",
+     "en": "a playful indoor miniature golf course high in the megacity — winding strips of green turf with low light-edged borders, a tiny glowing windmill and a little loop tunnel hazard, a waist-high rail and a bench under soft violet light"
+    }
+   },
+   "start_median": true
+  },
+  {
    "key": "ice_rink",
    "group": "winter",
    "ko": "아이스링크",
@@ -2347,6 +2412,37 @@
     "cyberpunk": {
      "ko": "구조물 아래 해식동굴",
      "en": "a sea cave under a coastal megastructure — a round breach in the rock ceiling letting a shaft of daylight onto a clear turquoise pool, flat wet rocks and faint cable lights along the cave mouth"
+    }
+   },
+   "start_median": true
+  },
+  {
+   "key": "sea_pool",
+   "group": "water",
+   "ko": "바다 풀",
+   "en": "a seaside tidal swimming pool cut into the rocky shore — calm clear sea water, a broad stone deck with a low edge, steps with a handrail and small waves breaking beyond the outer wall",
+   "eras": [
+    "now"
+   ],
+   "outfits": [
+    "swimwear",
+    "resort",
+    "active",
+    "everyday",
+    "outdoor"
+   ],
+   "worlds": {
+    "fantasy": {
+     "ko": "산호 바다 풀",
+     "en": "a high-fantasy tidal swimming pool ringed by pale coral stone — calm luminous sea water, a broad stone deck with a low edge, steps with a carved handrail and small waves breaking beyond the outer wall"
+    },
+    "steampunk": {
+     "ko": "놋쇠 수문 바다 풀",
+     "en": "a grand seaside tidal swimming pool on the rocky shore — calm clear sea water, a broad tiled deck with a low edge, steps with a brass handrail and small waves breaking beyond the outer wall and its polished sluice wheel"
+    },
+    "cyberpunk": {
+     "ko": "방조제 바다 풀",
+     "en": "a tidal swimming pool set into the megacity sea wall — calm clear sea water, a broad smooth deck with a low lit edge, steps with a slim handrail and small waves breaking beyond the outer wall, towers far behind"
     }
    },
    "start_median": true
@@ -2673,6 +2769,106 @@
    "start_median": true
   },
   {
+   "key": "ferry_terminal",
+   "group": "travel",
+   "ko": "페리 대합실",
+   "en": "a waterfront ferry waiting hall — long polished benches, tall windows onto the moored boats, a waist-high rail by the boarding gate and a big round clock",
+   "eras": [
+    "now"
+   ],
+   "outfits": [
+    "everyday",
+    "retro",
+    "office",
+    "streetwear",
+    "dongtan",
+    "winter_knit",
+    "traditional"
+   ],
+   "worlds": {
+    "fantasy": {
+     "ko": "하늘배 나루 대합실",
+     "en": "a high-fantasy river-ferry waiting hall — long carved benches, tall arched windows onto the moored sail ferries, a waist-high rail by the boarding gate and spirit lights in glass globes"
+    },
+    "steampunk": {
+     "ko": "증기 페리 대합실",
+     "en": "a glass-roofed steam-ferry waiting hall — long polished wooden benches, tall iron-framed windows onto the moored paddle steamers, a waist-high brass rail by the boarding gate and a big ornate clock"
+    },
+    "cyberpunk": {
+     "ko": "호버 페리 대합실",
+     "en": "a megacity hover-ferry waiting hall — long sleek benches, tall glass walls onto the docked hover ferries, a waist-high light-edged rail by the boarding gate and a slim floating clock display"
+    }
+   },
+   "start_median": true
+  },
+  {
+   "key": "funicular_car",
+   "group": "travel",
+   "ko": "푸니쿨라 객차",
+   "en": "inside a hillside funicular car climbing a steep green slope — stepped rows of wooden bench seats, polished grab poles and wide windows looking down over the rooftops and the bay",
+   "eras": [
+    "now"
+   ],
+   "outfits": [
+    "everyday",
+    "retro",
+    "office",
+    "streetwear",
+    "dongtan",
+    "winter_knit",
+    "traditional"
+   ],
+   "worlds": {
+    "fantasy": {
+     "ko": "덩굴 언덕 열차",
+     "en": "inside a high-fantasy hillside rail carriage drawn up a steep flowering slope by glowing cables — stepped rows of carved bench seats, polished grab poles and wide windows looking down over the spired rooftops and the bay"
+    },
+    "steampunk": {
+     "ko": "증기 푸니쿨라",
+     "en": "inside a steam-hauled hillside funicular car climbing a steep green slope — stepped rows of polished wooden bench seats, brass grab poles and wide windows looking down over the gaslit rooftops and the bay"
+    },
+    "cyberpunk": {
+     "ko": "탑 사이 경사 열차",
+     "en": "inside a sleek inclined rail car climbing between megacity towers — stepped rows of moulded bench seats, light-edged grab poles and wide windows looking down over the layered rooftops and the bay"
+    }
+   },
+   "start_median": true
+  },
+  {
+   "key": "dining_car",
+   "group": "travel",
+   "ko": "기차 식당칸",
+   "en": "the dining car of a long-distance train — small tables with white cloths beside wide windows, upholstered booth seats, a narrow aisle and a little service counter at the far end, the landscape rushing past",
+   "eras": [
+    "now"
+   ],
+   "outfits": [
+    "everyday",
+    "retro",
+    "evening",
+    "office",
+    "dongtan",
+    "traditional",
+    "winter_knit",
+    "roleplay"
+   ],
+   "worlds": {
+    "fantasy": {
+     "ko": "하늘 다리 열차 식당칸",
+     "en": "the dining carriage of a high-fantasy crystal-rail express — small tables with embroidered cloths beside wide arched windows, carved booth seats, a narrow aisle and a little service counter at the far end, floating valleys gliding past"
+    },
+    "steampunk": {
+     "ko": "증기 특급 식당칸",
+     "en": "the dining car of a grand steam express — small tables with white cloths and brass lamps beside wide windows, buttoned velvet booth seats, a narrow aisle and a little service counter at the far end, the landscape rushing past"
+    },
+    "cyberpunk": {
+     "ko": "자기부상 식당칸",
+     "en": "the dining car of a megacity maglev — small tables with pale cloths beside wide panoramic windows, sleek booth seats, a narrow light-edged aisle and a little service counter at the far end, towers streaking past"
+    }
+   },
+   "start_median": true
+  },
+  {
    "key": "suite_balcony",
    "group": "evening",
    "ko": "호텔 스위트 발코니",
@@ -2802,6 +2998,38 @@
     "cyberpunk": {
      "ko": "옥탑 캡슐 다락",
      "en": "a cosy rooftop loft bedroom under a sloped panel ceiling — a wide skylight showing city glow above a low bed piled with quilts, exposed conduits, a floor cushion and a small shelf"
+    }
+   },
+   "start_median": true
+  },
+  {
+   "key": "breakfast_corner",
+   "group": "home",
+   "ko": "아침 식탁 창가",
+   "en": "a sunlit breakfast corner in the early morning — a cushioned bench under a wide window, a small round table laid with a teapot, toast and fruit, and glass doors open to a little terrace",
+   "eras": [
+    "now"
+   ],
+   "outfits": [
+    "homewear",
+    "everyday",
+    "lingerie",
+    "retro",
+    "dongtan",
+    "winter_knit"
+   ],
+   "worlds": {
+    "fantasy": {
+     "ko": "덩굴창 아침 식탁",
+     "en": "a sunlit breakfast corner of a high-fantasy cottage in the early morning — a cushioned window bench under a vine-framed arched window, a small round carved table laid with a teapot, bread and berries, and doors open to a little flower terrace"
+    },
+    "steampunk": {
+     "ko": "황동 주전자 아침 식탁",
+     "en": "a sunlit breakfast corner in the early morning — a velvet window bench under a tall arched window, a small round table laid with a polished brass samovar, toast and fruit, and glass doors open to a little iron-railed terrace"
+    },
+    "cyberpunk": {
+     "ko": "고층 아파트 아침 식탁",
+     "en": "a sunlit breakfast corner high in a megacity apartment in the early morning — a sleek cushioned bench under a floor-to-ceiling window, a small round table laid with a teapot, toast and fruit, and glass doors open to a little sky terrace"
     }
    },
    "start_median": true
@@ -2992,6 +3220,40 @@
     "office",
     "winter_knit"
    ],
+   "start_median": true
+  },
+  {
+   "key": "listening_room",
+   "group": "shop",
+   "ko": "음악 감상실",
+   "en": "a hushed music listening room — deep armchairs and a long sofa facing a pair of tall wooden speakers, a turntable on a low cabinet, a wall of record sleeves without readable text and amber lamps",
+   "eras": [
+    "now"
+   ],
+   "outfits": [
+    "everyday",
+    "retro",
+    "evening",
+    "office",
+    "subculture",
+    "gothic",
+    "dongtan",
+    "winter_knit"
+   ],
+   "worlds": {
+    "fantasy": {
+     "ko": "노래 수정 감상실",
+     "en": "a hushed high-fantasy listening chamber — deep carved armchairs and a long sofa facing a tall singing crystal, a low cabinet of humming shells, a wall of shelved song crystals and amber spirit lamps"
+    },
+    "steampunk": {
+     "ko": "축음기 감상실",
+     "en": "a hushed gramophone listening salon — deep velvet armchairs and a long sofa facing a great brass phonograph horn, a turntable on a low cabinet, a wall of record sleeves without readable text and amber gas lamps"
+    },
+    "cyberpunk": {
+     "ko": "아날로그 감상실",
+     "en": "a hushed analogue listening room deep in the megacity — low sleek armchairs and a long sofa facing a pair of tall speakers, a turntable under glass on a low cabinet, a wall of record sleeves without readable text and dim amber light strips"
+    }
+   },
    "start_median": true
   },
   {
@@ -4866,6 +5128,39 @@
    "start_median": true
   },
   {
+   "key": "sculpture_park",
+   "group": "street",
+   "ko": "조각 공원",
+   "en": "an open-air sculpture park — a wide lawn with tall smooth stone arches and curved abstract forms, a huge bronze listening bowl as high as a person that throws sound back, a gravel path and a long stone bench",
+   "eras": [
+    "now"
+   ],
+   "outfits": [
+    "everyday",
+    "retro",
+    "office",
+    "streetwear",
+    "dongtan",
+    "outdoor",
+    "winter_knit"
+   ],
+   "worlds": {
+    "fantasy": {
+     "ko": "노래하는 돌 정원",
+     "en": "a high-fantasy sculpture garden — a wide lawn with tall rune-carved stone arches and flowing crystal forms, a huge bronze listening bowl as high as a person that throws sound back, a pale gravel path and a long stone bench"
+    },
+    "steampunk": {
+     "ko": "기계 조각 정원",
+     "en": "a formal open-air sculpture garden — a wide lawn with tall stone arches and turning polished-brass forms, a huge copper listening bowl as high as a person that throws sound back, a gravel path and a long iron-armed bench"
+    },
+    "cyberpunk": {
+     "ko": "옥상 조각 공원",
+     "en": "a rooftop sculpture park above the megacity — a wide lawn with tall smooth white arches and mirror-bright curved forms, a huge steel listening bowl as high as a person that throws sound back, a light-edged path and a long sleek bench"
+    }
+   },
+   "start_median": true
+  },
+  {
    "key": "dojang",
    "group": "sports",
    "ko": "태권도 · 유도 도장",
@@ -5460,7 +5755,9 @@
     "scooter_cafe",
     "golf_cart",
     "rooftop_cinema",
-    "planetarium"
+    "planetarium",
+    "puppet_theatre",
+    "listening_room"
    ],
    "en": "resting on a seat for a moment, catching her breath",
    "seat": [
@@ -5501,7 +5798,10 @@
     "ginkgo_avenue",
     "lighthouse_cliff",
     "harbour_jetty",
-    "lighthouse_stair"
+    "lighthouse_stair",
+    "breakfast_corner",
+    "ferry_terminal",
+    "funicular_car"
    ],
    "en": "looking out at the view, one hand resting on the nearest ledge"
   },
@@ -5606,7 +5906,8 @@
     "golf_cart",
     "travel_cablecar",
     "harbour_jetty",
-    "rock_pools"
+    "rock_pools",
+    "sculpture_park"
    ],
    "en": "taking a photo of the scenery with a small camera"
   },
@@ -5743,7 +6044,8 @@
     "campus_lawn",
     "boardgame_cafe",
     "piano_room",
-    "skylight_attic"
+    "skylight_attic",
+    "breakfast_corner"
    ],
    "en": "reading an unlettered book, one page about to turn"
   },
@@ -5868,7 +6170,8 @@
     "record_shop",
     "vintage_shop",
     "wine_cellar",
-    "candle_workshop"
+    "candle_workshop",
+    "listening_room"
    ],
    "en": "browsing a shelf and pulling one item out for a closer look"
   },
@@ -5979,7 +6282,8 @@
     "lavender_field",
     "blossom_lane",
     "ginkgo_avenue",
-    "lighthouse_cliff"
+    "lighthouse_cliff",
+    "sculpture_park"
    ],
    "en": "sketching the scenery in a small notebook"
   },
@@ -6065,7 +6369,8 @@
     "wave_pool_surf",
     "sup_cove",
     "jetski_jetty",
-    "sea_cave_skylight"
+    "sea_cave_skylight",
+    "sea_pool"
    ],
    "en": "swimming breaststroke, her head and shoulders above the water",
    "outfits": [
@@ -6113,7 +6418,8 @@
     "beach_club",
     "surf_beach",
     "rock_pools",
-    "sea_cave_skylight"
+    "sea_cave_skylight",
+    "sea_pool"
    ],
    "en": "walking along the water's edge, shallow water at her ankles",
    "hands": "free"
@@ -6145,7 +6451,8 @@
     "waterpark_slide",
     "jetski_jetty",
     "yacht_helm",
-    "harbour_jetty"
+    "harbour_jetty",
+    "sea_pool"
    ],
    "en": "sitting on the edge with her feet over the water",
    "seat": [
@@ -6237,7 +6544,8 @@
     "banana_boat",
     "raft_river",
     "jetski_jetty",
-    "sup_cove"
+    "sup_cove",
+    "sea_pool"
    ],
    "en": "pushing her wet hair back with both hands"
   },
@@ -6302,7 +6610,8 @@
     "street_diner",
     "street_office",
     "ryokan_room",
-    "boudoir_set"
+    "boudoir_set",
+    "breakfast_corner"
    ],
    "en": "pouring herbal tea, relaxed and unhurried",
    "seat": [
@@ -6788,7 +7097,8 @@
    "ko": "촛불 만찬",
    "family": "sit",
    "places": [
-    "evening_gala"
+    "evening_gala",
+    "dining_car"
    ],
    "en": "seated at a candlelit table, raising a champagne glass",
    "prefer": [
@@ -6849,7 +7159,8 @@
     "travel_dunes",
     "street_station",
     "travel_lookout",
-    "travel_airport"
+    "travel_airport",
+    "ferry_terminal"
    ],
    "en": "comparing a folded map with the way ahead"
   },
@@ -6937,7 +7248,8 @@
    "family": "walk",
    "places": [
     "travel_rural_station",
-    "travel_ferry"
+    "travel_ferry",
+    "ferry_terminal"
    ],
    "en": "looking back once before leaving, bag on her shoulder",
    "hands": "free"
@@ -7547,7 +7859,8 @@
     "amuse_coaster",
     "amuse_night",
     "amuse_parade",
-    "festival_booth"
+    "festival_booth",
+    "dining_car"
    ],
    "en": "nibbling a sweet treat from a paper sleeve, a little sugar on her lip"
   },
@@ -7604,7 +7917,8 @@
     "cinema_lobby",
     "ballpark_stands",
     "football_stands",
-    "esports_arena"
+    "esports_arena",
+    "puppet_theatre"
    ],
    "en": "checking her ticket before going in, glancing around for the right gate"
   },
@@ -7627,7 +7941,8 @@
     "football_stands",
     "esports_arena",
     "pc_bang",
-    "ice_rink"
+    "ice_rink",
+    "mini_golf"
    ],
    "en": "cheering a great moment with both fists up and a wide grin",
    "hands": "free",
@@ -7908,7 +8223,8 @@
    "ko": "퍼팅 라인 읽기",
    "family": "low",
    "places": [
-    "golf_course"
+    "golf_course",
+    "mini_golf"
    ],
    "en": "crouching to read the line of a putt on the green"
   },
@@ -11932,7 +12248,7 @@
     {
      "key": "hw_vampire",
      "ko": "뱀파이어",
-     "en": "a vampire costume — a plunging blood-red satin corset dress with a thigh-high slit under a high-collared black cape",
+     "en": "a vampire costume — a plunging deep crimson satin corset dress with a thigh-high slit under a high-collared black cape",
      "cls": "cape_layer"
     },
     {
@@ -12036,14 +12352,14 @@
     {
      "key": "hw2_vampire_tailored",
      "ko": "뱀파이어 · 테일러드 셋업",
-     "en": "a vampire costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — blood red and black with a high-collared cape",
+     "en": "a vampire costume cut as a sharply tailored short jacket over matching shorts or a mini skirt — deep crimson and black with a high-collared cape",
      "low": false,
      "cls": "tailored"
     },
     {
      "key": "hw2_vampire_jumpsuit",
      "ko": "뱀파이어 · 점프수트",
-     "en": "a vampire costume cut as a fitted jumpsuit — blood red and black with a high-collared cape",
+     "en": "a vampire costume cut as a fitted jumpsuit — deep crimson and black with a high-collared cape",
      "low": false,
      "cls": "jumpsuit"
     },

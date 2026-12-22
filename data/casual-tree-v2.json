@@ -6636,6 +6636,118 @@
    "indoor",
    "k_stage",
    "upright"
+  ],
+  "breakfast_corner": [
+   "chair",
+   "table",
+   "edge",
+   "wall",
+   "window",
+   "doorway",
+   "indoor",
+   "soft",
+   "timed",
+   "k_private",
+   "upright"
+  ],
+  "ferry_terminal": [
+   "chair",
+   "wall",
+   "rail_waist",
+   "window",
+   "doorway",
+   "floor",
+   "indoor",
+   "k_public",
+   "upright"
+  ],
+  "puppet_theatre": [
+   "chair",
+   "edge",
+   "wall",
+   "floor",
+   "shelf_high",
+   "indoor",
+   "k_public",
+   "upright"
+  ],
+  "funicular_car": [
+   "chair",
+   "wall",
+   "pole",
+   "rail_waist",
+   "stairs",
+   "window",
+   "indoor",
+   "k_vehicle",
+   "upright"
+  ],
+  "sea_pool": [
+   "water",
+   "deep_water",
+   "shallow_water",
+   "edge",
+   "floor",
+   "lie",
+   "wall",
+   "stairs",
+   "rail_waist",
+   "sky",
+   "wade",
+   "k_water",
+   "upright"
+  ],
+  "listening_room": [
+   "chair",
+   "lie",
+   "soft",
+   "wall",
+   "floor",
+   "table",
+   "shelf_high",
+   "indoor",
+   "k_public",
+   "upright"
+  ],
+  "dining_car": [
+   "chair",
+   "table",
+   "wall",
+   "rail_waist",
+   "window",
+   "indoor",
+   "k_vehicle",
+   "upright"
+  ],
+  "mini_golf": [
+   "chair",
+   "rail_waist",
+   "wall",
+   "floor",
+   "indoor",
+   "k_public",
+   "upright"
+  ],
+  "sculpture_park": [
+   "chair",
+   "bench",
+   "edge",
+   "wall",
+   "floor",
+   "doorway",
+   "sky",
+   "k_nature",
+   "upright"
+  ],
+  "orbit_playroom": [
+   "zero_g",
+   "indoor",
+   "window",
+   "wall",
+   "timed",
+   "rail_waist",
+   "wfeat",
+   "glass_wall"
   ]
  },
  "props": [
@@ -7697,7 +7809,8 @@
    "places": [
     "golf_range",
     "golf_course",
-    "golf_cart"
+    "golf_cart",
+    "mini_golf"
    ]
   },
   {
@@ -8021,7 +8134,8 @@
     "orbit_lounge",
     "orbit_cupola",
     "orbit_berth",
-    "orbit_elevator_top"
+    "orbit_elevator_top",
+    "orbit_playroom"
    ]
   },
   {
@@ -18876,6 +18990,7 @@
    ],
    "places": [
     "orbit_lounge",
+    "orbit_playroom",
     "orbit_cupola",
     "orbit_berth",
     "orbit_elevator_car"
@@ -25210,6 +25325,21 @@
     "mecha"
    ],
    "note": "2026-11-27 사용자 「응 만들어줘. 우주공간이나 다른 장면에서도 될 거 같은데. 우주 엘리베이터나 우주공간 밖에서 안에 떠 있는 사람을 본다거나 그런거」(앞서 「유리나 건물 밖에서 안쪽의 사람을 보는거」 — 베이징 이화원 사이버펑크 일상10 수중 관찰창)"
+  },
+  {
+   "key": "orbit_playroom",
+   "group": "orbit",
+   "ko": "궤도 엘리베이터 정거장 무중력 놀이방",
+   "en": "a weightless recreation room at the top station of the city's orbital elevator — padded walls all around, soft foam balls and hoops drifting in the air, padded handrails and a wide window onto the planet far below",
+   "eras": [
+    "now"
+   ],
+   "worlds_only": [
+    "cyberpunk",
+    "mecha"
+   ],
+   "start_median": true,
+   "note": "2026-12-22 GPT 세션이 자유 칸에 자주 지은 곳(사용자 「셋 다 진행」)"
   }
  ],
  "weather": [
@@ -26644,6 +26774,7 @@
    ],
    "places": [
     "orbit_lounge",
+    "orbit_playroom",
     "orbit_cupola",
     "orbit_berth",
     "orbit_elevator_top"
@@ -26662,6 +26793,7 @@
    ],
    "places": [
     "orbit_lounge",
+    "orbit_playroom",
     "orbit_cupola",
     "orbit_berth",
     "orbit_elevator_top"
@@ -26685,6 +26817,7 @@
    ],
    "places": [
     "orbit_lounge",
+    "orbit_playroom",
     "orbit_cupola",
     "orbit_berth",
     "orbit_elevator_top"
@@ -36570,6 +36703,257 @@
    ],
    "needs": [
     "edge"
+   ]
+  },
+  {
+   "key": "gpt_shadow_bridge",
+   "kind": "discovery",
+   "ko": "두 손 그림자가 이어져 다리가 된 순간",
+   "en": "a low lamp is throwing her shadow huge across the blank wall — she has brought her two raised hands together and their shadows have just joined into an arched bridge, and she is holding them perfectly still so it does not break",
+   "exprs": [
+    "focused",
+    "soft_smile",
+    "curious"
+   ],
+   "needs": [
+    "indoor",
+    "wall"
+   ],
+   "not_has": [
+    "zero_g"
+   ],
+   "frames": [
+    "waist_up",
+    "three_quarter",
+    "full_body",
+    "environmental"
+   ]
+  },
+  {
+   "key": "gpt_echo_bowl",
+   "kind": "discovery",
+   "ko": "소리 그릇에서 훨씬 크게 돌아온 메아리",
+   "en": "she has just sung one note into the huge listening bowl and it has come back far louder than she expected — she is leaning back from it with both arms flung wide in delight",
+   "world": "a stroller on the path turns around to look for the singer",
+   "exprs": [
+    "amused",
+    "surprised",
+    "playful"
+   ],
+   "places": [
+    "sculpture_park"
+   ],
+   "frames": [
+    "three_quarter",
+    "full_body",
+    "environmental"
+   ]
+  },
+  {
+   "key": "gpt_walkway_wrong",
+   "kind": "breakdown",
+   "ko": "무빙워크가 엉뚱한 쪽으로 실어 가는 순간",
+   "en": "the moving walkway is carrying her smoothly in the wrong direction — she is striding against it with her suitcase dragging behind her, one arm stretched toward the gate sliding farther away",
+   "world": "travellers on the opposite walkway glide past the right way",
+   "exprs": [
+    "flustered",
+    "determined",
+    "mildly_annoyed"
+   ],
+   "places": [
+    "travel_airport",
+    "ferry_terminal"
+   ],
+   "eras": [
+    "now"
+   ],
+   "worlds": [
+    "steampunk",
+    "cyberpunk",
+    "mecha",
+    "solarpunk"
+   ],
+   "frames": [
+    "three_quarter",
+    "full_body",
+    "environmental"
+   ]
+  },
+  {
+   "key": "gpt_giant_prize",
+   "kind": "mishap",
+   "ko": "너무 커서 문에 끼인 경품 인형",
+   "en": "the plush prize she has just won is bigger than she is and has jammed in the doorway — she is hugging it round the middle and shoving with her whole shoulder, its round smiling face squashed against the frame",
+   "world": "people waiting behind it lean around to look",
+   "exprs": [
+    "determined",
+    "amused",
+    "flustered"
+   ],
+   "places": [
+    "@amusement",
+    "arcade_hall"
+   ],
+   "eras": [
+    "now"
+   ],
+   "frames": [
+    "three_quarter",
+    "full_body",
+    "environmental"
+   ]
+  },
+  {
+   "key": "gpt_market_gone",
+   "kind": "stillness",
+   "ko": "먹다가 고개를 드니 다 철수한 장터",
+   "en": "she has been so absorbed in her snack that she has only just looked up — every stall around her has packed up and shuttered, and she is sitting alone among stacked chairs with the last bite still raised halfway",
+   "exprs": [
+    "surprised",
+    "pensive",
+    "amused"
+   ],
+   "places": [
+    "street_market",
+    "flower_market",
+    "amuse_night",
+    "stage_festival",
+    "street_noodle_stall"
+   ],
+   "frames": [
+    "waist_up",
+    "three_quarter",
+    "full_body",
+    "environmental"
+   ]
+  },
+  {
+   "key": "gpt_jam_float",
+   "kind": "mishap",
+   "ko": "빵에서 떠올라 코앞에 멈춘 잼 방울",
+   "en": "a perfect little ball of jam has drifted off her toast and stopped right in front of her nose — she is floating in the air with the toast held out under it, eyes fixed on the drop, trying to coax it back onto the bread",
+   "exprs": [
+    "focused",
+    "curious",
+    "amused"
+   ],
+   "needs": [
+    "zero_g"
+   ],
+   "frames": [
+    "chest_up",
+    "waist_up",
+    "three_quarter",
+    "full_body",
+    "environmental"
+   ]
+  },
+  {
+   "key": "gpt_egg_stand",
+   "kind": "challenge",
+   "ko": "삶은 달걀이 막 똑바로 선 순간",
+   "en": "the boiled egg has just stood upright on the bare tabletop — she has let go of it and drawn her fingertips a hair away, bent close over the table and holding her breath",
+   "exprs": [
+    "focused",
+    "proud",
+    "surprised"
+   ],
+   "needs": [
+    "chair",
+    "table"
+   ],
+   "not_has": [
+    "zero_g"
+   ],
+   "frames": [
+    "chest_up",
+    "waist_up",
+    "three_quarter",
+    "full_body",
+    "environmental"
+   ]
+  },
+  {
+   "key": "gpt_popcorn_burst",
+   "kind": "craft_fail",
+   "ko": "뚜껑을 너무 일찍 연 팝콘 냄비",
+   "en": "she has lifted the lid off the popcorn pan too soon and it is bursting out like a fountain — she is leaning back with the lid held up like a shield, kernels bouncing off it and flying past her shoulders",
+   "exprs": [
+    "surprised",
+    "amused",
+    "flustered"
+   ],
+   "needs": [
+    "indoor"
+   ],
+   "needs_any": [
+    "worktable"
+   ],
+   "not_has": [
+    "zero_g",
+    "k_work"
+   ],
+   "eras": [
+    "now"
+   ],
+   "frames": [
+    "waist_up",
+    "three_quarter",
+    "full_body",
+    "environmental"
+   ]
+  },
+  {
+   "key": "gpt_bouquet_fan",
+   "kind": "mishap",
+   "ko": "부채처럼 확 펼쳐진 꽃 포장지",
+   "en": "the folded paper sleeve around the big bouquet in her arms has just sprung open into an enormous fan — it has swallowed half her face, and she is leaning back and peeking over its edge with the flowers still held upright",
+   "exprs": [
+    "surprised",
+    "flustered",
+    "amused"
+   ],
+   "places": [
+    "flower_shop",
+    "flower_market"
+   ],
+   "frames": [
+    "waist_up",
+    "three_quarter",
+    "full_body",
+    "environmental"
+   ]
+  },
+  {
+   "key": "gpt_belt_stop",
+   "kind": "breakdown",
+   "ko": "집으려던 접시 앞에서 멈춘 회전 벨트",
+   "en": "the little conveyor belt of dishes along the counter has just stopped dead — the one plate she was waiting for sits just out of reach, and she is stretched over the counter with one arm held out toward it, chopsticks forgotten in the other hand",
+   "world": "the cook behind the counter is peering under the belt",
+   "exprs": [
+    "mildly_annoyed",
+    "determined",
+    "pensive"
+   ],
+   "places": [
+    "street_cafe",
+    "street_diner",
+    "theme_cafe"
+   ],
+   "eras": [
+    "now"
+   ],
+   "worlds": [
+    "steampunk",
+    "cyberpunk",
+    "mecha",
+    "solarpunk"
+   ],
+   "frames": [
+    "waist_up",
+    "three_quarter",
+    "full_body",
+    "environmental"
    ]
   }
  ],
