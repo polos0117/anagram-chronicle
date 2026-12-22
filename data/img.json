@@ -246,6 +246,22 @@
      "casual90": "dachryn_mecha_kr_game_gloss_casual90.webp"
     }
    }
+  },
+  "shien": {
+   "fantasy": {
+    "kr_game_gloss": {
+     "main": "shien_fantasy_kr_game_gloss_main.webp",
+     "ability": "shien_fantasy_kr_game_gloss_ability.webp",
+     "ultimate": "shien_fantasy_kr_game_gloss_ultimate.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss": {
+     "main": "shien_mecha_kr_game_gloss_main.webp",
+     "ability": "shien_mecha_kr_game_gloss_ability.webp",
+     "ultimate": "shien_mecha_kr_game_gloss_ultimate.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -363,6 +379,18 @@
      "design": "ours1"
     },
     "kr_game_gloss_25": {
+     "design": "ours1"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss": {
+     "design": "ours2"
+    }
+   }
+  },
+  "shien": {
+   "fantasy": {
+    "kr_game_gloss": {
      "design": "ours1"
     }
    },
