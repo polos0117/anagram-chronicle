@@ -588,6 +588,23 @@
      "casual9": "tiberid_fantasy_kr_game_gloss_casual9.webp",
      "casual1": "tiberid_fantasy_kr_game_gloss_casual1.webp",
      "casual2": "tiberid_fantasy_kr_game_gloss_casual2.webp"
+    },
+    "kr_game_gloss_25": {
+     "main": "tiberid_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "tiberid_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "tiberid_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "tiberid_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "tiberid_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "tiberid_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "tiberid_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "tiberid_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "tiberid_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "tiberid_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "tiberid_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "tiberid_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "tiberid_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "tiberid_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "tiberid_fantasy_kr_game_gloss_25_casual11.webp"
     }
    },
    "mecha": {
@@ -607,6 +624,23 @@
      "casual3": "tiberid_mecha_kr_game_gloss_casual3.webp",
      "casual9": "tiberid_mecha_kr_game_gloss_casual9.webp",
      "casual2": "tiberid_mecha_kr_game_gloss_casual2.webp"
+    },
+    "kr_game_gloss_25": {
+     "main": "tiberid_mecha_kr_game_gloss_25_main.webp",
+     "ability": "tiberid_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "tiberid_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "tiberid_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "tiberid_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "tiberid_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "tiberid_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "tiberid_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "tiberid_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "tiberid_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "tiberid_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "tiberid_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "tiberid_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "tiberid_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "tiberid_mecha_kr_game_gloss_25_casual11.webp"
     }
    }
   },
@@ -1254,11 +1288,17 @@
    "fantasy": {
     "kr_game_gloss": {
      "design": "ours1"
+    },
+    "kr_game_gloss_25": {
+     "design": "ours1"
     }
    },
    "mecha": {
     "kr_game_gloss": {
      "design": "ours2"
+    },
+    "kr_game_gloss_25": {
+     "design": "ours1"
     }
    }
   },
