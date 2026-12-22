@@ -1043,7 +1043,12 @@
       "scene": "a rain-slick elevated monorail platform of a neon city at night, dormant trains and far skyline lights softly out of focus, falling rain",
       "pose": "crouching on the platform edge with one knee raised, the gold hairpin-terminal held up between two fingers so its violet crystal glows, her eyes on the viewer",
       "light": "cool blue neon glow with warm gold and violet light from the hairpin-terminal and a crimson rim light"
-     }
+     },
+     "signs": {
+      "head": "a thin silver circlet with a gold hairpin-terminal",
+      "worn": "a charcoal and crimson powered suit with a sensor-ribbon back unit"
+     },
+     "ko": "짙은 청록 긴 머리 · 라일락빛 고양이 귀 · 보랏빛 눈 — 진홍 · 검정 전신 강화복과 금 비녀 단말"
     }
    }
   }
