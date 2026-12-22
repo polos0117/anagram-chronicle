@@ -1,6 +1,6 @@
 {
- "version": 1,
- "note": "그림 등록부 — tools/register.py 가 쓴다(손으로 고치지 않는다). img[인물 열쇠][세계][화풍 열쇠][컷] = 그림 저장소 img/ 의 파일 이름. 그림은 anagram-chronicle-img. picked[인물 열쇠][세계] = 고른 대표의 안(ours1 · ours2 · gpt1 · gpt2 — GPT 설계는 채운 칸 look 도) — 능력 · 궁극기 지시문이 이 안으로 지어진다.",
+ "version": 2,
+ "note": "그림 등록부 — tools/register.py 가 쓴다(손으로 고치지 않는다). img[인물 열쇠][세계][화풍 열쇠][컷] = 그림 저장소 img/ 의 파일 이름. 그림은 anagram-chronicle-img. picked[인물 열쇠][세계][화풍 열쇠] = 그 화풍에서 고른 대표의 안(ours1 · ours2 · gpt1 · gpt2 — GPT 설계는 채운 칸 look 도) — 능력 · 궁극기 지시문이 이 안으로 지어진다. 화풍마다 다른 안을 고를 수 있다(lib/picked.js).",
  "img": {
   "layadrel": {
    "fantasy": {
@@ -137,47 +137,90 @@
  "picked": {
   "layadrel": {
    "fantasy": {
-    "design": "ours1"
+    "kr_game_gloss": {
+     "design": "ours1"
+    },
+    "kr_game_gloss_25": {
+     "design": "ours1"
+    }
    },
    "mecha": {
-    "design": "gpt2",
-    "look": {
-     "person": "an adult woman in her mid-twenties with a beautiful long oval face and a fine jaw, narrow upswept violet eyes with long lashes, straight slender brows, a straight nose and plum-tinted lips set in a cool, focused line; tall and long-limbed with a narrow waist, a modest bust and very long legs",
-     "hair": "deep teal hair cut in a sharp jaw-length bob with a heavy straight fringe and an undercut at the nape, one side tucked behind a gold antenna pin, a thin ribbon of green optical fibre tied round her head like a headband; her wolf ears keep their own fur",
-     "expression": "cool, sharp and intent, eyes fixed past the viewer",
-     "costume": "a sleek dark-jade pilot bodysuit with cream side panels and fine gold circuit lines, over which light armour units sit only on her limbs and back: on her left arm a single tall tower-shield unit of layered jade plates with a gold wolf's-head boss and a ring of hexagonal emitters, on her right arm a slim bladed gauntlet, asymmetric shoulder guards, knee-high mechanical greaves with skid plates and heel thrusters, and a compact back unit with a tall link antenna and two small shield drones docked on it; patched plates and hand-painted chevrons without letters",
-     "colours": "dark jade green and cream with bright gold lines and teal-white shield light, violet eyes and deep teal hair",
-     "exposure": "the bodysuit is cut bold — an open keyhole front from collar to navel showing natural cleavage and her midriff, a bare right shoulder beside the bladed gauntlet, and bare thighs between the suit's high-cut legs and the greaves; the armour units stay on. Intimate areas covered; no corset.",
-     "scene": "a high maintenance gantry above a geothermal plant at night in the rain, softly out of focus: steam columns, floodlights, pipework and catwalks far below, rain streaking through the light and hexagonal sparks scattering from her shield",
-     "pose": "sliding to a stop sideways on the wet gantry with her knees bent and her weight low, the tower-shield arm braced forward as its emitters flare, the other hand sweeping one blade out behind her, her hair and tail thrown forward by the stop",
-     "light": "cold white floodlight from above through rain, with teal-white light from the shield emitters and gold reflections on the wet steel"
+    "kr_game_gloss": {
+     "design": "gpt2",
+     "look": {
+      "person": "an adult woman in her mid-twenties with a beautiful long oval face and a fine jaw, narrow upswept violet eyes with long lashes, straight slender brows, a straight nose and plum-tinted lips set in a cool, focused line; tall and long-limbed with a narrow waist, a modest bust and very long legs",
+      "hair": "deep teal hair cut in a sharp jaw-length bob with a heavy straight fringe and an undercut at the nape, one side tucked behind a gold antenna pin, a thin ribbon of green optical fibre tied round her head like a headband; her wolf ears keep their own fur",
+      "expression": "cool, sharp and intent, eyes fixed past the viewer",
+      "costume": "a sleek dark-jade pilot bodysuit with cream side panels and fine gold circuit lines, over which light armour units sit only on her limbs and back: on her left arm a single tall tower-shield unit of layered jade plates with a gold wolf's-head boss and a ring of hexagonal emitters, on her right arm a slim bladed gauntlet, asymmetric shoulder guards, knee-high mechanical greaves with skid plates and heel thrusters, and a compact back unit with a tall link antenna and two small shield drones docked on it; patched plates and hand-painted chevrons without letters",
+      "colours": "dark jade green and cream with bright gold lines and teal-white shield light, violet eyes and deep teal hair",
+      "exposure": "the bodysuit is cut bold — an open keyhole front from collar to navel showing natural cleavage and her midriff, a bare right shoulder beside the bladed gauntlet, and bare thighs between the suit's high-cut legs and the greaves; the armour units stay on. Intimate areas covered; no corset.",
+      "scene": "a high maintenance gantry above a geothermal plant at night in the rain, softly out of focus: steam columns, floodlights, pipework and catwalks far below, rain streaking through the light and hexagonal sparks scattering from her shield",
+      "pose": "sliding to a stop sideways on the wet gantry with her knees bent and her weight low, the tower-shield arm braced forward as its emitters flare, the other hand sweeping one blade out behind her, her hair and tail thrown forward by the stop",
+      "light": "cold white floodlight from above through rain, with teal-white light from the shield emitters and gold reflections on the wet steel"
+     },
+     "signs": {
+      "head": "a gold antenna pin and a thin ribbon of green optical fibre worn like a headband",
+      "worn": "a tall tower-shield unit of layered jade plates with a gold wolf's-head boss"
+     }
     },
-    "signs": {
-     "head": "a gold antenna pin and a thin ribbon of green optical fibre worn like a headband",
-     "worn": "a tall tower-shield unit of layered jade plates with a gold wolf's-head boss"
+    "kr_game_gloss_25": {
+     "design": "gpt2",
+     "look": {
+      "person": "an adult woman in her mid-twenties with a beautiful long oval face and a fine jaw, narrow upswept violet eyes with long lashes, straight slender brows, a straight nose and plum-tinted lips set in a cool, focused line; tall and long-limbed with a narrow waist, a modest bust and very long legs",
+      "hair": "deep teal hair cut in a sharp jaw-length bob with a heavy straight fringe and an undercut at the nape, one side tucked behind a gold antenna pin, a thin ribbon of green optical fibre tied round her head like a headband; her wolf ears keep their own fur",
+      "expression": "cool, sharp and intent, eyes fixed past the viewer",
+      "costume": "a sleek dark-jade pilot bodysuit with cream side panels and fine gold circuit lines, over which light armour units sit only on her limbs and back: on her left arm a single tall tower-shield unit of layered jade plates with a gold wolf's-head boss and a ring of hexagonal emitters, on her right arm a slim bladed gauntlet, asymmetric shoulder guards, knee-high mechanical greaves with skid plates and heel thrusters, and a compact back unit with a tall link antenna and two small shield drones docked on it; patched plates and hand-painted chevrons without letters",
+      "colours": "dark jade green and cream with bright gold lines and teal-white shield light, violet eyes and deep teal hair",
+      "exposure": "the bodysuit is cut bold — an open keyhole front from collar to navel showing natural cleavage and her midriff, a bare right shoulder beside the bladed gauntlet, and bare thighs between the suit's high-cut legs and the greaves; the armour units stay on. Intimate areas covered; no corset.",
+      "scene": "a high maintenance gantry above a geothermal plant at night in the rain, softly out of focus: steam columns, floodlights, pipework and catwalks far below, rain streaking through the light and hexagonal sparks scattering from her shield",
+      "pose": "sliding to a stop sideways on the wet gantry with her knees bent and her weight low, the tower-shield arm braced forward as its emitters flare, the other hand sweeping one blade out behind her, her hair and tail thrown forward by the stop",
+      "light": "cold white floodlight from above through rain, with teal-white light from the shield emitters and gold reflections on the wet steel"
+     },
+     "signs": {
+      "head": "a gold antenna pin and a thin ribbon of green optical fibre worn like a headband",
+      "worn": "a tall tower-shield unit of layered jade plates with a gold wolf's-head boss"
+     }
     }
    }
   },
   "gwin": {
    "fantasy": {
-    "design": "ours1"
+    "kr_game_gloss": {
+     "design": "ours1"
+    },
+    "kr_game_gloss_25": {
+     "design": "gpt2",
+     "look": {
+      "person": "an adult woman in her early thirties with an elegant diamond-shaped face and lifted cheekbones, long calm violet eyes with a soft lower lid, thick straight brows, a small refined nose and pale coral lips in a serene, resolute look; very tall and statuesque with long limbs and a smooth, slender figure",
+      "hair": "long snow-white hair with loose soft waves, half pinned up with a silver laurel comb set with small violet gems, the rest falling down her back",
+      "expression": "a quiet, steadfast gaze with a faint gentle smile",
+      "costume": "a sculpted pale-steel breastplate with violet-enamelled filigree worn over a sheer silver-grey gown, two small layered pauldrons, long detached jade velvet sleeves edged in silver, a jewelled girdle with a hanging silver chain tabard, a very long cloak of deep jade trailing from one shoulder, and slim silver sabatons and greaves; a Western high-fantasy paladin captain dress armour",
+      "colours": "deep jade, pale steel and silver with touches of gold, violet eyes and snow-white hair",
+      "exposure": "her armour opens to show skin — bare shoulders above the detached sleeves, a deep neckline with natural cleavage, and a high split in the gown showing one leg to the hip above the greave; the armour pieces stay on. Intimate areas covered; no corset.",
+      "scene": "the open inner gate of a mountain fortress at first light, pale mist, a huge stone arch with carved Gothic capitals softly out of focus and a fading moon above",
+      "pose": "walking forward through the gate arch, the glaive planted upright beside her in one hand and the other hand holding her cloak aside",
+      "light": "cool silver dawn light with a warm glow from the lamps behind"
+     }
+    }
    },
    "mecha": {
-    "design": "gpt2",
-    "look": {
-     "person": "an adult woman in her early thirties with a softly squared face, bright sky-blue eyes, long gently curved brows, a small straight nose and deep coral lips; tall and slender with long legs and a narrow waist",
-     "hair": "mint-green curls gathered in a low side ponytail with a gold segmented cable clasp, short curls framing both cheeks",
-     "expression": "a focused half-smile with steady eyes",
-     "costume": "a cream and dark-jade fitted pilot suit inside an open gold-and-steel exoskeleton, two broad circular ducted thrusters mounted low behind the hips rather than wings, forked mechanical forearm braces, external articulated knee struts and slim ankle jet assemblies, a split geometric jade chest plate attached to the frame, a small golden dorsal gyroscope and thick visible power cables following the outer limbs; embossed abstract feather symbols without letters",
-     "colours": "cream and dark jade with champagne-gold machinery, sky-blue eyes and mint-green hair, cyan thruster illumination",
-     "exposure": "the pilot suit leaves both shoulders bare above the chest plate, an oval midriff opening and bare upper thighs between the high-cut suit and external leg assemblies; the frame stays securely attached. Intimate areas covered; no corset.",
-     "scene": "a vast industrial suspension bridge above a cloud-filled canyon at night, illuminated freight lanes and suspended maintenance cranes softly out of focus",
-     "pose": "launching sideways from the deck with both boots clear of the ground, the single heat glaive held upright and diagonally forward in both hands as the circular thrusters flare",
-     "light": "cyan bridge navigation lamps rim her silhouette while the orange-white crescent blade illuminates her face and gold machinery"
-    },
-    "signs": {
-     "head": "a gold segmented cable clasp",
-     "worn": "a split geometric jade chest plate with embossed feather symbols"
+    "kr_game_gloss": {
+     "design": "gpt2",
+     "look": {
+      "person": "an adult woman in her early thirties with a softly squared face, bright sky-blue eyes, long gently curved brows, a small straight nose and deep coral lips; tall and slender with long legs and a narrow waist",
+      "hair": "mint-green curls gathered in a low side ponytail with a gold segmented cable clasp, short curls framing both cheeks",
+      "expression": "a focused half-smile with steady eyes",
+      "costume": "a cream and dark-jade fitted pilot suit inside an open gold-and-steel exoskeleton, two broad circular ducted thrusters mounted low behind the hips rather than wings, forked mechanical forearm braces, external articulated knee struts and slim ankle jet assemblies, a split geometric jade chest plate attached to the frame, a small golden dorsal gyroscope and thick visible power cables following the outer limbs; embossed abstract feather symbols without letters",
+      "colours": "cream and dark jade with champagne-gold machinery, sky-blue eyes and mint-green hair, cyan thruster illumination",
+      "exposure": "the pilot suit leaves both shoulders bare above the chest plate, an oval midriff opening and bare upper thighs between the high-cut suit and external leg assemblies; the frame stays securely attached. Intimate areas covered; no corset.",
+      "scene": "a vast industrial suspension bridge above a cloud-filled canyon at night, illuminated freight lanes and suspended maintenance cranes softly out of focus",
+      "pose": "launching sideways from the deck with both boots clear of the ground, the single heat glaive held upright and diagonally forward in both hands as the circular thrusters flare",
+      "light": "cyan bridge navigation lamps rim her silhouette while the orange-white crescent blade illuminates her face and gold machinery"
+     },
+     "signs": {
+      "head": "a gold segmented cable clasp",
+      "worn": "a split geometric jade chest plate with embossed feather symbols"
+     }
     }
    }
   }

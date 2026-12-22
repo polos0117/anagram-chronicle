@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /* 그림 그리기(OpenAI 그림 API) — 그리기는 사용자가 인물 · 세계 · 컷 · 장 수를 말했을 때만(크레딧).
-   node tools/draw.cjs <인물 열쇠> <fantasy|mecha> <main|ability|ultimate> --out <폴더> [--model 26|25] [--ref <대표 그림>] [--n 1]
+   node tools/draw.cjs <인물 열쇠> <fantasy|mecha> <main|ability|ultimate> --out <폴더> [--model 26|25] [--design ours1|ours2] [--ref <대표 그림>] [--n 1]
+   안은 그 화풍에서 고른 것(data/img.json picked — 없으면 기본 화풍의 것, 그것도 없으면 1안). 대표는 --design 으로 1안 · 2안을 고를 수 있다. 기록에 안(design · look)이 남아 등록 때 화풍별로 저장된다.
    대표(main)를 다시 그릴 때 --ref 로 앞 대표를 주면 같은 사람으로 그린다.
    기본 모델은 data/style.json models.default(2.6). ability · ultimate 는 대표 그림이 참고 그림 — --ref 가 없으면 --out 폴더의 같은 판 대표(png), 그것도 없으면 그림 저장소에 등록된 대표.
    그림(png)과 기록(json — 지시문 · 모델 · 화풍 열쇠 · 컷)을 --out 에 쓴다. 올리기 · 등록은 tools/register.py.
@@ -23,7 +24,9 @@ function refOf() {
   if (!process.env.OPENAI_API_KEY) { console.error('OPENAI_API_KEY 가 없다'); process.exit(2); }
   fs.mkdirSync(out, { recursive: true });
   const ref = refOf(), N = Number(opt.n || 1);
-  const prompt = P.build(id, world, cut).replace(/\n\n1\. STYLE/, (cut === 'main' && ref ? '\nThe attached image shows this same woman. Keep her exactly: the same face, hair, ears and other marks of her people, the same costume, colours and signature gear; redraw the scene as written below.' : '') + '\n\n1. STYLE');
+  if (opt.design && cut !== 'main') { console.error('--design 은 대표(main)에만 — 능력 · 궁극기는 고른 대표의 안으로 짓는다'); process.exit(2); }
+  const want = { design: opt.design, style: M.style_key }, got = P.lookOf(id, world, want.design, want.style), pk = got.design.startsWith('gpt') ? { design: got.design, look: Object.fromEntries(P.SLOTS.map(k => [k, got.L[k]])) } : { design: got.design };
+  const prompt = P.build(id, world, cut, want).replace(/\n\n1\. STYLE/, (cut === 'main' && ref ? '\nThe attached image shows this same woman. Keep her exactly: the same face, hair, ears and other marks of her people, the same costume, colours and signature gear; redraw the scene as written below.' : '') + '\n\n1. STYLE');
   for (let n = 1; n <= N; n++) {
     const file = path.join(out, name(n) + '.png'); if (fs.existsSync(file)) { console.log(name(n), '이미 있음'); continue; }
     for (let t = 1; t <= 3; t++) { const t0 = Date.now();
@@ -35,7 +38,7 @@ function refOf() {
         const x = await r.text(); let J = null; try { J = JSON.parse(x); } catch (e) {}
         if (!r.ok) throw new Error((J && J.error && J.error.message) || x.slice(0, 300));
         fs.writeFileSync(file, Buffer.from(J.data[0].b64_json, 'base64'));
-        fs.writeFileSync(file.replace(/\.png$/, '.json'), JSON.stringify({ id, world, cut, style: M.style_key, model: M.model, date: new Date().toISOString().slice(0, 10), tries: t, ref: ref ? path.basename(ref) : null, prompt }, null, 1) + '\n');
+        fs.writeFileSync(file.replace(/\.png$/, '.json'), JSON.stringify({ id, world, cut, ...pk, style: M.style_key, model: M.model, date: new Date().toISOString().slice(0, 10), tries: t, ref: ref ? path.basename(ref) : null, prompt }, null, 1) + '\n');
         console.log(name(n), M.model, Math.round((Date.now() - t0) / 1000) + '초'); break;
       } catch (e) { console.log(name(n), '실패', t, String(e.message).slice(0, 200)); }
     }

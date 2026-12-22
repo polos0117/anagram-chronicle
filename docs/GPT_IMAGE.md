@@ -10,6 +10,8 @@ git clone https://github.com/polos0117/anagram-chronicle-img.git   # 옆에(../a
 cd anagram-chronicle
 node tools/pack.cjs build <인물>          # 원본 이름(관우) · 판타지 이름(Gwin) · 열쇠(gwin) 어느 것이든
 ```
+**2.5 판**은 `pack.cjs build` · `prompt.cjs` · `register.py` 에 `--edition 25` 를 붙인다(일상컷 계획은 `ANAGRAM_STYLE=kr_game_gloss_25`). 고른 안이 화풍마다 따로 저장되니, 2.5 에서 다른 번호를 골라도 2.6 의 것은 그대로다 — 2.5 대표를 올린 뒤 `build … --edition 25` 를 다시 돌려 능력 · 궁극기 글을 받는다.
+
 **메카 세계**는 모든 명령에 `--world mecha` 를 붙이고(`pack.cjs build · check` · `register.py`), 아래 파일 이름의 `fantasy` 자리가 `mecha` 가 된다. 메카 GPT 설계 둘은 꼴(A · B · C — 주문 글에 적혀 있다)을 서로 다르게 고른다.
 
 `pack/<열쇠>/` (커밋하지 않는다): `fantasy-prompt.txt`(우리 1안) · `fantasy-prompt2.txt`(우리 2안) · `fantasy-free.txt`(GPT 설계 주문) · `fantasy-ability-prompt.txt` · `fantasy-ultimate-prompt.txt` · `INDEX.md`.

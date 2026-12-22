@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* 그림 묶음 — GPT 세션이 쓸 지시문을 한 폴더에(docs/GPT_IMAGE.md). 다른 공방과 같은 여섯 장 방식: 우리 1안 둘 · 우리 2안 둘 · GPT 설계 둘 → 사람이 고른다.
-   node tools/pack.cjs build <인물> [--world fantasy|mecha] [--out pack/<열쇠>]    묶음 짓기(<인물> = 원본 이름 · 판타지 이름 · 열쇠)
+   node tools/pack.cjs build <인물> [--world fantasy|mecha] [--edition 26|25] [--out pack/<열쇠>]    묶음 짓기(<인물> = 원본 이름 · 판타지 이름 · 열쇠)
    node tools/pack.cjs check <인물> <gpt 글> [--other <다른 gpt 글>]        GPT 설계 글 검사 — 「맞음」 일 때만 그린다
    node tools/pack.cjs slots <인물> <gpt 글>                                채운 칸을 JSON 으로(등록 도구가 쓴다)
    묶음: <세계>-prompt.txt(1안) · <세계>-prompt2.txt(2안) · <세계>-free.txt(GPT 설계 주문) · <세계>-ability-prompt.txt · <세계>-ultimate-prompt.txt · INDEX.md
@@ -32,9 +32,9 @@ function checkFree(file, other) {
 if (cmd === 'slots') { const s = P.slotsOf(c.id, world, body(pos[0]) || ''); if (!s) { console.error('칸을 못 뽑았다 — check 로 먼저 본다'); process.exit(1); } process.stdout.write(JSON.stringify(s)); process.exit(0); }
 if (cmd === 'check') { const e = checkFree(pos[0], opt.other); for (const x of e) console.log('X ' + x); console.log(e.length ? '안 맞음 ' + e.length : '맞음'); process.exit(e.length ? 1 : 0); }
 /* build */
-const out = path.resolve(opt.out || path.join(ROOT, 'pack', c.id)), key = ST.models[ST.models.default].style_key;
+const out = path.resolve(opt.out || path.join(ROOT, 'pack', c.id)), key = P.styleOf(opt.edition);   /* 화풍마다 고른 안이 따로다 */
 fs.mkdirSync(out, { recursive: true });
-const done = (((IM.img[c.id] || {})[world] || {})[key]) || {}, picked = ((IM.picked || {})[c.id] || {})[world], rows = [];
+const done = (((IM.img[c.id] || {})[world] || {})[key]) || {}, picked = require('../lib/picked.js').own(IM, c.id, world, key), rows = [];
 const put = (name, fn) => { try { fs.writeFileSync(path.join(out, name), fn() + '\n'); return '`' + name + '`'; } catch (e) { return '없음 — ' + e.message; } };
 rows.push(`| 대표 1 · 2 (우리 1안) | ${put(world + '-prompt.txt', () => P.build(c.id, world, 'main', { design: 'ours1' }))} |`);
 rows.push(`| 대표 3 · 4 (우리 2안) | ${put(world + '-prompt2.txt', () => P.build(c.id, world, 'main', { design: 'ours2' }))} |`);
@@ -74,7 +74,7 @@ rows.push(`| 대표 5 · 6 (GPT 설계) | ${put(world + '-free.txt', () => `# GP
 
 ## 틀
 ${P.template(c.id, world)}`)} |`);
-const cutRow = cut => `| ${cut === 'ability' ? '능력' : '궁극기'}${picked ? '' : ' (대표를 고른 뒤 build 를 다시 — 지금은 1안 기준)'} | ${put(world + '-' + cut + '-prompt.txt', () => P.build(c.id, world, cut))} |`;
+const cutRow = cut => `| ${cut === 'ability' ? '능력' : '궁극기'}${picked ? '' : ' (대표를 고른 뒤 build 를 다시 — 지금은 1안 기준)'} | ${put(world + '-' + cut + '-prompt.txt', () => P.build(c.id, world, cut, { style: key }))} |`;
 rows.push(cutRow('ability'), cutRow('ultimate'));
 const cuts = X.cuts || {};
 fs.writeFileSync(path.join(out, 'INDEX.md'), `# ${NAME} · ${NAME_KO} — ${world}
