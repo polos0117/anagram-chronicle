@@ -559,6 +559,22 @@
      "casual90": "mithraed_mecha_kr_game_gloss_25_casual90.webp"
     }
    }
+  },
+  "tiberid": {
+   "fantasy": {
+    "kr_game_gloss": {
+     "main": "tiberid_fantasy_kr_game_gloss_main.webp",
+     "ability": "tiberid_fantasy_kr_game_gloss_ability.webp",
+     "ultimate": "tiberid_fantasy_kr_game_gloss_ultimate.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss": {
+     "main": "tiberid_mecha_kr_game_gloss_main.webp",
+     "ability": "tiberid_mecha_kr_game_gloss_ability.webp",
+     "ultimate": "tiberid_mecha_kr_game_gloss_ultimate.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -756,6 +772,18 @@
    },
    "mecha": {
     "kr_game_gloss_25": {
+     "design": "ours2"
+    }
+   }
+  },
+  "tiberid": {
+   "fantasy": {
+    "kr_game_gloss": {
+     "design": "ours1"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss": {
      "design": "ours2"
     }
    }
