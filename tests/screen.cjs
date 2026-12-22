@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /* 도감 화면 검사 — 카드 서른넷 · 원래 인물이 처음엔 어디에도 안 보이나 · 인물 장 · 이름의 비밀 네 겹 · 세계 보기 · 메카 전환. Run: node tests/screen.cjs */
 'use strict';
+const { shows } = require('../tools/source-name.cjs');
 const http = require('node:http'), fs = require('node:fs'), path = require('node:path'), assert = require('node:assert');
 const ROOT = path.join(__dirname, '..'), D = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'characters.json'), 'utf8'));
 const TYPES = { '.html': 'text/html; charset=utf-8', '.json': 'application/json', '.webp': 'image/webp' };
@@ -17,7 +18,7 @@ const srv = http.createServer((q, s) => { const f = path.join(ROOT, decodeURICom
   await p.route(/data\/img\.json/, r => r.fulfill({ contentType: 'application/json', body: JSON.stringify(IMJ) }));
   await p.goto(url); await p.waitForSelector('.card');
   assert.strictEqual(await p.locator('.card').count(), D.characters.length, '카드 수');
-  const hidden = async where => { const t = await p.evaluate(() => document.body.innerText + ' ' + document.body.innerHTML); for (const c of D.characters) { assert(!t.includes(c.source), where + ': 원본 이름이 보인다 — ' + c.source); assert(!t.includes(c.hanzi), where + ': 한자 이름이 보인다 — ' + c.hanzi); } for (const w of ['장판', '정군산', '소요진', '번성', '유수구', '적벽', '봉의정', '적토', '성도', '서천', '한중', '이릉', '형주', '하비', '강동', '관도', '동관', '오장원', '와룡', '봉추', '도원']) assert(!t.includes(w), where + ': 원작의 고유명사가 보인다 — ' + w); };
+  const hidden = async where => { const t = await p.evaluate(() => document.body.innerText + ' ' + document.body.innerHTML); for (const c of D.characters) assert.strictEqual(shows(t, c), '', where + ': 원본 이름이 보인다'); for (const w of ['장판', '정군산', '소요진', '번성', '유수구', '적벽', '봉의정', '적토', '성도', '서천', '한중', '이릉', '형주', '하비', '강동', '관도', '동관', '오장원', '와룡', '봉추', '도원']) assert(!t.includes(w), where + ': 원작의 고유명사가 보인다 — ' + w); };
   await hidden('첫 화면');
   /* 모습 — 보고 있는 화풍에서 고른 안의 글(설계표 · 등록부 그대로 견준다) */
   { const LKJ = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'looks.json'), 'utf8')).looks; let two = 0;

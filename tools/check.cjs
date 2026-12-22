@@ -2,6 +2,7 @@
 /* 인물 표 검사 — 이름 · 가문명 · 메카 이름이 영어 조각의 글자를 하나도 더하거나 빼지 않고 재배열했나 · 메카는 통칭-형식 기호(기호 세 글자까지) ·
    조각 낱말이 그대로 보이지 않나 · 한글 읽는 법 · 닮은 이름 · 겹치는 이름 · 이미 있는 작품의 이름. Run: node tools/check.cjs */
 'use strict';
+const { shows: showsName } = require('./source-name.cjs');
 const fs = require('node:fs'), path = require('node:path');
 const D = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'characters.json'), 'utf8'));
 const sort = s => s.toLowerCase().replace(/[^a-z]/g, '').split('').sort().join('');
@@ -110,10 +111,8 @@ for (const c of D.characters) {
   if (IM && ST) { const keys = Object.values(ST.models).filter(v => v && v.style_key).map(v => v.style_key);
     for (const id in IM.img) { if (!D.characters.some(c => c.id === id)) err.push('등록부 ' + id + ' 가 인물 표에 없다');
       for (const w in IM.img[id]) for (const st in IM.img[id][w]) if (IM.img[id][w][st].main) { const p = ((((IM.picked || {})[id] || {})[w]) || {})[st];   /* 고른 안은 화풍마다 따로(2026-12-22) */
-        if (!p) err.push('등록부 ' + id + ' ' + w + ' ' + st + ' 대표가 있는데 고른 안(picked)이 없다'); else if (!/^(ours[12]|gpt[12])$/.test(p.design || '') || (/^gpt/.test(p.design) && !p.look)) err.push('등록부 ' + id + ' ' + w + ' ' + st + ' 고른 안이 온전하지 않다(design · GPT 설계는 look)'); else if (/^gpt/.test(p.design) && !p.ko) warn.push('등록부 ' + id + ' ' + w + ' ' + st + ' GPT 설계인데 도감 「모습」 한 줄(ko)이 없다 — 그 줄이 비어 보인다'); else if (p.ko && D.characters.some(x => p.ko.includes(x.source) || p.ko.includes(x.hanzi))) err.push('등록부 ' + id + ' ' + w + ' ' + st + ' 모습 한 줄에 원래 인물 이름이 보인다'); }
+        if (!p) err.push('등록부 ' + id + ' ' + w + ' ' + st + ' 대표가 있는데 고른 안(picked)이 없다'); else if (!/^(ours[12]|gpt[12])$/.test(p.design || '') || (/^gpt/.test(p.design) && !p.look)) err.push('등록부 ' + id + ' ' + w + ' ' + st + ' 고른 안이 온전하지 않다(design · GPT 설계는 look)'); else if (/^gpt/.test(p.design) && !p.ko) warn.push('등록부 ' + id + ' ' + w + ' ' + st + ' GPT 설계인데 도감 「모습」 한 줄(ko)이 없다 — 그 줄이 비어 보인다'); else if (p.ko && D.characters.some(x => showsName(p.ko, x))) err.push('등록부 ' + id + ' ' + w + ' ' + st + ' 모습 한 줄에 원래 인물 이름이 보인다'); }
       for (const w in IM.img[id]) for (const st in IM.img[id][w]) { if (!keys.includes(st)) err.push('등록부 ' + id + ' ' + w + ' 화풍 열쇠 ' + st + ' 가 화풍 표에 없다'); for (const c in IM.img[id][w][st]) if (IM.img[id][w][st][c] !== `${id}_${w}_${st}_${c}.webp`) err.push('등록부 ' + id + ' ' + c + ' 파일 이름이 규칙과 다르다'); } } } }
-for (const w of warn) console.log('알림 ' + w);
-for (const e of err) console.log('오류 ' + e);
 /* 능력 · 궁극기 글 — 고를 수 있는 안(고른 뒤면 그 안) 모두에 있는 옷 · 머리만 말한다(2026-12-21 검수: 1안의 긴 옷자락 · 망토가 박혀 2안과 어긋났다) */
 { const LKJ = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'looks.json'), 'utf8')).looks, PK = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'img.json'), 'utf8')).picked || {};
   for (const id in LKJ) for (const w in LKJ[id]) { const X = LKJ[id][w], ps = Object.values((PK[id] || {})[w] || {}), two = [X.en, { ...X.en, ...((X.alt || {}).en || {}) }];
@@ -123,6 +122,13 @@ for (const e of err) console.log('오류 ' + e);
 { let CI = {}; try { CI = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'cut-info.json'), 'utf8')).info || {}; } catch (e) {}
   let IMJ = {}; try { IMJ = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'img.json'), 'utf8')).img || {}; } catch (e) {}
   for (const id in IMJ) for (const w in IMJ[id]) for (const st in IMJ[id][w]) for (const c in IMJ[id][w][st]) if (/^casual\d+$/.test(c) && !CI[IMJ[id][w][st][c]]) err.push(id + ' ' + w + ' ' + c + ' 컷 정보가 없다 — node tools/cut-info.cjs');
-  for (const k in CI) for (const ch of D.characters) if (CI[k].includes(ch.source) || CI[k].includes(ch.hanzi)) err.push('컷 정보 ' + k + ' 에 원래 인물 이름이 보인다'); }
+  for (const k in CI) for (const ch of D.characters) { const nm = showsName(CI[k], ch); if (nm) err.push('컷 정보 ' + k + ' 에 원래 인물 이름 「' + nm + '」 이 보인다 — ' + CI[k]); } }
+/* 이름 규칙이 제대로 가리나 — 보통 낱말은 놔두고 진짜 이름은 잡는다 */
+{ const at = (t, n) => !!showsName(t, D.characters.find(c => c.source === n));
+  for (const [t, n, w] of [['수영 클럽 장비실 · 동탄룩', '장비', 0], ['음향 장비를 손보는 개조 차고', '장비', 0], ['사수 장비 정비실', '장비', 0], ['스케이트 끈을 조인다', '조인', 0], ['방금 조인 이음매', '조인', 0], ['장비실에서 만난 장비', '장비', 1], ['장비의 복숭아밭', '장비', 1], ['관우 · 장비 · 마초', '장비', 1], ['장소에게 묻는다', '장소', 1], ['조조네 다락', '조조', 1], ['張飛', '장비', 1]])
+    if (at(t, n) !== !!w) err.push('이름 규칙(tools/source-name.cjs) — 「' + t + '」 에서 ' + n + (w ? ' 을 못 잡는다' : ' 을 이름으로 잘못 잡는다')); }
+/* 알림 · 오류는 모두 모은 뒤 요약 바로 앞에 한꺼번에 — 위에서 찍으면 그 뒤에 쌓인 오류가 안 보인다(2026-12-22) */
+for (const w of warn) console.log('알림 ' + w);
+for (const e of err) console.log('오류 ' + e);
 console.log((err.length ? 'FAIL' : 'PASS') + ' 세력 ' + D.factions.length + ' · 무기 ' + D.weapons.length + ' · 가문 ' + D.families.length + ' · 인물 ' + D.characters.length + ' · 오류 ' + err.length + ' · 알림 ' + warn.length);
 process.exit(err.length ? 1 : 0);
