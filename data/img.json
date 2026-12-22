@@ -149,6 +149,13 @@
      "casual90": "gwin_mecha_kr_game_gloss_25_casual90.webp"
     }
    }
+  },
+  "falyros": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "falyros_fantasy_kr_game_gloss_25_main.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -243,6 +250,13 @@
      },
      "ko": "옆으로 묶은 민트빛 곱슬머리와 하늘빛 눈의 강습기 지휘관 — 허리 뒤 둥근 추진기 둘을 단 금빛 외골격으로 떠올라 초승달 열 날을 휘두르는 호송단의 수호자"
     },
+    "kr_game_gloss_25": {
+     "design": "ours1"
+    }
+   }
+  },
+  "falyros": {
+   "fantasy": {
     "kr_game_gloss_25": {
      "design": "ours1"
     }
