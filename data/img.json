@@ -1077,6 +1077,46 @@
      "casual11": "medira_mecha_kr_game_gloss_25_casual11.webp"
     }
    }
+  },
+  "faredior": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "faredior_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "faredior_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "faredior_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "faredior_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "faredior_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "faredior_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "faredior_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "faredior_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "faredior_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "faredior_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "faredior_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "faredior_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "faredior_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "faredior_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "faredior_fantasy_kr_game_gloss_25_casual11.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "faredior_mecha_kr_game_gloss_25_main.webp",
+     "ability": "faredior_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "faredior_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "faredior_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "faredior_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "faredior_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "faredior_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "faredior_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "faredior_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "faredior_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "faredior_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "faredior_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "faredior_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "faredior_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "faredior_mecha_kr_game_gloss_25_casual11.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -1452,6 +1492,18 @@
    "fantasy": {
     "kr_game_gloss_25": {
      "design": "ours2"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "ours2"
+    }
+   }
+  },
+  "faredior": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
     }
    },
    "mecha": {
