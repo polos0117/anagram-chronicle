@@ -85,7 +85,7 @@ node tools/casual-plan.cjs <인물> --world <세계> --out pack/<열쇠>/casual
 - 그리기: 지시문을 그대로 붙이고 **고른 대표 그림(그림 저장소 `img/<열쇠>_<세계>_<화풍>_main.webp`)을 참고 그림으로 붙인다.** 크기는 지시문 Output 줄(1024×1536 · 1024×1024 · 1536×1024). PNG 는 `pack/<열쇠>/casual/<세계>-casualN.png`.
 - **코스프레(5번)**: 지시문이 정한 캐릭터 · 재단 · 옷 그대로 그린다(쓴 캐릭터는 계획 기록 `scene.cosplay` 에 이미 있다 — 따로 적을 것 없음). 빼는 목록은 없다 — 삼국지 바탕 작품 · 기모노 · 한복 같은 동아시아 옷도 그 칸에선 그대로 그린다(사용자 2026-12-21 「1번은 안빼도 돼. 관리하기 힘들어.」). 얼굴 · 머리색 · 몸 · 종족 표지는 참고 그림 그대로, 원작 캐릭터의 얼굴로 그리지 않는다.
 - **자유 설계 10 · 11**: `Place: …` · `Activity: …` · `Pose: …` · `Framing: …` · `Outfit: …` 줄의 「…」 만 채운 글을 `<세계>-casualN-filled.txt` 로 두고(옷은 `outfit-catalog.md` 에 없는 것), `node tools/casual-plan.cjs --submit pack/<열쇠>/casual/<세계>-casualN-filled.txt` 가 만든 `-submit.txt` 를 그린다. 올릴 때 `--generation` 에 `{"free_prompt": "<채운 글 통째>", "free_design": "<채운 다섯 줄>", "submitted_prompt": "<제출본>", "free_ko": "<도감 크게 보기에 뜰 한국어 한 줄 — 무슨 장면 · 무슨 옷. 원래 인물 이름 · 원작 지명 없이>"}`.
-- 같은 사람인지 본다(얼굴 · 머리색 · 종족 표지 — 귀 · 꼬리 · 지느러미 귀 …). 무기를 손에 들거나(무기 손질 컷 말고) 중국 · 동아시아풍(코스프레 칸의 옷은 빼고) · 읽히는 글자 · 얼굴 또렷한 둘째 인물이 나오면 한 번 더.
+- 같은 사람인지 본다(얼굴 · 머리색 · 종족 표지 — 귀 · 꼬리 · 지느러미 귀 …). 무기를 손에 들거나(무기 손질 컷 말고) 중국 · 동아시아풍(코스프레 칸의 옷은 빼고) · 읽히는 글자가 나오면 한 번 더. 다른 사람이 나오는 것은 괜찮다(사용자 2026-12-22 「추가 인물 나와도 돼」 — 성인만, 주인공을 가리거나 주인공처럼 보이지 않으면 그대로 올린다).
 - 막히면: ① 같은 글로 한 번 더(90번은 두 번 더) ② `node tools/casual-plan.cjs <인물> --world <세계> --lower <칸>=moderate --plan pack/<열쇠>/casual` → 그래도면 `=low`(단계마다 한 번, 90번은 세 번) ③ low 에서도 막히면 그 칸만 한 번 다시 짠다 — `--slots <칸> --seed <다른 수> --out pack/<열쇠>/casual`. 그래도 막히면 비우고 알린다(90번은 ③ 없이). 노출을 스스로 낮추거나 글을 고치지 않는다.
 ```bash
 python3 tools/register.py pack/<열쇠>/casual/<세계>-casual3.png --plan pack/<열쇠>/casual/<세계>-casual3.kr_game_gloss-ui.json --model <그린 모델> --by gpt-session
