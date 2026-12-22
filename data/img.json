@@ -189,6 +189,22 @@
      "casual90": "falyros_mecha_kr_game_gloss_25_casual90.webp"
     }
    }
+  },
+  "dachryn": {
+   "fantasy": {
+    "kr_game_gloss": {
+     "main": "dachryn_fantasy_kr_game_gloss_main.webp",
+     "ability": "dachryn_fantasy_kr_game_gloss_ability.webp",
+     "ultimate": "dachryn_fantasy_kr_game_gloss_ultimate.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss": {
+     "main": "dachryn_mecha_kr_game_gloss_main.webp",
+     "ability": "dachryn_mecha_kr_game_gloss_ability.webp",
+     "ultimate": "dachryn_mecha_kr_game_gloss_ultimate.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -296,6 +312,18 @@
    },
    "mecha": {
     "kr_game_gloss_25": {
+     "design": "ours2"
+    }
+   }
+  },
+  "dachryn": {
+   "fantasy": {
+    "kr_game_gloss": {
+     "design": "ours1"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss": {
      "design": "ours2"
     }
    }
