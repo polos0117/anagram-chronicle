@@ -48,5 +48,18 @@ const srv = http.createServer((q, s) => { const f = path.join(ROOT, decodeURICom
   assert.strictEqual(await p.locator('.world tr').count() > 40, true, '세계 표');
   await p.locator('[data-act="wsecret"]').click(); assert((await p.locator('.world').innerText()).includes('TOWERING'), '세계 이름의 비밀');
   assert.deepStrictEqual(errs, [], '화면 오류');
-  await b.close(); srv.close(); console.log('PASS 도감 화면: 카드 ' + D.characters.length + ' · 숨김 · 일상컷 줄 · 크게 보기 · 인물 장 · 이름의 비밀 네 겹 · 세계 · 메카');
+  /* 덮은 화면(폴드5 커버 344폭 — 사용자 2026-12-22) — 옆으로 안 넘침 · 누르는 것 44px 이상 · 닫기와 세계 바꾸기가 아래 막대에 · 긴 글이 안 깨짐 */
+  const q = await b.newPage({ viewport: { width: 344, height: 882 }, isMobile: true, hasTouch: true, reducedMotion: 'reduce' }); q.on('pageerror', e => errs.push(String(e)));
+  await q.route(/githubusercontent|github\.io/, r => r.abort()); await q.route(/data\/img\.json/, r => r.fulfill({ contentType: 'application/json', body: JSON.stringify(IMJ) }));
+  await q.route(/data\/characters\.json/, r => { const J = JSON.parse(JSON.stringify(D)), c = J.characters.find(x => x.id === 'gwin'); c.fantasy = 'Gwinandriellemarguerite Dorwierwintersteinhausen'; c.class = (c.class + ' ').repeat(4); c.ability.fantasy = 'x'.repeat(120) + c.ability.fantasy; r.fulfill({ contentType: 'application/json', body: JSON.stringify(J) }); });
+  const fits = async at => { const v = await q.evaluate(() => { const d = document.querySelector('dialog[open]'), box = d || document.documentElement; return { over: box.scrollWidth - innerWidth, small: [...(d || document).querySelectorAll('button,a')].filter(e => e.offsetParent).map(e => [e.innerText || e.getAttribute('aria-label'), e.getBoundingClientRect()]).filter(([, r]) => r.width < 44 || r.height < 44).map(x => x[0]) }; });
+    assert(v.over <= 0, '덮은 화면 ' + at + ': 옆으로 넘친다 ' + v.over); assert.deepStrictEqual(v.small, [], '덮은 화면 ' + at + ': 44px 보다 작은 단추'); };
+  await q.goto(url); await q.waitForSelector('.card'); await fits('목록');
+  await q.locator('.card[data-id="gwin"]').click(); await q.waitForSelector('#dlg[open]'); await fits('인물 장(긴 글)');
+  const low = await q.evaluate(() => ['[data-act="close"]', '.wsw [data-w="mecha"]'].map(s => document.querySelector('#dlg ' + s).getBoundingClientRect().top)); assert(low.every(y => y > 882 * .8), '닫기 · 세계 바꾸기는 아래 막대에');
+  await q.locator('#dlg .wsw [data-w="mecha"]').click(); assert.strictEqual(await q.locator('#dlg h2').innerText(), 'AETHER-F', '인물 장에서 메카로');
+  await q.locator('.rel button').first().click(); assert.strictEqual(await q.evaluate(() => document.querySelector('#dlg').scrollTop), 0, '다른 인물로 가면 맨 위부터');
+  await q.locator('#dlg [data-act="close"]').click(); await q.locator('#view [data-v="world"]').click(); await q.waitForSelector('.world'); await fits('세계');
+  assert.deepStrictEqual(errs, [], '덮은 화면 오류');
+  await b.close(); srv.close(); console.log('PASS 도감 화면: 카드 ' + D.characters.length + ' · 숨김 · 일상컷 줄 · 크게 보기 · 인물 장 · 이름의 비밀 네 겹 · 세계 · 메카 · 덮은 화면');
 })().catch(e => { console.error('FAIL', e.message); process.exit(1); });
