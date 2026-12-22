@@ -153,7 +153,21 @@
   "falyros": {
    "fantasy": {
     "kr_game_gloss_25": {
-     "main": "falyros_fantasy_kr_game_gloss_25_main.webp"
+     "main": "falyros_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "falyros_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "falyros_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "falyros_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "falyros_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "falyros_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "falyros_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "falyros_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "falyros_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "falyros_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "falyros_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "falyros_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual10": "falyros_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "falyros_fantasy_kr_game_gloss_25_casual11.webp",
+     "casual90": "falyros_fantasy_kr_game_gloss_25_casual90.webp"
     }
    }
   }
