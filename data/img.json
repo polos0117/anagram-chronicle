@@ -1003,6 +1003,46 @@
      "casual11": "sorelin_mecha_kr_game_gloss_25_casual11.webp"
     }
    }
+  },
+  "medira": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "medira_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "medira_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "medira_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "medira_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "medira_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "medira_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "medira_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "medira_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "medira_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "medira_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "medira_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "medira_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "medira_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "medira_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "medira_fantasy_kr_game_gloss_25_casual11.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "medira_mecha_kr_game_gloss_25_main.webp",
+     "ability": "medira_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "medira_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "medira_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "medira_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "medira_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "medira_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "medira_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "medira_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "medira_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "medira_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "medira_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "medira_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "medira_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "medira_mecha_kr_game_gloss_25_casual11.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -1365,6 +1405,18 @@
    "mecha": {
     "kr_game_gloss_25": {
      "design": "ours1"
+    }
+   }
+  },
+  "medira": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours2"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "ours2"
     }
    }
   }
