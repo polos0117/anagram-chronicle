@@ -923,6 +923,46 @@
      "casual11": "mondeg_mecha_kr_game_gloss_25_casual11.webp"
     }
    }
+  },
+  "brabance": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "brabance_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "brabance_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "brabance_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "brabance_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "brabance_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "brabance_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "brabance_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "brabance_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "brabance_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "brabance_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "brabance_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "brabance_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "brabance_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "brabance_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "brabance_fantasy_kr_game_gloss_25_casual11.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "brabance_mecha_kr_game_gloss_25_main.webp",
+     "ability": "brabance_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "brabance_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "brabance_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "brabance_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "brabance_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "brabance_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "brabance_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "brabance_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "brabance_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "brabance_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "brabance_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "brabance_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "brabance_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "brabance_mecha_kr_game_gloss_25_casual11.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -1261,6 +1301,18 @@
       "worn": "a crimson pilot suit with a slim graphite-and-gold exo-frame and floating speaker plates"
      },
      "ko": "허리까지 내려오는 검은 생머리와 에메랄드빛 눈 — 진홍 파일럿 슈트와 금 · 흑연 외골격, 어깨 뒤에 뜬 스피커 판과 하프 포"
+    }
+   }
+  },
+  "brabance": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "ours2"
     }
    }
   }
