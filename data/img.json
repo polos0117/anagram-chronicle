@@ -749,6 +749,25 @@
      "casual11": "lowenamor_fantasy_kr_game_gloss_25_casual11.webp",
      "casual90": "lowenamor_fantasy_kr_game_gloss_25_casual90.webp"
     }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "lowenamor_mecha_kr_game_gloss_25_main.webp",
+     "ability": "lowenamor_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "lowenamor_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "lowenamor_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "lowenamor_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "lowenamor_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "lowenamor_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "lowenamor_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "lowenamor_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "lowenamor_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "lowenamor_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "lowenamor_mecha_kr_game_gloss_25_casual9.webp",
+     "casual10": "lowenamor_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "lowenamor_mecha_kr_game_gloss_25_casual11.webp",
+     "casual90": "lowenamor_mecha_kr_game_gloss_25_casual90.webp"
+    }
    }
   }
  },
@@ -1009,6 +1028,22 @@
    "fantasy": {
     "kr_game_gloss_25": {
      "design": "ours1"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "gpt2",
+     "look": {
+      "person": "an adult woman in her mid twenties with a refined heart-shaped face, calm half-lidded violet cat-like eyes with long dark lashes and sharp arched brows, a fine nose and deep rose lips in a composed, alluring look; slender with long legs and a defined waist",
+      "hair": "long straight deep-teal hair to the thighs with a blunt fringe and a thin silver circlet, a few strands pinned by the gold hairpin-terminal, the lilac-grey cat ears rising on top of her head",
+      "expression": "a composed, alluring look",
+      "costume": "form B, a full powered suit — slim layered plating from collar to toes in charcoal and crimson with gold seams, a high gorget collar, rounded shoulder units, a chest unit with a deep V opening over a sheer dark inner suit, a bare back with a thin spine rail, a short plated hip skirt split to the hip, long greaves and a back unit with a fan of thin sensor ribbons",
+      "colours": "charcoal, crimson and gold with deep-teal hair, violet eyes and lilac-grey ears and tail",
+      "exposure": "the chest unit shows a deep V with natural cleavage in the inner suit, bare skin shows at the waist sides between plates and her upper thighs are bare between the hip skirt and the greaves; the armour units stay in place. Intimate areas covered; no corset.",
+      "scene": "a rain-slick elevated monorail platform of a neon city at night, dormant trains and far skyline lights softly out of focus, falling rain",
+      "pose": "crouching on the platform edge with one knee raised, the gold hairpin-terminal held up between two fingers so its violet crystal glows, her eyes on the viewer",
+      "light": "cool blue neon glow with warm gold and violet light from the hairpin-terminal and a crimson rim light"
+     }
     }
    }
   }
