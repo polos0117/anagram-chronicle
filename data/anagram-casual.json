@@ -5911,51 +5911,53 @@
      ]
     },
     {
-     "key": "ly_tag_oath",
+     "key": "ly_link_wall",
      "worlds": [
       "mecha"
      ],
      "kind": "celebration",
-     "from": "역사 2 — 복숭아밭의 맹세(세 장갑의 신경 링크 등록)",
-     "ko": "꽃 핀 온실에서 세 개의 인식표를 맞부딪친다",
-     "en": "she clinks her metal ID tag against two other tags held out from the edge of the frame, petals drifting down between their hands",
-     "world": "two pilots seen only from behind touch their tags to hers",
+     "from": "능력 — 사람이 이어질수록 두꺼워지는 역장",
+     "ko": "구호 창고 벽의 연결 등이 하나씩 켜지더니 마지막 하나까지 들어온다",
+     "en": "the wall of little link lights has been filling up one by one all evening and the very last one has just blinked on — she stands in front of it with both arms thrown wide, laughing in relief",
+     "world": "the volunteers along the counter burst into applause",
      "exprs": [
-      "proud",
+      "relieved",
       "laughing",
-      "soft_smile"
+      "proud"
      ],
      "places": [
-      "@blossom_dome"
+      "@relief_depot",
+      "@militia_hangar"
      ],
      "frames": [
-      "chest_up",
       "waist_up",
-      "three_quarter"
+      "three_quarter",
+      "environmental"
      ]
     },
     {
-     "key": "ly_mess_thunder",
+     "key": "ly_parcel_tail",
      "worlds": [
       "mecha"
      ],
      "kind": "mishap",
-     "from": "관계 — 조조와의 술자리(천둥에 놀란 척)",
-     "ko": "선체를 울린 충격음에 포크를 떨어뜨린다",
-     "en": "a deep boom through the hull has made her drop her fork onto the tray with a clatter — ears flattened, she grabs the table edge and then laughs at herself",
-     "world": "the crew at the next table look up at the ceiling",
+     "from": "짐승 꼬리 · 구호 창고",
+     "ko": "분류 로봇이 그녀 꼬리를 소포로 알고 빈 꼬리표를 붙인다",
+     "en": "the depot's sorting robot has mistaken her tail for a parcel and stuck a big blank label on it — she twists right round to look, ears up, while the robot politely tries to lift it onto the belt",
+     "world": "a volunteer by the belt slaps the stop button, laughing",
      "exprs": [
       "surprised",
-      "flustered",
-      "amused"
+      "laughing",
+      "flustered"
      ],
      "places": [
-      "wd_mecha_mess_deck"
+      "@relief_depot",
+      "@geo_terraces"
      ],
      "frames": [
-      "chest_up",
-      "waist_up",
-      "three_quarter"
+      "three_quarter",
+      "full_body",
+      "environmental"
      ]
     },
     {
@@ -5983,27 +5985,27 @@
      ]
     },
     {
-     "key": "ly_twin_cable",
+     "key": "ly_peach_drop",
      "worlds": [
       "mecha"
      ],
      "kind": "discovery",
-     "from": "무기 — Mersaide(한 쌍의 블레이드 · 한 자루를 동료에게)",
-     "ko": "고물 노점에서 짝 맞는 링크 커넥터 한 쌍을 찾는다",
-     "en": "she has found a matched pair of old link connectors at a salvage stall and holds one in each hand, testing whether they still click together",
-     "world": "the stall's engineer watches with folded arms",
+     "from": "복숭아 동산의 맹세 — 그 뒤의 열매",
+     "ko": "온실의 수분 드론이 첫 복숭아를 손바닥에 내려놓는다",
+     "en": "one of the dome's pollination drones has hummed down and set the season's first ripe peach in her open palm as if by appointment — she holds it to her nose with her eyes half closed, smiling",
+     "world": "two more drones hover, waiting for her verdict",
      "exprs": [
+      "soft_smile",
       "curious",
-      "half_smile",
-      "nostalgic"
+      "amused"
      ],
      "places": [
-      "@geo_terraces"
+      "@blossom_dome"
      ],
      "frames": [
-      "face_close",
       "chest_up",
-      "waist_up"
+      "waist_up",
+      "three_quarter"
      ]
     },
     {
@@ -6358,128 +6360,99 @@
      ]
     },
     {
-     "key": "gw_sealed_locker",
+     "key": "gw_sparrow_step",
      "worlds": [
       "mecha"
      ],
      "kind": "stillness",
-     "from": "궁극기 일화 — 다섯 관문의 바람(받은 선물을 봉해 두고 떠남)",
-     "ko": "받은 선물을 그대로 보관함에 넣고 봉인 테이프를 붙인다",
-     "en": "she has just pressed a strip of sealing tape across a locker full of unopened gift boxes and smooths it flat with her thumb, her kitbag already slung on her back",
-     "world": "a crewmate at the next locker watches in silence",
+     "from": "호송의 새벽",
+     "ko": "새벽 호송로에서 트럭 뒷계단에 앉아 참새들과 빵을 나눈다",
+     "en": "she is sitting on the tail step of a parked convoy truck in the first light, breaking the last of her bread into crumbs, and a whole row of sparrows has settled along the bumper beside her",
+     "world": "the drivers tiptoe round the truck so as not to scare them",
      "exprs": [
       "calm",
-      "serious",
-      "wistful"
+      "soft_smile",
+      "gentle"
      ],
      "places": [
-      "wd_mecha_locker_room",
-      "wd_mecha_crew_cabin"
+      "@convoy_route"
      ],
      "frames": [
       "waist_up",
+      "three_quarter",
+      "environmental"
+     ]
+    },
+    {
+     "key": "gw_wash_arch",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "mishap",
+     "from": "호송로 휴게소",
+     "ko": "아직 걸어 나가는 중에 자동 세차 문이 켜져 거품을 뒤집어쓴다",
+     "en": "the truck stop's automatic wash arch has switched itself on while she was still walking through — she stands bolt upright in the spray with her arms held out, a great cap of white foam sliding down her hair",
+     "world": "the attendant in the booth hammers at the off switch",
+     "exprs": [
+      "surprised",
+      "mildly_annoyed",
+      "laughing"
+     ],
+     "places": [
+      "car_wash"
+     ],
+     "frames": [
       "three_quarter",
       "full_body"
      ]
     },
     {
-     "key": "gw_med_game",
+     "key": "gw_push_hauler",
      "worlds": [
       "mecha"
      ],
-     "kind": "stillness",
-     "from": "관계 — 화타(팔을 맡긴 채 태연히 판 놀이)",
-     "ko": "의무관이 팔 지지대를 다시 맞추는 동안 태연히 판 놀이 말을 옮긴다",
-     "en": "while a medic recalibrates the brace along her forearm she calmly slides a piece across a board game with her free hand, not even looking at the arm",
-     "world": "the medic, seen only from behind, sighs and keeps working",
-     "exprs": [
-      "calm",
-      "focused",
-      "half_smile"
-     ],
-     "places": [
-      "@med_bay",
-      "wd_mecha_med_lounge"
-     ],
-     "frames": [
-      "chest_up",
-      "waist_up",
-      "three_quarter"
-     ]
-    },
-    {
-     "key": "gw_paint_fin",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "mishap",
-     "from": "관계 — 황충(투구 끈만 맞힌 화살)",
-     "ko": "모의 사격 페인트탄이 귀 통신기 끝만 맞혀 손으로 만져 본다",
-     "en": "a rival's marker round has just tagged only the very rim of her earpiece with a dot of green paint — she touches it with two fingers and looks across the room with one eyebrow raised",
-     "world": "a small figure at the far console lowers her marker and salutes",
-     "exprs": [
-      "surprised",
-      "unimpressed",
-      "amused"
-     ],
-     "places": [
-      "wd_mecha_sim_room",
-      "@frame_hangar"
-     ],
-     "frames": [
-      "face_close",
-      "chest_up",
-      "waist_up"
-     ]
-    },
-    {
-     "key": "gw_diner_friend",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "encounter",
-     "from": "관계 — 서황(같은 고향의 옛 벗)",
-     "ko": "휴게소 식당 카운터에서 고향의 옛 벗을 알아보고 컵을 든다",
-     "en": "she has just recognised an old friend from Wardest three stools down the counter and lifts her coffee mug toward her, a rare open smile breaking through",
-     "world": "the friend, seen only from behind, raises her own mug",
-     "exprs": [
-      "nostalgic",
-      "soft_smile",
-      "surprised"
-     ],
-     "places": [
-      "@truck_stop",
-      "wd_mecha_mess_deck"
-     ],
-     "frames": [
-      "chest_up",
-      "waist_up",
-      "three_quarter"
-     ]
-    },
-    {
-     "key": "gw_third_horn",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "rush",
-     "from": "관계 — 장비(북이 세 번 울리기 전에)",
-     "ko": "출격 경적이 세 번 울리기 전에 신발을 꿰며 해치로 달려간다",
-     "en": "the scramble horn has already blared twice and she is running for the hatch with one shoe half on and a kitbag bouncing on her shoulder, glaring at the beacon overhead",
-     "world": "the deck crew around her start counting aloud",
+     "kind": "work_moment",
+     "from": "호송 — 길을 막은 화물차",
+     "ko": "멈춰 선 화물차를 어깨로 밀어 드디어 바퀴가 구른다",
+     "en": "a stalled cargo hauler has been blocking the gate and she has set her shoulder and both palms against its tail and pushed until, at last, the huge wheels have begun to roll",
+     "world": "the line of drivers behind her lean on their horns in salute",
      "exprs": [
       "determined",
-      "mildly_annoyed",
-      "laughing"
+      "focused",
+      "proud"
      ],
      "places": [
-      "@frame_hangar",
-      "wd_mecha_locker_room"
+      "@convoy_route",
+      "@frame_hangar"
      ],
      "frames": [
       "three_quarter",
       "full_body",
       "environmental"
+     ]
+    },
+    {
+     "key": "gw_pancake_tower",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "challenge",
+     "from": "위엄과 식욕",
+     "ko": "휴게소의 거대한 팬케이크 탑을 끝내고 근엄하게 포크를 내려놓는다",
+     "en": "she has finished the truck stop's famous twelve-high stack of pancakes and is setting her fork down across the empty plate with enormous dignity, back perfectly straight, one drop of syrup on her chin",
+     "world": "the counter crew ring the brass bell for her",
+     "exprs": [
+      "proud",
+      "confident",
+      "exhausted"
+     ],
+     "places": [
+      "@truck_stop"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
      ]
     }
    ]
@@ -6762,27 +6735,27 @@
      ]
     },
     {
-     "key": "fa_canyon_shout",
+     "key": "fa_jar_ring",
      "worlds": [
       "mecha"
      ],
-     "kind": "encounter",
-     "from": "궁극기 일화 — 다리 위의 일갈",
-     "ko": "강철 다리를 막은 정비 드론 떼에게 한 번 외치자 모두 흩어진다",
-     "en": "a swarm of little maintenance drones has been clogging the steel bridge and she has just let out one huge shout — they scatter back in every direction while she stands planted in the middle, hands on hips",
-     "world": "a technician at the far end ducks behind a girder",
+     "kind": "mishap",
+     "from": "큰 목소리 — 음향 차고",
+     "ko": "소리 측정기에 대고 외쳤더니 선반의 유리병이 다 같이 울린다",
+     "en": "she has bellowed one test note into the garage's loudness meter and now every glass jar on the shelves is humming back at her — she claps both hands over her own mouth, eyes wide and delighted",
+     "world": "a loose hubcap rolls slowly out of the door",
      "exprs": [
-      "smug",
+      "surprised",
       "laughing",
-      "confident"
+      "flustered"
      ],
      "places": [
-      "@span_bridge"
+      "@speaker_garage"
      ],
      "frames": [
+      "waist_up",
       "three_quarter",
-      "full_body",
-      "environmental"
+      "full_body"
      ]
     },
     {
@@ -6882,53 +6855,52 @@
      ]
     },
     {
-     "key": "fa_mural_drip",
+     "key": "fa_icing_gun",
      "worlds": [
       "mecha"
      ],
      "kind": "craft_fail",
-     "from": "인물 — 뜻밖의 그림 솜씨",
-     "ko": "장갑판에 섬세한 그림을 뿌리다 물감이 한 줄 흘러내린다",
-     "en": "she has been spraying a careful leopard emblem onto a crawler panel and a single drip of paint has just run down through it — she freezes with the can raised, ears flat",
-     "world": "a mechanic passing by stops to wince",
+     "from": "뜻밖의 섬세한 손재주",
+     "ko": "정비용 그리스 건으로 컵케이크를 장식하다 마지막 하나가 터진다",
+     "en": "she has been icing a tray of cupcakes with a clean grease gun, every one a perfect little rose, and the very last one has gone off like a firework — icing on her nose, she looks down at the splatter in outrage",
+     "world": "the regulars solemnly reach for the ruined one first",
      "exprs": [
       "flustered",
-      "mildly_annoyed",
-      "focused"
+      "laughing",
+      "pout"
      ],
      "places": [
-      "@speaker_garage",
-      "wd_mecha_frame_hangar"
+      "@frost_bar",
+      "@speaker_garage"
      ],
      "frames": [
+      "chest_up",
       "waist_up",
-      "three_quarter",
-      "full_body"
+      "three_quarter"
      ]
     },
     {
-     "key": "fa_watch_doze",
+     "key": "fa_cat_standoff",
      "worlds": [
       "mecha"
      ],
-     "kind": "mishap",
-     "from": "인물 — 술을 좋아하다 일을 그르침",
-     "ko": "따끈한 사과주를 마시고 경계 근무 중 졸다가 깬다",
-     "en": "she has just jolted awake on night watch slumped against the railing, an empty thermal mug tipping off the ledge, ears shooting upright",
-     "world": "the duty officer's footsteps clang along the walkway",
+     "kind": "encounter",
+     "from": "표범과 고양이",
+     "ko": "다리 난간의 길고양이가 어깨로 뛰어올라 코를 맞댄다",
+     "en": "a scruffy ginger stray has jumped from the bridge railing straight onto her shoulder and the two of them are nose to nose, both with their ears flat, neither willing to blink first",
+     "world": "the bridge guard lowers his flask to watch",
      "exprs": [
-      "sleepy",
-      "surprised",
-      "flustered"
+      "curious",
+      "amused",
+      "surprised"
      ],
      "places": [
-      "@span_bridge",
-      "wd_mecha_launch_deck"
+      "@span_bridge"
      ],
      "frames": [
+      "chest_up",
       "waist_up",
-      "three_quarter",
-      "full_body"
+      "three_quarter"
      ]
     }
    ]
@@ -7220,22 +7192,22 @@
      ]
     },
     {
-     "key": "sh_gate_synth",
+     "key": "sh_own_star",
      "worlds": [
       "mecha"
      ],
      "kind": "stillness",
-     "from": "궁극기 일화 — 열린 성문의 거문고",
-     "ko": "열린 기지 정문 위에서 연주하자 화물 로봇 행렬이 멈춰 선다",
-     "en": "she has just finished a slow melody on a small portable synth up on the open gate tower and finds a whole column of cargo bots has rolled up to the gate below and stopped to listen",
-     "world": "a puzzled operator far down the road taps her controller",
+     "from": "별을 읽는 이",
+     "ko": "투영실 바닥에 누워 손끝으로 제 별자리를 이어 그린다",
+     "en": "she is lying on her back on the floor of the empty projection dome with one arm lifted, joining the projected stars with her fingertip into a constellation that does not exist, a thin line of light following her finger",
+     "world": "the projector hums, turning the sky a little slower for her",
      "exprs": [
-      "amused",
-      "calm",
-      "knowing_smirk"
+      "pensive",
+      "soft_smile",
+      "wistful"
      ],
      "places": [
-      "@open_gate"
+      "@holo_dome"
      ],
      "frames": [
       "waist_up",
@@ -7294,48 +7266,46 @@
      "weapon": "own"
     },
     {
-     "key": "sh_wind_shift",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "weather",
-     "from": "역사 10 — 붉은 절벽의 불(바람의 방향을 돌림)",
-     "ko": "지휘 단말을 펼치자 콜로니 인공풍이 돌아 연이 반대로 날린다",
-     "en": "she has just flicked open her fan terminal and the colony's artificial breeze has swung right round — every kite over the park lurches the other way",
-     "world": "small figures on the grass tug at their kite strings in confusion",
-     "exprs": [
-      "smug",
-      "knowing_smirk",
-      "calm"
-     ],
-     "places": [
-      "wd_mecha_colony_park"
-     ],
-     "frames": [
-      "three_quarter",
-      "full_body",
-      "environmental"
-     ],
-     "weapon": "own"
-    },
-    {
-     "key": "sh_bonnet_parcel",
+     "key": "sh_sprinkler_count",
      "worlds": [
       "mecha"
      ],
      "kind": "prank",
-     "from": "관계 — 사마의(여인의 머리쓰개를 보냄)",
-     "ko": "맞수에게 보낼 프릴 보닛을 상자에 넣고 리본을 묶는다",
-     "en": "she has just tucked a frilly lace bonnet into a delivery box for her rival and is tying the ribbon with a flourish, a sly smile on her lips",
-     "world": "the courier drone waits beside the table",
+     "from": "때를 아는 이",
+     "ko": "셋을 세고 우산을 펴자 온실 물뿌리개가 꼭 맞춰 켜진다",
+     "en": "she has counted three, two, one on her fingers and opened a small clear umbrella at the exact instant the greenhouse sprinklers have come on — perfectly dry in the middle of the downpour, she tilts her head and smiles",
+     "world": "two drenched technicians stare at her from the next aisle",
      "exprs": [
-      "mischievous",
       "knowing_smirk",
-      "playful"
+      "smug",
+      "amused"
      ],
      "places": [
-      "@parts_bazaar",
-      "wd_mecha_crew_cabin"
+      "@vine_hydro"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "sh_silent_haggle",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "challenge",
+     "from": "싸우지 않고 이기기",
+     "ko": "말 한마디 없이 상인이 스스로 값을 세 번 깎게 만든다",
+     "en": "she has not said a single word, only rested one finger against her cheek and waited, and the parts seller has talked his own price down three times — now, at last, she gives one small nod",
+     "world": "the seller, seen from behind, slumps over his counter",
+     "exprs": [
+      "calm",
+      "knowing_smirk",
+      "half_smile"
+     ],
+     "places": [
+      "@parts_bazaar"
      ],
      "frames": [
       "chest_up",
@@ -7344,27 +7314,27 @@
      ]
     },
     {
-     "key": "sh_dome_star",
+     "key": "sh_walking_ox",
      "worlds": [
       "mecha"
      ],
-     "kind": "stillness",
-     "from": "역사 15 — 다섯 길 벌판의 별",
-     "ko": "투영실 하늘에 밝은 별똥별이 지자 말없이 바라본다",
-     "en": "a single bright falling star has just streaked across the projected sky and she has stopped halfway up from her seat, watching it fade without a word",
-     "world": "the dome is silent around her",
+     "kind": "craft_fail",
+     "from": "나무 소와 구르는 말 — 짐 나르는 기계",
+     "ko": "새로 만든 네 발 짐꾼 기계가 여섯 걸음 걷고 소처럼 주저앉는다",
+     "en": "her newest four-legged cargo walker has taken six proud steps, folded its legs and sat down like a tired ox — she has crouched in front of it, chin on her fist, peering into its one blinking lamp",
+     "world": "an assistant ticks a box on a slate and sighs",
      "exprs": [
-      "wistful",
-      "pensive",
-      "calm"
+      "curious",
+      "amused",
+      "pout"
      ],
      "places": [
-      "@holo_dome",
-      "wd_mecha_star_window"
+      "@coast_lab",
+      "@open_gate"
      ],
      "frames": [
-      "waist_up",
       "three_quarter",
+      "full_body",
       "environmental"
      ]
     }
@@ -7633,7 +7603,7 @@
      "kind": "stillness",
      "from": "본적 — Sapire(기도와 계시의 땅)",
      "ko": "길가 성소의 종소리에 귀를 기울이고 눈을 감는다",
-     "en": "the wayside shrine's small bell has just rung in the wind and she has stopped on the lane with her eyes closed, both ears turned toward the sound",
+     "en": "the small bell on the wayside stone chapel has just rung in the wind and she has stopped on the lane with her eyes closed, both ears turned toward the sound",
      "world": "the wheat ripples quietly all around",
      "exprs": [
       "calm",
@@ -7650,23 +7620,22 @@
      ]
     },
     {
-     "key": "ar_drone_rescue",
+     "key": "ar_balloon_leap",
      "worlds": [
       "mecha"
      ],
      "kind": "rush",
-     "from": "궁극기 일화 — 대군 속의 단기(품에 안고 지켜 나옴)",
-     "ko": "붐비는 셸터 인파 속으로 미끄러져 들어가 길 잃은 작은 서비스 드론을 품에 안고 나온다",
-     "en": "she has just darted back through the crowded atrium and scooped up a little lost service drone, hugging it to her chest as it beeps in relief",
-     "world": "the crowd parts around her with their luggage",
+     "from": "놓치지 않는 손",
+     "ko": "셸터 천장으로 날아가는 풍선을 뛰어올라 붙잡는다",
+     "en": "a red balloon has slipped loose and was sailing up toward the atrium roof, and she has sprung off the back of a bench and caught the very end of its string at the top of her leap, tail streaming",
+     "world": "the crowd below draws one breath together",
      "exprs": [
       "determined",
-      "gentle",
-      "relieved"
+      "laughing",
+      "confident"
      ],
      "places": [
-      "@shelter_atrium",
-      "wd_mecha_spaceport"
+      "@shelter_atrium"
      ],
      "frames": [
       "three_quarter",
@@ -7675,23 +7644,22 @@
      ]
     },
     {
-     "key": "ar_call_glide",
+     "key": "ar_first_glide",
      "worlds": [
       "mecha"
      ],
      "kind": "encounter",
-     "from": "능력 — 부름을 따르는 물길(비상 호출에 활주로)",
-     "ko": "통신으로 이름이 불리자 젖은 바닥을 미끄러져 순식간에 달려간다",
-     "en": "her name has only just crackled over the loudspeaker and she is already sliding across the wet floor toward the voice, spray fanning out behind her, ears pricked forward",
-     "world": "crew members leap aside to let her through",
+     "from": "지키며 이끄는 이",
+     "ko": "얼음판이 처음인 이의 두 손을 잡고 뒤로 미끄러지며 이끈다",
+     "en": "she is gliding slowly backwards across the rink with both hands held out, drawing along a wobbling beginner seen only from behind, her ears tipped forward in encouragement",
+     "world": "other skaters swing wide to give them room",
      "exprs": [
-      "determined",
-      "confident",
-      "soft_smile"
+      "gentle",
+      "soft_smile",
+      "laughing"
      ],
      "places": [
-      "@coolant_rink",
-      "@escort_hangar"
+      "@coolant_rink"
      ],
      "frames": [
       "three_quarter",
@@ -7724,47 +7692,45 @@
      ]
     },
     {
-     "key": "ar_score_tie",
+     "key": "ar_pipe_walk",
      "worlds": [
       "mecha"
      ],
      "kind": "challenge",
-     "from": "관계 — 강유(물러서지 않는 신참에 놀람)",
-     "ko": "시뮬레이터에서 신참의 점수가 자기 기록과 똑같이 나와 눈을 크게 뜬다",
-     "en": "the simulator pod beside hers has just popped open and the newcomer's result matches her own record exactly — she leans over the rail to look, ears straight up, openly impressed",
-     "world": "the newcomer, seen only from behind, climbs out of the pod",
+     "from": "흔들림 없는 균형",
+     "ko": "저수조 위 매끈한 배관을 한 발씩 건너 끝까지 세 걸음 남았다",
+     "en": "she is balancing along a slick round pipe high over the reservoir, one foot in front of the other, arms out wide, with only three steps left and her tail swinging to hold her steady",
+     "world": "the maintenance crew on the walkway hold up three fingers",
      "exprs": [
-      "surprised",
-      "curious",
-      "half_smile"
+      "focused",
+      "determined",
+      "playful"
      ],
      "places": [
-      "wd_mecha_sim_room",
-      "wd_mecha_briefing_room"
+      "@coolant_reservoir"
      ],
      "frames": [
-      "chest_up",
-      "waist_up",
-      "three_quarter"
+      "full_body",
+      "environmental"
      ]
     },
     {
-     "key": "ar_relay_dawn",
+     "key": "ar_mist_horse",
      "worlds": [
       "mecha"
      ],
      "kind": "stillness",
-     "from": "본적 — Sapire(기도와 계시의 땅)",
-     "ko": "새벽 중계탑들이 차례로 신호음을 울리자 눈을 감고 귀를 기울인다",
-     "en": "the relay masts have just begun pinging one after another in the dawn light and she has stopped on the path with her eyes closed, both ears turned toward the soft chimes",
-     "world": "the wheat ripples quietly to the horizon",
+     "from": "흰 말",
+     "ko": "김 서린 격납고 창에 작은 말 한 마리를 그려 놓고 웃는다",
+     "en": "she has breathed on the cold hangar window and drawn a small running horse in the mist with one fingertip, and has leaned back to look at it with the dawn coming pink through its outline",
+     "world": "a mechanic behind her pretends not to have seen",
      "exprs": [
-      "calm",
-      "pensive",
-      "soft_smile"
+      "soft_smile",
+      "wistful",
+      "calm"
      ],
      "places": [
-      "@sapire_relay"
+      "@escort_hangar"
      ],
      "frames": [
       "chest_up",
@@ -8057,46 +8023,46 @@
      ]
     },
     {
-     "key": "cu_coat_catch",
+     "key": "cu_dune_board",
      "worlds": [
       "mecha"
      ],
      "kind": "rush",
-     "from": "궁극기 일화 — 수염을 버린 바람(식별 외장을 버리고 이탈)",
-     "ko": "검문 차단기가 내려오기 직전 남이 벗어 던진 코트를 공중에서 잡는다",
-     "en": "a hauler pilot dashing for the closing barrier has shrugged off a long officer's coat to slip under it, and she has snatched the coat out of the air, holding it up and calling after them with a laugh",
-     "world": "the checkpoint crew duck as the coat flies past",
+     "from": "황야의 기수",
+     "ko": "선체 조각을 판자 삼아 모래 언덕을 타고 내려온다",
+     "en": "she is riding a curved sheet of scrap hull plating down the face of a tall dune like a board, knees bent and arms flung out, a long fan of golden sand spraying up behind her",
+     "world": "the crew at the top throw their caps in the air",
      "exprs": [
-      "laughing",
-      "playful",
-      "confident"
+      "laughing_open",
+      "confident",
+      "playful"
      ],
      "places": [
-      "@checkpoint"
+      "@test_track",
+      "travel_dunes"
      ],
      "frames": [
-      "three_quarter",
       "full_body",
       "environmental"
      ]
     },
     {
-     "key": "cu_beacon_regroup",
+     "key": "cu_bay_doors",
      "worlds": [
       "mecha"
      ],
      "kind": "work_moment",
-     "from": "능력 — 휘파람 한 번의 재집결(음향 비컨)",
-     "ko": "손목 비컨 한 번에 흩어진 호버 바이크들이 뒤로 모여든다",
-     "en": "she has just keyed one sharp tone on her wrist beacon and the hover-bikes scattered across the track are already swinging round through the dust to fall in behind her",
-     "world": "the riders, small figures in the dust, raise their hands in reply",
+     "from": "이동 기지의 아침",
+     "ko": "걸려 있던 격납고 문을 양쪽으로 밀어 열자 황야의 빛이 쏟아진다",
+     "en": "the motor of the great bay doors has died and she has planted herself in the gap and shoved the two leaves apart with both arms, and a whole wall of golden desert light is pouring in around her",
+     "world": "the crew behind her shield their eyes and cheer",
      "exprs": [
-      "confident",
+      "determined",
       "proud",
-      "half_smile"
+      "focused"
      ],
      "places": [
-      "@test_track"
+      "@mobile_base"
      ],
      "frames": [
       "three_quarter",
@@ -8105,40 +8071,38 @@
      ]
     },
     {
-     "key": "cu_drum_draw",
+     "key": "cu_loud_captain",
      "worlds": [
       "mecha"
      ],
-     "kind": "challenge",
-     "from": "관계 — 허저(장갑을 벗고 수백 합)",
-     "ko": "배수로 계단에서 화물 드럼 팔씨름이 백 판째에도 비긴다",
-     "en": "on the warm concrete steps she has just tied her hundredth round of arm-wrestling on an upturned cargo drum — she flops back laughing, shaking out her hand",
-     "world": "her broad-shouldered opponent, seen only from behind, rubs a sore wrist",
+     "kind": "prank",
+     "from": "장난기 — 확성기",
+     "ko": "기지 방송을 가로채 대장 목소리를 흉내 낸다",
+     "en": "she has got hold of the base loudspeaker microphone and is giving a pompous speech in the captain's deepest voice, one hand on her hip and her chin tucked in, barely holding back her own laughter",
+     "world": "all over the hangar mechanics stop and salute by reflex",
      "exprs": [
+      "mischievous",
       "laughing",
-      "exhausted",
       "amused"
      ],
      "places": [
-      "@outflow_steps",
-      "wd_mecha_cargo_court"
+      "@mobile_base"
      ],
      "frames": [
-      "waist_up",
-      "three_quarter",
-      "full_body"
+      "chest_up",
+      "waist_up"
      ]
     },
     {
-     "key": "cu_intake_puff",
+     "key": "cu_thruster_dry",
      "worlds": [
       "mecha"
      ],
-     "kind": "craft_fail",
-     "from": "무기 — Rogetier(범 머리 흡기구의 추진 랜스)",
-     "ko": "랜스 흡기구를 닦다가 시험 분사에 먼지를 뒤집어쓴다",
-     "en": "she was cleaning the tiger-head intake of her thrust lance when a test burst blew a puff of grey dust straight back into her face — she blinks, coughing and laughing, hair blown back",
-     "world": "a mechanic on the gantry above bursts out laughing",
+     "kind": "mishap",
+     "from": "사자 갈기",
+     "ko": "추진기 바람에 머리를 말리다 갈기가 공처럼 부푼다",
+     "en": "she has dried her hair in the warm exhaust of an idling thruster and it has puffed out into one enormous round mane — she has caught sight of herself in a polished panel and stands there patting it with both hands",
+     "world": "the mechanic beside her bites his lip very hard",
      "exprs": [
       "surprised",
       "laughing",
@@ -8151,8 +8115,7 @@
       "chest_up",
       "waist_up",
       "three_quarter"
-     ],
-     "weapon": "own"
+     ]
     },
     {
      "key": "cu_crescent_find",
@@ -8179,28 +8142,27 @@
      ]
     },
     {
-     "key": "cu_name_hush",
+     "key": "cu_warm_steps",
      "worlds": [
       "mecha"
      ],
-     "kind": "encounter",
-     "from": "관계 — 유비(귀순하자 이름만으로 문이 열림)",
-     "ko": "협약군 공방 층계에 들어서자 주위가 조용해져 어색하게 손을 든다",
-     "en": "she has just walked onto the terraces of Teodanes for the first time under the covenant's colours and the whole street has gone quiet — she lifts one hand in a slightly awkward greeting, ears twitching",
-     "world": "engineers in the workshop doorways stop and stare",
+     "kind": "stillness",
+     "from": "떠돌이의 쉼",
+     "ko": "따뜻한 배수로에 발을 담그고 처음으로 한숨 돌린다",
+     "en": "she has sat down on the outflow steps and sunk both bare feet into the warm running water, leaning back on her hands with her face turned up and steam curling round her knees, quiet for the first time all week",
+     "world": "a few off-shift workers sit further down without talking",
      "exprs": [
-      "flustered",
-      "half_smile",
-      "surprised"
+      "calm",
+      "relieved",
+      "soft_smile"
      ],
      "places": [
-      "@geo_terraces",
-      "@checkpoint"
+      "@outflow_steps"
      ],
      "frames": [
+      "waist_up",
       "three_quarter",
-      "full_body",
-      "environmental"
+      "full_body"
      ]
     }
    ]
@@ -8463,54 +8425,51 @@
      ]
     },
     {
-     "key": "mh_go_ping",
+     "key": "mh_stuck_lift",
      "worlds": [
       "mecha"
      ],
-     "kind": "rush",
-     "from": "궁극기 일화 — 산마루를 내리달리는 노장(신호에 맞춰 돌입)",
-     "ko": "아침 내내 기다린 신호가 손목 단말에 뜨자 지지 다리를 접고 비탈을 내려간다",
-     "en": "the go-signal she has waited for all morning has just pinged on her wrist unit — she is already folding the bipod with one hand and starting down the rocky slope with a grin",
-     "world": "a small figure on the next ridge lowers a signal lamp",
+     "kind": "encounter",
+     "from": "서두르지 않는 노장",
+     "ko": "승강기가 멈추자 바닥에 편히 앉아 옆 사람에게 차를 따라 준다",
+     "en": "the lift has stopped dead between floors and, entirely unbothered, she has sat down cross-legged on its floor, unscrewed her flask and is pouring a cup of tea for the worried stranger beside her, seen only from behind",
+     "world": "the emergency lamp turns slowly overhead",
      "exprs": [
-      "determined",
-      "laughing",
-      "confident"
+      "calm",
+      "gentle",
+      "amused"
      ],
      "places": [
-      "@firing_ledge"
+      "orbit_elevator_car"
      ],
      "frames": [
-      "three_quarter",
-      "full_body",
-      "environmental"
-     ],
-     "weapon": "own"
+      "waist_up",
+      "three_quarter"
+     ]
     },
     {
-     "key": "mh_tie_shot",
+     "key": "mh_plush_fish",
      "worlds": [
       "mecha"
      ],
      "kind": "challenge",
-     "from": "관계 — 관우(투구 끈만 맞힌 화살)",
-     "ko": "시험장 끝 표적판에 매달린 케이블 타이만 연습탄으로 끊는다",
-     "en": "she has just clipped the single cable tie holding a target plate at the far end of the bay with one training round — the plate swings down unmarked and she lowers the rifle with a small, satisfied smile",
-     "world": "the range crew behind the glass applaud",
+     "from": "백발백중 — 장터 놀이",
+     "ko": "깡통 맞히기 노점의 상을 휩쓸고 커다란 물고기 인형을 안고 있다",
+     "en": "she has knocked every last can off the fairground shelf with five beanbags and is walking away with the grand prize, an absurdly large plush fish hugged in both arms, chin resting on its head",
+     "world": "the stallholder turns his empty prize rack to the wall",
      "exprs": [
+      "proud",
       "smug",
-      "half_smile",
-      "confident"
+      "laughing"
      ],
      "places": [
-      "@range_bay"
+      "@optic_stalls",
+      "amuse_snack"
      ],
      "frames": [
       "waist_up",
-      "three_quarter",
-      "full_body"
-     ],
-     "weapon": "own"
+      "three_quarter"
+     ]
     },
     {
      "key": "mh_yearly_update",
@@ -8538,77 +8497,76 @@
      "weapon": "own"
     },
     {
-     "key": "mh_barrel_dragonfly",
+     "key": "mh_far_echo",
      "worlds": [
       "mecha"
      ],
      "kind": "stillness",
-     "from": "무기 — Cefristan(백 걸음 밖을 꿰는 눈)",
-     "ko": "긴 포신 끝에 잠자리가 앉아 꼼짝 않고 숨을 멈춘다",
-     "en": "a dragonfly has just landed on the tip of her long rifle barrel and she holds perfectly still, scope cap half open, breath held and smiling",
-     "world": "a drone skimming the lake drifts by in silence",
+     "from": "거리를 재는 귀",
+     "ko": "눈을 감고 뱃고동과 메아리 사이를 손가락으로 센다",
+     "en": "a horn has sounded far across the water and she is standing with her eyes closed, counting the heartbeats on her fingers until the echo comes back from the other shore, the corner of her mouth lifting as it lands exactly where she thought",
+     "world": "the ferryman beside her checks his instruments and shakes his head",
      "exprs": [
-      "focused",
-      "soft_smile",
-      "calm"
+      "calm",
+      "pensive",
+      "half_smile"
      ],
      "places": [
-      "@lake_dock"
+      "@lake_dock",
+      "@firing_ledge"
      ],
      "frames": [
-      "chest_up",
       "waist_up",
-      "three_quarter"
-     ],
-     "weapon": "own"
+      "three_quarter",
+      "environmental"
+     ]
     },
     {
-     "key": "mh_amber_lens",
+     "key": "mh_on_her_head",
      "worlds": [
       "mecha"
      ],
      "kind": "discovery",
-     "from": "가문 — Embar(호박은 시간을 가둔다)",
-     "ko": "고물 노점에서 호박빛 옛 조준경 렌즈를 찾아 눈에 대 본다",
-     "en": "she has just found an old amber-tinted scope lens at a salvage stall and holds it up to one eye, the whole steamy street turning gold through it",
-     "world": "the stallholder leans in to name a price",
+     "from": "노장의 깜박임",
+     "ko": "온 작업대를 뒤지던 돋보기가 제 머리 위에 있다",
+     "en": "she has turned out every drawer and lifted every rag on the bench looking for her magnifying lens and has just put a hand to her head and found it sitting there among the flowers — she shuts her eyes and laughs silently",
+     "world": "the apprentice at the next bench stares hard at the ceiling",
      "exprs": [
-      "curious",
-      "nostalgic",
-      "soft_smile"
-     ],
-     "places": [
-      "@optic_stalls"
-     ],
-     "frames": [
-      "face_close",
-      "chest_up",
-      "waist_up"
-     ]
-    },
-    {
-     "key": "mh_steam_bloom",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "mishap",
-     "from": "본적 — Arbir(가시 일족 — 생체 재생)",
-     "ko": "지열 증기를 쐬자 머리의 꽃이 한꺼번에 피어 재채기를 한다",
-     "en": "a warm blast from a steam vent has just made every flower in her hair open at once and she sneezes, laughing at herself",
-     "world": "passers-by on the cable bridge glance down",
-     "exprs": [
-      "surprised",
+      "flustered",
       "laughing",
-      "flustered"
+      "amused"
      ],
      "places": [
-      "@optic_stalls",
-      "wd_mecha_hydro_farm"
+      "@rifle_bay"
      ],
      "frames": [
       "chest_up",
       "waist_up",
       "three_quarter"
+     ]
+    },
+    {
+     "key": "mh_bee_drone",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "mishap",
+     "from": "가시 일족의 꽃",
+     "ko": "수분 드론이 그녀 머리의 꽃을 화분으로 착각한다",
+     "en": "a tiny bee-shaped pollinating drone has mistaken the blossoms in her hair for its flower tray and is busily working along them, and she has gone cross-eyed trying to look up at it without moving her head",
+     "world": "a second one is already on its way in",
+     "exprs": [
+      "surprised",
+      "amused",
+      "curious"
+     ],
+     "places": [
+      "@rifle_bay",
+      "greenhouse"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up"
      ]
     }
    ]
@@ -8871,43 +8829,43 @@
      "weapon": "item"
     },
     {
-     "key": "tb_tether_tail",
+     "key": "tb_floor_vacuum",
      "worlds": [
       "mecha"
      ],
      "kind": "mishap",
-     "from": "능력 — 실 끝의 연(테더 정찰 드론)",
-     "ko": "바람에 드론 테더가 제 꼬리에 감겨 허둥댄다",
-     "en": "a gust has just looped her drone's tether round her own bushy tail and she spins on the spot, one hand on the winch lever and the other grabbing at the line",
-     "world": "the recon drone bobs patiently overhead",
+     "from": "여우 꼬리",
+     "ko": "바닥 청소 로봇이 꼬리 끝을 물고 놓지 않는다",
+     "en": "the little floor-cleaning robot has swallowed the very tip of her tail and will not let go — she has whirled round and is leaning back with all her weight, holding her tail in both hands like a rope",
+     "world": "the robot chirps happily and pulls the other way",
      "exprs": [
+      "surprised",
       "flustered",
-      "laughing",
-      "surprised"
+      "mildly_annoyed"
      ],
      "places": [
-      "@drone_ridge"
+      "@frame_bay",
+      "@record_archive"
      ],
      "frames": [
       "three_quarter",
-      "full_body",
-      "environmental"
+      "full_body"
      ]
     },
     {
-     "key": "tb_ninth_convoy",
+     "key": "tb_last_strap",
      "worlds": [
       "mecha"
      ],
-     "kind": "challenge",
-     "from": "궁극기 일화 — 아홉 번의 북쪽 길",
-     "ko": "아홉 번째 북쪽 수송대에 짐을 들고 올라탄다",
-     "en": "she has just signed onto the northern convoy for the ninth time and swings up onto the crawler's step with her pack on one shoulder, ears up, looking north with a stubborn grin",
-     "world": "the convoy crew wave her aboard",
+     "kind": "work_moment",
+     "from": "북문의 수송대",
+     "ko": "마지막 화물에 온몸으로 매달려 끈을 조인다",
+     "en": "the crawler leaves in minutes and she is hanging her whole weight off the last cargo strap, both feet off the ground against the crate, as the ratchet gives one final satisfying click",
+     "world": "the driver leans out and gives two short blasts of the horn",
      "exprs": [
       "determined",
-      "confident",
-      "half_smile"
+      "exhausted",
+      "proud"
      ],
      "places": [
       "@convoy_yard"
@@ -8919,76 +8877,74 @@
      ]
     },
     {
-     "key": "tb_hidden_note",
+     "key": "tb_mirrored_hands",
      "worlds": [
       "mecha"
      ],
      "kind": "stillness",
-     "from": "무기 — Sommaret(선대 지휘관의 전투 기록)",
-     "ko": "옛 전투 기록 속에 숨어 있던 스승의 짧은 음성 메모를 듣고 가만히 있다",
-     "en": "she has just found a short voice note from her late teacher hidden inside an old combat log and sits very still at the terminal, one hand over her mouth, ears drooping softly",
-     "world": "the archive hums quietly around her",
+     "from": "스승의 남은 가르침",
+     "ko": "옛 기록 속 스승의 손짓을 홀로그램 앞에서 따라 한다",
+     "en": "an old training recording is playing in front of her, only a pair of translucent glowing hands turning slowly through a lesson, and she has lifted her own hands and is following them movement by movement, ears folded back",
+     "world": "dust turns gold in the light of the projection",
      "exprs": [
-      "nostalgic",
       "wistful",
-      "soft_smile"
+      "gentle",
+      "focused"
      ],
      "places": [
       "@record_archive"
      ],
      "frames": [
-      "chest_up",
       "waist_up",
       "three_quarter"
      ]
     },
     {
-     "key": "tb_stray_ewe",
+     "key": "tb_half_shorn",
      "worlds": [
       "mecha"
      ],
-     "kind": "work_moment",
-     "from": "가문 — Wyedale(여주인이 양 떼를 지킨다)",
-     "ko": "목양 드론이 멈추자 팔을 벌리고 직접 양 떼를 몰아 온다",
-     "en": "a herding drone has stalled and she is rounding up the flock herself, arms spread wide, running after one stray ewe with her tail streaming behind her",
-     "world": "the stalled drone hovers uselessly overhead",
+     "kind": "encounter",
+     "from": "고원의 양",
+     "ko": "양털 깎는 로봇이 반만 깎아 놓은 양과 마주 보고 웃음이 터진다",
+     "en": "the shearing robot has shut down halfway and left one sheep with a perfectly smooth back and an enormous fluffy head — it looks at her with great dignity and she is hanging over the fence, helpless with laughter",
+     "world": "the rest of the flock edges quietly away from the machine",
      "exprs": [
-      "determined",
+      "laughing_open",
       "laughing",
-      "playful"
+      "amused"
      ],
      "places": [
       "@sheep_station"
      ],
      "frames": [
+      "waist_up",
       "three_quarter",
-      "full_body",
       "environmental"
      ]
     },
     {
-     "key": "tb_sim_draw",
+     "key": "tb_echo_reply",
      "worlds": [
       "mecha"
      ],
      "kind": "encounter",
-     "from": "관계 — 조운(물러서지 않는 강유에 놀람)",
-     "ko": "모의전에서 노장 파일럿과 비기고 나오자 상대가 놀라 엄지를 세운다",
-     "en": "she has just climbed out of the simulator pod after holding a veteran pilot to a draw, and the veteran gives her a surprised thumbs-up — her ears go pink as she bows",
-     "world": "the veteran, seen only from behind, shakes their head with a laugh",
+     "from": "고개 너머의 목소리",
+     "ko": "능선에서 외친 소리에 메아리 대신 누군가 대답한다",
+     "en": "she has called out across the valley just to hear the echo and somebody on the far ridge has cheerfully shouted something quite different back — her ears have shot straight up and she stands with her hands still cupped at her mouth",
+     "world": "a tiny figure waves both arms on the other side",
      "exprs": [
-      "flustered",
-      "proud",
-      "surprised"
+      "surprised",
+      "curious",
+      "laughing"
      ],
      "places": [
-      "wd_mecha_sim_room",
-      "@frame_bay"
+      "@drone_ridge"
      ],
      "frames": [
       "waist_up",
       "three_quarter",
-      "full_body"
+      "environmental"
      ]
     },
     {
@@ -9276,19 +9232,19 @@
      ]
     },
     {
-     "key": "lf_pontoon_link",
+     "key": "lf_drone_waltz",
      "worlds": [
       "mecha"
      ],
-     "kind": "work_moment",
-     "from": "궁극기 일화 — 이어진 배(자력 고리로 묶어 안정)",
-     "ko": "떠도는 부교 셋을 자력 와이어로 붙이고 건너뛰며 시험한다",
-     "en": "she has just snapped three drifting pontoons together with a flick of her magnetic wire and hops across them to test — rock steady now, she spreads her arms in triumph",
-     "world": "dock workers on the crane cheer",
+     "kind": "prank",
+     "from": "한꺼번에 움직이는 대기열",
+     "ko": "수리 드론들의 작업 목록에 왈츠를 넣어 부두가 무도회가 된다",
+     "en": "she has slipped a waltz into the repair drones' work queue and all over the dock they have paired off and begun to turn — she stands on a crate in the middle, conducting them with a spanner and her eyes half shut",
+     "world": "a foreman with a coffee stops dead in the doorway",
      "exprs": [
-      "proud",
+      "mischievous",
       "playful",
-      "confident"
+      "laughing"
      ],
      "places": [
       "@repair_dock"
@@ -9300,49 +9256,49 @@
      ]
     },
     {
-     "key": "lf_queue_green",
+     "key": "lf_foam_machine",
      "worlds": [
       "mecha"
      ],
-     "kind": "rush",
-     "from": "능력 — 하루에 흘린 백 날(대기열 병렬 처리)",
-     "ko": "기지 전체 정비 대기열을 한 교대에 비우고 책상에 발을 올린다",
-     "en": "she has just cleared the whole outpost's maintenance queue in one shift — the queue light flips green and she leans back with her feet up on the desk, twirling her stylus",
-     "world": "an engineer in the doorway double-checks the light",
-     "exprs": [
-      "smug",
-      "confident",
-      "amused"
-     ],
-     "places": [
-      "@dispatch_office"
-     ],
-     "frames": [
-      "waist_up",
-      "three_quarter",
-      "full_body"
-     ]
-    },
-    {
-     "key": "lf_chime_wake",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "mishap",
-     "from": "관계 — 유비(일을 미루던 시절)",
-     "ko": "책상에서 졸다 호출음에 깨 볼에 슬레이트를 붙인 채 일하는 척한다",
-     "en": "an incoming-call chime has just woken her from a nap on the desk and she sits bolt upright pretending to work, a work slate stuck to her cheek and a stylus tangled in her hair",
-     "world": "the dusty fan keeps turning",
+     "kind": "craft_fail",
+     "from": "고치는 손",
+     "ko": "그녀가 「개선한」 음료 기계가 거품을 멈추지 않는다",
+     "en": "the canteen drinks machine she has just improved will not stop making foam — she is catching it in her third cup with one hand and feeling behind the machine for the plug with the other, foam up to her elbows",
+     "world": "the lunch queue helpfully holds out more cups",
      "exprs": [
       "flustered",
-      "sleepy",
+      "laughing",
       "surprised"
      ],
      "places": [
-      "@dispatch_office"
+      "@terrace_canteen"
      ],
      "frames": [
       "chest_up",
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "lf_huge_bubble",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "discovery",
+     "from": "쓸모없는 것의 쓸모",
+     "ko": "구부러진 관 토막으로 거대한 비눗방울이 만들어진다",
+     "en": "she has dipped an offcut of bent pipe in a bucket of soapy cleaning water and blown gently through it, and an enormous wobbling bubble has swelled out in front of her with the whole room upside down inside it",
+     "world": "a passing drone stops to scan it",
+     "exprs": [
+      "curious",
+      "playful",
+      "soft_smile"
+     ],
+     "places": [
+      "@coolant_room",
+      "@repair_dock"
+     ],
+     "frames": [
       "waist_up",
       "three_quarter"
      ]
@@ -9372,23 +9328,22 @@
      ]
     },
     {
-     "key": "lf_same_answer",
+     "key": "lf_frog_rider",
      "worlds": [
       "mecha"
      ],
      "kind": "encounter",
-     "from": "관계 — 제갈량(와룡과 봉추)",
-     "ko": "오랜 벗과 같은 순간 같은 풀이를 내밀어 웃음이 터진다",
-     "en": "she and her old friend, seen only from behind, have just slid the very same solution across the canteen table on scrap tablets at the same moment — she bursts out laughing",
-     "world": "the engineers at the next table lean over to look",
+     "from": "호숫가 가시 일족",
+     "ko": "건져 올린 줄에 딸려 온 청개구리가 손등에 앉는다",
+     "en": "a small bright-green frog has ridden up on the wet mooring line and stepped calmly across onto the back of her hand, and she has raised it to eye level, the two of them regarding each other with the same sleepy look",
+     "world": "rings spread on the water where the line came up",
      "exprs": [
-      "laughing",
+      "curious",
       "amused",
-      "playful"
+      "gentle"
      ],
      "places": [
-      "@terrace_canteen",
-      "wd_mecha_mess_deck"
+      "@buoy_lake"
      ],
      "frames": [
       "chest_up",
@@ -9667,119 +9622,120 @@
      ]
     },
     {
-     "key": "tn_ration_repaid",
+     "key": "tn_two_piles",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "stillness",
+     "from": "은혜와 앙갚음의 장부 — 결산",
+     "ko": "빈 쪽지를 두 무더기로 나누고 큰 쪽을 흐뭇하게 본다",
+     "en": "she has been sorting a pocketful of small blank slips into two neat piles beside her coffee, one pile far taller than the other, and has just laid the last slip on the tall one and squared its edges with a fingertip",
+     "world": "the waiter takes one look at the taller pile and hurries on",
+     "exprs": [
+      "calm",
+      "smug",
+      "knowing_smirk"
+     ],
+     "places": [
+      "@terrace_cafe",
+      "@ops_room"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "tn_queue_line",
      "worlds": [
       "mecha"
      ],
      "kind": "encounter",
-     "from": "궁극기 일화 — 한 끼와 눈 흘김의 장부(한 끼의 은혜)",
-     "ko": "몇 해 전 나눠 받은 비상식량 한 개를 보급 상자 하나로 갚고 슬레이트에 표시한다",
-     "en": "she has just repaid a single shared ration bar from years ago by sliding a whole crate of fresh supplies across the counter, and taps a line on her slate with no readable text",
-     "world": "the engineer behind the counter, seen only from behind, stares at the crate",
+     "from": "법 앞에 고르게",
+     "ko": "새치기하려는 이에게 말없이 바닥의 줄을 가리킨다",
+     "en": "someone has tried to slide into the queue ahead of her and she has said nothing at all, only pointed one finger straight down at the painted line on the floor, her gaze perfectly level",
+     "world": "the culprit, seen from behind, is already shuffling to the back",
      "exprs": [
       "cold_smile",
-      "half_smile",
-      "calm"
-     ],
-     "places": [
-      "@terrace_cafe"
-     ],
-     "frames": [
-      "chest_up",
-      "waist_up",
-      "three_quarter"
-     ]
-    },
-    {
-     "key": "tn_glare_back",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "prank",
-     "from": "궁극기 일화 — 한 끼와 눈 흘김의 장부(눈 흘김의 원한)",
-     "ko": "어제 자기를 흘겨본 경비원에게 똑같은 눈 흘김을 돌려준다",
-     "en": "she has just caught the eye of a guard who glared at her yesterday and returned exactly the same glare across the gate, one eyebrow arched to the very same height",
-     "world": "the guard, seen only from behind, looks away first",
-     "exprs": [
       "unimpressed",
-      "smug",
-      "cold_smile"
+      "half_smile"
      ],
      "places": [
+      "@terrace_cafe",
       "@old_district"
      ],
      "frames": [
-      "face_close",
-      "chest_up",
-      "waist_up"
-     ]
-    },
-    {
-     "key": "tn_contour_rise",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "discovery",
-     "from": "무기 — Pelanthar(지형 스캐너 지도 단말)",
-     "ko": "새 지형 스캔이 올라와 작전 탁자 위로 등고선 지도가 솟는다",
-     "en": "a new terrain scan has just loaded and the amber contour map rises over the table in front of her — she leans in, one finger tracing a ridge line, eyes narrowed with interest",
-     "world": "the officers around the table go quiet",
-     "exprs": [
-      "curious",
-      "focused",
-      "knowing_smirk"
-     ],
-     "places": [
-      "@ops_room",
-      "wd_mecha_briefing_room"
-     ],
-     "frames": [
-      "chest_up",
       "waist_up",
       "three_quarter"
      ]
     },
     {
-     "key": "tn_flare_mark",
+     "key": "tn_sugar_hills",
      "worlds": [
       "mecha"
      ],
      "kind": "work_moment",
-     "from": "관계 — 황충(산 위에서 신호)",
-     "ko": "타이머가 0이 되는 순간 중계 마스트에서 신호탄을 쏘아 올린다",
-     "en": "she has just fired a signal flare up from the relay mast at the exact second her timer hit zero, one arm still raised, hair blown sideways in the wind",
-     "world": "a small figure on the far ridge starts to move",
+     "from": "산세를 읽는 이",
+     "ko": "탁자에 설탕을 쏟아 산줄기를 빚고 길 하나를 그어 낸다",
+     "en": "she has tipped a whole bowl of sugar onto the table, pushed it up into a tiny mountain range with the side of her hand, and is now drawing one clean pass through the middle of it with her little finger",
+     "world": "the officer across the table forgets to drink his coffee",
      "exprs": [
-      "determined",
-      "confident",
-      "serious"
+      "focused",
+      "pensive",
+      "knowing_smirk"
+     ],
+     "places": [
+      "@terrace_cafe",
+      "@ops_room"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "tn_nest_box",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "discovery",
+     "from": "고개의 중계탑",
+     "ko": "중계탑 단자함에서 푸른 알 셋이 든 둥지를 찾는다",
+     "en": "she has opened the junction box on the relay mast to trace a fault and found a nest of wire scraps and moss with three small blue eggs in it — she is easing the lid closed again with exaggerated care, one finger to her lips",
+     "world": "the repair crew below lower their voices at once",
+     "exprs": [
+      "gentle",
+      "surprised",
+      "soft_smile"
      ],
      "places": [
       "@pass_relay"
      ],
      "frames": [
-      "three_quarter",
-      "full_body",
-      "environmental"
+      "chest_up",
+      "waist_up",
+      "three_quarter"
      ]
     },
     {
-     "key": "tn_scree_guide",
+     "key": "tn_wall_coffee",
      "worlds": [
       "mecha"
      ],
      "kind": "challenge",
-     "from": "관계 — 유비(분지로 가는 길을 열어 맞음)",
-     "ko": "무너지는 자갈 비탈을 먼저 올라 뒤따르는 대원들에게 손을 내민다",
-     "en": "she has just scrambled up a slope of loose scree first and turns at the top, offering a hand down to the survey crew climbing behind her",
-     "world": "the crew below, seen only from behind, reach for her hand",
+     "from": "곧은 한 줄",
+     "ko": "좁은 담 위를 커피잔을 든 채 한 발씩 걷는다",
+     "en": "she is walking heel to toe along the top of a narrow old wall with a brimming cup of coffee balanced on her flat palm, one arm out to the side, and has not spilled a drop yet",
+     "world": "two neighbours leaning from a window have laid a bet",
      "exprs": [
+      "focused",
       "confident",
-      "half_smile",
-      "calm"
+      "playful"
      ],
      "places": [
-      "@survey_ridge"
+      "@old_district"
      ],
      "frames": [
       "three_quarter",
@@ -9788,26 +9744,25 @@
      ]
     },
     {
-     "key": "tn_false_hint",
+     "key": "tn_vending_law",
      "worlds": [
       "mecha"
      ],
      "kind": "prank",
-     "from": "능력 — 마음에 박는 말뚝(고정 가설 주입)",
-     "ko": "전략 게임에서 그럴듯한 거짓 힌트 하나를 흘리고 상대가 수마다 망설이는 걸 본다",
-     "en": "she has just fed her opponent one plausible false hint in a strategy match and now watches them second-guess every move, chin resting on her hand, smiling faintly",
-     "world": "her opponent, seen only from behind, hesitates over the board",
+     "from": "율법에 밝은 이",
+     "ko": "자판기에 규약을 읊어 삼킨 동전을 돌려받는다",
+     "en": "the vending machine had swallowed her coin and she has calmly recited its own terms of sale to it, clause after clause, until it has clunked and handed the coin back — she holds it up between two fingers",
+     "world": "the machine dims its lights as if ashamed",
      "exprs": [
-      "knowing_smirk",
       "smug",
-      "calm"
+      "mischievous",
+      "cold_smile"
      ],
      "places": [
-      "@terrace_cafe",
-      "wd_mecha_mess_deck"
+      "@old_district",
+      "vending_alley"
      ],
      "frames": [
-      "chest_up",
       "waist_up",
       "three_quarter"
      ]
@@ -10055,7 +10010,7 @@
      "kind": "encounter",
      "from": "관계 — 원소(어린 시절의 벗, 뒤의 맞수)",
      "ko": "지나가는 마차의 옛 벗 문장을 보고 발이 멈춘다",
-     "en": "a carriage bearing the crest of her oldest childhood friend has just rolled past and she has stopped dead on the pavement, turning to watch it go with a half-smile she cannot help",
+     "en": "a carriage bearing the crest of her oldest friend has just rolled past and she has stopped dead on the pavement, turning to watch it go with a half-smile she cannot help",
      "world": "the carriage rattles away down the avenue",
      "exprs": [
       "nostalgic",
@@ -10072,27 +10027,27 @@
      ]
     },
     {
-     "key": "dc_ration_promise",
+     "key": "dc_train_wave",
      "worlds": [
       "mecha"
      ],
-     "kind": "discovery",
-     "from": "궁극기 일화 — 매실 숲의 호령(가상의 보급 신호)",
-     "ko": "능선에서 뜯은 비상식량 젤리가 너무 셔서 얼굴을 찡그린다",
-     "en": "on the windy ridge she has just bitten into a plum-flavoured ration gel she swore was the good kind — it is so sour her eyes squeeze shut and her lips pucker, the pouch held up anyway",
-     "world": "her escort behind her laughs into the wind",
+     "kind": "encounter",
+     "from": "사람을 모으는 이",
+     "ko": "지나가는 열차의 낯선 이가 손짓에 답해 준다",
+     "en": "she has raised a hand to a passing train out of pure habit and somebody small at a lit window has waved back with their whole arm — she has broken into a grin and is waving higher, walking a few steps to keep up",
+     "world": "the yard crew exchange a look and wave too",
      "exprs": [
-      "amused",
-      "laughing",
-      "mischievous"
+      "soft_smile",
+      "wistful",
+      "laughing"
      ],
      "places": [
-      "@pylon_ridge"
+      "@rail_yard"
      ],
      "frames": [
-      "face_close",
-      "chest_up",
-      "waist_up"
+      "waist_up",
+      "three_quarter",
+      "environmental"
      ]
     },
     {
@@ -10145,50 +10100,74 @@
      ]
     },
     {
-     "key": "dc_tiptoe_panel",
+     "key": "dc_wire_hum",
      "worlds": [
       "mecha"
      ],
-     "kind": "challenge",
-     "from": "인물 — 작은 키의 여제",
-     "ko": "높이 달린 제어반 스위치에 손이 닿지 않아 까치발을 든다",
-     "en": "she is up on her tiptoes reaching for a switch on a panel mounted too high, fingertips just brushing it, refusing any help",
-     "world": "a deck officer hovers, not daring to offer",
+     "kind": "stillness",
+     "from": "시인 군주 — 전선의 노래",
+     "ko": "송전선이 우는 소리에 맞춰 낮게 노래를 흥얼거린다",
+     "en": "the great cables overhead have begun to hum in the evening wind and she has stopped beneath them, found the note and started to sing very quietly along with it, one finger keeping time in the air",
+     "world": "far below the lights of the plain come on in rows",
      "exprs": [
-      "determined",
-      "mildly_annoyed",
-      "amused"
+      "pensive",
+      "wistful",
+      "calm"
      ],
      "places": [
-      "@command_deck"
+      "@pylon_ridge"
      ],
      "frames": [
+      "waist_up",
       "three_quarter",
-      "full_body"
+      "environmental"
      ]
     },
     {
-     "key": "dc_canteen_headache",
+     "key": "dc_night_bench",
      "worlds": [
       "mecha"
      ],
-     "kind": "breakdown",
-     "from": "관계 — 화타(오랜 두통)",
-     "ko": "교대 식당 소음 속에서 두통이 와 관자놀이를 누른다",
-     "en": "the din of the canteen has set off her headache — she presses two fingers to her temple with her eyes closed, her untouched tray in front of her",
-     "world": "the workers nearby lower their voices",
+     "kind": "celebration",
+     "from": "인재를 아끼는 이",
+     "ko": "교대 노동자들 틈에 끼어 앉아 빵을 돌리며 웃는다",
+     "en": "she has squeezed herself uninvited onto the middle of a bench full of night-shift workers and is passing the bread basket down the table, laughing at somebody's joke with her head thrown back",
+     "world": "a foreman at the end has only now realised who she is",
      "exprs": [
-      "exhausted",
-      "serious",
-      "pensive"
+      "laughing",
+      "confident",
+      "playful"
      ],
      "places": [
       "@shift_canteen"
      ],
      "frames": [
-      "chest_up",
       "waist_up",
       "three_quarter"
+     ]
+    },
+    {
+     "key": "dc_sugar_general",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "prank",
+     "from": "병법에 주석을 단 이",
+     "ko": "각설탕 하나를 작전 탁자에 올리고 진지하게 전황을 설명한다",
+     "en": "she has placed a single sugar cube at the head of the glowing formation on the planning table and is explaining its strategy with complete seriousness, one hand behind her back and the other pointing",
+     "world": "her staff nod along, not daring to laugh first",
+     "exprs": [
+      "serious",
+      "playful",
+      "amused"
+     ],
+     "places": [
+      "@command_deck",
+      "@shift_canteen"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up"
      ]
     }
    ]
@@ -10447,149 +10426,143 @@
      ]
     },
     {
-     "key": "mn_monitor_feign",
+     "key": "mn_chair_ride",
      "worlds": [
       "mecha"
      ],
      "kind": "prank",
-     "from": "궁극기 일화 — 앓아누운 늑대(늙고 병든 척)",
-     "ko": "문 열리는 소리에 센서 패드를 다시 붙이고 힘없는 척 눈을 내리깐다",
-     "en": "she has just heard the berth door hiss and slapped a sensor pad back onto her wrist, pulling up the blanket and letting her eyes go heavy while a tablet slides under the pillow",
-     "world": "a medic seen only from behind steps in with a clipboard",
+     "from": "꾀병 — 아무도 없는 복도",
+     "ko": "아무도 없는 병원에서 빈 휠체어 뒤에 올라타 미끄러진다",
+     "en": "the ward is empty and she has given an unoccupied wheelchair one good push and hopped up behind it, riding it down the polished floor with both hands on its handles and her hair streaming",
+     "world": "at the far end a nurse, seen from behind, is just turning round",
      "exprs": [
+      "playful",
       "mischievous",
-      "sleepy",
-      "knowing_smirk"
+      "laughing"
      ],
      "places": [
-      "@recovery_berth",
-      "wd_mecha_crew_cabin"
+      "cyber_clinic",
+      "@recovery_berth"
      ],
      "frames": [
-      "chest_up",
-      "waist_up",
-      "three_quarter"
-     ]
-    },
-    {
-     "key": "mn_long_watch",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "stillness",
-     "from": "능력 — 기다림이 쌓는 수(대기 시간이 길수록 예측이 정밀해짐)",
-     "ko": "긴 대기 중에 보온병 차를 따르며 흐트러지는 신호 파형을 지켜본다",
-     "en": "on the long quiet watch she has just poured another cup of tea from a thermal flask and leaned back in her seat, watching the abstract signal waves of the far formation slowly fray",
-     "world": "the duty officers around her shift restlessly",
-     "exprs": [
-      "calm",
-      "half_smile",
-      "focused"
-     ],
-     "places": [
-      "@field_post",
-      "@relay_vault"
-     ],
-     "frames": [
-      "waist_up",
       "three_quarter",
+      "full_body",
       "environmental"
      ]
     },
     {
-     "key": "mn_lace_parcel",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "encounter",
-     "from": "관계 — 맞수가 보낸 여인의 머리쓰개(Vaylidel)",
-     "ko": "놀리려고 보낸 레이스 파티 베일을 머리에 태연히 두른다",
-     "en": "she has opened a parcel from a rival command and lifted out a frilly lace party veil meant as a taunt — she calmly drapes it over her hair and goes back to her console",
-     "world": "the officers nearby stare, then hastily look away",
-     "exprs": [
-      "calm",
-      "knowing_smirk",
-      "amused"
-     ],
-     "places": [
-      "@field_post",
-      "@relay_vault"
-     ],
-     "frames": [
-      "chest_up",
-      "waist_up",
-      "three_quarter"
-     ]
-    },
-    {
-     "key": "mn_open_doors",
+     "key": "mn_moth_light",
      "worlds": [
       "mecha"
      ],
      "kind": "stillness",
-     "from": "역사 15 — 무방비 기지를 일부러 열어 보임(맞수의 꾀)",
-     "ko": "방폭문이 활짝 열린 빈 기지 앞에서 흘러나오는 음악에 걸음을 멈춘다",
-     "en": "she has stopped short in front of an outpost whose blast doors stand wide open, soft music drifting out of the empty hangar, and listens with narrowed eyes, one hand raised to halt her crew",
-     "world": "the crew behind her freeze mid-step",
+     "from": "기다림",
+     "ko": "불빛에 내려앉은 나방을 위해 화면을 모두 어둡게 낮춘다",
+     "en": "a pale moth has settled on the one lit key of her console and she has turned down every other screen in the vault so as not to trouble it, chin resting on her folded hands, watching its wings open and close",
+     "world": "the racks blink softly in the dark",
+     "exprs": [
+      "gentle",
+      "calm",
+      "pensive"
+     ],
+     "places": [
+      "@relay_vault"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up"
+     ]
+    },
+    {
+     "key": "mn_lost_courier",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "encounter",
+     "from": "길을 고쳐 주는 이",
+     "ko": "발목에 자꾸 부딪히는 배달 로봇의 방향을 살짝 돌려 준다",
+     "en": "a small lost courier robot has been bumping against her ankle again and again, and she has crouched down, turned it a quarter turn with two fingers and given it a gentle push in the right direction",
+     "world": "it trundles off, beeping thanks",
+     "exprs": [
+      "gentle",
+      "amused",
+      "half_smile"
+     ],
+     "places": [
+      "@transfer_platform"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "mn_both_sides",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "challenge",
+     "from": "맞수 — 스스로와 두는 판",
+     "ko": "혼자 체스를 두다 맞은편 자리로 옮겨 앉아 제 수를 비웃는다",
+     "en": "she has been playing chess against herself in the empty command tent, and has just walked round to the other chair, sat down, studied the board from that side and raised a brow at her own last move",
+     "world": "the kettle on the field stove begins to whistle",
      "exprs": [
       "pensive",
-      "serious",
-      "curious"
+      "smug",
+      "knowing_smirk"
      ],
      "places": [
       "@field_post"
      ],
      "frames": [
-      "three_quarter",
-      "full_body",
-      "environmental"
+      "waist_up",
+      "three_quarter"
      ]
     },
     {
-     "key": "mn_caught_jogging",
+     "key": "mn_lights_out",
      "worlds": [
       "mecha"
      ],
      "kind": "mishap",
-     "from": "관계 — 병을 핑계 대던 그녀를 불러들인 여제",
-     "ko": "가볍게 뛰다 호출이 울리자 멈춰 서서 슬그머니 다리를 저는 척한다",
-     "en": "a priority summons has buzzed on her wrist just as she was jogging briskly along the platform — she has stopped dead and slowly put on a faint limp, one hand on the railing",
-     "world": "commuters stream past without noticing",
+     "from": "움직이지 않는 이",
+     "ko": "너무 오래 가만히 있어 자동 등이 꺼지자 귀찮은 듯 팔을 흔든다",
+     "en": "she has sat so still for so long that the automatic lights have decided nobody is there and gone out — without looking up she has raised one arm and is waving it lazily over her head until they flicker back",
+     "world": "a colleague in the doorway jumps at finding somebody inside",
      "exprs": [
-      "flustered",
-      "amused",
-      "mischievous"
+      "bored",
+      "unimpressed",
+      "amused"
      ],
      "places": [
-      "@transfer_platform",
-      "wd_mecha_spaceport"
+      "@relay_vault",
+      "@recovery_berth"
      ],
      "frames": [
-      "three_quarter",
-      "full_body",
-      "environmental"
+      "waist_up",
+      "three_quarter"
      ]
     },
     {
-     "key": "mn_bike_coax",
+     "key": "mn_missing_bolt",
      "worlds": [
       "mecha"
      ],
-     "kind": "work_moment",
-     "from": "가문 — Aurelmer(말을 다스리는 이가 길을 쥔다)",
-     "ko": "자꾸 꺼지는 지상 바이크를 쓰다듬듯 달래 다시 시동을 건다",
-     "en": "she has crouched beside a ground-runner bike whose engine keeps stalling and is coaxing it with a soft voice and a gentle hand on the tank until it purrs back to life",
-     "world": "a mechanic seen only from behind lowers a wrench in surprise",
+     "kind": "discovery",
+     "from": "말을 다루는 가문의 차고",
+     "ko": "바이크 밑에서 미끄러져 나오며 사라졌던 볼트를 들어 보인다",
+     "en": "she has rolled out from under a raised ground bike on a wheeled board, flat on her back with a smear of oil across her forehead, holding up the one missing bolt between finger and thumb in triumph",
+     "world": "a mechanic across the bay drops his search and claps",
      "exprs": [
-      "gentle",
-      "soft_smile",
-      "focused"
+      "proud",
+      "laughing",
+      "smug"
      ],
      "places": [
       "@motor_pool"
      ],
      "frames": [
-      "waist_up",
       "three_quarter",
       "full_body"
      ]
@@ -10863,77 +10836,74 @@
      "weapon": "item"
     },
     {
-     "key": "fs_new_eyepiece",
+     "key": "fs_short_reach",
      "worlds": [
       "mecha"
      ],
-     "kind": "discovery",
-     "from": "궁극기 일화 — 내준 눈의 불씨(잃은 광학 센서)",
-     "ko": "새 안대 장치를 열어 보니 안쪽에 작은 불꽃이 새겨져 있다",
-     "en": "she has just been handed a new eyepatch device at the clinic and flipped its cover open to find a tiny flame emblem engraved inside — she turns it in her fingers, trying not to look pleased",
-     "world": "the technician seen only from behind pretends to tidy the trays",
+     "kind": "mishap",
+     "from": "외눈의 거리감",
+     "ko": "머그를 잡으려다 한 뼘 앞의 허공을 쥐고 코웃음 친다",
+     "en": "she has reached confidently for her mug and closed her fingers on empty air a hand's breadth short of it — she stares at her fist, snorts at herself and goes in for the second try with great concentration",
+     "world": "the stallholder tactfully nudges the mug forward",
      "exprs": [
-      "surprised",
-      "soft_smile",
-      "flustered"
+      "laughing",
+      "mildly_annoyed",
+      "amused"
      ],
      "places": [
-      "@optics_clinic"
+      "@viaduct_stalls",
+      "@foundry_floor"
      ],
      "frames": [
-      "face_close",
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "fs_hot_skewer",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "challenge",
+     "from": "불을 삼키는 이",
+     "ko": "노점에서 가장 매운 꼬치를 물고 눈물을 참으며 엄지를 든다",
+     "en": "she has bitten clean through the stall's hottest pepper skewer, her one eye is streaming and her cheeks are scarlet, and she is holding up a trembling thumb to prove that it is nothing at all",
+     "world": "the whole bench leans in, waiting for her to breathe",
+     "exprs": [
+      "determined",
+      "laughing",
+      "proud"
+     ],
+     "places": [
+      "@viaduct_stalls"
+     ],
+     "frames": [
       "chest_up",
       "waist_up"
      ]
     },
     {
-     "key": "fs_barrel_song",
+     "key": "fs_scrap_flower",
      "worlds": [
       "mecha"
      ],
-     "kind": "celebration",
-     "from": "능력 — 꺼지지 않는 화톳불(공포 신호를 열로 태움)",
-     "ko": "옥상 불 드럼통에 나무 팔레트를 넣고 행군가를 먼저 부른다",
-     "en": "she has dropped a broken pallet into the fire barrel and started a loud marching song, one arm slung around the shoulders of the pilot beside her as sparks whirl up",
-     "world": "pilots seen only from behind raise their cans and sing along",
+     "kind": "discovery",
+     "from": "주조장의 뜻밖의 솜씨",
+     "ko": "자투리 쇠에서 작은 꽃 하나를 용접해 내고 멋쩍어한다",
+     "en": "she has lowered the hand-held welding screen to look at what she has made out of the scraps, a small steel flower with five uneven petals still glowing at the edges, and is turning it in the tongs with a shy sort of pride",
+     "world": "a grinder throws a long arc of sparks behind her",
      "exprs": [
-      "laughing",
-      "confident",
-      "proud"
+      "flustered",
+      "proud",
+      "soft_smile"
      ],
      "places": [
-      "@rooftop_barrel"
+      "@foundry_floor"
      ],
      "frames": [
       "waist_up",
-      "three_quarter",
-      "environmental"
-     ]
-    },
-    {
-     "key": "fs_rolling_hatch",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "rush",
-     "from": "관계 — 여제의 사촌(한 수레에 함께 오름)",
-     "ko": "이미 움직이는 지휘 수송차의 옆문으로 뛰어올라 탄다",
-     "en": "the command transport is already rolling and she has jogged alongside and swung herself up through its open side hatch, a gloved hand reaching from inside to pull her in",
-     "world": "deck crew step back from the moving wheels",
-     "exprs": [
-      "playful",
-      "laughing",
-      "determined"
-     ],
-     "places": [
-      "wd_mecha_launch_deck",
-      "wd_mecha_spaceport",
-      "@viaduct_stalls"
-     ],
-     "frames": [
-      "three_quarter",
-      "full_body",
-      "environmental"
+      "three_quarter"
      ]
     },
     {
@@ -10985,27 +10955,27 @@
      ]
     },
     {
-     "key": "fs_sim_retry",
+     "key": "fs_ladder_hold",
      "worlds": [
       "mecha"
      ],
-     "kind": "challenge",
-     "from": "무기 — Feathurst(겨눈 적 하나를 끝까지 따라붙음)",
-     "ko": "모의 조준 점수가 기록에 한 칸 못 미치자 곧장 포드로 다시 들어간다",
-     "en": "she has just climbed out of the simulator pod to see her targeting bar glow one notch short of the record on a display with no readable writing — she slaps the pod's rim and climbs straight back in",
-     "world": "the cadets waiting their turn exchange looks",
+     "kind": "encounter",
+     "from": "편대를 받치는 이",
+     "ko": "흔들리는 사다리를 어깨로 받치고 위쪽 동료를 올려다본다",
+     "en": "the tall ladder has begun to sway and she has jammed her shoulder against it and wrapped both arms round the rails, squinting up at a crewmate of whom only the feet can be seen on the top rung",
+     "world": "a dead lamp bulb is handed carefully down",
      "exprs": [
-      "determined",
-      "mildly_annoyed",
-      "focused"
+      "amused",
+      "confident",
+      "mildly_annoyed"
      ],
      "places": [
-      "wd_mecha_sim_room"
+      "@foundry_floor",
+      "@rooftop_barrel"
      ],
      "frames": [
       "three_quarter",
-      "full_body",
-      "environmental"
+      "full_body"
      ]
     }
    ]
@@ -11297,46 +11267,45 @@
      "weapon": "item"
     },
     {
-     "key": "fr_pontoon_land",
+     "key": "fr_race_rover",
      "worlds": [
       "mecha"
      ],
      "kind": "rush",
-     "from": "궁극기 일화 — 나루의 새벽(부교 위 착지)",
-     "ko": "움직이는 보트에서 새벽 부교로 뛰어내려 사뿐히 착지한다",
-     "en": "she has hopped from a moving launch onto the pontoon bridge at dawn, landing in a low crouch with her tail flicking for balance and one hand on the rail",
-     "world": "crawler drivers at the far end lean out to watch",
+     "from": "고원의 질주",
+     "ko": "측량 로버와 나란히 달리다 반 걸음 앞선다",
+     "en": "the fast little survey rover has drawn level with her on the open highland track and she has put on a burst of speed, sprinting side by side with it, half a stride ahead and grinning across at its headlamp",
+     "world": "the technicians on the hill are running along to see",
      "exprs": [
       "determined",
-      "confident",
-      "playful"
+      "laughing",
+      "confident"
      ],
      "places": [
-      "@pontoon_bridge"
+      "@highland_track"
      ],
      "frames": [
-      "three_quarter",
       "full_body",
       "environmental"
      ]
     },
     {
-     "key": "fr_quiet_dog",
+     "key": "fr_sun_patch",
      "worlds": [
       "mecha"
      ],
-     "kind": "encounter",
-     "from": "궁극기 일화 — 이름만 들어도 울음이 그침",
-     "ko": "짖어 대던 떠돌이 개가 그녀가 다가가자 뚝 조용해진다",
-     "en": "a stray dog barking at the test-track gate has fallen silent the moment she walked up — she blinks at it, ears twitching, then crouches to offer her hand",
-     "world": "the track crew stop to watch, amused",
+     "kind": "stillness",
+     "from": "고양잇과의 낮",
+     "ko": "창으로 든 볕을 따라 휴게실 바닥을 조금씩 옮겨 앉는다",
+     "en": "a square of warm sunlight has been creeping across the lounge floor all afternoon and she has shuffled along with it, settled in the exact middle with her knees drawn up and her eyes nearly shut, tail wrapped neatly round her toes",
+     "world": "someone has quietly put a cushion where the sun will be next",
      "exprs": [
-      "surprised",
-      "amused",
-      "gentle"
+      "calm",
+      "soft_smile",
+      "heavy_lidded"
      ],
      "places": [
-      "@highland_track"
+      "@squad_lounge"
      ],
      "frames": [
       "waist_up",
@@ -11345,52 +11314,50 @@
      ]
     },
     {
-     "key": "fr_eight_mugs",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "stillness",
-     "from": "능력 — 적을수록 단단한 불씨(소편대일수록 단단)",
-     "ko": "소편대 여덟 명에게 커피를 돌리고 소파 팔걸이에 웅크려 앉는다",
-     "en": "she has brewed coffee for her small squad and is handing out the last of eight dented mugs, perched on the couch arm with her tail wrapped around her",
-     "world": "squadmates seen only from behind stretch out on the bunks",
-     "exprs": [
-      "soft_smile",
-      "calm",
-      "gentle"
-     ],
-     "places": [
-      "@squad_lounge"
-     ],
-     "frames": [
-      "waist_up",
-      "three_quarter",
-      "environmental"
-     ]
-    },
-    {
-     "key": "fr_shuttle_gone",
+     "key": "fr_red_dot",
      "worlds": [
       "mecha"
      ],
      "kind": "mishap",
-     "from": "관계 — 맞수가 끊긴 나루를 뛰어넘어 빠져나감",
-     "ko": "강 셔틀이 한 걸음 앞에서 떠나자 부교 끝에서 꼬리를 탁탁 친다",
-     "en": "the last river shuttle has just pulled away from the pontoon a stride ahead of her and she has stopped at the very edge, ears flattened and tail lashing in frustration",
-     "world": "a crimson-jacketed passenger waves from the shuttle's rail",
+     "from": "스라소니의 버릇",
+     "ko": "정렬용 붉은 점이 벽을 기어가자 저도 모르게 덮친다",
+     "en": "the red dot of an alignment laser has skittered along the garage wall and before she could stop herself she has pounced on it — she stands with both palms flat on the bricks, ears up, slowly realising what she has done",
+     "world": "the mechanic with the laser is very carefully not smiling",
      "exprs": [
-      "mildly_annoyed",
-      "pout",
-      "amused"
+      "flustered",
+      "surprised",
+      "laughing"
      ],
      "places": [
-      "@pontoon_bridge",
-      "wd_mecha_spaceport"
+      "@family_garage"
      ],
      "frames": [
       "three_quarter",
-      "full_body",
-      "environmental"
+      "full_body"
+     ]
+    },
+    {
+     "key": "fr_grilled_fish",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "encounter",
+     "from": "단골",
+     "ko": "주문하지도 않은 생선구이가 밀려오자 두 귀가 선다",
+     "en": "the night cook has slid a plate of crisp grilled fish along the counter to her without a word, and both her ears have sprung straight up before she has managed to arrange her face",
+     "world": "only the cook's back is seen, already busy at the hob",
+     "exprs": [
+      "surprised",
+      "soft_smile",
+      "flustered"
+     ],
+     "places": [
+      "@gate_canteen"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
      ]
     },
     {
@@ -11689,28 +11656,26 @@
      ]
     },
     {
-     "key": "so_lingering_trace",
+     "key": "so_wrong_vial",
      "worlds": [
       "mecha"
      ],
      "kind": "mishap",
-     "from": "무기 — Gwenstaire(지나간 자리에 사흘 남는 표지)",
-     "ko": "사흘 전 앉았던 자리에 자기 표지 향이 아직 남아 있어 민망해한다",
-     "en": "she has just sat in a briefing chair and noticed the faint lavender trace of her own marker mist still lingering from three days ago — she sniffs the headrest and hides a sheepish smile",
-     "world": "the officers around her catch the scent and glance over",
+     "from": "향을 읽는 이",
+     "ko": "이름 없는 병을 맡았다가 코를 찡그리며 뒤로 물러난다",
+     "en": "she has uncorked an unlabelled vial and leaned in expecting lavender — she has reeled straight back with her nose wrinkled and her eyes watering, holding the vial out at the full length of her arm",
+     "world": "the extractor fan starts up all on its own",
      "exprs": [
-      "flustered",
-      "amused",
-      "half_smile"
+      "mildly_annoyed",
+      "surprised",
+      "laughing"
      ],
      "places": [
-      "@duty_office",
-      "wd_mecha_briefing_room"
+      "@marker_lab"
      ],
      "frames": [
       "chest_up",
-      "waist_up",
-      "three_quarter"
+      "waist_up"
      ]
     },
     {
@@ -11738,100 +11703,97 @@
      ]
     },
     {
-     "key": "so_coat_arrival",
+     "key": "so_last_tree",
      "worlds": [
       "mecha"
      ],
-     "kind": "encounter",
-     "from": "궁극기 일화 — 망명한 연방 원수를 맞아들임(역사 5)",
-     "ko": "열차에서 내리는 지친 나그네 어깨에 자기 코트를 둘러 준다",
-     "en": "on the station concourse she has stepped forward to drape a long coat over the shoulders of a weary traveller stepping off the train, seen only from behind",
-     "world": "commuters part around them in a hush",
+     "kind": "work_moment",
+     "from": "제국의 설계자",
+     "ko": "도시 모형에 마지막 나무 한 그루를 숨죽여 꽂는다",
+     "en": "the great model of the new city is finished except for one thing, and she is leaning far out over its rooftops with a tiny tree held in a pair of tweezers, breath held, about to set it in the last empty square",
+     "world": "the lights in the little streets come on beneath her hand",
      "exprs": [
-      "gentle",
-      "serious",
+      "focused",
+      "proud",
       "soft_smile"
-     ],
-     "places": [
-      "@central_concourse",
-      "wd_mecha_spaceport"
-     ],
-     "frames": [
-      "three_quarter",
-      "full_body",
-      "environmental"
-     ]
-    },
-    {
-     "key": "so_seedling_count",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "stillness",
-     "from": "가문 — Benther(열흘에 풀 한 포기)",
-     "ko": "열흘 전 심은 수경 트레이에서 첫 새싹을 세어 본다",
-     "en": "she is crouched by a hydroponic tray she planted ten days ago, counting the first seedlings with a fingertip hovering over the tiniest one, violet light on her face",
-     "world": "a misting nozzle hisses softly overhead",
-     "exprs": [
-      "soft_smile",
-      "calm",
-      "proud"
-     ],
-     "places": [
-      "@herb_bay"
-     ],
-     "frames": [
-      "waist_up",
-      "three_quarter",
-      "full_body"
-     ]
-    },
-    {
-     "key": "so_vapour_burst",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "craft_fail",
-     "from": "무기 — Gwenstaire(분자 표지 살포기)",
-     "ko": "시험 확산기가 연보라 증기를 한꺼번에 뿜어 두 손으로 휘젓는다",
-     "en": "the test diffuser has burst out a fat cloud of lavender vapour and she waves it away with both hands, coughing and laughing, hair blown across her face",
-     "world": "the lab's extractor fans whir up to full speed",
-     "exprs": [
-      "laughing",
-      "flustered",
-      "surprised"
-     ],
-     "places": [
-      "@marker_lab"
-     ],
-     "frames": [
-      "chest_up",
-      "waist_up",
-      "three_quarter"
-     ]
-    },
-    {
-     "key": "so_sleepy_friend",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "encounter",
-     "from": "관계 — 벗을 천거함",
-     "ko": "졸린 벗의 팔꿈치를 잡고 유리 회랑을 걸으며 구겨진 깃을 펴 준다",
-     "en": "she is hurrying a sleepy friend by the elbow along the glass gallery toward the command doors, smoothing the friend's rumpled collar as they walk",
-     "world": "the friend, seen only from behind, yawns widely",
-     "exprs": [
-      "amused",
-      "mildly_annoyed",
-      "gentle"
      ],
      "places": [
       "@glass_gallery"
      ],
      "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "so_empty_hall",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "stillness",
+     "from": "잠들지 않는 재상",
+     "ko": "막차가 떠난 대합실에서 종이컵을 쥐고 청소 로봇들을 바라본다",
+     "en": "the last train has gone and she is sitting alone in the middle of the vast concourse with a paper cup warming both hands, watching the cleaning robots draw slow shining spirals across the floor",
+     "world": "one of them makes a polite detour round her feet",
+     "exprs": [
+      "calm",
+      "pensive",
+      "wistful"
+     ],
+     "places": [
+      "@central_concourse"
+     ],
+     "frames": [
+      "waist_up",
       "three_quarter",
-      "full_body",
       "environmental"
+     ]
+    },
+    {
+     "key": "so_four_pots",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "mishap",
+     "from": "허브 재배실",
+     "ko": "넘어지는 화분 탑을 팔과 무릎과 턱으로 받아 낸다",
+     "en": "the tower of potted mint has tipped over in slow motion and she has somehow caught all of it, one pot in each hand, one against her raised knee and one under her chin, and does not dare to move",
+     "world": "a rolling pot comes to rest against the far wall",
+     "exprs": [
+      "surprised",
+      "laughing",
+      "flustered"
+     ],
+     "places": [
+      "@herb_bay"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "so_place_cards",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "prank",
+     "from": "사람을 알맞은 자리에 앉히는 이",
+     "ko": "만찬 탁자의 빈 이름패 둘을 슬쩍 바꿔 놓고 시치미를 뗀다",
+     "en": "she has just switched two blank place cards on the long banquet table and is stepping back with her hands folded behind her, gazing innocently at the ceiling, as the first guests' voices reach the door",
+     "world": "a waiter who saw everything polishes the same glass again",
+     "exprs": [
+      "knowing_smirk",
+      "playful",
+      "smug"
+     ],
+     "places": [
+      "@glass_gallery",
+      "evening_gala"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
      ]
     }
    ]
@@ -12096,78 +12058,74 @@
      ]
     },
     {
-     "key": "mr_ten_reasons",
+     "key": "mr_robot_derby",
      "worlds": [
       "mecha"
      ],
      "kind": "celebration",
-     "from": "궁극기 일화 — 열 가지 이길 까닭(전력 분석)",
-     "ko": "심야 식당에서 이길 까닭을 꼽다 열 손가락이 다 차자 두 손을 들고 웃는다",
-     "en": "she has been ticking off reasons on her fingers for the officer across the diner table and has run out of fingers at ten — she holds up both hands, laughing",
-     "world": "the officer seen only from behind slaps the table",
+     "from": "내기를 즐기는 이",
+     "ko": "청소 로봇 경주에서 가장 느린 놈을 목이 쉬도록 응원한다",
+     "en": "she has started a race between three cleaning robots down the length of the floor and is crouched at the finish with both fists in the air, cheering herself hoarse for the slowest one",
+     "world": "officers along the wall are hastily covering their bets",
      "exprs": [
       "laughing",
-      "confident",
-      "playful"
+      "playful",
+      "pout"
      ],
      "places": [
-      "@yard_diner",
-      "@officers_club"
+      "@officers_club",
+      "@yard_diner"
      ],
      "frames": [
-      "chest_up",
       "waist_up",
-      "three_quarter"
+      "three_quarter",
+      "environmental"
      ]
     },
     {
-     "key": "mr_chime_catch",
+     "key": "mr_dark_grid",
      "worlds": [
       "mecha"
      ],
-     "kind": "mishap",
-     "from": "능력 — 먼저 울리는 메아리(예약해 둔 음성 경보)",
-     "ko": "손목 단말 경보가 먼저 울리고 쟁반이 기울자 떨어지는 컵을 이미 받아 낸다",
-     "en": "her wrist unit has chimed a soft warning a heartbeat before the tray beside her tipped — she has already caught the falling cup mid-air and stares at it, amused",
-     "world": "the shift workers at the counter gape",
+     "kind": "discovery",
+     "from": "별점 치는 이",
+     "ko": "정전으로 들판의 불이 모두 꺼지자 온 하늘의 별이 드러난다",
+     "en": "every lamp across the radar field has gone out at once and for the first time the whole sky is there — she has turned round slowly with her arms a little away from her sides and her head tipped all the way back",
+     "world": "somewhere in the dark a technician says a quiet word of wonder",
      "exprs": [
-      "smug",
-      "amused",
-      "surprised"
+      "surprised",
+      "wistful",
+      "soft_smile"
      ],
      "places": [
-      "@yard_diner",
-      "wd_mecha_mess_deck"
+      "@radar_field"
      ],
      "frames": [
-      "chest_up",
-      "waist_up",
-      "three_quarter"
+      "three_quarter",
+      "environmental"
      ]
     },
     {
-     "key": "mr_pod_escape",
+     "key": "mr_drip_waltz",
      "worlds": [
       "mecha"
      ],
      "kind": "prank",
-     "from": "인물 — 병약한 천재 · 가문 Stonewaft(성벽 안의 잔치)",
-     "ko": "회복실 모니터를 떼고 담요를 두른 채 연회 음악 쪽으로 살금살금 간다",
-     "en": "she has unclipped herself from the recovery monitor and is tiptoeing out with a blanket over her shoulders toward the music of the officers' club, a finger pressed to her lips",
-     "world": "a nurse seen only from behind looks up from the desk",
+     "from": "병약한 풍류객",
+     "ko": "달빛 든 회복실에서 링거대를 붙잡고 왈츠를 춘다",
+     "en": "she is supposed to be resting and instead she is waltzing very slowly round the moonlit recovery room with the wheeled drip stand for a partner, one hand on its pole and the other held out like a gentleman's",
+     "world": "its little monitor beeps along in three-time",
      "exprs": [
-      "mischievous",
       "playful",
-      "flustered"
+      "mischievous",
+      "soft_smile"
      ],
      "places": [
-      "@recovery_pod",
-      "@officers_club"
+      "@recovery_pod"
      ],
      "frames": [
       "three_quarter",
-      "full_body",
-      "environmental"
+      "full_body"
      ]
     },
     {
@@ -12195,28 +12153,26 @@
      ]
     },
     {
-     "key": "mr_capsule_lock",
+     "key": "mr_all_drawers",
      "worlds": [
       "mecha"
      ],
-     "kind": "stillness",
-     "from": "무기 — Waverlite(쓰러진 뒤 열리는 명령 패킷)",
-     "ko": "데이터 캡슐에 엄지를 눌러 봉인이 은빛으로 잠기는 것을 바라본다",
-     "en": "she has just pressed her thumb to a slim data capsule and watches its silver seal glow as it locks, a quiet secret in her smile",
-     "world": "a courier drone hums patiently at the slot",
+     "kind": "mishap",
+     "from": "봉해 둔 예언",
+     "ko": "서랍 하나를 당겼더니 벽의 모든 서랍이 한꺼번에 밀려 나온다",
+     "en": "she has pulled open one small drawer in the archive wall and every other drawer has glided out along with it, hundreds of them, floor to ceiling — she stands in front with her finger still hooked in the handle",
+     "world": "a single capsule rolls out and stops at her toes",
      "exprs": [
-      "wistful",
-      "soft_smile",
-      "pensive"
+      "surprised",
+      "amused",
+      "flustered"
      ],
      "places": [
-      "@capsule_room",
-      "@recovery_pod"
+      "@capsule_room"
      ],
      "frames": [
-      "face_close",
-      "chest_up",
-      "waist_up"
+      "waist_up",
+      "three_quarter"
      ]
     },
     {
@@ -12551,28 +12507,26 @@
      ]
     },
     {
-     "key": "cl_jacket_off",
+     "key": "cl_tiny_cup",
      "worlds": [
       "mecha"
      ],
-     "kind": "challenge",
-     "from": "궁극기 일화 — 장갑을 벗어 던진 맨몸 출력의 교전",
-     "ko": "체육관 들기 겨루기에서 수건을 던져 놓고 손마디를 꺾는다",
-     "en": "she has just tossed her towel onto the bench, cracking her knuckles as she steps up to the lifting rig for a friendly contest",
-     "world": "the shift workers gather round and start a chant",
+     "kind": "stillness",
+     "from": "힘센 손의 조심",
+     "ko": "커다란 손으로 아주 작은 찻잔을 두 손가락으로 들어 올린다",
+     "en": "someone has handed her the smallest, thinnest porcelain cup she has ever seen and she is lifting it to her lips between two fingertips, not breathing, with the concentration of a bomb-disposal expert",
+     "world": "the whole duty shift has fallen silent to watch",
      "exprs": [
-      "determined",
-      "playful",
-      "smug"
+      "focused",
+      "calm",
+      "soft_smile"
      ],
      "places": [
-      "@workers_gym",
-      "wd_mecha_crew_gym"
+      "@ready_room"
      ],
      "frames": [
-      "waist_up",
-      "three_quarter",
-      "full_body"
+      "chest_up",
+      "waist_up"
      ]
     },
     {
@@ -12601,31 +12555,27 @@
      ]
     },
     {
-     "key": "cl_rail_rain",
+     "key": "cl_coat_stand",
      "worlds": [
       "mecha"
      ],
-     "kind": "weather",
-     "from": "관계 — 호위 대상 위로 장갑판을 치켜든 일",
-     "ko": "승강장에 쏟아지는 비를 장갑판으로 가려 작업자들을 지킨다",
-     "en": "rain is hammering the freight platform and she has hoisted a curved armour plate over her head as a roof, the downpour sheeting off its edges while the shift crew crowd in underneath",
-     "world": "the crew under the plate wipe their visors and laugh",
+     "kind": "encounter",
+     "from": "우직한 호위 — 석상처럼",
+     "ko": "하도 꼼짝 않고 서 있어 지나던 이가 뻗은 팔에 외투를 걸어 두고 간다",
+     "en": "she has been standing guard so perfectly still, one arm held out to stop the crowd, that a hurrying passenger has mistaken her for a fitting and hung a heavy overcoat on it — only her eyes have moved, down to the coat",
+     "world": "the passenger, seen from behind, is already looking for his ticket",
      "exprs": [
-      "laughing",
-      "gentle",
-      "confident"
+      "surprised",
+      "amused",
+      "unimpressed"
      ],
      "places": [
-      "@freight_platform",
-      "wd_mecha_spaceport"
+      "@freight_platform"
      ],
      "frames": [
-      "three_quarter",
-      "full_body",
-      "environmental"
-     ],
-     "cweather": "rain|storm|downpour|shower|drizzle",
-     "weapon": "own"
+      "waist_up",
+      "three_quarter"
+     ]
     },
     {
      "key": "cl_buffed_sun",
@@ -12881,7 +12831,7 @@
      "kind": "discovery",
      "from": "가문 — Modestia(책은 높은 단에 놓인다)",
      "ko": "높은 단 위 큰 책을 내리다 속에 끼워 둔 마른 꽃을 찾는다",
-     "en": "she has lifted the heavy book down from its high lectern for a smaller reader and a pressed wildflower has slipped from between its pages into her palm",
+     "en": "she has lifted the heavy book down from its high lectern for a shorter reader, seen only from behind, and a pressed wildflower has slipped from between its pages into her palm",
      "world": "the reader beside her, seen only from behind, leans in to look",
      "exprs": [
       "curious",
@@ -12924,23 +12874,22 @@
      "cweather": "rain|storm|downpour|shower|drizzle"
     },
     {
-     "key": "td_beacon_plant",
+     "key": "td_gate_hold",
      "worlds": [
       "mecha"
      ],
      "kind": "work_moment",
-     "from": "능력 — 한 손의 깃대(지휘 표지 기둥)",
-     "ko": "넘어진 축제 신호 기둥을 한 손으로 다시 박아 세운다",
-     "en": "the light beacon at the colony festival has tipped over and she has grabbed it and driven it back upright into its socket with one hand, its coloured lights flickering back on",
-     "world": "the festival crowd of small figures cheers",
+     "from": "문을 지키는 장사",
+     "ko": "멈춰 버린 방폭문을 머리 위로 떠받치고 사람들을 지나보낸다",
+     "en": "the great gate has jammed halfway down and she has stepped underneath and is holding it up over her head with both arms straight, while a stream of commuters ducks through on either side of her",
+     "world": "the last one through pats her on the elbow",
      "exprs": [
-      "confident",
-      "proud",
-      "half_smile"
+      "determined",
+      "focused",
+      "proud"
      ],
      "places": [
-      "wd_mecha_colony_park",
-      "@canal_locks"
+      "@blast_door"
      ],
      "frames": [
       "three_quarter",
@@ -12949,27 +12898,27 @@
      ]
     },
     {
-     "key": "td_sim_draw",
+     "key": "td_lock_wheel",
      "worlds": [
       "mecha"
      ],
      "kind": "challenge",
-     "from": "관계 — 해 질 때까지 승부가 나지 않은 맞수 Colethon",
-     "ko": "시뮬레이터 대전이 열 번째 무승부로 끝나 포드에서 웃으며 나온다",
-     "en": "their simulator duel has ended in a draw for the tenth time and she has just climbed out of the open pod, hair a mess, pointing across the room and laughing",
-     "world": "her rival climbing out of the other pod, seen only from behind, points back",
+     "from": "괴력 — 운하 갑문",
+     "ko": "녹슨 갑문 바퀴를 온몸으로 돌려 물길을 연다",
+     "en": "the rusted lock wheel has not moved in years and she has thrown her whole body into it, one foot against the post, and it has just given with a shriek as white water bursts through below",
+     "world": "the bargemen on the deck beat on the hull with their fists",
      "exprs": [
-      "laughing",
+      "determined",
       "exhausted",
-      "playful"
+      "laughing"
      ],
      "places": [
-      "wd_mecha_sim_room"
+      "@canal_locks"
      ],
      "frames": [
-      "waist_up",
       "three_quarter",
-      "full_body"
+      "full_body",
+      "environmental"
      ]
     },
     {
@@ -12997,27 +12946,26 @@
      ]
     },
     {
-     "key": "td_robot_pack",
+     "key": "td_crumb_mouse",
      "worlds": [
       "mecha"
      ],
      "kind": "encounter",
-     "from": "결 — 짐승(경비견 로봇)",
-     "ko": "경비 로봇들이 그녀를 알아보고 한꺼번에 몰려와 비빈다",
-     "en": "the four-legged guard robots have recognised her the moment she stepped into the yard and crowded round, nudging her hands with their sensor heads, and she crouches to pat them",
-     "world": "the yard technician watches with folded arms",
+     "from": "기록 보관고의 작은 주민",
+     "ko": "서가 틈에 사는 쥐 모양 청소 로봇이 손바닥의 부스러기를 받아 간다",
+     "en": "the shy mouse-shaped cleaning robot that lives behind the shelves has finally crept out and is taking a biscuit crumb from her open palm, and she is lying flat on the floor so as to be no taller than it is",
+     "world": "a librarian's shoes stop, and tactfully turn away",
      "exprs": [
-      "soft_smile",
-      "laughing",
-      "gentle"
+      "gentle",
+      "curious",
+      "soft_smile"
      ],
      "places": [
-      "@robot_yard"
+      "@data_archive"
      ],
      "frames": [
-      "three_quarter",
-      "full_body",
-      "environmental"
+      "waist_up",
+      "three_quarter"
      ]
     },
     {
@@ -13295,51 +13243,49 @@
      ]
     },
     {
-     "key": "pm_pump_shelter",
+     "key": "pm_duck_crossing",
      "worlds": [
       "mecha"
      ],
-     "kind": "weather",
-     "from": "궁극기 일화 — 물에 잠긴 성(수몰 요새를 버텨 냄)",
-     "ko": "폭우 속 펌프장에서 방벽 조각을 펴 작업자들을 비 가린다",
-     "en": "rain is lashing the pump station and she has unfolded a shield segment over the walkway like an awning, holding it steady while the crew finish turning a valve wheel underneath",
-     "world": "the crew under the shield give her a thumbs-up",
+     "kind": "encounter",
+     "from": "방벽을 지키는 이",
+     "ko": "손을 들어 작업차를 다 세우고 오리 가족을 건너보낸다",
+     "en": "she has stopped every service vehicle on the river wall with one raised palm so that a duck with seven ducklings in a line can cross in front of her feet, and she is standing to attention until the very last one is over",
+     "world": "the drivers have all got out to look",
      "exprs": [
-      "determined",
-      "confident",
-      "gentle"
+      "gentle",
+      "serious",
+      "amused"
      ],
      "places": [
-      "@pump_station"
+      "@flood_wall"
      ],
      "frames": [
       "three_quarter",
       "full_body",
       "environmental"
-     ],
-     "cweather": "rain|storm|downpour|shower|drizzle",
-     "weapon": "own"
+     ]
     },
     {
-     "key": "pm_wire_knock",
+     "key": "pm_pipe_cosy",
      "worlds": [
       "mecha"
      ],
-     "kind": "work_moment",
-     "from": "능력 — 성벽을 깁는 실(나노 와이어 보수)",
-     "ko": "밤새 와이어로 봉합한 방벽 이음매를 주먹으로 두드려 본다",
-     "en": "she has just finished a night-long nano-wire repair on a cracked wall segment and knocks on the sealed seam with her knuckles, listening to the solid ring with a satisfied grin",
-     "world": "a sleepy technician at the bench raises a coffee cup to her",
+     "kind": "craft_fail",
+     "from": "실로 꿰매는 이",
+     "ko": "물 새는 밸브에 철사로 뜬 덮개를 씌우고 흐뭇해한다",
+     "en": "she has knitted a neat little cosy out of fine silver wire and fitted it over the valve that would not stop dripping, and has stepped back with her head on one side to admire it — a single drop falls from the bottom",
+     "world": "the engineer beside her decides to say it looks lovely",
      "exprs": [
       "proud",
-      "exhausted",
-      "half_smile"
+      "soft_smile",
+      "amused"
      ],
      "places": [
-      "@barrier_bay"
+      "@barrier_bay",
+      "@pump_station"
      ],
      "frames": [
-      "chest_up",
       "waist_up",
       "three_quarter"
      ]
@@ -13369,77 +13315,74 @@
      ]
     },
     {
-     "key": "pm_stair_climb",
+     "key": "pm_stair_chord",
      "worlds": [
       "mecha"
      ],
-     "kind": "challenge",
-     "from": "가문 — Draeg(한 단씩, 꼭대기까지)",
-     "ko": "승강기가 멈춰 보급 상자를 들고 계단을 끝까지 오른다",
-     "en": "the lift is down and she has carried a supply crate up flight after flight of the stairwell, reaching the top landing and setting it down with a triumphant groan",
-     "world": "a neighbour on the landing, seen only from behind, holds the door open",
+     "kind": "stillness",
+     "from": "빈 계단실",
+     "ko": "텅 빈 계단실에 낮은 음 하나를 부르고 돌아오는 화음을 듣는다",
+     "en": "the stairwell is empty all the way up and she has leaned back over the rail and sung one long low note into it, and is listening with her eyes closed as it comes back down to her as a whole chord",
+     "world": "somewhere high above a door opens and nobody comes out",
      "exprs": [
-      "exhausted",
-      "proud",
-      "determined"
+      "calm",
+      "soft_smile",
+      "pensive"
      ],
      "places": [
       "@tower_stairs"
      ],
      "frames": [
+      "waist_up",
       "three_quarter",
-      "full_body",
       "environmental"
      ]
     },
     {
-     "key": "pm_dessert_snag",
+     "key": "pm_living_shelf",
      "worlds": [
       "mecha"
      ],
-     "kind": "prank",
-     "from": "관계 — 주군 Dachryn 의 사촌(가문 식구)",
-     "ko": "사촌이 식판의 후식을 채 가자 포크로 막는다",
-     "en": "her cousin has reached over to snag the pudding cup from her tray and she has blocked the hand with her fork just in time, eyebrows raised",
-     "world": "her cousin, seen only from behind, laughs and pulls back",
+     "kind": "mishap",
+     "from": "떠받치는 이",
+     "ko": "부러진 선반을 등으로 떠받친 채 침착하게 도움을 부른다",
+     "en": "the bracket has snapped and she has caught the whole loaded shelf across her back and raised arms, tins sliding from one end to the other as she tilts to stop them, and is calmly calling for somebody, anybody",
+     "world": "one tin makes its escape and rolls slowly down the aisle",
      "exprs": [
-      "playful",
-      "smug",
+      "mildly_annoyed",
+      "determined",
       "laughing"
      ],
      "places": [
-      "@coop_canteen",
-      "wd_mecha_mess_deck"
-     ],
-     "frames": [
-      "chest_up",
-      "waist_up",
-      "three_quarter"
-     ]
-    },
-    {
-     "key": "pm_friend_dock",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "encounter",
-     "from": "관계 — 포위 참호를 뚫고 들어온 벗 Rysuna",
-     "ko": "벗이 탄 수송선이 닿자 방벽에서 뛰어내려 맞는다",
-     "en": "her friend's transport has just touched down beside the flooded fortress and she has jogged down the ramp to meet her, one arm already flung up in a wave",
-     "world": "her friend, seen only from behind, steps out of the hatch",
-     "exprs": [
-      "laughing",
-      "relieved",
-      "soft_smile"
-     ],
-     "places": [
-      "@flood_wall",
-      "wd_mecha_spaceport"
+      "@barrier_bay"
      ],
      "frames": [
       "three_quarter",
-      "full_body",
-      "environmental"
+      "full_body"
+     ]
+    },
+    {
+     "key": "pm_huge_pumpkin",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "celebration",
+     "from": "들판의 수확",
+     "ko": "농업 조합의 저울을 끝까지 누른 거대한 호박을 끌어안는다",
+     "en": "the co-op's prize pumpkin has pushed the weighing platform right down to its stop and she has flung both arms as far round it as they will go, which is not very far, her cheek pressed to its side",
+     "world": "the farmers at the long tables drum their spoons",
+     "exprs": [
+      "proud",
+      "laughing",
+      "playful"
+     ],
+     "places": [
+      "@coop_canteen"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
      ]
     }
    ]
@@ -13689,22 +13632,21 @@
      ]
     },
     {
-     "key": "rs_thermal_seek",
+     "key": "rs_warm_wall",
      "worlds": [
       "mecha"
      ],
-     "kind": "challenge",
-     "from": "능력 — 약한 고리를 비추는 횃불(열화상 분석)",
-     "ko": "공원 숨바꼭질에서 열화상으로 숨은 동료를 단번에 찾아낸다",
-     "en": "in a game of hide and seek in the colony park she has just lowered a handheld thermal viewer and is already pointing straight at the bush where her crew mate is hiding",
-     "world": "the crew mate pops up from behind the bush in mock outrage",
+     "kind": "discovery",
+     "from": "열을 보는 이",
+     "ko": "유독 따뜻한 담벼락을 짚어 보니 동네 고양이가 다 모여 있다",
+     "en": "she has been following one oddly warm stretch of old wall with the flat of her hand and has come round the corner to find every cat in the quarter asleep along the hot pipe behind it — she has sunk down on her heels among them",
+     "world": "one opens an eye, considers her and shuts it again",
      "exprs": [
-      "smug",
-      "mischievous",
-      "laughing"
+      "soft_smile",
+      "amused",
+      "curious"
      ],
      "places": [
-      "wd_mecha_colony_park",
       "@old_quarter"
      ],
      "frames": [
@@ -13739,19 +13681,19 @@
      "weapon": "own"
     },
     {
-     "key": "rs_slow_tea",
+     "key": "rs_hanging_chair",
      "worlds": [
       "mecha"
      ],
      "kind": "stillness",
-     "from": "가문 — Eurelis(천천히 걷고, 편히 쉰다)",
-     "ko": "온실 테라스 의자에 기대 따뜻한 차를 천천히 마신다",
-     "en": "she has just settled back into the reclining chair on the glass terrace after a long shift, feet up, a warm cup held in both hands and her eyes drifting shut",
-     "world": "a small maintenance bot quietly waters the trees",
+     "from": "규율의 장수가 쉬는 법",
+     "ko": "매달린 의자에서 발끝으로 살짝 밀며 흔들린다",
+     "en": "she has curled up sideways in the hanging basket chair among the ferns and is keeping it swinging with one lazy push of her toes against the floor, a shut book forgotten in her lap",
+     "world": "the irrigation mist drifts past in time with the swing",
      "exprs": [
       "calm",
-      "sleepy",
-      "soft_smile"
+      "soft_smile",
+      "heavy_lidded"
      ],
      "places": [
       "@rest_terrace"
@@ -13763,48 +13705,46 @@
      ]
     },
     {
-     "key": "rs_quarter_friend",
+     "key": "rs_quench_cloud",
      "worlds": [
       "mecha"
      ],
-     "kind": "encounter",
-     "from": "관계 — 같은 고향의 벗 Gwin",
-     "ko": "옛 수도 야시장에서 고향 벗과 마주쳐 꼭 안는다",
-     "en": "she has just bumped into an old friend from home at the night market in the old quarter and pulled her into a tight hug among the stalls",
-     "world": "her friend, seen only from behind, hugs her back",
+     "kind": "work_moment",
+     "from": "열 날을 벼리는 곳",
+     "ko": "달군 쇠를 물에 담그자 솟는 김이 어깨까지 그녀를 삼킨다",
+     "en": "she has plunged a white-hot bar into the quenching trough and the steam has gone up like a wall, swallowing her to the shoulders, her lit face and the long tongs all that can be seen above it",
+     "world": "the smiths on either side step back with their arms up",
      "exprs": [
-      "laughing",
-      "nostalgic",
-      "soft_smile"
+      "focused",
+      "confident",
+      "proud"
      ],
      "places": [
-      "@old_quarter",
-      "wd_mecha_ring_cafe"
+      "@blade_forge"
      ],
      "frames": [
       "waist_up",
       "three_quarter",
-      "full_body"
+      "environmental"
      ]
     },
     {
-     "key": "rs_pad_welcome",
+     "key": "rs_guide_wands",
      "worlds": [
       "mecha"
      ],
-     "kind": "celebration",
-     "from": "관계 — 주군 Dachryn 이 일곱 리 밖까지 마중",
-     "ko": "착륙장에 사령관이 몸소 마중 나와 있어 놀란다",
-     "en": "she has just stepped off the shuttle ramp and found the commander herself waiting at the far edge of the pad to welcome her back, and she stops short with a kitbag over her shoulder",
-     "world": "the small welcome party along the pad breaks into applause",
+     "kind": "work_moment",
+     "from": "길을 밝히는 이",
+     "ko": "빛나는 유도봉 둘로 내려앉는 셔틀을 맞이한다",
+     "en": "she is bringing the shuttle in by hand, a glowing guide wand crossed over her head in each fist, leaning hard into the downdraught with her hair blown flat as its lights come down on top of her",
+     "world": "the ground crew crouch behind their trolleys",
      "exprs": [
-      "surprised",
-      "proud",
-      "relieved"
+      "confident",
+      "determined",
+      "laughing"
      ],
      "places": [
-      "@return_pad",
-      "wd_mecha_spaceport"
+      "@return_pad"
      ],
      "frames": [
       "three_quarter",
@@ -14094,99 +14034,95 @@
      ]
     },
     {
-     "key": "tm_ballast_shift",
+     "key": "tm_seal_talk",
      "worlds": [
       "mecha"
      ],
-     "kind": "mishap",
-     "from": "궁극기 일화 — 강어귀의 큰 배(피탄을 한쪽에 받고 선체를 돌려 균형)",
-     "ko": "부유 플랫폼이 한쪽으로 기울자 웃으며 반대편으로 뛰어간다",
-     "en": "the pontoon deck she is standing on has tilted under a load of crates on one side — she has run to the other edge with a laugh to level it, spray splashing over her feet",
-     "world": "stallholders grab their sliding wares",
+     "kind": "encounter",
+     "from": "바다의 군주",
+     "ko": "플랫폼 옆에 떠오른 물범이 짖자 똑같이 짖어 답한다",
+     "en": "a fat grey seal has surfaced beside the platform and barked at her, and she has dropped to her hands and knees at the edge and barked straight back, fin ears spread, thoroughly pleased with her accent",
+     "world": "the fish seller behind her pretends she is not with him",
      "exprs": [
       "laughing",
-      "surprised",
-      "determined"
+      "playful",
+      "surprised"
      ],
      "places": [
       "@float_platform"
      ],
      "frames": [
-      "three_quarter",
-      "full_body",
-      "environmental"
+      "waist_up",
+      "three_quarter"
      ]
     },
     {
-     "key": "tm_console_corner",
+     "key": "tm_two_votes",
      "worlds": [
       "mecha"
      ],
-     "kind": "mishap",
-     "from": "관계 — 주유(탁자 모서리를 베고 결정을 굳힘)",
-     "ko": "결재 버튼을 너무 세게 눌러 콘솔 모서리 덮개가 튀어 나간다",
-     "en": "she has slammed her palm down on the approval pad and the corner cover of the console has popped clean off and clattered to the deck — she stares at it, then bursts out laughing",
-     "world": "the officers around the table flinch back",
+     "kind": "prank",
+     "from": "뜻을 굳힌 군주",
+     "ko": "모두가 반대에 손을 들자 제 두 손을 번쩍 든다",
+     "en": "every hand round the council console has gone up against her and she has looked slowly from one to the next, then put up both of her own with a radiant smile and declared the matter settled",
+     "world": "along the table the hands sink down one by one",
      "exprs": [
-      "surprised",
-      "laughing",
+      "smug",
+      "mischievous",
       "confident"
      ],
      "places": [
       "@council_console"
      ],
      "frames": [
-      "chest_up",
       "waist_up",
       "three_quarter"
      ]
     },
     {
-     "key": "tm_sealant_door",
+     "key": "tm_hull_listen",
      "worlds": [
       "mecha"
      ],
-     "kind": "prank",
-     "from": "관계 — 장소(서로 문을 흙으로 막음)",
-     "ko": "고집 싸움 끝에 맞은편 선실 문을 정비용 실런트 폼으로 막는 중이다",
-     "en": "in the middle of a stubborn feud she is spraying white sealant foam over the cabin door opposite, a foam canister in each hand and a smear on her cheek, grinning",
-     "world": "a crew member peeks round the corridor, appalled",
+     "kind": "work_moment",
+     "from": "배를 아는 이",
+     "ko": "건선거의 선체에 귀를 대고 손마디로 두드려 본다",
+     "en": "she has laid her ear flat against the huge curved hull in the dry dock and is rapping it with one knuckle, a hand's width at a time, stopping now to go back and tap the same place twice",
+     "world": "the shipwrights behind her have stopped hammering to listen too",
      "exprs": [
-      "mischievous",
-      "playful",
-      "smug"
+      "focused",
+      "calm",
+      "pensive"
      ],
      "places": [
-      "@dry_dock",
-      "wd_mecha_crew_cabin"
+      "@dry_dock"
      ],
      "frames": [
       "waist_up",
-      "three_quarter",
-      "full_body"
+      "three_quarter"
      ]
     },
     {
-     "key": "tm_gangway_leap",
+     "key": "tm_bow_spray",
      "worlds": [
       "mecha"
      ],
-     "kind": "rush",
-     "from": "관계 — 장료(끊긴 나루를 뛰어넘음)",
-     "ko": "멀어지는 페리로 건너뛰어 올라탄다",
-     "en": "the ferry has already pulled a stride away from the pier and she is mid-leap across the widening gap of water, hair flying, one hand reaching for the rail",
-     "world": "passengers at the rail reach out to catch her",
+     "kind": "weather",
+     "from": "파도와 바람",
+     "ko": "뱃머리에 선 채로 큰 물보라를 정면으로 맞고 웃는다",
+     "en": "the ferry has put its nose into a big green wave and the whole crest has come over the prow on top of her — she is hanging on to the rail with both hands, streaming wet, shouting with laughter",
+     "world": "everyone sensible is watching from behind the glass",
      "exprs": [
-      "determined",
+      "laughing_open",
       "laughing",
-      "playful"
+      "surprised"
      ],
      "places": [
       "@island_ferry"
      ],
      "frames": [
+      "waist_up",
       "three_quarter",
-      "full_body",
       "environmental"
      ]
     },
@@ -14212,6 +14148,30 @@
       "chest_up",
       "waist_up",
       "three_quarter"
+     ]
+    },
+    {
+     "key": "tm_lamp_float",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "stillness",
+     "from": "잠 못 드는 군주",
+     "ko": "밤의 갑판 풀에 누워 떠서 함대의 불빛을 올려다본다",
+     "en": "she is floating on her back in the dark deck pool with her arms spread wide and her hair fanned out round her, looking up past the masts at the slow green and red lights of her own fleet",
+     "world": "the watch on the bridge has dimmed the deck lamps",
+     "exprs": [
+      "calm",
+      "wistful",
+      "soft_smile"
+     ],
+     "places": [
+      "@deck_pool"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "environmental"
      ]
     }
    ]
@@ -14486,25 +14446,24 @@
      ]
     },
     {
-     "key": "bb_pledged_key",
+     "key": "bb_squid_bid",
      "worlds": [
       "mecha"
      ],
-     "kind": "encounter",
-     "from": "궁극기 일화 — 맡긴 옥새의 진군(가문 지휘 열쇠를 담보로)",
-     "ko": "가문의 옛 지휘 열쇠를 담보로 맡기고 승인 불빛에 벌써 웃는다",
-     "en": "she has just pressed her thumb to the broker's pad to pledge her family's old command key, and she is already grinning at the green light, the key's empty case in her other hand",
-     "world": "the broker, seen only from behind, slides the key into the vault drawer",
+     "kind": "mishap",
+     "from": "앞뒤 안 재는 이",
+     "ko": "장터에서 벗에게 손을 흔들었다가 오징어 한 상자를 낙찰받는다",
+     "en": "she has flung up her arm to wave to a friend across the floating market in the middle of the fish auction, and a crate of squid has been dropped at her feet — her hand is still in the air",
+     "world": "the auctioneer beams and holds out his palm",
      "exprs": [
-      "confident",
-      "determined",
-      "playful"
+      "surprised",
+      "laughing",
+      "flustered"
      ],
      "places": [
-      "@pledge_office"
+      "@pontoon_market"
      ],
      "frames": [
-      "chest_up",
       "waist_up",
       "three_quarter"
      ]
@@ -14534,78 +14493,74 @@
      ]
     },
     {
-     "key": "bb_sim_helmet",
+     "key": "bb_rail_cartwheel",
      "worlds": [
       "mecha"
      ],
      "kind": "challenge",
-     "from": "관계 — 태사자(단둘이 겨뤄 서로 투구를 빼앗음)",
-     "ko": "모의전 무승부 끝에 맞수의 헬멧을 낚아채 든다",
-     "en": "she has just climbed out of the simulator pod after a drawn duel and snatched her rival's helmet off the rack, holding it high with a grin, hair plastered with sweat",
-     "world": "pilots by the pods whistle and clap",
+     "from": "작은 패왕의 기세",
+     "ko": "발진 부두의 난간 위에서 옆돌기를 하고 두 팔을 번쩍 든다",
+     "en": "she has turned a perfect cartwheel along the top of the pier rail with the sea on one side of her and has come up on both feet, arms thrown to the sky, wobbling only a very little",
+     "world": "the dock crew hold up fingers for her score",
      "exprs": [
-      "proud",
-      "mischievous",
-      "laughing"
+      "confident",
+      "laughing",
+      "playful"
      ],
      "places": [
-      "wd_mecha_sim_room",
-      "@assault_hangar"
+      "@launch_pier"
      ],
      "frames": [
-      "waist_up",
-      "three_quarter",
-      "full_body"
-     ]
-    },
-    {
-     "key": "bb_noon_blip",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "encounter",
-     "from": "관계 — 태사자(약속한 날 정오에 정확히 돌아옴)",
-     "ko": "정오 정각, 기다리던 셔틀 불빛이 하늘에 나타난다",
-     "en": "her wrist chime has just struck noon and she has looked up from the pier, shading her eyes, as the shuttle she was waiting for drops out of the clouds exactly on time",
-     "world": "the pier crew wave the landing lights on",
-     "exprs": [
-      "relieved",
-      "proud",
-      "soft_smile"
-     ],
-     "places": [
-      "@launch_pier",
-      "wd_mecha_launch_deck"
-     ],
-     "frames": [
-      "waist_up",
-      "three_quarter",
+      "full_body",
       "environmental"
      ]
     },
     {
-     "key": "bb_ration_cake",
+     "key": "bb_last_thorn",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "work_moment",
+     "from": "가시덩굴 문장",
+     "ko": "매달린 채 뱃머리 문장의 마지막 가시를 칠한다",
+     "en": "she is hanging in a loop of rope over the nose of a landing craft, tongue between her teeth, putting the very last painted thorn on its briar crest with a tiny brush, gold paint on the end of her nose",
+     "world": "someone below is paying out the rope a finger's width at a time",
+     "exprs": [
+      "focused",
+      "proud",
+      "playful"
+     ],
+     "places": [
+      "@assault_hangar"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "bb_drum_line",
      "worlds": [
       "mecha"
      ],
      "kind": "celebration",
-     "from": "관계 — 주유(같은 해에 태어난 벗)",
-     "ko": "같은 해에 난 벗과 생일 식량 케이크를 반으로 나눈다",
-     "en": "she has split a birthday ration cake with one candle in two for the friend born in the same year as her, holding out the bigger half to a hand reaching in from the edge of the frame",
-     "world": "only her friend's hand shows, taking the cake",
+     "from": "군심을 얻는 이",
+     "ko": "빈 연료통을 두드리자 격납고 전체가 장단을 맞춘다",
+     "en": "she has started hammering out a rhythm on three empty fuel drums with a pair of spanners and the whole hangar has picked it up, and she is bouncing on her toes in the middle of the din",
+     "world": "mechanics beat on toolboxes, ladders and each other's backs",
      "exprs": [
-      "laughing",
-      "soft_smile",
-      "playful"
+      "laughing_open",
+      "playful",
+      "confident"
      ],
      "places": [
-      "wd_mecha_mess_deck",
-      "@pontoon_market"
+      "@assault_hangar"
      ],
      "frames": [
-      "chest_up",
-      "waist_up",
-      "three_quarter"
+      "three_quarter",
+      "full_body",
+      "environmental"
      ]
     },
     {
@@ -14907,28 +14862,26 @@
      ]
     },
     {
-     "key": "md_static_crackle",
+     "key": "md_glass_chord",
      "worlds": [
       "mecha"
      ],
-     "kind": "encounter",
-     "from": "무기 — Pyrrhale(잡음 한 점까지 잡아냄)",
-     "ko": "조용한 공연 중 헤드셋에 잡음 한 점이 튀자 곧장 음향석을 돌아본다",
-     "en": "a single crackle of static in the middle of a quiet piece has made her turn sharply toward the sound desk, one finger pressed to her earpiece and one eyebrow raised",
-     "world": "the sound engineer, seen only from behind, hunches lower",
+     "kind": "discovery",
+     "from": "음을 아는 이",
+     "ko": "잔 가장자리를 젖은 손끝으로 돌려 화음을 찾아낸다",
+     "en": "she has lined up seven half-empty glasses along the bar and is drawing one wet fingertip round the rims, and the last of them has just found its place in the chord — she tips her head, eyes shining",
+     "world": "down the bar people have stopped their talk",
      "exprs": [
-      "unimpressed",
-      "amused",
-      "knowing_smirk"
+      "soft_smile",
+      "playful",
+      "focused"
      ],
      "places": [
-      "@ring_hall",
       "@platform_lounge"
      ],
      "frames": [
       "chest_up",
-      "waist_up",
-      "three_quarter"
+      "waist_up"
      ]
     },
     {
@@ -14956,100 +14909,95 @@
      ]
     },
     {
-     "key": "md_filament_pop",
+     "key": "md_floor_bass",
      "worlds": [
       "mecha"
      ],
-     "kind": "mishap",
-     "from": "무기 — Pyrrhale(공명 주파수로 금속을 달굼)",
-     "ko": "조율하던 빛 현이 툭 터지며 작은 불티가 튄다",
-     "en": "a glowing filament string has popped with a shower of tiny sparks while she was tuning it — she has jerked back, shaking her stinging fingertips",
-     "world": "a technician behind the glass ducks",
+     "kind": "stillness",
+     "from": "온몸으로 듣는 이",
+     "ko": "조율실 바닥에 귀와 손바닥을 붙이고 낮은 울림을 느낀다",
+     "en": "she has stretched out on the bare boards of the sound lab with one ear and one palm pressed flat to the floor, feeling a note too low to hear come up through the wood, a small smile on her lips",
+     "world": "a glass of water on the shelf trembles in rings",
      "exprs": [
-      "surprised",
-      "flustered",
-      "amused"
+      "calm",
+      "pensive",
+      "soft_smile"
      ],
      "places": [
-      "@acoustic_lab",
-      "wd_mecha_parts_shop"
+      "@acoustic_lab"
      ],
      "frames": [
-      "chest_up",
       "waist_up",
       "three_quarter"
      ]
     },
     {
-     "key": "md_turbine_east",
+     "key": "md_spoon_magnet",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "mishap",
+     "from": "호출명 MAGNET — 자기 코일",
+     "ko": "공명 코일을 켜자 라운지의 숟가락이 다 그녀에게 미끄러져 온다",
+     "en": "the resonance coil she was carrying has switched itself on and every spoon in the lounge has slid down the long bar and come to rest in a glittering heap against her elbow — she has frozen with her drink halfway to her mouth",
+     "world": "one last teaspoon arrives late",
+     "exprs": [
+      "surprised",
+      "amused",
+      "flustered"
+     ],
+     "places": [
+      "@platform_lounge",
+      "@acoustic_lab"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "md_flower_rain",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "celebration",
+     "from": "무대의 선율사",
+     "ko": "마지막 음 뒤 쏟아지는 꽃 가운데 한 송이를 받아 든다",
+     "en": "the last note has died and flowers are raining down on the stage from every tier of the ring hall, and in the middle of a deep bow she has put out one hand without looking and caught a single white one",
+     "world": "the front rows are on their feet",
+     "exprs": [
+      "laughing",
+      "proud",
+      "soft_smile"
+     ],
+     "places": [
+      "@ring_hall"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "md_wind_pipes",
      "worlds": [
       "mecha"
      ],
      "kind": "weather",
-     "from": "궁극기 일화 — 붉은 바위 언덕을 덮은 불길(바람이 동쪽으로 돎)",
-     "ko": "풍력 터빈이 일제히 동쪽으로 돌자 같이 돌아서며 웃는다",
-     "en": "the wind turbines on the bluff have just swung round to face east and she has turned with them, hair whipping across her face, one hand cupped behind her ear and a slow smile spreading",
-     "world": "the outpost techs grab at their flapping jackets",
+     "from": "바람을 읽는 연주자",
+     "ko": "언덕 초소의 끊긴 관들에 바람이 울자 손가락으로 구멍을 막아 가락을 만든다",
+     "en": "the wind off the bluff has begun to blow across a row of broken sensor pipes and she has found that by covering the ends with her fingers she can make it play — she is leaning into the gust, four fingers down, listening for the next note",
+     "world": "the sentry in the hut has opened his window a crack",
      "exprs": [
-      "knowing_smirk",
-      "confident",
-      "pensive"
+      "curious",
+      "playful",
+      "soft_smile"
      ],
      "places": [
       "@bluff_outpost"
      ],
      "frames": [
-      "waist_up",
-      "three_quarter",
-      "environmental"
-     ]
-    },
-    {
-     "key": "md_holo_rematch",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "challenge",
-     "from": "관계 — 제갈량(세 번 겨뤄 끝내 이기지 못함)",
-     "ko": "홀로그램 전략 게임을 세 판째 지고 판을 다시 차린다",
-     "en": "she has just lost a third round of a holographic strategy game of abstract glowing pieces to a rival seen only from behind, and jabs the reset with a pout",
-     "world": "crew at the next table hide their grins",
-     "exprs": [
-      "mildly_annoyed",
-      "determined",
-      "pout"
-     ],
-     "places": [
-      "@platform_lounge",
-      "wd_mecha_mess_deck"
-     ],
-     "frames": [
-      "chest_up",
-      "waist_up",
-      "three_quarter"
-     ]
-    },
-    {
-     "key": "md_synth_dare",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "discovery",
-     "from": "인물 — 소리에 밝은 악사",
-     "ko": "내기 삼아 라운지 신스 하프에 앉아 한 소절 타자 모두가 돌아본다",
-     "en": "she has sat in at the lounge's synth-harp on a dare and swept her fingers across the light strings, and the whole room has turned round to listen",
-     "world": "small figures at the counter lower their glasses",
-     "exprs": [
-      "soft_smile",
-      "calm",
-      "proud"
-     ],
-     "places": [
-      "@platform_lounge",
-      "wd_mecha_earth_bar"
-     ],
-     "frames": [
-      "chest_up",
       "waist_up",
       "three_quarter"
      ]
@@ -15315,127 +15263,121 @@
      ]
     },
     {
-     "key": "rh_still_watch",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "stillness",
-     "from": "궁극기 일화 — 칠백 리 진영의 불(오래 버팀)",
-     "ko": "갈대 속에 엎드려 몇 시간째 측량 화면만 지켜보는데 왜가리가 옆에 앉는다",
-     "en": "she has been lying flat in the reeds watching a survey readout without readable text for hours, chin on her folded arms, so still that a heron has just landed beside her",
-     "world": "the heron eyes her sideways",
-     "exprs": [
-      "calm",
-      "focused",
-      "amused"
-     ],
-     "places": [
-      "@marsh_survey"
-     ],
-     "frames": [
-      "three_quarter",
-      "full_body",
-      "environmental"
-     ]
-    },
-    {
-     "key": "rh_stake_lights",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "festival",
-     "from": "무기 — Celendare(동기 신호 하나에 일제히 점화)",
-     "ko": "빛 축제 밤, 신호 한 번에 언덕 가득 말뚝 불빛이 동시에 켜진다",
-     "en": "at the colony's festival of lights she has sent a single sync pulse and a whole hillside of amber stakes has lit up at the same instant — she stands with one stake raised, her face glowing",
-     "world": "small figures on the terraces cheer",
-     "exprs": [
-      "proud",
-      "laughing",
-      "soft_smile"
-     ],
-     "places": [
-      "@hydro_terraces",
-      "@marsh_survey"
-     ],
-     "frames": [
-      "three_quarter",
-      "full_body",
-      "environmental"
-     ],
-     "weapon": "own"
-    },
-    {
-     "key": "rh_wire_tangle",
+     "key": "rh_knee_mud",
      "worlds": [
       "mecha"
      ],
      "kind": "mishap",
-     "from": "능력 — 내준 땅의 실(후퇴 경로의 센서선)",
-     "ko": "뒷걸음치며 광섬유를 깔다가 제 발목에 선이 감긴다",
-     "en": "walking backwards laying fibre wire off her spool, she has just tangled it round both her ankles and wobbles on one foot, spool held up high",
-     "world": "a survey drone hovers, blinking",
+     "from": "습지를 아는 이도 가끔은",
+     "ko": "갯벌에 무릎까지 빠진 채 측량 가방만 높이 치켜든다",
+     "en": "the marsh has swallowed her to both knees and will not give her back — she is leaning forward with the precious survey case held high above her head in both hands, weighing up the nearest solid tussock",
+     "world": "a drone lowers a line that is about an arm too short",
      "exprs": [
-      "flustered",
-      "surprised",
-      "amused"
+      "mildly_annoyed",
+      "laughing",
+      "flustered"
      ],
      "places": [
-      "@marsh_survey",
+      "@marsh_survey"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "rh_tin_spiral",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "challenge",
+     "from": "때를 기다려 한 번에",
+     "ko": "빈 깡통 수백 개를 나선으로 세우고 첫 하나를 건드린다",
+     "en": "she has spent the whole rainy afternoon standing hundreds of empty ration tins on end in one enormous spiral, and she has just reached out a single finger from the middle of it and tipped the first",
+     "world": "the depot crew are flattened against the walls, holding their breath",
+     "exprs": [
+      "focused",
+      "playful",
+      "proud"
+     ],
+     "places": [
       "@stake_depot"
      ],
      "frames": [
       "three_quarter",
-      "full_body"
+      "full_body",
+      "environmental"
      ]
     },
     {
-     "key": "rh_badge_pin",
+     "key": "rh_hills_on_arms",
      "worlds": [
       "mecha"
      ],
-     "kind": "encounter",
-     "from": "관계 — 손권(이름 없는 서생을 대도독으로 세움)",
-     "ko": "손바닥에 쥐여 준 지휘관 휘장을 내려다보며 얼어붙는다",
-     "en": "a commander's badge has just been pressed into her palm by a hand reaching in from the edge of the frame, and she looks down at it, frozen",
-     "world": "only the giver's hand shows, closing her fingers over it",
+     "kind": "discovery",
+     "from": "땅을 읽는 이",
+     "ko": "지형 투영이 제 팔 위로 흐르자 손을 돌려 언덕을 만든다",
+     "en": "she has walked into the beam of the terrain projector and the contour lines are flowing over her bare arms and hands — she is turning her wrists slowly, watching small amber hills rise and flatten across her palms",
+     "world": "the analysts have let the coffee go cold",
      "exprs": [
-      "surprised",
-      "flustered",
-      "determined"
+      "curious",
+      "soft_smile",
+      "pensive"
      ],
      "places": [
-      "@terrain_room",
-      "wd_mecha_briefing_room"
+      "@terrain_room"
      ],
      "frames": [
-      "chest_up",
       "waist_up",
       "three_quarter"
      ]
     },
     {
-     "key": "rh_mentor_slate",
+     "key": "rh_heron_thief",
      "worlds": [
       "mecha"
      ],
-     "kind": "discovery",
-     "from": "관계 — 여몽(이름 없던 그녀를 천거한 스승)",
-     "ko": "스승이 남긴 옛 자료판 틈에서 눌러 말린 갈대 이삭을 찾는다",
-     "en": "she has opened the casing of an old data slate left to her by her mentor and found a pressed reed tucked inside, holding it up between two fingers",
-     "world": "the cabin light hums softly",
+     "kind": "encounter",
+     "from": "갈대밭의 이웃",
+     "ko": "왜가리가 손에 든 샌드위치를 통째로 채 간다",
+     "en": "a tall grey heron has stalked up behind her on the terrace wall, leaned over her shoulder and taken the entire sandwich out of her fingers — she is still holding her hand up to her open mouth",
+     "world": "it steps away unhurried, sandwich and all",
      "exprs": [
-      "nostalgic",
-      "soft_smile",
-      "wistful"
+      "surprised",
+      "mildly_annoyed",
+      "laughing"
      ],
      "places": [
-      "@terrain_room",
-      "wd_mecha_crew_cabin"
+      "@hydro_terraces"
      ],
      "frames": [
-      "face_close",
-      "chest_up",
-      "waist_up"
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "rh_green_basket",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "celebration",
+     "from": "불탄 자리의 첫 수확",
+     "ko": "계단밭의 첫 푸른 싹을 담은 바구니를 머리 위로 든다",
+     "en": "the first basket of the season is full and she has swung it up over her head with both arms, water running down to her elbows from the bright wet shoots, turning on the spot so that everybody can see",
+     "world": "along the terraces the pickers wave their own baskets",
+     "exprs": [
+      "laughing",
+      "proud",
+      "relieved"
+     ],
+     "places": [
+      "@hydro_terraces"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
      ]
     },
     {
@@ -15721,23 +15663,22 @@
      ]
     },
     {
-     "key": "bv_slate_quip",
+     "key": "bv_book_wall",
      "worlds": [
       "mecha"
      ],
-     "kind": "encounter",
-     "from": "궁극기 일화 — 사흘 만에 다시 본 눈",
-     "ko": "학습 칸에서 고개를 들어 한마디 하자 옛 동료가 눈을 비빈다",
-     "en": "an old squadmate has just found her buried in study and she has looked up with such a sharp answer that the squadmate rubs her eyes in disbelief — she taps her slate, smug",
-     "world": "the squadmate, seen only from behind, rubs her eyes",
+     "kind": "mishap",
+     "from": "뒤늦게 책에 빠진 이",
+     "ko": "신청한 책 마흔 권이 한꺼번에 배달되어 턱까지 쌓인다",
+     "en": "all forty of the books she asked for have been delivered to her study nook at the same moment and the drones have stacked them right round her — only her eyes and the top of her head show over the wall, and she is counting",
+     "world": "one more drone hovers, looking for a place to put the last",
      "exprs": [
-      "smug",
-      "knowing_smirk",
-      "amused"
+      "flustered",
+      "laughing",
+      "surprised"
      ],
      "places": [
-      "@study_pod",
-      "wd_mecha_ring_cafe"
+      "@study_pod"
      ],
      "frames": [
       "chest_up",
@@ -15770,51 +15711,50 @@
      ]
     },
     {
-     "key": "bv_first_lesson",
+     "key": "bv_bollard_class",
      "worlds": [
       "mecha"
      ],
      "kind": "challenge",
-     "from": "관계 — 손권(책을 읽으라 권함)",
-     "ko": "탁상 투영기의 첫 긴 강의에 밤늦게까지 매달린다",
-     "en": "late into the night cycle she is frowning at her first long lesson on the hologram screen of a small desk projector, no readable text on it, lips moving silently as she follows along",
-     "world": "the library around her has gone dim",
+     "from": "익힌 것을 말로 해 보는 이",
+     "ko": "부두의 계선주들을 청중 삼아 배운 것을 강의한다",
+     "en": "she has lined herself up in front of a row of mooring bollards as if they were an audience and is delivering the whole of last night's lesson to them from memory, one arm sweeping, only stuck on the final word",
+     "world": "two dockers eating lunch on a crate mouth it to her",
      "exprs": [
-      "focused",
       "determined",
-      "mildly_annoyed"
+      "proud",
+      "playful"
      ],
      "places": [
-      "@study_pod"
-     ],
-     "frames": [
-      "chest_up",
-      "waist_up",
-      "three_quarter"
-     ]
-    },
-    {
-     "key": "bv_canopy_nap",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "stillness",
-     "from": "능력 — 그늘을 드리우는 숲(차양 드론)",
-     "ko": "제가 띄운 차양 드론 그늘 아래 벤치에서 잠든다",
-     "en": "she has dozed off on a plaza bench in the shade of the leaf drones she launched, a data slate sliding off her lap and one drone drifting lower to keep the sun off her face",
-     "world": "residents walk past quietly",
-     "exprs": [
-      "sleepy",
-      "calm",
-      "soft_smile"
-     ],
-     "places": [
-      "@canopy_plaza",
-      "wd_mecha_colony_park"
+      "@cargo_wharf"
      ],
      "frames": [
       "three_quarter",
       "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "bv_moved_shade",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "encounter",
+     "from": "백성을 다치게 하지 않는 점령군",
+     "ko": "차양 드론 하나를 불러 볕에 선 청소부에게 그늘을 옮겨 준다",
+     "en": "she has beckoned one of the leaf-shaped shade drones down with two fingers and sent it gliding over to a street sweeper working in the full sun, and the old man, seen from behind, has just taken off his cap to the sky",
+     "world": "she is already walking on as if she had nothing to do with it",
+     "exprs": [
+      "gentle",
+      "half_smile",
+      "calm"
+     ],
+     "places": [
+      "@canopy_plaza"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
       "environmental"
      ]
     },
@@ -15843,27 +15783,26 @@
      ]
     },
     {
-     "key": "bv_boat_wave",
+     "key": "bv_horn_answer",
      "worlds": [
       "mecha"
      ],
      "kind": "prank",
-     "from": "역사 13 — 큰물과 잃어버린 강변(흰옷 차림으로 강을 건넘)",
-     "ko": "평범한 갑판원 차림으로 순찰 초소 카메라에 태연히 손을 흔든다",
-     "en": "dressed as a plain deckhand on the patrol boat, she has just waved cheerfully up at a watch-post camera on the bank as the boat glides past in the mist",
-     "world": "the watch-post lights blink back without alarm",
+     "from": "모습을 감춘 기습 — 소리 흉내",
+     "ko": "두 손을 모아 뱃고동을 흉내 내자 안개 속 큰 배가 답한다",
+     "en": "she has cupped both hands round her mouth and given a perfect imitation of a big ship's horn into the mist, and something enormous out there has politely answered — she has clapped both hands over her mouth",
+     "world": "the helmsman slowly turns to look at her",
      "exprs": [
       "mischievous",
-      "smug",
-      "playful"
+      "playful",
+      "laughing"
      ],
      "places": [
       "@patrol_boat"
      ],
      "frames": [
-      "three_quarter",
-      "full_body",
-      "environmental"
+      "waist_up",
+      "three_quarter"
      ]
     }
    ]
@@ -16136,55 +16075,47 @@
      ]
     },
     {
-     "key": "df_beacon_ping",
+     "key": "df_duck_haul",
      "worlds": [
       "mecha"
      ],
-     "kind": "mishap",
-     "from": "무기 — Lourgeld(적에게는 공포의 경보음)",
-     "ko": "조용한 셔틀 안에서 비컨 방울띠가 잘못 울려 모두가 얼어붙는다",
-     "en": "her beacon bell belt has just gone off by accident in the hushed shuttle carriage — she slaps both hands over the glowing bells, cheeks colouring, while the low hum fades",
-     "world": "the other passengers sit frozen in their seats",
+     "kind": "discovery",
+     "from": "강의 해적이 건진 보물",
+     "ko": "힘껏 끌어 올린 그물에 노란 고무 오리만 가득하다",
+     "en": "she has hauled the heavy net up onto the quay hand over hand, sure of a treasure, and it has burst open round her feet into hundreds of yellow rubber ducks — she is holding one up, squeezing it to make certain",
+     "world": "a tide of little yellow ducks spreads along the dock",
      "exprs": [
-      "flustered",
       "surprised",
+      "laughing",
       "amused"
      ],
      "places": [
-      "wd_mecha_ring_shuttle",
-      "@float_bar",
-      "wd_mecha_spaceport"
+      "@pontoon_quay"
      ],
      "frames": [
-      "chest_up",
-      "waist_up",
-      "three_quarter"
-     ],
-     "weapon": "own"
+      "three_quarter",
+      "full_body"
+     ]
     },
     {
-     "key": "df_hundred_cans",
+     "key": "df_hook_swing",
      "worlds": [
       "mecha"
      ],
-     "kind": "celebration",
-     "from": "궁극기 일화 — 백 명의 밤(떠나기 전 백 명에게 잔을 돌림)",
-     "ko": "격납고에서 습격대 백 명에게 음료 캔을 던져 주고 첫 캔을 딴다",
-     "en": "she has just tossed the last drink can to her raiders and cracked open her own, raising it high on top of a cargo crate in the hangar",
-     "world": "rows of raiders seen from behind raise their cans and shout",
+     "kind": "rush",
+     "from": "배에서 배로 건너뛰는 이",
+     "ko": "크레인 고리에 매달려 격납고를 가로지른다",
+     "en": "she has grabbed the hanging crane hook at a run and swung clean across the hangar on it, legs tucked up and one arm flung out, whooping, with the opposite gantry coming up fast",
+     "world": "the crew below duck in a wave as she goes over",
      "exprs": [
       "laughing_open",
       "confident",
-      "proud"
+      "playful"
      ],
      "places": [
-      "@raider_hangar",
-      "wd_mecha_frame_hangar",
-      "@float_bar"
+      "@raider_hangar"
      ],
      "frames": [
-      "waist_up",
-      "three_quarter",
       "full_body",
       "environmental"
      ]
@@ -16241,56 +16172,52 @@
      ]
     },
     {
-     "key": "df_mothers_soup",
+     "key": "df_half_basket",
      "worlds": [
       "mecha"
      ],
      "kind": "encounter",
-     "from": "관계 — 여몽(다툰 뒤 그 어머니가 둘을 화해시킴)",
-     "ko": "다툰 동료의 어머니가 화해하라며 따뜻한 수프 보온병을 건넨다",
-     "en": "her friend's mother has just pressed a warm flask of soup into her hands after the quarrel — she holds it with both hands, ears burning, unable to say anything clever",
-     "world": "the older woman, seen only from behind, walks off along the pontoon",
+     "from": "풀리지 않은 원한 — 말 없는 화해",
+     "ko": "옛 원수가 옆자리에 앉자 보지도 않고 튀김 바구니를 반쯤 민다",
+     "en": "her oldest rival has sat down on the next stool, seen only from behind, and neither has said a word — staring straight ahead, she has put one finger to her basket of fried fish and slid it exactly halfway between them",
+     "world": "the barman quietly sets down a second fork",
      "exprs": [
-      "flustered",
-      "gentle",
-      "relieved"
+      "unimpressed",
+      "half_smile",
+      "pensive"
      ],
      "places": [
-      "@pontoon_quay",
-      "wd_mecha_mess_deck",
       "@float_bar"
      ],
      "frames": [
       "chest_up",
-      "waist_up",
-      "three_quarter"
+      "waist_up"
      ]
     },
     {
-     "key": "df_tablet_doze",
+     "key": "df_stone_rings",
      "worlds": [
       "mecha"
      ],
-     "kind": "stillness",
-     "from": "인물 — 늦게 글을 익힌 해적",
-     "ko": "읽기 공부를 하다 학습 패드를 안은 채 잠든다",
-     "en": "she has fallen asleep curled on her bunk with a study tablet showing no readable writing on her chest, her bell belt coiled beside the pillow",
-     "world": "the corridor outside has gone quiet for night shift",
+     "kind": "challenge",
+     "from": "물 위를 딛는 이 — 밤의 강",
+     "ko": "밤 강물에 납작한 돌을 튕겨 빛나는 물결 고리를 센다",
+     "en": "she has sent a flat stone skimming out over the black water and with every skip a ring of pale light has opened behind it, five, six, seven — she is still bent low at the end of the throw, counting under her breath",
+     "world": "two deckhands on a moored barge count along out loud",
      "exprs": [
-      "sleepy",
-      "candid",
-      "calm"
+      "focused",
+      "playful",
+      "proud"
      ],
      "places": [
-      "wd_mecha_crew_cabin",
-      "wd_mecha_ring_shuttle"
+      "@night_river",
+      "@pontoon_quay"
      ],
      "frames": [
-      "chest_up",
-      "waist_up",
-      "three_quarter"
-     ],
-     "weapon": "own"
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
     }
    ]
   },
@@ -16549,23 +16476,22 @@
      ]
     },
     {
-     "key": "ka_noon_gate",
+     "key": "ka_minute_hand",
      "worlds": [
       "mecha"
      ],
-     "kind": "rush",
-     "from": "관계 — 손책(약속한 날 정오에 정확히 돌아옴)",
-     "ko": "게이트 시계가 정오를 치는 순간 뛰어 들어와 숨을 고른다",
-     "en": "she has just sprinted through the docking gate as the big clock above chimes noon, skidding to a stop with one hand braced on her knee and a breathless, victorious grin",
-     "world": "travellers in the plaza glance up at the chime",
+     "kind": "work_moment",
+     "from": "때를 어기지 않는 이",
+     "ko": "멈춘 큰 시계의 바늘을 끌어안고 제시간까지 밀어 올린다",
+     "en": "the great clock over the docking gate has stopped and she has climbed out onto its face, wrapped both arms round the minute hand and is walking it upward with her feet against the numberless dial until it stands exactly right",
+     "world": "below, everybody is setting their own watches",
      "exprs": [
-      "proud",
-      "exhausted",
-      "confident"
+      "determined",
+      "focused",
+      "proud"
      ],
      "places": [
-      "@dock_gate",
-      "wd_mecha_spaceport"
+      "@dock_gate"
      ],
      "frames": [
       "three_quarter",
@@ -16574,74 +16500,22 @@
      ]
     },
     {
-     "key": "ka_range_yawn",
+     "key": "ka_grass_wind",
      "worlds": [
       "mecha"
      ],
-     "kind": "prank",
-     "from": "궁극기 일화 — 과녁을 쏘며 빠져나간 길",
-     "ko": "매일 같은 사격 연습에 감시병들이 졸자 슬쩍 출입로를 본다",
-     "en": "she has just tapped the same target drone for the hundredth time and let her eyes slide to the open access road, a sly smile forming as she lowers her halberd",
-     "world": "the bored guards on the wall behind her are nodding off",
+     "kind": "stillness",
+     "from": "바람을 읽는 사수",
+     "ko": "마른 풀 한 줌을 흘려 바람이 어디로 가는지 본다",
+     "en": "she has pulled up a pinch of dry grass and let it fall from her raised fingers, and is standing quite motionless watching which way each blade goes, her eyes narrowed against the light",
+     "world": "the row of flags beyond her cannot agree among themselves",
      "exprs": [
-      "mischievous",
-      "knowing_smirk",
-      "playful"
+      "focused",
+      "calm",
+      "serious"
      ],
      "places": [
-      "@firing_range",
-      "wd_mecha_launch_deck"
-     ],
-     "frames": [
-      "waist_up",
-      "three_quarter",
-      "full_body"
-     ],
-     "weapon": "own"
-    },
-    {
-     "key": "ka_helmet_mixup",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "mishap",
-     "from": "관계 — 손책(서로의 투구를 빼앗은 겨룸)",
-     "ko": "탈의실에서 맞수의 헬멧을 잘못 쓰고 나와 안 맞아 비틀거린다",
-     "en": "she has just pulled on a helmet from the bench and found it is her rival's, a size too big and sliding over her eyes — she pushes it up with one hand, laughing",
-     "world": "her rival, seen only from behind, holds up the right helmet",
-     "exprs": [
-      "laughing",
-      "flustered",
-      "amused"
-     ],
-     "places": [
-      "@pilot_lockers",
-      "wd_mecha_locker_room"
-     ],
-     "frames": [
-      "chest_up",
-      "waist_up",
-      "three_quarter"
-     ]
-    },
-    {
-     "key": "ka_drone_follow",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "encounter",
-     "from": "능력 — 약속을 지키는 그림자(원격 분신 드론)",
-     "ko": "벗 곁에 두고 온 분신 드론이 그 벗을 따라 카페까지 와 있다",
-     "en": "she has just walked into the ring cafe and found her own little shadow drone hovering politely beside her friend's table, guarding a slice of cake — she stops with a hand over her mouth",
-     "world": "the friend, seen only from behind, waves her over",
-     "exprs": [
-      "amused",
-      "surprised",
-      "gentle"
-     ],
-     "places": [
-      "wd_mecha_ring_cafe",
-      "@dock_gate"
+      "@firing_range"
      ],
      "frames": [
       "waist_up",
@@ -16650,27 +16524,73 @@
      ]
     },
     {
-     "key": "ka_wire_snag",
+     "key": "ka_five_knots",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "mishap",
+     "from": "약속을 잊지 않으려는 이",
+     "ko": "손가락마다 묶은 약속 끈 다섯 개 가운데 하나가 기억나지 않는다",
+     "en": "she ties a thread round a finger for every promise she makes, and she is sitting on the bench with her hand spread in front of her face, having remembered four of the five, frowning ferociously at the last",
+     "world": "a teammate's voice from the showers offers suggestions",
+     "exprs": [
+      "flustered",
+      "pensive",
+      "pout"
+     ],
+     "places": [
+      "@pilot_lockers"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up"
+     ]
+    },
+    {
+     "key": "ka_lamp_reply",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "encounter",
+     "from": "멀리서도 지키는 약속",
+     "ko": "신호등을 깜박이자 건너편 곶에서 똑같이 답이 온다",
+     "en": "she has flashed the tower lamp three times out over the dark sea, not expecting anything, and from the next cape along three small flashes have come back — she has both hands on the shutter, beaming, and is starting a longer one",
+     "world": "the beam sweeps across the wave tops",
+     "exprs": [
+      "surprised",
+      "soft_smile",
+      "laughing"
+     ],
+     "places": [
+      "@signal_tower"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "environmental"
+     ]
+    },
+    {
+     "key": "ka_glued_hand",
      "worlds": [
       "mecha"
      ],
      "kind": "craft_fail",
-     "from": "무기 — Pharnades(회수 와이어)",
-     "ko": "미늘창 회수 와이어를 감다가 발목에 엉켜 버린다",
-     "en": "she has just hit rewind on her recall winch and the silver wire has looped around her own ankle — she hops on one foot, frowning, trying to unwind it with both hands",
-     "world": "a technician at the next bench pretends to keep working",
+     "from": "손재주의 한계",
+     "ko": "표적판을 붙이다 제 손까지 붙여 버린다",
+     "en": "she has mended the split practice target beautifully and only now discovered that her own left palm is glued to the middle of it — she has lifted the entire board to show somebody, with a very level expression",
+     "world": "the armourer has gone to look for solvent and is taking his time",
      "exprs": [
       "mildly_annoyed",
       "flustered",
-      "amused"
+      "laughing"
      ],
      "places": [
-      "@armory_bay",
-      "wd_mecha_parts_shop"
+      "@armory_bay"
      ],
      "frames": [
-      "three_quarter",
-      "full_body"
+      "waist_up",
+      "three_quarter"
      ]
     },
     {
@@ -16957,130 +16877,118 @@
      ]
     },
     {
-     "key": "su_hatch_seal",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "prank",
-     "from": "관계 — 손권(문을 흙으로 막자 안에서도 막음)",
-     "ko": "군주가 해치를 밀봉 폼으로 막자 안에서도 밀봉 건으로 막는다",
-     "en": "she has just run a thick bead of sealant foam around the inside of her own hatch, sealing it in reply to the ruler who foamed it shut from outside, and lowers the sealant gun with a smug little nod",
-     "world": "an indignant knocking starts on the other side",
-     "exprs": [
-      "smug",
-      "cold_smile",
-      "determined"
-     ],
-     "places": [
-      "@quarters_hatch",
-      "home_entry"
-     ],
-     "frames": [
-      "waist_up",
-      "three_quarter",
-      "full_body"
-     ]
-    },
-    {
-     "key": "su_heatmap_gap",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "work_moment",
-     "from": "능력 — 등불 아래 장부(재고 열 지도)",
-     "ko": "재고 열 지도에서 한 칸만 어둡게 비어 있는 걸 찾아낸다",
-     "en": "she has just pulled the live inventory heat map onto the big display and spotted one dark empty cell — she taps it once with her key-rod, one eyebrow rising",
-     "world": "the duty officer behind her quietly sits up straighter",
-     "exprs": [
-      "focused",
-      "unimpressed",
-      "serious"
-     ],
-     "places": [
-      "@ledger_room",
-      "wd_mecha_briefing_room"
-     ],
-     "frames": [
-      "chest_up",
-      "waist_up",
-      "three_quarter"
-     ],
-     "weapon": "own"
-    },
-    {
-     "key": "su_veto_seal",
+     "key": "su_crate_sit",
      "worlds": [
       "mecha"
      ],
      "kind": "challenge",
-     "from": "무기 — Dorente(군주의 명령에도 거부권)",
-     "ko": "장터에서 보급 상인이 수치를 속이자 권한 키에서 거부 인장 빛이 피어난다",
-     "en": "a trader has just insisted his crates are full and she has raised her key-rod — an orange seal of abstract sun light blooms over the stall as she waits, perfectly calm",
-     "world": "the trader, seen only from behind, raises both hands",
+     "from": "물러서지 않는 직언",
+     "ko": "문제의 화물 위에 다리를 꼬고 앉아 비켜 주지 않는다",
+     "en": "she disagrees with this shipment, and so she has sat down on top of it, legs crossed and hands folded on her knee, and is looking pleasantly at the loading robot that has come to take it away",
+     "world": "the robot reverses, tries the other side, and reverses again",
      "exprs": [
-      "cold_smile",
-      "unimpressed",
-      "confident"
+      "calm",
+      "serious",
+      "smug"
      ],
      "places": [
-      "@pontoon_market",
       "@supply_terminal"
      ],
      "frames": [
-      "waist_up",
       "three_quarter",
       "full_body"
-     ],
-     "weapon": "own"
-    },
-    {
-     "key": "su_sim_nap",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "stillness",
-     "from": "궁극기 일화 — 맡겨진 안살림(어린 군주를 맡아 가르침)",
-     "ko": "가르치던 군주가 브리핑 도중 의자에서 잠들어 겉옷을 덮어 준다",
-     "en": "she has just turned from the tactical display mid-briefing to find her royal pupil asleep in the front seat, and she lays a long grey coat over the sleeper's shoulders",
-     "world": "the pupil, seen only from behind, slumps against the armrest",
-     "exprs": [
-      "gentle",
-      "soft_smile",
-      "amused"
-     ],
-     "places": [
-      "wd_mecha_briefing_room",
-      "@ledger_room"
-     ],
-     "frames": [
-      "waist_up",
-      "three_quarter",
-      "environmental"
      ]
     },
     {
-     "key": "su_dome_oak",
+     "key": "su_bolt_count",
      "worlds": [
       "mecha"
      ],
-     "kind": "discovery",
-     "from": "본적 Elgent(바닷가의 오래된 숲)",
-     "ko": "보존 돔의 옛 참나무에서 어릴 적 새긴 작은 표시를 찾는다",
-     "en": "she has just found a small carved mark of her own on the trunk of an ancient oak in the preserve dome, and she traces it with one finger, smiling despite herself",
-     "world": "a misting arm sighs overhead",
+     "kind": "work_moment",
+     "from": "셈에 밝은 원로",
+     "ko": "기계가 틀렸다며 볼트를 손가락으로 하나씩 밀어 센다",
+     "en": "the counting machine has given one answer and she does not believe it — she has tipped the whole tray of bolts out on the desk and is pushing them across one by one with a fingertip, and has just stopped with a single bolt left over",
+     "world": "the machine's lamp turns slowly from green to amber",
      "exprs": [
-      "nostalgic",
-      "soft_smile",
-      "wistful"
+      "focused",
+      "smug",
+      "serious"
      ],
      "places": [
-      "@forest_dome",
-      "wd_mecha_colony_park"
+      "@ledger_room"
      ],
      "frames": [
       "chest_up",
+      "waist_up"
+     ]
+    },
+    {
+     "key": "su_soup_verdict",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "encounter",
+     "from": "입바른 평",
+     "ko": "국물을 한 술 뜨고 말없이 숟가락을 내려놓는다",
+     "en": "she has taken one spoonful of the stall's celebrated chowder, laid the spoon down beside the bowl perfectly straight and folded her hands, and is now choosing her words with real kindness",
+     "world": "the cook, seen from behind, has stopped stirring altogether",
+     "exprs": [
+      "serious",
+      "unimpressed",
+      "half_smile"
+     ],
+     "places": [
+      "@pontoon_market"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up"
+     ]
+    },
+    {
+     "key": "su_scold_gardener",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "prank",
+     "from": "누구에게나 잔소리",
+     "ko": "물을 너무 준 정원 로봇을 세워 놓고 조목조목 타이른다",
+     "en": "the dome's gardening robot has overwatered the ferns again and she has it standing in front of her with its watering arm lowered, going through its faults on her fingers one at a time, not unkindly",
+     "world": "its little lamp droops a bit further with every point",
+     "exprs": [
+      "serious",
+      "amused",
+      "gentle"
+     ],
+     "places": [
+      "@forest_dome"
+     ],
+     "frames": [
       "waist_up",
       "three_quarter"
+     ]
+    },
+    {
+     "key": "su_locked_out",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "mishap",
+     "from": "스스로 잠근 문",
+     "ko": "제 숙소 문이 잠기자 문 앞에 꼿꼿이 앉아 책을 편다",
+     "en": "the hatch of her own quarters has shut and locked behind her, and rather than call anybody she has sat down on the step with her back quite straight, opened her book and begun to read as if she had always meant to",
+     "world": "passing officers salute and ask no questions",
+     "exprs": [
+      "calm",
+      "mildly_annoyed",
+      "unimpressed"
+     ],
+     "places": [
+      "@quarters_hatch"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body"
      ]
     },
     {
@@ -17409,127 +17317,119 @@
      ]
     },
     {
-     "key": "mt_drone_tip",
+     "key": "mt_bell_top",
      "worlds": [
       "mecha"
      ],
      "kind": "challenge",
-     "from": "무기 — Wyrdask(멀리 작은 가지까지 맞힘)",
-     "ko": "아득히 떠 있는 표적 드론의 작은 안테나 끝만 정확히 맞힌다",
-     "en": "she has just flicked her wire-blade across the whole range and clipped only the tiny antenna tip of a far target drone — she rests the halberd on her shoulder with a lazy grin",
-     "world": "the range crew behind her stare at their readouts",
+     "from": "천하무쌍의 힘",
+     "ko": "힘자랑 기계의 종이 천장으로 튕겨 나간다",
+     "en": "she has given the canteen's test-your-strength machine one bored tap with the mallet and the bell has shot clean off the top of it — she is following it with her eyes as it spins up toward the roof, mallet on her shoulder",
+     "world": "the mercenaries nearest the machine slide their plates away",
      "exprs": [
       "smug",
-      "confident",
-      "proud"
-     ],
-     "places": [
-      "@gate_range",
-      "wd_mecha_launch_deck"
-     ],
-     "frames": [
-      "three_quarter",
-      "full_body",
-      "environmental"
-     ],
-     "weapon": "own"
-    },
-    {
-     "key": "mt_three_arms",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "challenge",
-     "from": "궁극기 일화 — 셋을 홀로 맞은 관문",
-     "ko": "식당 탁자에서 동료 셋과 동시에 팔씨름을 해 버틴다",
-     "en": "she has just taken on three crewmates at once in an arm-wrestle across the canteen table, three hands stacked against her one, and she is holding them level with a fierce grin",
-     "world": "the three, seen only from behind, strain while the crowd bangs the tables",
-     "exprs": [
-      "determined",
-      "laughing_open",
+      "laughing",
       "confident"
      ],
      "places": [
       "@merc_canteen",
-      "wd_mecha_mess_deck"
+      "amuse_snack"
      ],
      "frames": [
-      "waist_up",
-      "three_quarter",
-      "environmental"
-     ]
-    },
-    {
-     "key": "mt_coolant_flood",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "mishap",
-     "from": "관계 — 물에 잠긴 성(마지막 싸움)",
-     "ko": "냉각수 관이 터져 격납 천막 바닥이 발목까지 잠긴다",
-     "en": "a coolant line has just burst and flooded the hangar floor ankle-deep — she stands in the middle of it with her tail lifted high out of the water, glaring at the hissing pipe",
-     "world": "mechanics scramble behind her with buckets",
-     "exprs": [
-      "mildly_annoyed",
-      "pout",
-      "unimpressed"
-     ],
-     "places": [
-      "@wall_hangar",
-      "wd_mecha_parts_shop"
-     ],
-     "frames": [
-      "three_quarter",
-      "full_body",
-      "environmental"
-     ]
-    },
-    {
-     "key": "mt_rampart_friend",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "romance",
-     "from": "관계 — 초선(끝까지 곁에 남음)",
-     "ko": "밤의 방벽 위에서 벗이 그녀 어깨에 머리를 기댄다",
-     "en": "on the ramparts at night her dearest friend has just leaned a head against her shoulder — she goes completely still, tiger ears flicking, then carefully wraps her tail around them both",
-     "world": "the friend, seen only from behind, wrapped in a blanket",
-     "exprs": [
-      "soft_smile",
-      "flustered",
-      "gentle"
-     ],
-     "places": [
-      "@rampart_night",
-      "wd_mecha_star_window"
-     ],
-     "frames": [
-      "chest_up",
       "waist_up",
       "three_quarter"
      ]
     },
     {
-     "key": "mt_dust_throne",
+     "key": "mt_brave_guard",
      "worlds": [
       "mecha"
      ],
-     "kind": "stillness",
-     "from": "역사 4 — 서쪽으로 끌려간 옥좌",
-     "ko": "버려진 옥좌의 덮개를 걷고 그 위에 다리를 걸친 채 앉는다",
-     "en": "she has just pulled the dust sheet off the old throne and dropped onto it sideways, one leg over the armrest, chewing a ration bar while light falls through the broken skylight",
-     "world": "a scout drone drifts lazily through the hall",
+     "kind": "encounter",
+     "from": "호랑이와 작은 문지기",
+     "ko": "무릎 높이 경비 로봇이 겁 없이 길을 막아선다",
+     "en": "a brand-new guard robot no higher than her knee has rolled out in front of her and ordered her to halt, and she has stopped, bent right down with her hands on her thighs and brought her tiger-eared face level with its lamp",
+     "world": "its antenna is trembling but it does not give way",
      "exprs": [
-      "bored",
-      "smug",
-      "pensive"
+      "amused",
+      "curious",
+      "gentle"
      ],
      "places": [
-      "@old_throne_room"
+      "@gate_range"
      ],
      "frames": [
       "three_quarter",
-      "full_body",
+      "full_body"
+     ]
+    },
+    {
+     "key": "mt_folding_stool",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "mishap",
+     "from": "힘이 넘치는 이",
+     "ko": "접이식 의자가 그녀가 앉자마자 납작하게 주저앉는다",
+     "en": "the canvas folding stool has waited until she was completely comfortable and then collapsed flat under her — she is sitting on the hangar floor exactly as before, arms folded and tail puffed out, daring anyone to speak",
+     "world": "a mechanic silently brings over an engine block for her to sit on",
+     "exprs": [
+      "mildly_annoyed",
+      "surprised",
+      "pout"
+     ],
+     "places": [
+      "@wall_hangar"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "mt_thruster_toast",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "celebration",
+     "from": "방벽 위의 밤",
+     "ko": "식어 가는 추진기에 마시멜로를 구워 옆 사람 몫까지 만든다",
+     "en": "she has found that a cooling thruster is exactly the right heat for marshmallows and is crouched beside it on the ramparts with three on one long wire, turning them with fierce attention, the glow on her face",
+     "world": "her companions hold out their biscuits in a row",
+     "exprs": [
+      "playful",
+      "laughing",
+      "soft_smile"
+     ],
+     "places": [
+      "@rampart_night"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "mt_hawk_fist",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "encounter",
+     "from": "고원의 사냥꾼",
+     "ko": "치켜든 주먹에 야생 매가 내려앉는다",
+     "en": "she had only raised her fist to stretch and a wild hawk has dropped out of the wind and settled on it as if it had been called — the two of them are looking at one another down the same proud nose",
+     "world": "the relay crew stop talking in the middle of a word",
+     "exprs": [
+      "calm",
+      "proud",
+      "surprised"
+     ],
+     "places": [
+      "@dellia_plateau"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
       "environmental"
      ]
     }
@@ -17833,71 +17733,67 @@
      ]
     },
     {
-     "key": "dw_chair_swap",
+     "key": "dw_every_dish",
      "worlds": [
       "mecha"
      ],
-     "kind": "prank",
-     "from": "궁극기 일화 — 바뀐 옥좌",
-     "ko": "관제실 지휘석을 빼고 옆자리 의자로 바꿔 앉아 본다",
-     "en": "she has just rolled the commander's chair away from the main console and swapped in the plain stool beside it, and now bounces on it once to test the new seat",
-     "world": "the duty officer seen from behind stares at the moved chair",
+     "kind": "celebration",
+     "from": "탐욕스러운 군주의 장보기",
+     "ko": "장터의 먹을거리를 전부 하나씩 사서 탑처럼 안고 온다",
+     "en": "asked what she would like, she has said yes, and she is making her way through the bazaar with a tower of food boxes in her arms higher than her own head, a skewer in her teeth, steering by peering round the side",
+     "world": "stallholders lean over to add one more to the top",
      "exprs": [
+      "laughing",
       "smug",
-      "playful",
-      "mischievous"
+      "playful"
      ],
      "places": [
-      "@watch_room"
+      "@salvage_bazaar"
      ],
      "frames": [
-      "waist_up",
-      "three_quarter",
-      "full_body"
-     ]
-    },
-    {
-     "key": "dw_case_gift",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "encounter",
-     "from": "무기 — Vestranes(일곱 광학 노드의 단검 · 바친 손)",
-     "ko": "선물로 받은 단검 상자를 열며 건넨 손을 곁눈질한다",
-     "en": "a visitor has just presented a slim black case with a glowing seven-node hilt inside, and she accepts it with a gracious smile while her eyes flick to the giver's hands",
-     "world": "only the giver's gloved hands show",
-     "exprs": [
-      "knowing_smirk",
-      "cold_smile",
-      "curious"
-     ],
-     "places": [
-      "@watch_room",
-      "wd_mecha_briefing_room"
-     ],
-     "frames": [
-      "chest_up",
       "waist_up",
       "three_quarter"
      ]
     },
     {
-     "key": "dw_lamp_grid",
+     "key": "dw_honey_jar",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "mishap",
+     "from": "곰의 약점",
+     "ko": "꿀단지에 손이 끼어 빠지지 않는다",
+     "en": "she is alone on the night watch with the big honey jar and her hand is stuck in it up to the wrist — she has gone very still with her bear ears turned toward the door, because someone is coming",
+     "world": "a dozen surveillance screens glow with empty streets",
+     "exprs": [
+      "flustered",
+      "mildly_annoyed",
+      "pout"
+     ],
+     "places": [
+      "@watch_room"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up"
+     ]
+    },
+    {
+     "key": "dw_own_fountain",
      "worlds": [
       "mecha"
      ],
      "kind": "stillness",
-     "from": "능력 — 검은 등불 아래(감시 조명망)",
-     "ko": "감시등을 한꺼번에 켜자 광장 전체가 주황으로 물든다",
-     "en": "she has just switched on the surveillance lamp grid and the whole square below turns orange at once — she lifts a hand to shade her eyes, ears flicked back at the glare",
-     "world": "small figures in the square stop and look up",
+     "from": "광장을 통째로 가진 이",
+     "ko": "저 혼자 보려고 광장의 분수를 모두 켜게 한다",
+     "en": "she has had every fountain in the great square turned on at midnight for nobody but herself and is sprawled along the rim of the biggest one, trailing her fingers in the water, listening to it with her eyes nearly closed",
+     "world": "the guards at the corners stand with their backs politely turned",
      "exprs": [
       "calm",
-      "pensive",
-      "cold_smile"
+      "smug",
+      "heavy_lidded"
      ],
      "places": [
-      "@glass_gazebo",
       "@old_plaza"
      ],
      "frames": [
@@ -17907,27 +17803,27 @@
      ]
     },
     {
-     "key": "dw_gazebo_cups",
+     "key": "dw_name_windows",
      "worlds": [
       "mecha"
      ],
-     "kind": "discovery",
-     "from": "역사 4 — 정자의 어스름(초선이 둘 사이를 오감)",
-     "ko": "유리 정자에서 아직 따뜻한 컵 둘을 찾고 귀를 곤두세운다",
-     "en": "she has found two drink cups still warm on the bench of the rooftop glass gazebo and lifts one to sniff it, her bear ears swivelling suspiciously",
-     "world": "a slight figure seen only from behind slips away between the planters",
+     "kind": "encounter",
+     "from": "다 내 것이라 말하는 이",
+     "ko": "불 켜진 창을 하나하나 가리키며 제 것이라 헤아린다",
+     "en": "leaning far over the rooftop rail, she has been pointing at the lit windows of the city one after another and claiming each as hers, and the window she has just pointed at has promptly switched off its light",
+     "world": "her aide writes that down too",
      "exprs": [
-      "curious",
-      "unimpressed",
-      "serious"
+      "smug",
+      "laughing",
+      "playful"
      ],
      "places": [
       "@glass_gazebo"
      ],
      "frames": [
-      "chest_up",
       "waist_up",
-      "three_quarter"
+      "three_quarter",
+      "environmental"
      ]
     },
     {
@@ -18264,77 +18160,74 @@
      ]
     },
     {
-     "key": "cd_cape_lift",
+     "key": "cd_two_stairs",
      "worlds": [
       "mecha"
      ],
      "kind": "mishap",
-     "from": "가문 — Belgoron(옷자락은 길고 그림자는 더 길다)",
-     "ko": "들고 가던 긴 보랏빛 의전 천이 승강기 문에 끼어 위엄 있게 잡아당긴다",
-     "en": "the long violet ceremonial drape she is carrying has caught in the closing gold lift doors and she is tugging it free over her shoulder with exaggerated dignity, chin up",
-     "world": "a guard seen from behind holds the doors open",
+     "from": "결단이 늦는 이",
+     "ko": "오르내리는 두 에스컬레이터에 한 발씩 올려 버린다",
+     "en": "unable to choose between the escalator going up and the one going down, she has stepped onto both, and is now being drawn slowly apart in the middle of the arcade with her head held very high",
+     "world": "shoppers on both sides reach out a hand",
      "exprs": [
-      "mildly_annoyed",
+      "flustered",
       "proud",
-      "flustered"
+      "surprised"
      ],
      "places": [
-      "@house_compound"
+      "@capital_arcade"
      ],
      "frames": [
       "three_quarter",
-      "full_body",
-      "environmental"
+      "full_body"
      ]
     },
     {
-     "key": "cd_bow_walkout",
+     "key": "cd_long_portrait",
      "worlds": [
       "mecha"
      ],
-     "kind": "rush",
-     "from": "관계 — 칼을 비껴 쥐고 읍한 채 나감",
-     "ko": "의장 칼자루에 손을 얹고 짧게 인사한 뒤 회의장을 나가 버린다",
-     "en": "she has given a crisp bow with one hand on her ceremonial hilt and turned on her heel to leave the meeting, chin high and without one glance behind her",
-     "world": "the delegates left at the table stare after her",
+     "kind": "stillness",
+     "from": "명문의 초상",
+     "ko": "초상을 그리는 드론이 지쳐 내려앉는데도 자세를 풀지 않는다",
+     "en": "she has been holding one noble pose for her portrait for two hours, chin lifted and one hand on the mantelpiece, and the painting drone's battery has begun to fail — it is sinking gently toward the carpet and she has not moved",
+     "world": "a servant slides a cushion under it with his foot",
      "exprs": [
-      "cold_smile",
-      "confident",
-      "proud"
-     ],
-     "places": [
-      "@senate_terrace",
-      "@advisor_room"
-     ],
-     "frames": [
-      "three_quarter",
-      "full_body",
-      "environmental"
-     ],
-     "weapon": "own"
-    },
-    {
-     "key": "cd_toy_frame",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "discovery",
-     "from": "관계 — 조조(어릴 적 함께 놀던 벗, 뒤의 맞수)",
-     "ko": "창고 상자에서 어릴 적 벗과 갖고 놀던 장갑 모형을 찾는다",
-     "en": "she has found a scuffed little toy armour frame in a storage crate, the one she raced against her oldest friend's long ago, and turns it over in her hands with a smile",
-     "world": "a house steward seen from behind unpacks more crates",
-     "exprs": [
-      "nostalgic",
-      "wistful",
-      "half_smile"
+      "proud",
+      "calm",
+      "exhausted"
      ],
      "places": [
       "@house_compound"
      ],
      "frames": [
-      "face_close",
-      "chest_up",
-      "waist_up"
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "cd_loyal_quartet",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "encounter",
+     "from": "늘 따르는 무리",
+     "ko": "악사 로봇 넷이 어디를 가든 따라오며 연주한다",
+     "en": "the four musician robots hired for the evening have taken her instructions literally and will not leave her side — she has tried tiptoeing away along the wall, and has turned her head to find them tiptoeing after her, still playing",
+     "world": "the cellist is having some trouble with the step",
+     "exprs": [
+      "mildly_annoyed",
+      "amused",
+      "flustered"
+     ],
+     "places": [
+      "@house_compound",
+      "@senate_terrace"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "environmental"
      ]
     },
     {
@@ -18686,47 +18579,22 @@
      ]
     },
     {
-     "key": "lw_pin_grate",
+     "key": "lw_spot_dodge",
      "worlds": [
       "mecha"
      ],
-     "kind": "mishap",
-     "from": "무기 — Longtide(금비녀 단말)",
-     "ko": "머리에서 금비녀 단말이 빠져 환기구 틈으로 굴러간다",
-     "en": "the gold hairpin-terminal has slipped from her hair and rolled under a vent grate — she is on her knees fishing for it with two fingers, tail lashing",
-     "world": "a stagehand seen from behind offers a torch",
+     "kind": "prank",
+     "from": "시선을 다루는 이",
+     "ko": "따라오는 조명을 한 박자씩 앞질러 피한다",
+     "en": "the follow-spot has been trying to catch her for a full minute and she is always one step ahead of it, and she has just swayed out of its edge again with a hand on her hip, looking back at the lighting booth over her shoulder",
+     "world": "up in the booth somebody mutters and grabs the wheel",
      "exprs": [
-      "mildly_annoyed",
-      "flustered",
-      "focused"
-     ],
-     "places": [
-      "@roof_garden",
-      "@dressing_pod"
-     ],
-     "frames": [
-      "three_quarter",
-      "full_body"
-     ],
-     "weapon": "own"
-    },
-    {
-     "key": "lw_hover_bike",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "rush",
-     "from": "본적 — Dellia(말 달리는 고원)",
-     "ko": "고원 바람 속에 호버바이크에 올라타 떠오른다",
-     "en": "she has swung onto a hover-bike on the windy plateau and lifted off with a laugh, hair streaming, the turbines turning behind her",
-     "world": "the relay crew wave from the fence",
-     "exprs": [
-      "laughing",
       "playful",
-      "confident"
+      "mischievous",
+      "wink"
      ],
      "places": [
-      "@plateau_relay"
+      "@holo_stage"
      ],
      "frames": [
       "three_quarter",
@@ -18735,52 +18603,73 @@
      ]
     },
     {
-     "key": "lw_cloud_moon",
+     "key": "lw_late_mirror",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "discovery",
+     "from": "겹쳐 보이는 얼굴",
+     "ko": "분장실 거울 속 홀로그램이 반 박자 늦게 윙크한다",
+     "en": "she has winked at herself in the dressing-room mirror and the image, a hologram left running from rehearsal, has winked back half a beat too late — she has leaned in until their noses almost touch, trying to catch it out",
+     "world": "the ring of bulbs round the frame flickers",
+     "exprs": [
+      "curious",
+      "surprised",
+      "amused"
+     ],
+     "places": [
+      "@dressing_pod"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up"
+     ]
+    },
+    {
+     "key": "lw_wall_lamps",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "celebration",
+     "from": "강변의 춤",
+     "ko": "강가 낮은 담 위를 가로등에서 가로등까지 춤추며 간다",
+     "en": "there is no one about and she is dancing along the top of the low river wall from one pool of lamplight to the next, on her toes with her arms trailing behind her, spinning once in each before she goes on",
+     "world": "a night barge slows down and lets its engine idle",
+     "exprs": [
+      "soft_smile",
+      "playful",
+      "laughing"
+     ],
+     "places": [
+      "@river_promenade"
+     ],
+     "frames": [
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "lw_wind_secret",
      "worlds": [
       "mecha"
      ],
      "kind": "stillness",
-     "from": "능력 — 달이 숨는 춤",
-     "ko": "옥상 연습 중 구름이 달을 가리자 회전을 멈추고 올려다본다",
-     "en": "a cloud has just slid over the moon above the rooftop garden and she has paused mid-turn of her rehearsal, one arm still lifted, looking up into the dimness",
-     "world": "the city lights far below glitter on",
+     "from": "두 마음 사이에 선 이의 비밀",
+     "ko": "돌아가는 풍차 바람에 대고 아무도 못 들을 말을 외친다",
+     "en": "she has walked right up under the turning blades, cupped her hands and shouted one thing into the roar where nobody could possibly hear it, and is standing now with her arms loose at her sides, lighter",
+     "world": "the grass goes over in long waves behind her",
      "exprs": [
       "wistful",
-      "calm",
-      "pensive"
+      "relieved",
+      "soft_smile"
      ],
      "places": [
-      "@roof_garden",
-      "@river_promenade"
+      "@plateau_relay"
      ],
      "frames": [
       "waist_up",
       "three_quarter",
       "environmental"
-     ]
-    },
-    {
-     "key": "lw_shawl_over",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "stillness",
-     "from": "관계 — 여포(마지막 날까지 곁에 남음)",
-     "ko": "라운지 의자에서 잠든 키 큰 조종사에게 숄을 덮어 준다",
-     "en": "at the end of a long shift she has draped a rose-gold shawl over a tall pilot asleep in a lounge chair, and stays bent close with one hand on it",
-     "world": "the tall pilot seen only from behind sleeps on",
-     "exprs": [
-      "gentle",
-      "soft_smile",
-      "wistful"
-     ],
-     "places": [
-      "@dressing_pod",
-      "wd_mecha_med_lounge"
-     ],
-     "frames": [
-      "waist_up",
-      "three_quarter"
      ]
     }
    ]
@@ -19049,47 +18938,69 @@
      "weapon": "item"
     },
     {
-     "key": "gh_gold_beacons",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "celebration",
-     "from": "궁극기 일화 — 누런 하늘의 계시",
-     "ko": "새벽에 중계탑 금빛 신호등을 한꺼번에 켜고 두 팔을 벌린다",
-     "en": "at dawn she has switched on every relay mast's gold beacon at once and the whole plain glows yellow — she spreads her arms wide on the tower deck, ears up, laughing",
-     "world": "small figures in the fields far below look up",
-     "exprs": [
-      "laughing_open",
-      "proud",
-      "confident"
-     ],
-     "places": [
-      "@relay_field"
-     ],
-     "frames": [
-      "three_quarter",
-      "full_body",
-      "environmental"
-     ]
-    },
-    {
-     "key": "gh_feedback",
+     "key": "gh_static_rise",
      "worlds": [
       "mecha"
      ],
      "kind": "mishap",
-     "from": "능력 — 누런 띠의 뇌성(음성 서명 동시 중계)",
-     "ko": "인사가 광장의 모든 중계탑으로 되울려 입을 틀어막는다",
-     "en": "her cheerful good morning has just boomed back through every relay speaker in the plaza at once, a thunderous echo, and she has clapped a hand over her mouth, ears flattened",
-     "world": "the commuters seen from behind cover their ears",
+     "from": "번개를 부리는 이",
+     "ko": "송신기에 손을 댔다가 온 머리칼이 곤두선다",
+     "en": "she has laid one hand on the charged transmitter housing and every hair on her head has floated up and out like a dandelion — she has gone cross-eyed looking at a strand of it, a tiny spark ticking at her fingertip",
+     "world": "the sound engineer slowly takes his own hand off the rail",
      "exprs": [
       "surprised",
-      "flustered",
-      "laughing"
+      "laughing",
+      "flustered"
      ],
      "places": [
-      "@transit_plaza",
       "@broadcast_sanctum"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up"
+     ]
+    },
+    {
+     "key": "gh_one_finger",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "encounter",
+     "from": "한마디로 무리를 움직이는 이",
+     "ko": "하품하다 든 손가락 하나에 온 광장이 조용해진다",
+     "en": "she had only lifted one finger to scratch her nose and the entire rush-hour plaza has fallen silent and turned to face her, waiting — she is looking from side to side with the finger still in the air",
+     "world": "a dropped coin can be heard rolling to a stop",
+     "exprs": [
+      "surprised",
+      "amused",
+      "flustered"
+     ],
+     "places": [
+      "@transit_plaza"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "environmental"
+     ]
+    },
+    {
+     "key": "gh_tank_rainbow",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "discovery",
+     "from": "날씨를 짓는 이",
+     "ko": "시험 수조 안에 작고 온전한 무지개가 생긴다",
+     "en": "after a week of nothing but fog the test tank has made one small and perfect rainbow, end to end no longer than her arm, and she has slipped her hand inside to let the colours fall across her palm",
+     "world": "the technicians have crowded in behind her on tiptoe",
+     "exprs": [
+      "soft_smile",
+      "curious",
+      "gentle"
+     ],
+     "places": [
+      "@weather_lab"
      ],
      "frames": [
       "chest_up",
@@ -19098,51 +19009,26 @@
      ]
     },
     {
-     "key": "gh_lab_cloud",
-     "worlds": [
-      "mecha"
-     ],
-     "kind": "craft_fail",
-     "from": "무기 — Malgarect(기상 간섭 장치)",
-     "ko": "기상 장치 시험이 어긋나 머리 위에만 작은 비구름이 내린다",
-     "en": "a test of the weather device has misfired and a tiny rain cloud now hovers right above her head, drizzling only on her — she stares up at it, ears drooping, comm-band dripping",
-     "world": "the lab assistant seen from behind hides a laugh",
-     "exprs": [
-      "unimpressed",
-      "mildly_annoyed",
-      "amused"
-     ],
-     "places": [
-      "@weather_lab"
-     ],
-     "frames": [
-      "waist_up",
-      "three_quarter",
-      "full_body"
-     ]
-    },
-    {
-     "key": "gh_bottle_line",
+     "key": "gh_mast_lamp",
      "worlds": [
       "mecha"
      ],
      "kind": "work_moment",
-     "from": "무기 — Malgarect(부적의 물로 병을 다스림)",
-     "ko": "정수 배급소에서 줄 선 사람들에게 물병을 건넨다",
-     "en": "she has hefted a crate of clean water bottles onto the counter and is handing them out to the long queue, one deer ear tilted to hear each thanks",
-     "world": "the people in line reach out gratefully",
+     "from": "들판을 밝히는 이",
+     "ko": "해 질 녘 중계탑에 올라 꺼진 등을 갈아 끼운다",
+     "en": "the lamp at the top of the tallest mast has burned out and she has climbed up to it herself, one arm hooked round the steel, and is turning the new one home as it blooms gold against the dusk",
+     "world": "all across the field the other lamps answer in a wave",
      "exprs": [
-      "gentle",
-      "soft_smile",
-      "determined"
+      "focused",
+      "determined",
+      "calm"
      ],
      "places": [
-      "@water_kiosk"
+      "@relay_field"
      ],
      "frames": [
-      "waist_up",
       "three_quarter",
-      "full_body"
+      "environmental"
      ]
     },
     {
@@ -19171,27 +19057,26 @@
      ]
     },
     {
-     "key": "gh_old_core",
+     "key": "gh_deer_mirror",
      "worlds": [
       "mecha"
      ],
-     "kind": "discovery",
-     "from": "가문 — Celdrear(늙은 활은 부러지지 않는다)",
-     "ko": "창고에서 집안의 낡은 데이터 코어를 찾아 켜 보니 아직 빛난다",
-     "en": "she has found her family's battered old data core in a storage rack and just powered it up — it still glows steady gold, and she grins at it in delight",
-     "world": "a technician seen from behind leans in to look",
+     "kind": "encounter",
+     "from": "사슴과 사슴",
+     "ko": "들판의 야생 사슴이 그녀와 똑같이 고개를 기울인다",
+     "en": "a wild deer has walked out between the relay masts and stopped an arm's length in front of her, and she has tilted her head to one side, and it has tilted its own head to exactly the same angle, ears and all",
+     "world": "neither of them seems to know who is supposed to go first",
      "exprs": [
-      "proud",
-      "surprised",
-      "soft_smile"
+      "curious",
+      "gentle",
+      "surprised"
      ],
      "places": [
-      "@suit_bay"
+      "@relay_field"
      ],
      "frames": [
-      "face_close",
-      "chest_up",
-      "waist_up"
+      "waist_up",
+      "three_quarter"
      ]
     }
    ]
@@ -19453,28 +19338,26 @@
      ]
     },
     {
-     "key": "wf_crew_drill",
+     "key": "wf_tin_dog",
      "worlds": [
       "mecha"
      ],
-     "kind": "work_moment",
-     "from": "궁극기 — 다섯 짐승의 놀이",
-     "ko": "정비장 사람들에게 다섯 짐승 체조를 가르치는데 다들 비틀거린다",
-     "en": "she is leading the yard crew through a stretching drill based on five animals, crouched low in the bear pose with arms rounded, the crew wobbling in a row behind her",
-     "world": "mechanics seen from behind copy her badly",
+     "kind": "encounter",
+     "from": "무엇이든 고쳐 주는 이",
+     "ko": "다리를 다친 로봇 개에게 부목을 대고 「가만히」 하고 이른다",
+     "en": "a battered scouting robot dog has limped into her yard on three legs and she has taken the fourth one onto her knee and bound a neat splint to it, and is holding up one stern finger that means stay",
+     "world": "its tail aerial is wagging so hard that its whole back end moves",
      "exprs": [
-      "laughing",
-      "playful",
-      "determined"
+      "gentle",
+      "serious",
+      "amused"
      ],
      "places": [
-      "@field_yard",
-      "wd_mecha_crew_gym"
+      "@field_yard"
      ],
      "frames": [
       "three_quarter",
-      "full_body",
-      "environmental"
+      "full_body"
      ]
     },
     {
@@ -19503,18 +19386,18 @@
      ]
     },
     {
-     "key": "wf_mist_yawn",
+     "key": "wf_bitter_smile",
      "worlds": [
       "mecha"
      ],
-     "kind": "mishap",
-     "from": "능력 — 아픔을 재우는 탕약(신경 차단 마취)",
-     "ko": "마취 안개를 시험하다 새어 나와 하품을 참는다",
-     "en": "a puff of anaesthetic mist has escaped her injector during a test and she is fighting an enormous yawn, eyelids drooping, one hand braced on the treatment couch",
-     "world": "the med-drones bob sleepily in the air",
+     "kind": "prank",
+     "from": "쓴 약과 의원",
+     "ko": "환자를 안심시키려 제 쓴 약을 맛있는 척 마신다",
+     "en": "her patient will not touch the tonic, so she has taken a large swallow of it herself to show how pleasant it is and is now smiling broadly, eyes watering, one hand gripping the edge of the counter",
+     "world": "the patient, seen from behind, folds his arms",
      "exprs": [
-      "sleepy",
-      "heavy_lidded",
+      "playful",
+      "flustered",
       "amused"
      ],
      "places": [
@@ -19522,55 +19405,54 @@
      ],
      "frames": [
       "chest_up",
-      "waist_up",
-      "three_quarter"
+      "waist_up"
      ]
     },
     {
-     "key": "wf_board_arm",
+     "key": "wf_skeleton_pose",
      "worlds": [
       "mecha"
      ],
-     "kind": "encounter",
-     "from": "관계 — 관우(바둑을 두며 팔을 맡김)",
-     "ko": "조종사의 팔을 봉합하다 홀로그램 보드게임의 수를 대신 둔다",
-     "en": "she is sealing a pilot's forearm with glowing nano-suture while the pilot calmly plays a holographic board game with the other hand — she reaches over and moves a piece herself",
-     "world": "only the pilot's steady hands show",
+     "kind": "discovery",
+     "from": "몸을 아는 이",
+     "ko": "해부 홀로그램과 똑같은 자세를 취해 어느 뼈인지 확인한다",
+     "en": "she has thrown up an old anatomy hologram in the middle of the lounge and is standing beside it copying its pose exactly, one arm bent above her head, feeling along her own shoulder with two fingers for the bone it is showing her",
+     "world": "the off-duty guards have begun to copy her",
      "exprs": [
-      "amused",
+      "curious",
       "focused",
-      "knowing_smirk"
+      "playful"
      ],
      "places": [
-      "@guard_lounge"
+      "@guard_lounge",
+      "@clinic_van"
      ],
      "frames": [
-      "chest_up",
       "waist_up",
       "three_quarter"
      ]
     },
     {
-     "key": "wf_mute_summons",
+     "key": "wf_van_roof",
      "worlds": [
       "mecha"
      ],
-     "kind": "prank",
-     "from": "관계 — 오랜 두통의 주군(불러도 돌아가지 않음)",
-     "ko": "손목에 뜬 긴급 호출을 한숨과 함께 꺼 버리고 화분으로 돌아간다",
-     "en": "an urgent summons has just lit up her wrist cuff and she mutes it with a sigh and a flick of one finger, already turning back to the herb tray in front of her",
-     "world": "a courier drone seen from behind waits at the door",
+     "kind": "stillness",
+     "from": "부름보다 들판",
+     "ko": "고장 난 진료차 지붕에 걸터앉아 사과를 먹으며 기다린다",
+     "en": "the clinic van has broken down in the middle of nowhere and help is hours away, so she has climbed up on its roof and is sitting there swinging her legs and eating an apple with the whole wide plain to look at",
+     "world": "a skein of geese goes over, taking its time",
      "exprs": [
-      "unimpressed",
-      "mischievous",
-      "calm"
+      "calm",
+      "amused",
+      "soft_smile"
      ],
      "places": [
-      "@roof_herbs"
+      "@plains_road"
      ],
      "frames": [
-      "waist_up",
-      "three_quarter"
+      "three_quarter",
+      "environmental"
      ]
     },
     {

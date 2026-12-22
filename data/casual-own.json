@@ -173,33 +173,33 @@
    "mode": "per_world",
    "worlds": {
     "fantasy": {
-     "job_ko": "가문 마구간의 말 조련사",
-     "base": "pet_horse",
-     "place": "the Luminarris stables in the morning — whitewashed stalls, a white mare tied in the aisle, saddles on pegs and fresh straw",
-     "activity": "she grooms the white mare in the aisle, working a soft brush along its neck with both hands",
-     "preset": "stand_use",
-     "use": "sig_both",
+     "job_ko": "고갯길 등불 구조꾼",
+     "base": "travel_lookout",
+     "place": "a storm-watch platform on a high mountain pass at dusk — a stone beacon hut, coiled ropes on pegs, a signal bell and cloud pouring over the ridge below",
+     "activity": "she stands watch for lost travellers, lifting a storm lantern high in one hand to light the path below",
+     "preset": "stand_raise_3q",
+     "use": "sig_raise",
      "ofam": "workwear",
-     "prop": "a soft-bristled grooming brush",
+     "prop": "an iron storm lantern with a steady blue flame",
      "outfit": {
-      "bold": "a stable keeper look fitted to her body — a cropped blue riding vest over a fitted white shirt with rolled sleeves, short riding breeches and tall boots",
-      "moderate": "a stable keeper look — a blue riding vest over a white shirt, knee-length riding breeches and tall boots",
-      "low": "a stable keeper look — a long blue riding coat over a high-collared white shirt, full breeches tucked into tall boots and leather gloves"
+      "bold": "a mountain rescuer look fitted to her body — a cropped quilted wool jacket open over a fitted linen top, short climbing breeches with a rope belt and tall laced boots",
+      "moderate": "a mountain rescuer look — a quilted wool jacket over a short-sleeved linen shirt, knee-length climbing breeches, a rope belt and tall laced boots",
+      "low": "a mountain rescuer look — a long hooded wool coat over a buttoned shirt, long climbing trousers and laced boots"
      }
     },
     "mecha": {
-     "job_ko": "콜로니 수상 구조대원",
-     "base": "water_indoor_pool",
-     "place": "the rescue training pool of the colony — a long clear pool lit from below, lane ropes, a lifeguard tower and rescue floats on a rack",
-     "activity": "she stands at the pool's edge on watch, holding a rescue float under one arm with her other hand on her hip",
+     "job_ko": "콜로니 스케이트 링크 강사",
+     "base": "sports_rink",
+     "place": "a colony skating rink in the early evening — a wide sheet of pale ice under ribbon lights, low padded boards and a row of rental skates",
+     "activity": "she waits for her next pupils on the ice, holding a bright marker cone under one arm with her other hand on her hip",
      "preset": "stand_hold_full",
      "use": "sig_hold",
      "ofam": "workwear",
-     "prop": "a bright orange rescue float",
+     "prop": "a bright orange marker cone",
      "outfit": {
-      "bold": "a rescue swimmer look fitted to her body — a high-cut silver-and-blue rescue swimsuit with a zip front and a slim waist pack",
-      "moderate": "a rescue swimmer look — a short-sleeved silver-and-blue rescue suit with boy-leg shorts and a waist pack",
-      "low": "a rescue swimmer look — a long-sleeved full-length silver-and-blue rescue wetsuit zipped to the collar and a waist pack"
+      "bold": "a skating instructor look fitted to her body — a cropped fitted sport jacket open over a sleek white top, a short flared skating skirt and white skates",
+      "moderate": "a skating instructor look — a fitted sport jacket over a sleek top, a knee-length skating skirt over tights and white skates",
+      "low": "a skating instructor look — a zipped team jacket, long skating trousers and white skates"
      }
     }
    }
@@ -383,18 +383,18 @@
      }
     },
     "mecha": {
-     "job_ko": "고개 측량 기사",
-     "base": "travel_lookout",
-     "place": "a windswept survey point on a mountain pass — marker beacons, a tripod in the scree and the geothermal city glowing in the basin below",
-     "activity": "she surveys the pass, holding a slim terrain scanner up in both hands to sweep the ridge line",
-     "preset": "camera_shot",
-     "use": "sig_both",
+     "job_ko": "콜로니 경매사",
+     "base": "stage_event",
+     "place": "a colony salvage auction in a converted hangar — a lit rostrum, numberless lot screens and rows of bidders in shadow",
+     "activity": "she closes the bidding on the rostrum, lifting a small gavel high in one hand",
+     "preset": "stand_raise_3q",
+     "use": "sig_raise",
      "ofam": "workwear",
-     "prop": "a slim black-and-gold terrain scanner slate",
+     "prop": "a small black-and-gold gavel",
      "outfit": {
-      "bold": "a field surveyor look fitted to her body — a cropped black jacket with gold piping over a fitted jade bandeau top, short utility shorts and a thin gold visor band",
-      "moderate": "a field surveyor look — a fitted black jacket over a jade camisole, knee-length utility shorts and a thin gold visor band",
-      "low": "a field surveyor look — a buttoned high-collared black jacket over a jade top, utility trousers and a thin gold visor band"
+      "bold": "an auctioneer look fitted to her body — a sharply cut black waistcoat worn closed over bare shoulders, a short fitted skirt and heeled ankle boots",
+      "moderate": "an auctioneer look — a black waistcoat over a short-sleeved white shirt, a knee-length fitted skirt and heeled ankle boots",
+      "low": "an auctioneer look — a buttoned black jacket with a high collar, long tailored trousers and ankle boots"
      }
     }
    }
@@ -485,18 +485,18 @@
    "mode": "per_world",
    "worlds": {
     "fantasy": {
-     "job_ko": "병영 무구고의 화살 장인",
-     "base": "wd_fantasy_armoury",
-     "place": "the fletcher's bench in the Selithen barracks armoury — bundles of arrow shafts, a jar of black feathers, a glue pot over a small brazier and longswords racked behind",
-     "activity": "she fletches arrows at the workbench, pressing a black feather into place along a shaft with both hands",
+     "job_ko": "병영 빵 화덕지기",
+     "base": "wd_fantasy_bakery",
+     "place": "a barracks bakehouse before dawn — a great brick oven roaring red, rows of round loaves on peels and flour hanging in the firelight",
+     "activity": "she kneads a great round of dough on the floured counter with both hands, pressing down hard",
      "preset": "counter_work",
      "use": "sig_both",
      "ofam": "workwear",
-     "prop": "a long arrow shaft with a black feather being set in place",
+     "prop": "a great round of bread dough",
      "outfit": {
-      "bold": "a fletcher look fitted to her body — a sleeveless navy leather jerkin laced over a cropped linen top, short leather breeches and a heavy work apron at the hip",
-      "moderate": "a fletcher look — a navy leather jerkin over a short-sleeved linen shirt, knee-length breeches and a heavy work apron",
-      "low": "a fletcher look — a long-sleeved linen shirt under a buttoned navy leather jerkin, long breeches tucked into boots and a full work apron"
+      "bold": "an army baker look fitted to her body — a cropped sleeveless linen shirt under a short leather apron, short breeches dusted with flour and tall boots",
+      "moderate": "an army baker look — a short-sleeved linen shirt under a leather apron, knee-length breeches and tall boots",
+      "low": "an army baker look — a long-sleeved linen shirt with the cuffs buttoned under a full leather apron, long breeches and boots"
      }
     },
     "mecha": {
@@ -524,33 +524,33 @@
    "mode": "per_world",
    "worlds": {
     "fantasy": {
-     "job_ko": "고원 목장의 말 조련사",
-     "base": "pet_horse",
-     "place": "a horse farm on the Dellia highlands — a split-rail paddock, a stone stable with a hay loft and grey-blue mountains under a wide sky",
-     "activity": "she walks a spirited colt across the paddock, holding its lead rope loosely in one hand and glancing toward the viewer",
+     "job_ko": "변경 파발꾼",
+     "base": "travel_trail",
+     "place": "a frontier post road across the high moor in the early morning — milestones, a wooden relay hut and a signal flag snapping on its pole",
+     "activity": "she strides along the post road with a sealed dispatch satchel in one hand, glancing toward the viewer",
      "preset": "stride_prop",
      "use": "sig_hold",
      "ofam": "workwear",
-     "prop": "a braided leather lead rope",
+     "prop": "a sealed leather dispatch satchel",
      "outfit": {
-      "bold": "a horse trainer look fitted to her body — a cropped navy riding jacket over a fitted linen bandeau, short buckskin breeches and tall riding boots",
-      "moderate": "a horse trainer look — a navy riding jacket over a fitted linen shirt, knee-length buckskin breeches and tall riding boots",
-      "low": "a horse trainer look — a long buttoned navy riding coat over a linen shirt, long buckskin breeches and tall riding boots"
+      "bold": "a dispatch runner look fitted to her body — a cropped navy riding waistcoat over a linen shirt knotted at the waist, short riding breeches and tall soft boots",
+      "moderate": "a dispatch runner look — a navy riding waistcoat over a short-sleeved linen shirt, knee-length riding breeches and tall soft boots",
+      "low": "a dispatch runner look — a buttoned navy riding coat over a long-sleeved shirt, long riding breeches and tall boots"
      }
     },
     "mecha": {
-     "job_ko": "호버바이크 정비사",
-     "base": "wd_mecha_parts_shop",
-     "place": "a hover-bike workshop beside the Selithen hangars — bikes on lifts, stabiliser parts on racks, tool walls and welding glow behind safety glass",
-     "activity": "she half-kneels beside a hover-bike, tightening a stabiliser bolt with a torque wrench gripped in both hands",
-     "preset": "half_kneel_both",
-     "use": "sig_work",
+     "job_ko": "고원 야생동물 관측원",
+     "base": "travel_lookout",
+     "place": "a wildlife observation post on the Dellia plateau at sunrise — a low steel hide, a folded solar sheet and herds moving far out on the grass",
+     "activity": "she watches the herds from the ridge, holding a field scope up to her eyes in both hands",
+     "preset": "camera_shot",
+     "use": "sig_both",
      "ofam": "workwear",
-     "prop": "a heavy torque wrench",
+     "prop": "a compact electronic field scope",
      "outfit": {
-      "bold": "a bike mechanic look fitted to her body — a cropped navy work jacket with the sleeves rolled over a fitted white tank top, short utility shorts and work boots",
-      "moderate": "a bike mechanic look — a navy work jacket over a fitted white top, knee-length utility shorts and work boots",
-      "low": "a bike mechanic look — a zipped navy coverall with reflective stripes, sleeves rolled once, and work boots"
+      "bold": "a wildlife ranger look fitted to her body — a cropped field vest open over a fitted khaki tank top, short utility shorts and hiking boots",
+      "moderate": "a wildlife ranger look — a field vest over a short-sleeved fitted top, knee-length utility shorts and hiking boots",
+      "low": "a wildlife ranger look — a zipped field jacket, long utility trousers and hiking boots"
      }
     }
    }
@@ -578,18 +578,18 @@
      }
     },
     "mecha": {
-     "job_ko": "콜로니 허브 수경 재배사",
-     "base": "greenhouse",
-     "place": "a herb hydroponics bay of the Selithen arcology — racks of basil and lavender under violet grow lights, misting nozzles and a narrow catwalk",
-     "activity": "she kneels beside a low hydroponic tray, thinning the seedlings with both hands under the violet light",
+     "job_ko": "도시 설계 모형 제작자",
+     "base": "gallery_white",
+     "place": "a white planning gallery — a great scale model of a colony city under soft light, trays of tiny buildings and trees along the wall",
+     "activity": "she kneels beside the city model, setting a tiny roof in place with tweezers in one hand while the other steadies the tower",
      "preset": "kneel_work",
      "use": "sig_work",
      "ofam": "workwear",
-     "prop": "a shallow hydroponic tray of herb seedlings",
+     "prop": "a pair of fine tweezers and a tiny model roof",
      "outfit": {
-      "bold": "a hydroponics tech look fitted to her body — a cropped pearl-white utility vest over a fitted navy tank top, short cargo shorts and knee pads",
-      "moderate": "a hydroponics tech look — a pearl-white utility vest over a short-sleeved navy top, knee-length cargo shorts and knee pads",
-      "low": "a hydroponics tech look — a long-sleeved pearl-white lab coat over a navy top, cargo trousers and knee pads"
+      "bold": "a model maker look fitted to her body — a cropped pearl-grey studio shirt knotted at the waist, short tailored shorts and flat shoes",
+      "moderate": "a model maker look — a short-sleeved pearl-grey studio shirt, knee-length tailored shorts and flat shoes",
+      "low": "a model maker look — a long-sleeved pearl-grey studio smock over slim trousers and flat shoes"
      }
     }
    }
@@ -914,18 +914,18 @@
    "mode": "per_world",
    "worlds": {
     "fantasy": {
-     "job_ko": "강가 땅 지도를 그리는 측량 지도장이",
-     "base": "library_reading",
-     "place": "a cartographer's workroom in the Serildan house — a broad desk under a window onto terraced hills, rolled maps with no readable writing and jars of reed pens",
-     "activity": "she sits at the desk drawing a hill map with no readable writing, one hand holding the sheet flat and the other inking the ridge lines with a reed pen",
-     "preset": "desk_work",
+     "job_ko": "갈대 지붕 이엉장이",
+     "base": "maintenance_shed",
+     "place": "a thatcher's yard shed by the river — golden bundles of reed stacked to the beams, wooden ladders and an open door on the marsh",
+     "activity": "she kneels beside a bundle of golden reeds, binding it tight with a cord in both hands",
+     "preset": "kneel_work",
      "use": "sig_work",
      "ofam": "workwear",
-     "prop": "a large sheet of hill map with no readable writing and a reed pen",
+     "prop": "a bundle of golden reeds and a tarred cord",
      "outfit": {
-      "bold": "a cartographer look fitted to her body — a cropped crimson scholar's waistcoat over a white bandeau, a short front skirt with a long back and an ink-stained satchel strap",
-      "moderate": "a cartographer look — a crimson scholar's waistcoat over a short-sleeved linen blouse, a knee-length skirt and an ink-stained satchel strap",
-      "low": "a cartographer look — a long-sleeved crimson scholar's coat over a high-collared blouse, an ankle-length skirt and an ink-stained satchel strap"
+      "bold": "a thatcher look fitted to her body — a cropped sleeveless tan jerkin laced over a linen bandeau, short canvas breeches with leather knee pads and soft boots",
+      "moderate": "a thatcher look — a tan jerkin over a short-sleeved linen shirt, knee-length canvas breeches with leather knee pads and soft boots",
+      "low": "a thatcher look — a tan jerkin over a long-sleeved linen shirt, long canvas trousers with leather knee pads and soft boots"
      }
     },
     "mecha": {
@@ -1109,7 +1109,7 @@
    "mode": "per_world",
    "worlds": {
     "fantasy": {
-     "job_ko": "변경 기병대 편자공 · 말 조련사",
+     "job_ko": "변경 기병대 편자공",
      "base": "ow_martloch_fantasy_farrier_forge",
      "place": "a farrier's forge in the tent quarter of Vellister — an anvil under a canvas roof, horseshoes hanging in rows and a great red mare waiting at the post",
      "activity": "she kneels on one knee beside the red mare to fit a new horseshoe, holding the shoe to the hoof with one hand and bracing the other on the ground",
@@ -1124,18 +1124,18 @@
      }
     },
     "mecha": {
-     "job_ko": "용병단 호버 바이크 시험 주행 라이더",
-     "base": "wd_mecha_frame_hangar",
-     "place": "a mercenary hangar tent on the ramparts of an abandoned capital — a red hover-bike on its stand, mobile repair rigs and cable spools",
-     "activity": "she stands beside the red hover-bike after a test run, holding her riding helmet in one hand and resting the other on her hip",
+     "job_ko": "고원 풍력 터빈 점검공",
+     "base": "travel_lookout",
+     "place": "the service platform of a wind turbine on the Dellia plateau — a steel rail, great white blades turning slowly overhead and grassland to the horizon",
+     "activity": "she stands on the service platform between climbs, holding a heavy coil of climbing rope over one shoulder with her other hand on her hip",
      "preset": "stand_hold_full",
      "use": "sig_hold",
      "ofam": "workwear",
-     "prop": "a black-and-red riding helmet with a tinted visor",
+     "prop": "a heavy coil of orange climbing rope",
      "outfit": {
-      "bold": "a test rider look fitted to her body — a cropped black riding jacket with sand-gold panels over a fitted red sport top, short armoured riding shorts and tall riding boots",
-      "moderate": "a test rider look — a black riding jacket with sand-gold panels over a fitted red top, knee-length riding shorts and tall riding boots",
-      "low": "a test rider look — a full black-and-sand-gold riding suit zipped to the collar and tall riding boots"
+      "bold": "a turbine technician look fitted to her body — a cropped black work jacket with sand-gold panels over a fitted red sport top, short work shorts under a climbing harness and heavy boots",
+      "moderate": "a turbine technician look — a black work jacket with sand-gold panels over a fitted red top, knee-length work shorts under a climbing harness and heavy boots",
+      "low": "a turbine technician look — a full black-and-sand-gold work coverall zipped to the collar under a climbing harness, and heavy boots"
      }
     }
    }
@@ -1148,18 +1148,18 @@
    "mode": "per_world",
    "worlds": {
     "fantasy": {
-     "job_ko": "변경 말 목장의 말 조련사",
-     "base": "pet_horse",
-     "place": "a frontier horse yard on the western moors — split-rail fences, shaggy horses in the paddock, saddles on the rail and heather under a grey sky",
-     "activity": "she trains frontier horses, standing at ease by the fence with a braided halter in one hand and her other hand on her hip as she watches the herd",
+     "job_ko": "변경 모피 상인",
+     "base": "wd_fantasy_market_square",
+     "place": "a fur merchant's stall in a frontier market square — thick pelts hung from a timber frame, a brass strongbox and striped awnings along the row",
+     "activity": "she shows off her best wares in front of the stall, a thick folded fur over one arm and her other hand on her hip",
      "preset": "stand_hold_full",
      "use": "sig_hold",
      "ofam": "workwear",
-     "prop": "a braided leather halter with brass rings",
+     "prop": "a thick folded dark fur",
      "outfit": {
-      "bold": "a horse trainer look fitted to her body — a cropped leather riding vest laced over a short linen blouse, short suede breeches and tall riding boots",
-      "moderate": "a horse trainer look — a leather riding vest over a short-sleeved linen blouse, knee-length suede breeches and tall riding boots",
-      "low": "a horse trainer look — a long-sleeved linen shirt under a buttoned leather jerkin, long riding trousers and tall riding boots"
+      "bold": "a fur merchant look fitted to her body — a laced sand-gold velvet waistcoat over an off-the-shoulder linen blouse, a short wrapped skirt trimmed with fur and tall boots",
+      "moderate": "a fur merchant look — a sand-gold velvet waistcoat over a linen blouse, a knee-length skirt trimmed with fur and tall boots",
+      "low": "a fur merchant look — a long fur-trimmed velvet coat over a high-necked blouse, a full-length skirt and boots"
      }
     },
     "mecha": {
