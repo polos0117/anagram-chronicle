@@ -1357,6 +1357,46 @@
      "casual11": "rysuna_mecha_kr_game_gloss_25_casual11.webp"
     }
    }
+  },
+  "rhiadore": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "rhiadore_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "rhiadore_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "rhiadore_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "rhiadore_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "rhiadore_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "rhiadore_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "rhiadore_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "rhiadore_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "rhiadore_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "rhiadore_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "rhiadore_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "rhiadore_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "rhiadore_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "rhiadore_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "rhiadore_fantasy_kr_game_gloss_25_casual11.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "rhiadore_mecha_kr_game_gloss_25_main.webp",
+     "ability": "rhiadore_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "rhiadore_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "rhiadore_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "rhiadore_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "rhiadore_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "rhiadore_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "rhiadore_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "rhiadore_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "rhiadore_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "rhiadore_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "rhiadore_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "rhiadore_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "rhiadore_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "rhiadore_mecha_kr_game_gloss_25_casual11.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -1837,6 +1877,18 @@
    "mecha": {
     "kr_game_gloss_25": {
      "design": "ours2"
+    }
+   }
+  },
+  "rhiadore": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
     }
    }
   }
