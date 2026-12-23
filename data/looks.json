@@ -1,6 +1,6 @@
 {
  "version": 7,
- "note": "외형 설계 — 그림에 쓰는 글(en)과 사람이 읽는 요약(ko). 2026-12-21 화풍 시험용 네 명의 판타지 대표부터(사용자 「외형 설계 써줘」). 두 세계의 외형은 다른 사람으로 쓴다(docs/RULES.md 7절). 설정에서 끌어오는 것: 종족 표지(races) · 결의 색과 무늬(elements) · 세력 색 · 무기(weapons) · 클래스. 모두 성인 여성, 얼굴은 사람. 노출은 다른 공방처럼 과감하게(사용자 2026-12-21 「노출은 다른 공방처럼 과감하게 하고」) — exposure 칸: 옷이 설계로 살을 드러내되 은밀한 부위는 가린다. 2026-12-21 서른네 명 판타지 대표 모두 — who(지시문 첫 줄의 구절) · beast(수인 열 명의 짐승). 능력 · 궁극기 컷의 장면 글은 인물마다 fantasy.cuts(ability · ultimate — scene · pose · light · expression)에 — 대표 그림을 참고 그림으로 넣어 같은 사람으로 그린다. 유비부터(2026-12-21). 2026-12-21 유비 2판 — 게임 캐릭터처럼 예쁘고 화려하게(더 또렷한 미인 얼굴 · 층 많은 의상 · 빛나는 무기 · 움직이는 자세 · 결의 빛 입자). 나머지 서른셋도 이 결로 다시 쓴다. 2026-12-21 나머지 서른셋도 2판(같은 결) — 머리색 · 눈색 · 수인의 짐승 · 종족 표지는 1판 그대로. 2026-12-21 능력 · 궁극기 장면 글 서른네 명 모두. 2026-12-21 2안(alt) 서른네 명 — 대표 여섯 장의 3 · 4번. who 구절에서 머리색 · 눈색 같은 안마다 다른 말을 뺐다(두 안 · GPT 설계가 같이 쓴다). 2026-12-21 메카 서른네 명 — 1안 · 2안 · 고유 시스템과 오버드라이브 장면 글. 판타지와 다른 사람으로, 꼴 셋(A 가벼운 장갑 · B 전신 강화복 · C 파일럿 슈트 + 외골격 프레임)을 1안 · 2안에 고르게(frame — 사용자 「세가지를 전체 케릭터의 1,2안에 고르게 분포시켜주면 될거 같은데」). 종족 표지는 같은 종족 · 같은 짐승에 기계 부속, 털색은 메카 1안에 맞춰 새로.",
+ "note": "외형 설계 — 그림에 쓰는 글(en)과 사람이 읽는 요약(ko). 2026-12-21 화풍 시험용 네 명의 판타지 대표부터(사용자 「외형 설계 써줘」). 두 세계의 외형은 다른 사람으로 쓴다(docs/RULES.md 7절). 설정에서 끌어오는 것: 종족 표지(races) · 결의 색과 무늬(elements) · 세력 색 · 무기(weapons) · 클래스. 모두 성인 여성, 얼굴은 사람. 노출은 다른 공방처럼 과감하게(사용자 2026-12-21 「노출은 다른 공방처럼 과감하게 하고」) — exposure 칸: 옷이 설계로 살을 드러내되 은밀한 부위는 가린다. 2026-12-21 서른네 명 판타지 대표 모두 — who(지시문 첫 줄의 구절) · beast(수인 열 명의 짐승). 능력 · 궁극기 컷의 장면 글은 인물마다 fantasy.cuts(ability · ultimate — scene · pose · light · expression)에 — 대표 그림을 참고 그림으로 넣어 같은 사람으로 그린다. 유비부터(2026-12-21). 2026-12-21 유비 2판 — 게임 캐릭터처럼 예쁘고 화려하게(더 또렷한 미인 얼굴 · 층 많은 의상 · 빛나는 무기 · 움직이는 자세 · 결의 빛 입자). 나머지 서른셋도 이 결로 다시 쓴다. 2026-12-21 나머지 서른셋도 2판(같은 결) — 머리색 · 눈색 · 수인의 짐승 · 종족 표지는 1판 그대로. 2026-12-21 능력 · 궁극기 장면 글 서른네 명 모두. 2026-12-21 2안(alt) 서른네 명 — 대표 여섯 장의 3 · 4번. who 구절에서 머리색 · 눈색 같은 안마다 다른 말을 뺐다(두 안 · GPT 설계가 같이 쓴다). 2026-12-21 메카 서른네 명 — 1안 · 2안 · 고유 시스템과 오버드라이브 장면 글. 판타지와 다른 사람으로, 꼴 셋(A 가벼운 장갑 · B 전신 강화복 · C 파일럿 슈트 + 외골격 프레임)을 1안 · 2안에 고르게(frame — 사용자 「세가지를 전체 케릭터의 1,2안에 고르게 분포시켜주면 될거 같은데」). 종족 표지는 같은 종족 · 같은 짐승에 기계 부속, 털색은 메카 1안에 맞춰 새로. 2026-12-23 더한 아홉(장합 · 장보 · 장량 · 진궁 · 고순 · 화웅 · 공손찬 · 안량 · 문추) 두 세계 두 안과 장면 글 — 거쳐 온 길이 있는 장합(원소의 자주 · 옅은 금) · 진궁(위의 남청 · 은)은 거쳐 온 세력색을 안감 · 끈 같은 작은 곳에 점색으로. 황건 세 자매는 같은 사슴 갈래에 귀 꼴만 다르다(다마사슴 · 말코손바닥사슴), 장합은 담비(판타지 여름털 · 메카 겨울털), 공손찬은 흰 보르조이. pending — 외형 설계를 아직 안 쓴 인물의 열쇠.",
  "faction_colours": {
   "shu": "비취 초록 · 금",
   "wei": "남청 · 은",
@@ -11,7 +11,7 @@
   "yuan": "자주 · 옅은 금",
   "gongsun": "흰색 · 얼음 하늘빛"
  },
- "pending": ["velmatiel", "aurester", "bema", "saphinell", "lidrahel", "valtian", "jadbessel", "ingela", "whitesong"],
+ "pending": [],
  "looks": {
   "layadrel": {
    "fantasy": {
@@ -4976,6 +4976,1320 @@
      }
     }
    }
+  },
+  "velmatiel": {
+   "fantasy": {
+    "ko": {
+     "한 줄": "여름 담비 귀의 수인 진법 기사 — 남청 비늘꼴 판금과 자주 안감의 짧은 망토, 갈고리 창으로 땅을 그어 물길을 돌려 세우는",
+     "얼굴": "광대가 또렷한 마름모꼴 얼굴, 눈꼬리가 살짝 올라간 청록 눈과 긴 속눈썹, 가는 눈썹, 한쪽만 올라간 여유로운 미소(20대 후반)",
+     "머리": "어깨 아래까지 오는 꿀빛 금발의 층진 머리, 한쪽으로 넘긴 앞머리, 은 나침반 바늘 모양 머리핀",
+     "몸": "큰 키, 허리가 길고 유연한 날렵한 몸",
+     "종족": "수인(담비 갈래) — 여름털의 적갈색 작고 둥근 담비 귀(은 고리 하나), 끝이 검은 가늘고 긴 적갈색 꼬리",
+     "옷": "물결 등고선을 새긴 남청 판금 가슴갑, 은 어깨 갑 한쪽, 자주 비단 안감의 짧은 남청 망토, 옅은 금 끈 장식, 은 허리 갑과 옆이 트인 치마, 무릎 위 가죽 장화",
+     "색": "남청 · 은, 점색으로 자주 안감과 옅은 금 끈, 눈은 청록, 머리는 꿀빛 금발",
+     "무기": "Bernidon — 창날 옆에 굽은 갈고리가 달린 긴 창, 갈고리 끝에서 빛나는 실이 땅을 따라 흐름",
+     "자세": "한 발을 앞으로 내디디며 갈고리로 땅을 크게 긋고, 다른 손은 손바닥을 펴 흙이 솟는 쪽을 가리킴",
+     "장면": "해 질 녘 Sapire 의 언덕 자락, 물길이 휘어 돌아앉는 개울과 흐릿한 석조 망루, 흙빛 조각과 빛나는 실",
+     "빛": "낮은 석양의 호박빛과 실에서 나는 흰 은빛",
+     "노출": "짧은 가슴갑 아래 맨 허리, 깊은 목선, 치마 옆트임의 허벅지"
+    },
+    "en": {
+     "person": "an adult woman in her late twenties with a diamond-shaped face and clear, high cheekbones, slightly upturned teal eyes with long lashes, slim brows and a relaxed smile raised at one corner; tall, with a long waist and a supple, agile figure",
+     "hair": "honey-gold hair in loose layers to just below her shoulders, the fringe swept to one side and held by a silver hairpin shaped like a compass needle",
+     "race_mark": "small rounded stoat ears of russet-brown summer fur on top of her head, one with a silver ring, and a long, slim russet stoat tail with a black tip",
+     "costume": "a navy steel breastplate cut short above the waist and engraved with flowing contour lines, one layered silver pauldron on her left shoulder, a short navy cape lined in royal purple silk and tied with pale gold cords, silver tassets over a navy skirt open at the side, silver vambraces and over-the-knee leather boots; a Western high-fantasy field commander's armour",
+     "colours": "navy and silver as the main colours, with small accents of royal purple lining and pale gold cord, teal eyes and honey-gold hair",
+     "weapon": "a long lance with a curved steel hook set beside its narrow spearhead, glowing silver threads running from the hook's tip along the ground",
+     "pose": "striding forward and dragging the hook across the earth in one wide arc, her free hand held out with open palm toward the ground rising at her side",
+     "scene": "the foot of a grassy hill on the plains of Sapire near sunset, a stream bending aside into a new bed, a stone watchtower softly out of focus; drifting clods of earth and glowing silver threads",
+     "light": "low amber sunset light and the silver-white glow of the threads",
+     "expression": "composed, amused and a step ahead",
+     "exposure": "her armour shows skin — a bare midriff below the short breastplate, a deep neckline with natural cleavage, and one thigh through the skirt's open side; the armour pieces stay on. Intimate areas covered; no corset."
+    },
+    "who": "a stoat-eared master of shifting formations from the wide northern plains, a hook-lance commander who reads the ground like the lines of a palm",
+    "cuts": {
+     "ability": {
+      "ko": "바뀌는 진형 — 발을 한 번 구르자 들판이 빛나는 등고선으로 떠오르고 먼 부대의 줄이 그 선을 따라 새 꼴로 돌아선다",
+      "scene": "a broad green plain seen from a low rise, its slopes and streams lit up in glowing silver contour lines; far below, rows of small, distant soldiers turn along the lines from one formation into another like a pattern being rewoven",
+      "pose": "stamping one boot down on the crest of the rise, silver rings spreading from under it, the hook-lance planted at her side and her free hand turning in the air as if twisting a dial",
+      "light": "soft overcast daylight with silver light rising from the ground",
+      "expression": "calm and quick-eyed, pleased by the change"
+     },
+     "ultimate": {
+      "ko": "끊긴 물길 — 갈고리가 산 밑을 한 번 긋자 샘과 길이 돌아앉고, 산 위의 대군이 마른 비탈을 걸어 내려온다",
+      "scene": "the foot of a steep, dry mountain under a hot white sky; a deep glowing cut runs around its base, a stream turning away from the slope into the cut and a road folding aside, while a long line of small, distant soldiers walks down from the camp on the summit with lowered banners without emblems",
+      "pose": "finishing a great sweeping pull with the hook-lance, body leaning back and both hands on the haft, water and earth curving past her boots",
+      "light": "hard white noon sun with the silver glare of the cut",
+      "expression": "cool and certain, eyes on the summit"
+     }
+    },
+    "alt": {
+     "ko": {
+      "한 줄": "짙은 청록 땋은 머리의 담비 수인 야전 사령관 — 은 사슬 드레스 위 긴 남청 서코트, 안개 낀 습지 둑에서 갈고리 창을 어깨에 걸고 돌아보는",
+      "얼굴": "부드러운 긴 타원형 얼굴, 크고 처진 호박빛 눈과 짙은 속눈썹, 도톰한 입술, 코 옆의 작은 점(20대 후반)",
+      "머리": "허리까지 오는 짙은 청록 머리를 느슨한 옆 땋은 머리로 앞에 늘어뜨림, 자주 리본을 함께 엮고 은 관자놀이 장식",
+      "몸": "보통 키, 풍만하고 부드러운 곡선의 몸",
+      "옷": "몸을 따라 흐르는 은 사슬 드레스, 앞이 열린 민소매 남청 서코트(은 물결 자수), 옅은 금 걸쇠, 은 깃 장식, 긴 남청 장갑, 은 굽 장화",
+      "색": "남청 · 은, 점색으로 자주 리본과 옅은 금 걸쇠, 눈은 호박빛, 머리는 짙은 청록",
+      "자세": "창을 어깨 뒤로 가로로 걸치고 몸을 돌려 어깨 너머로 봄",
+      "장면": "이른 아침 안개 낀 습지의 돌둑, 반쯤 열린 나무 수문, 물 위로 뜬 은빛 실",
+      "빛": "옅은 아침 안개의 진줏빛과 물에 되비친 은빛",
+      "노출": "등이 깊게 파인 사슬 드레스, 맨 어깨, 앞트임의 긴 다리"
+     },
+     "en": {
+      "person": "an adult woman in her late twenties with a long, soft oval face, large, gently drooping amber eyes with thick lashes, full lips and a tiny beauty mark beside her nose; of average height with a full, softly curved figure",
+      "hair": "dark teal-green hair to her waist in one loose side braid drawn forward over her shoulder, a narrow royal purple ribbon woven through it, and silver ornaments at her temples",
+      "costume": "a clinging gown of fine silver mail under a sleeveless, open-fronted navy surcoat embroidered with silver river lines, closed by one pale gold clasp at the waist, a silver gorget, long navy gloves and silver-heeled boots; a Western high-fantasy campaign commander's dress armour",
+      "colours": "navy and silver as the main colours, with small accents of a royal purple ribbon and a pale gold clasp, amber eyes and dark teal-green hair",
+      "exposure": "her dress armour shows skin — the mail gown is cut low across her back and leaves her shoulders bare, its neckline shows natural cleavage, and the open front shows one long leg as she turns. Intimate areas covered; no corset.",
+      "scene": "a stone dyke across a misty marsh in the early morning, a half-raised wooden sluice gate softly out of focus behind her; silver threads of light floating over the still water",
+      "pose": "resting the hook-lance across the back of her shoulders with one wrist hooked over the haft, turning to look back over her shoulder, her weight on one hip",
+      "light": "pearly morning light through mist with silver reflections from the water",
+      "expression": "drowsy on the surface, sharp underneath, a hint of a smile"
+     }
+    }
+   },
+   "mecha": {
+    "frame": "C",
+    "ko": {
+     "한 줄": "겨울 흰 담비 귀의 편대 지휘 기동기 — 남청 광택 슈트와 은 외골격, 갈고리 창을 고정하고 교각 사이를 매달려 도는",
+     "얼굴": "턱이 짧고 뺨이 매끈한 둥근 얼굴, 크고 또렷한 남빛 눈과 긴 속눈썹, 짧은 일자 눈썹, 장난스러운 입매(20대 중반)",
+     "머리": "귀밑에서 끊은 산호 주황 단발, 뒤를 짧게 친 비대칭 앞머리, 은 이어 안테나",
+     "몸": "중간보다 작은 키, 가볍고 탄력 있는 몸, 긴 다리",
+     "종족": "겨울털의 흰 담비 귀(남청 센서 클립)와 끝이 검은 가늘고 긴 흰 꼬리(은 안정 고리)",
+     "옷": "남청 · 은 광택 하이컷 파일럿 슈트, 옅은 금 배선과 자주 안감의 짧은 재킷, 팔다리를 따라 가는 은 지지대, 등뼈 장비의 케이블 윈치 둘, 갈고리 발톱 장화",
+     "색": "남청 · 은, 점색으로 자주 안감과 옅은 금 배선, 흰빛 링크 광, 눈은 남빛, 머리는 산호 주황",
+     "무기": "Bernidon — 접이식 지면 고정 갈고리를 단 가변 창, 끝에서 흰 링크 빛 케이블이 이어짐",
+     "자세": "교각에 갈고리를 걸고 케이블에 매달려 크게 원을 그리며 옆으로 날아감",
+     "장면": "평원 위 고가 수로의 거대한 교각들 사이, 한낮의 흐린 하늘, 흐릿한 수문 설비",
+     "빛": "고른 흐린 낮빛과 케이블의 흰 링크 빛",
+     "노출": "가슴 가운데 세로로 트인 슈트, 하이컷의 맨 허벅지"
+    },
+    "en": {
+     "person": "an adult woman in her mid-twenties with a round, smooth-cheeked face and a short chin, big, clear dark-blue eyes with long lashes, short straight brows and a playful set to her mouth; a little below average height, light and springy with long legs",
+     "hair": "coral-orange hair in an asymmetric bob cut off at the ears and cropped close at the nape, a slanting fringe, and a silver ear antenna on one side",
+     "race_mark": "small rounded stoat ears of pure white winter fur on top of her head, each with a small navy sensor clip, and a long, slim white stoat tail with a black tip and a silver stabiliser ring",
+     "costume": "a glossy high-cut navy and silver pilot leotard-suit with fine pale gold wiring and a cropped navy jacket lined in royal purple, worn inside an open skeletal exoskeleton frame: slim silver struts along her arms and legs with exposed joints, a spine rig carrying two cable winches, and mechanical boots with hooked claws; the frame reads as separate machinery around a clearly visible person",
+     "colours": "navy and silver as the main colours, with small accents of royal purple lining and pale gold wiring, white link light, dark-blue eyes and coral-orange hair",
+     "weapon": "a variable-length assault lance with a folding ground-anchor hook beside its spearhead, a cable of white link light trailing from its haft",
+     "pose": "swinging sideways through the air on a taut cable, the lance's hook locked onto a pillar, legs tucked and one arm flung out for balance",
+     "scene": "between the giant concrete pillars of an elevated aqueduct crossing the plains at midday, sluice machinery softly out of focus below; white link lines and fine water spray in the air",
+     "light": "even, bright overcast daylight and the white glow of the cable",
+     "expression": "gleeful, alert and already planning the next move",
+     "exposure": "the pilot suit is cut bold — a narrow open slit down the centre of the chest with natural cleavage and bare thighs below the high-cut hips; the frame stays on. Intimate areas covered; no corset."
+    },
+    "who": "a stoat-eared formation commander of the northern plains, a hook-lance pilot whose squadron changes shape faster than any forecast",
+    "cuts": {
+     "ability": {
+      "ko": "바뀌는 진형 — 손끝으로 지형 홀로그램을 돌리자 먼 편대가 끊김 없이 새 배치로 미끄러진다",
+      "scene": "a windy ridge above a wide plain; a large translucent terrain hologram of white contour lines turns in the air before her, and beyond it a squadron of small, distant armoured figures glides from a wedge into a ring exactly as the hologram turns",
+      "pose": "seen in three-quarter view, spinning the edge of the hologram with one hand, the lance anchored upright in the ground beside her",
+      "light": "white hologram light on her face against a grey-blue afternoon",
+      "expression": "bright-eyed and quick, enjoying the surprise"
+     },
+     "ultimate": {
+      "ko": "끊긴 물길 — 고지로 이어진 냉각 관로가 한꺼번에 잠기고 산 위의 적 장갑이 붉게 달아올라 하나씩 멈춘다",
+      "scene": "a steep fortified height bristling with gun platforms in dry afternoon heat; thick coolant pipelines climbing the slope burst their couplings and go dark all at once, steam pouring from them, while small, distant armoured figures on the summit glow overheated red and freeze in place one after another",
+      "pose": "crouched low at the main pipeline junction, wrenching the anchored hook sideways with both hands so the great coupling tears open",
+      "light": "harsh dry sunlight, white steam and the dull red glow of overheated armour above",
+      "expression": "focused and unhurried, a cold little smile"
+     }
+    },
+    "alt": {
+     "frame": "A",
+     "ko": {
+      "한 줄": "올리브 초록 긴 머리의 담비 지휘기 — 남청 보디슈트에 은 어깨 방패와 높은 다리 유닛, 밤 지휘 갑판에서 창끝으로 배치를 긋는",
+      "얼굴": "이마가 넓은 역삼각 얼굴, 가늘고 긴 장밋빛 눈과 짙은 속눈썹, 높이 휜 눈썹, 또렷한 윗입술(20대 후반)",
+      "머리": "엉덩이까지 오는 곧은 올리브 초록 머리를 낮게 하나로 묶음, 가운데 가르마, 은 이마 밴드 · 담비 귀와 꼬리는 흰 털 그대로",
+      "몸": "큰 키, 어깨가 곧고 다리가 긴 몸",
+      "옷": "남청 보디슈트 위의 가벼운 장갑 — 겹 은 어깨 방패, 가는 팔 장갑, 허벅지까지 오는 다리 유닛, 접힌 날개꼴 등 유닛, 자주 줄무늬와 옅은 금 테",
+      "색": "남청 · 은, 점색으로 자주 줄과 옅은 금 테, 흰 링크 빛, 눈은 장밋빛, 머리는 올리브 초록",
+      "자세": "한 무릎을 세워 앉은 채 창끝으로 바닥의 빛 지도를 긋고 고개를 듦",
+      "장면": "밤의 이동 지휘함 옥상 갑판, 바닥에 깔린 빛 지도, 멀리 유도등이 흐른 평원",
+      "빛": "바닥에서 올라오는 흰빛과 남빛 밤",
+      "노출": "맨 어깨와 겨드랑이선, 다리 유닛 위 맨 허벅지, 등의 긴 트임"
+     },
+     "en": {
+      "person": "an adult woman in her late twenties with a broad brow and a face tapering to a small chin, long, narrow rose-coloured eyes with thick lashes, high arched brows and a sharply drawn upper lip; tall, straight-shouldered and long-legged",
+      "hair": "straight olive-green hair falling to her hips from a low tie, parted in the centre, with a slim silver visor band across her brow; her stoat ears and tail keep their white fur",
+      "costume": "a navy pilot bodysuit with thin royal purple stripes, over which light armour units edged in pale gold are mounted only on the limbs and back: layered silver shoulder shields, slim gauntlets, thigh-high leg units with thruster heels and a back unit of folded wing-shaped fins; most of her torso stays the fitted suit",
+      "colours": "navy and silver as the main colours, with small accents of royal purple stripe and pale gold edging, white link light, rose eyes and olive-green hair",
+      "exposure": "the bodysuit is cut bold — bare shoulders beneath the shields, a long opening down her back, a deep neckline with natural cleavage and bare thighs above the leg units; the armour units stay on. Intimate areas covered; no corset.",
+      "scene": "the open top deck of a mobile command carrier at night, a glowing map of white lines spread across the deck plates, guide lights on the dark plain softly out of focus far below",
+      "pose": "down on one knee, drawing the lance's tip across the glowing map while lifting her head toward the viewer, her long hair pooling beside her",
+      "light": "white light rising from the deck against a deep blue night",
+      "expression": "cool, measuring and faintly challenging"
+     }
+    }
+   }
+  },
+  "aurester": {
+   "fantasy": {
+    "ko": {
+     "한 줄": "검은 점박이 다마사슴 귀의 수인 안개 주술사 — 황토빛 두건 망토 아래 흰 옷, 두 손 사이에서 종이 기병들이 소용돌이치는",
+     "얼굴": "턱끝이 뾰족한 가는 얼굴, 반쯤 감긴 옅은 금빛 눈과 긴 속눈썹, 옅은 눈 밑 그늘 화장, 비밀을 아는 듯한 작은 입(20대 중반)",
+     "머리": "허벅지까지 오는 먹빛 검은 머리, 끝만 황토빛으로 물든 곧은 머리, 이마에 은 동전 사슬",
+     "몸": "작은 키, 가늘고 유연한 몸",
+     "종족": "수인(사슴 갈래 — 언니와 같은 집안) — 짙은 숯빛에 흰 점이 박힌 사슴 귀(은 고리), 짧은 검은 사슴 꼬리(흰 밑털), 뿔 없음",
+     "옷": "어깨에 걸친 황토빛 두건 망토, 흰 리넨 홀터 상의와 은실 자수, 은 동전과 접은 종이 부적을 꿴 허리 사슬, 앞이 열린 여러 겹 흰 치마, 발등을 감은 끈 신",
+     "색": "황토빛 · 흰색, 오래된 은과 검은 안개, 눈은 옅은 금빛, 머리는 먹빛에 황토 끝",
+     "무기": "Thandracel — 말 탄 기사 꼴로 오린 손바닥만 한 종이 묶음, 바람에 줄지어 날며 테두리가 은빛으로 빛남",
+     "자세": "두 손을 가슴 앞에서 위아래로 벌려 종이 기병의 고리를 돌림, 한 발을 뒤로 뺌",
+     "장면": "달 없는 밤의 돌 제단 언덕, 땅에서 솟는 검은 안개, 흐릿한 선돌",
+     "빛": "종이 테두리의 은빛과 멀리서 번지는 번개",
+     "노출": "홀터 상의 아래 맨 허리와 등, 앞트임의 다리"
+    },
+    "en": {
+     "person": "an adult woman in her mid-twenties with a thin face and a pointed chin, half-closed pale gold eyes with long lashes and smoky shading beneath them, and a small mouth that seems to keep a secret; short, slight and supple",
+     "hair": "straight ink-black hair falling to her thighs, its ends dyed ochre yellow, with a chain of small silver coins across her brow",
+     "race_mark": "deer ears of dark charcoal fur flecked with white spots on top of her head, each with a silver ring, and a short black deer tail with a white underside; no antlers",
+     "costume": "an ochre hooded cloak hanging off her shoulders with the hood down, a white linen halter top embroidered in silver thread, a hip chain strung with silver coins and small folded paper charms without writing, layered white skirts open at the front and laced sandals; a Western high-fantasy hedge-prophet's ritual dress",
+     "colours": "ochre yellow and white, with old silver and black mist, pale gold eyes and ink-black hair with ochre ends",
+     "weapon": "a sheaf of palm-sized paper cut-outs shaped like mounted knights, flying in an orderly ring, their edges glowing silver",
+     "pose": "one foot drawn back, her hands held apart above and below before her chest, turning the ring of paper riders between her palms",
+     "scene": "a hilltop of old standing stones on a moonless night, black mist welling up out of the ground, a rough stone altar softly out of focus behind her; loose slips of blank paper adrift",
+     "light": "silver light from the paper edges and a distant flicker of lightning",
+     "expression": "sly, hushed and dreamily amused",
+     "exposure": "her ritual dress shows skin — the halter leaves her back, shoulders and midriff bare with natural cleavage, and the skirts open at the front over her legs. Intimate areas covered; no corset."
+    },
+    "who": "a doe-eared mist-caller of the northern plains, second of three prophet sisters, whose folded paper riders come alive in the fog",
+    "cuts": {
+     "ability": {
+      "ko": "땅에서 솟는 안개 — 땅에 손을 얹자 검은 안개가 들판을 삼키고, 신도들의 발밑에만 은빛 길이 켜진다",
+      "scene": "a dark plain at night swallowed by a rising sea of black mist; small, distant soldiers with torches wander lost and turned away from one another, while thin silver paths light up under the feet of a few hooded silhouettes walking calmly through",
+      "pose": "kneeling with one palm pressed flat to the ground, black mist pouring out between her fingers, the other hand raised to her lips for silence",
+      "light": "near darkness, silver path-light from below and dim orange torch specks far off",
+      "expression": "eyes nearly closed in prayer, a quiet smile"
+     },
+     "ultimate": {
+      "ko": "하늘에서 쏟아지는 기병 — 던져 올린 종이 묶음이 번개를 받아 구름 속 말 탄 군사로 쏟아져 내린다",
+      "scene": "a storm sky split by lightning above a broad battlefield; from the clouds a torrent of pale paper-white horsemen, translucent shapes of light and folded paper, pours down in ranks upon a scattering army of small, distant soldiers",
+      "pose": "standing on a high rock with both arms thrown wide to the sky, the last of the paper sheaf whirling up from her open hands",
+      "light": "blinding white lightning behind the clouds and silver light on the falling riders",
+      "expression": "rapt and laughing, eyes wide open for once"
+     }
+    },
+    "alt": {
+     "ko": {
+      "한 줄": "연보라 잿빛 짧은 곱슬의 다마사슴 수인 — 누런 줄무늬 치마와 흰 깃털 어깨 장식, 비 갠 폐허에서 젖은 종이 기사를 손끝에 세우는",
+      "얼굴": "뺨이 통통한 둥근 얼굴, 크고 동그란 짙은 자두빛 눈과 긴 속눈썹, 들창코, 살짝 벌어진 입술(20대 중반)",
+      "머리": "턱선까지 부푼 연보라 잿빛 곱슬머리, 황토 천 띠를 넓게 두르고 은 방울 핀",
+      "몸": "보통 키, 가슴과 엉덩이가 풍만한 모래시계 몸",
+      "옷": "어깨를 드러낸 흰 주름 블라우스, 황토빛 가죽 조끼형 보디스, 짧게 걷어 올린 황토 줄무늬 치마, 흰 깃털과 은 동전의 어깨 장식, 종이 통을 매단 허리띠, 긴 흰 양말과 끈 장화",
+      "색": "황토빛 · 흰색 · 은, 눈은 자두빛, 머리는 연보라 잿빛",
+      "자세": "무너진 담 위에 걸터앉아 다리를 꼬고, 세운 손가락 끝에 종이 기사 하나를 춤추게 함",
+      "장면": "비 갠 저녁 무너진 예배당 안, 바닥에 깔린 옅은 검은 안개, 웅덩이에 비친 종이 기병들",
+      "빛": "구름 틈의 옅은 저녁빛과 종이의 은빛",
+      "노출": "맨 어깨와 깊은 목선, 치마와 양말 사이 허벅지"
+     },
+     "en": {
+      "person": "an adult woman in her mid-twenties with a round, full-cheeked face, large, circular dark plum eyes with long lashes, a slightly upturned nose and softly parted lips; of average height with a full-busted hourglass figure",
+      "hair": "a cloud of smoky lavender-grey curls to her jaw, a wide ochre cloth band tied around them and small silver bell pins",
+      "costume": "a white pleated blouse worn off the shoulders under an ochre leather bodice, an ochre-striped skirt hitched up short at the front, one shoulder ornament of white feathers and silver coins, a belt hung with small paper cases, long white stockings and laced boots; a Western high-fantasy travelling conjurer's dress",
+      "colours": "ochre yellow, white and silver, with plum eyes and smoky lavender-grey hair",
+      "exposure": "her dress shows skin — bare shoulders and a deep neckline with natural cleavage above the bodice, and bare thighs between the hitched skirt and the stockings. Intimate areas covered; no corset.",
+      "scene": "the roofless nave of a ruined chapel after evening rain, low black mist creeping over the flagstones and tiny paper riders reflected in the puddles, broken arches softly out of focus",
+      "pose": "perched on a broken wall with her legs crossed, one paper knight dancing upright on the tip of her raised finger while the others circle her shoulders",
+      "light": "thin evening light through parting clouds and silver light from the paper",
+      "expression": "innocent at first glance, mischievous at the second"
+     }
+    }
+   },
+   "mecha": {
+    "frame": "A",
+    "ko": {
+     "한 줄": "크림빛 점박이 사슴 귀의 교란기 — 황토빛 슈트에 등의 연막 분사기, 수백 장 박막 드론을 부채처럼 펼치는",
+     "얼굴": "광대가 부드러운 하트형 얼굴, 끝이 처진 큰 보랏빛 눈과 긴 속눈썹, 옅은 눈썹, 졸린 듯한 미소(20대 중반)",
+     "머리": "가슴까지 오는 버터빛 노란 머리를 양쪽 높은 말총으로, 끝이 말린 머리, 흰 세라믹 링 장식",
+     "몸": "작은 키, 허리가 가늘고 다리가 매끈한 몸",
+     "종족": "크림빛 바탕에 갈색 점의 사슴 귀(은 신호 클립)와 짧은 크림빛 사슴 꼬리, 뿔 없음",
+     "옷": "황토빛 · 흰색 보디슈트 위의 가벼운 장갑 — 둥근 흰 어깨 유닛, 손목의 드론 카트리지, 무릎 위 다리 유닛, 등의 연막 분사기 넷과 반투명 흰 날개 패널",
+     "색": "황토빛 · 흰색, 은빛 드론 광과 검은 연막, 눈은 보랏빛, 머리는 버터빛 노랑",
+     "무기": "Thandracel — 종이처럼 얇은 접이식 박막 드론 묶음, 펼치면 은빛 회로가 켜짐",
+     "자세": "한쪽 다리를 뒤로 들어 가볍게 돌며 두 손의 박막 드론을 부채처럼 펼쳐 흩뿌림",
+     "장면": "밤의 버려진 송신소 마당, 지면 분사구에서 오르는 검은 입자 안개, 흐릿한 탑",
+     "빛": "드론의 은빛과 흐린 황색 경고등",
+     "노출": "배꼽까지 트인 앞 여밈, 맨 어깨, 다리 유닛 위 허벅지"
+    },
+    "en": {
+     "person": "an adult woman in her mid-twenties with a heart-shaped face and soft cheekbones, large violet eyes drooping at the outer corners with long lashes, pale brows and a sleepy smile; short, with a small waist and smooth, slim legs",
+     "hair": "butter-yellow hair in two high tails that curl at the ends and reach her chest, held by white ceramic rings",
+     "race_mark": "deer ears of cream fur dappled with brown spots on top of her head, each with a silver signal clip, and a short cream deer tail; no antlers",
+     "costume": "an ochre and white pilot bodysuit, over which light armour units are mounted only on the limbs and back: rounded white shoulder units, drone cartridges at her wrists, leg units ending above the knee, and a back unit with four mist nozzles and a pair of translucent white wing panels; most of her torso stays the fitted suit",
+     "colours": "ochre yellow and white, with silver drone light and black particle mist, violet eyes and butter-yellow hair",
+     "weapon": "a folding sheaf of paper-thin film drones, silver circuitry lighting up across each one as it opens",
+     "pose": "turning lightly on one foot with the other leg lifted behind her, both hands sweeping open fans of film drones that scatter outward",
+     "scene": "the yard of an abandoned relay station at night, black particle mist rising from vents in the ground, a transmission tower softly out of focus; silver drones drifting like leaves",
+     "light": "silver light from the drones and dim amber warning lamps in the mist",
+     "expression": "dreamy, teasing and unhurried",
+     "exposure": "the bodysuit is cut bold — its front opens in a narrow line down to the navel with natural cleavage, her shoulders are bare beneath the units and her thighs are bare above the leg units; the armour units stay on. Intimate areas covered; no corset."
+    },
+    "who": "a doe-eared mist engineer of the plains' broadcast cult, second of three sisters, whose film-thin drones make an army out of nothing",
+    "cuts": {
+     "ability": {
+      "ko": "땅에서 솟는 안개 — 분사구가 한꺼번에 열려 구역의 모든 센서가 꺼지고, 신도 장갑에게만 은빛 항로가 켜진다",
+      "scene": "a wide industrial district at night flooding with black particle mist from rows of ground vents; searchlights and sensor masts wink out one by one, small, distant armoured figures stumble blindly, and thin silver navigation lines lead a few others safely between them",
+      "pose": "standing with both palms turned down toward the ground as if pressing the mist outward, black mist venting from the gear on her back",
+      "light": "failing searchlights, silver navigation lines and deep darkness",
+      "expression": "serene and secretive, a finger's breadth from laughing"
+     },
+     "ultimate": {
+      "ko": "하늘에서 쏟아지는 기병 — 폭풍 구름 속에서 수천 드론이 강하 부대의 허상을 입고 쏟아져 적의 화력을 다 받아낸다",
+      "scene": "a storm front over a fortified line at night; thousands of film drones fall from the clouds, each projecting the silver ghost of an armoured drop trooper, and the small, distant gun crews below fire everything they have up into the empty images",
+      "pose": "floating high under the cloud base with her arms crossed over her chest, then half opened, the last film drones bursting from her open hands",
+      "light": "white lightning in the cloud and orange tracer fire streaking up from below",
+      "expression": "delighted and merciless"
+     }
+    },
+    "alt": {
+     "frame": "C",
+     "ko": {
+      "한 줄": "먼지 낀 장밋빛 갈색 머리의 사슴 잔상술사 — 흰 광택 슈트와 황동 외골격, 온실 창고의 드론 거치대 사이를 걸어 나오는",
+      "얼굴": "턱선이 또렷한 긴 얼굴, 가늘게 뜬 옅은 민트빛 눈과 긴 속눈썹, 곧은 콧대, 얇은 입술(20대 후반)",
+      "머리": "어깨에 닿는 먼지 낀 장밋빛 갈색 물결 머리, 한쪽 눈을 덮는 앞머리, 흰 헤드셋 · 사슴 귀와 꼬리는 크림빛 그대로",
+      "몸": "큰 키, 가늘고 긴 목과 팔다리",
+      "옷": "흰 · 황토빛 광택 하이컷 슈트와 반투명 황색 짧은 비옷 재킷, 황동빛 가는 외골격 지지대, 허벅지의 드론 카트리지 띠, 등뼈의 연막 탱크, 기계 장화",
+      "색": "흰색 · 황토빛 · 황동, 은빛 드론 광, 눈은 민트빛, 머리는 장밋빛 갈색",
+      "자세": "앞으로 걸으며 한 손으로 카트리지를 뽑아 등 뒤로 드론을 길게 흘림",
+      "장면": "새벽의 드론 보관고, 벽 가득 접힌 박막 드론 선반, 바닥에 깔린 검은 연막",
+      "빛": "선반의 차가운 은빛과 문틈의 옅은 새벽빛",
+      "노출": "옆구리가 트인 슈트, 하이컷의 맨 다리, 깊은 목선"
+     },
+     "en": {
+      "person": "an adult woman in her late twenties with a long face and a clean jawline, narrowed pale mint eyes with long lashes, a straight nose and thin lips; tall and willowy with a long neck and long limbs",
+      "hair": "dusty rose-brown wavy hair to her shoulders with a fringe falling over one eye and a white headset; her deer ears and tail keep their cream fur",
+      "costume": "a glossy white and ochre high-cut pilot leotard-suit under a cropped translucent amber rain jacket, worn inside an open skeletal exoskeleton frame: thin brass-coloured struts along her arms and legs with exposed joints, straps of drone cartridges around the thigh struts, a spine rig with a mist tank and slim mechanical boots; the frame reads as separate machinery around a clearly visible person",
+      "colours": "white, ochre and brass, with silver drone light, mint eyes and dusty rose-brown hair",
+      "exposure": "the pilot suit is cut bold — open panels at both sides of her waist, a deep neckline with natural cleavage and bare legs below the high-cut hips; the frame stays on. Intimate areas covered; no corset.",
+      "scene": "a drone vault at dawn, walls lined to the ceiling with racks of folded film drones, low black mist across the floor and a half-open loading door softly out of focus",
+      "pose": "walking toward the viewer while drawing a cartridge from her thigh strap, a long ribbon of film drones streaming out behind her hand",
+      "light": "cold silver rack lights and a thin band of dawn from the door",
+      "expression": "cool, elusive and faintly mocking"
+     }
+    }
+   }
+  },
+  "bema": {
+   "fantasy": {
+    "ko": {
+     "한 줄": "말코손바닥사슴 귀의 수인 방패지기 — 흰 판금 어깨와 황토 휘장, 아홉 마디가 빛나는 지팡이를 땅에 박고 버티는",
+     "얼굴": "턱이 네모지고 든든한 얼굴, 크고 맑은 초록 눈과 긴 속눈썹, 굵은 일자 눈썹, 꾹 다문 도톰한 입술(20대 중반)",
+     "머리": "허리까지 오는 적갈빛 마호가니 머리를 두 가닥 굵은 땋은 머리로, 참나무 잎 모양 구리 고리",
+     "몸": "아주 큰 키, 어깨가 넓고 가슴이 풍만한 듬직한 몸",
+     "종족": "수인(사슴 갈래 — 언니들과 같은 집안) — 짙은 밤색의 크고 넓은 말코손바닥사슴 귀(구리 고리), 뭉툭한 밤색 꼬리, 뿔 없음",
+     "옷": "나뭇결을 새긴 흰 판금 어깨 갑과 팔 갑, 황토빛 앞뒤 휘장, 짧은 흰 누비 상의, 참나무 고리 허리띠, 앞이 갈라진 황토 치마와 흰 무릎 갑",
+     "색": "황토빛 · 흰색 · 구리, 초록 새순 빛, 눈은 초록, 머리는 마호가니",
+     "무기": "Enidonne — 아홉 마디에 구리 띠를 두른 옅은 나무 긴 지팡이, 마디마다 따뜻한 빛",
+     "자세": "다리를 넓게 딛고 두 손으로 지팡이를 땅에 박아 세움, 발밑에서 나무뿌리 빛이 사방으로 뻗음",
+     "장면": "저녁의 들판 예배소 앞, 흐릿한 목조 들보 회당, 날리는 풀씨와 초록 빛",
+     "빛": "따뜻한 저녁 금빛과 지팡이 마디의 빛",
+     "노출": "짧은 누비 상의 아래 맨 배, 휘장 옆 맨 옆구리와 허벅지"
+    },
+    "en": {
+     "person": "an adult woman in her mid-twenties with a sturdy, square-jawed face, large, clear green eyes with long lashes, thick straight brows and full lips pressed firmly together; very tall, broad-shouldered and full-busted, with a solid, dependable figure",
+     "hair": "rich mahogany-red hair in two thick braids to her waist, bound with copper rings shaped like oak leaves",
+     "race_mark": "large, broad elk ears of dark chestnut fur on top of her head, each with a copper ring, and a short, stubby chestnut tail; no antlers",
+     "costume": "white steel pauldrons and vambraces engraved with woodgrain, a cropped white quilted top, a long ochre tabard hanging open at the sides, a belt of carved oak rings, an ochre skirt parted at the front and white knee armour over tall boots; a Western high-fantasy temple guardian's armour",
+     "colours": "ochre yellow, white and copper, with soft green budding light, green eyes and mahogany-red hair",
+     "weapon": "a tall staff of pale wood with nine knotted joints banded in copper, each joint shining with warm light",
+     "pose": "standing with feet planted wide, driving the staff into the ground with both hands, glowing roots of light spreading out from its foot",
+     "scene": "a meadow before a timber-beamed prayer hall on the northern plains in the evening, the hall softly out of focus; floating grass seeds and motes of green light",
+     "light": "warm golden evening light and the glow of the staff's nine joints",
+     "expression": "steadfast, earnest and unshaken",
+     "exposure": "her armour shows skin — a bare stomach below the cropped top, a deep neckline with natural cleavage, and bare flanks and thighs beside the open tabard; the armour pieces stay on. Intimate areas covered; no corset."
+    },
+    "who": "a doe-eared shield of the faithful from the northern plains, youngest of three prophet sisters, who bears every burden like the great beam of a house",
+    "cuts": {
+     "ability": {
+      "ko": "짐을 나눠 지는 들보 — 쏟아지던 거대한 충격이 빛의 들보를 타고 모두에게 고르게 나뉘어 아무도 쓰러지지 않는다",
+      "scene": "a hillside under a falling rain of boulders and fire; a vast glowing timber framework of beams and rafters made of light spans over rows of small, distant villagers and soldiers standing shoulder to shoulder, the impact spreading along every beam as thin ripples",
+      "pose": "at the centre post of the framework, one shoulder set against the staff and an arm raised as if holding up a ceiling",
+      "light": "warm wood-gold light beneath, harsh orange impacts above",
+      "expression": "straining yet gentle, teeth set in a small smile"
+     },
+     "ultimate": {
+      "ko": "마지막까지 선 기둥 — 언니의 목소리가 멎은 밤, 홀로 선 지팡이 둘레로 신도들의 등불이 집처럼 모인다",
+      "scene": "a ruined rampart in the last hour of night, a single empty prophet's chair of wood behind her with an ochre cloth laid over it; hundreds of small, distant lantern bearers gather around her in the shape of a great house, and a dark besieging army halts at the edge of the light",
+      "pose": "standing alone and upright as a pillar with the staff held vertical before her in both hands, chin lifted, her hair stirring in the wind",
+      "light": "countless small lantern flames and the first grey line of dawn",
+      "expression": "tears held back, absolutely unyielding"
+     }
+    },
+    "alt": {
+     "ko": {
+      "한 줄": "백금빛 짧은 머리의 사슴 수인 교단 방패 — 황토 가죽과 흰 모피의 가벼운 갑옷, 무너지는 문을 지팡이로 떠받치는",
+      "얼굴": "이마가 둥글고 뺨이 도톰한 얼굴, 둥근 짙은 갈색 눈과 숱 많은 속눈썹, 주근깨, 환하게 트인 입매(20대 초반)",
+      "머리": "귀가 드러나는 짧은 백금빛 머리, 뒤로 넘긴 앞머리와 목덜미의 짧은 꽁지, 이마의 황토 천 띠",
+      "몸": "큰 키, 허벅지가 탄탄하고 허리가 잘록한 건강한 몸",
+      "옷": "황토빛 가죽 가슴갑, 흰 모피 깃, 한쪽 팔만 감싼 구리 판 갑, 넓은 허리띠, 짧은 가죽 갑 치마, 흰 각반과 무거운 장화",
+      "색": "황토빛 · 흰 모피 · 구리, 초록 새순 빛, 눈은 짙은 갈색, 머리는 백금빛",
+      "자세": "기울어진 문설주에 지팡이를 가로 받치고 등과 다리로 밀어 올림",
+      "장면": "비바람 속 목책 요새의 안쪽 문, 젖은 들보와 새순이 돋는 틈",
+      "빛": "바깥의 차가운 번갯빛과 지팡이의 따뜻한 빛",
+      "노출": "맨 팔과 배, 짧은 갑 치마 아래 허벅지"
+     },
+     "en": {
+      "person": "an adult woman in her early twenties with a rounded forehead and full cheeks dusted with freckles, round dark brown eyes with thick lashes and a wide, open smile; tall and healthy, with a narrow waist and strong, shapely thighs",
+      "hair": "short white-blonde hair swept back from her brow with a tiny tail at the nape, and an ochre cloth band tied across her forehead",
+      "costume": "a fitted ochre leather breastplate with a white fur collar, copper plate armour covering one arm only, a broad belt, a short skirt of leather lames, white gaiters and heavy boots; a Western high-fantasy village defender's light armour",
+      "colours": "ochre yellow, white fur and copper, with soft green budding light, dark brown eyes and white-blonde hair",
+      "exposure": "her light armour shows skin — one bare arm and shoulder, a bare stomach between breastplate and belt, natural cleavage at the low neckline, and bare thighs below the short skirt; the armour pieces stay on. Intimate areas covered; no corset.",
+      "scene": "the inner gate of a timber stockade in a night storm, rain-wet beams leaning and fresh green shoots sprouting from the cracks where the light touches them",
+      "pose": "bracing the staff crosswise under a tilting gate beam, back arched and one leg stretched behind her, pushing upward with her whole body",
+      "light": "cold storm light from outside and the warm glow of the staff on her face",
+      "expression": "fierce effort with a bright, encouraging grin"
+     }
+    }
+   },
+   "mecha": {
+    "frame": "B",
+    "ko": {
+     "한 줄": "숲빛 초록 머리의 중장 방패기 — 흰 · 황토 외장에 아홉 노드 장대, 무너지는 격납고 천장을 받쳐 든",
+     "얼굴": "둥근 턱과 넓은 뺨의 순한 얼굴, 처진 큰 금빛 눈과 긴 속눈썹, 도톰한 코끝, 부드러운 미소(20대 중반)",
+     "머리": "날개뼈까지 오는 숲빛 초록 머리를 뒤에서 크게 틀어 올리고 흰 공구 핀으로 꽂음, 곧은 앞머리",
+     "몸": "아주 큰 키, 어깨와 골반이 넓은 풍만한 몸",
+     "종족": "회갈색의 크고 넓은 말코손바닥사슴 귀(구리빛 센서 클립)와 뭉툭한 회갈색 꼬리, 뿔 없음",
+     "옷": "목부터 발끝까지 흰 · 황토 전신 강화복 — 들보처럼 가로지른 가슴 보강재, 두꺼운 유압 어깨, 넓은 팔 방패, 발의 고정 말뚝, 투구는 벗어 허리에",
+     "색": "흰색 · 황토빛 · 구리, 초록 생체 빛, 눈은 금빛, 머리는 숲빛 초록",
+     "무기": "Enidonne — 아홉 중계 노드가 박힌 지휘 장대, 노드마다 초록빛",
+     "자세": "장대를 바닥에 세우고 한 팔을 위로 뻗어 천장 빔을 받침, 한 무릎을 살짝 굽힘",
+     "장면": "흔들리는 지하 대피 격납고, 떨어지는 먼지, 흐릿한 비상문",
+     "빛": "초록 노드 빛과 황색 비상등",
+     "노출": "가슴 유닛의 깊은 V 와 허벅지 판을 뗀 한쪽 다리"
+    },
+    "en": {
+     "person": "an adult woman in her mid-twenties with a gentle, wide-cheeked face and a rounded jaw, large, drooping golden eyes with long lashes, a soft button nose and a tender smile; very tall and full-figured, with broad shoulders and hips",
+     "hair": "forest-green hair twisted up into a large knot at the back and pinned with a white workshop pin, loose ends touching her shoulder blades and a straight fringe",
+     "race_mark": "large, broad elk ears of grey-brown fur on top of her head, each with a copper sensor clip, and a short, stubby grey-brown tail; no antlers",
+     "costume": "a full heavy powered exosuit of white and ochre plating covering her from collar to toe: a chest unit braced by a crossbeam-shaped truss, massive hydraulic shoulders, broad forearm shields, armoured legs with anchor spikes at the feet, and a back unit of load-bearing struts; the helmet is off, mag-locked at her hip, her whole head visible",
+     "colours": "white, ochre and copper, with green bio-link light, golden eyes and forest-green hair",
+     "weapon": "a tall command pole set with nine relay nodes, each node glowing green",
+     "pose": "one arm raised to hold up a sagging ceiling girder, the other planting the command pole upright, one knee slightly bent under the load",
+     "scene": "an underground shelter hangar shaking under bombardment, dust falling from the ceiling, an emergency blast door softly out of focus behind her",
+     "light": "green node light and amber emergency lamps through the dust",
+     "expression": "gentle, reassuring and immovable",
+     "exposure": "the exosuit covers her body; the chest unit opens in a deep V showing the fitted inner suit with natural cleavage, and one thigh plate is left off, showing a bare thigh above the knee armour. Intimate areas covered; no corset."
+    },
+    "who": "a doe-eared bulwark of the plains' broadcast cult, youngest of three sisters, whose heavy armour shares the weight of every blow",
+    "cuts": {
+     "ability": {
+      "ko": "짐을 나눠 지는 들보 — 한 기체에 쏟아진 포격이 초록 링크를 타고 부대 전체로 잘게 흩어진다",
+      "scene": "a trench line under heavy shelling at dusk; a single huge explosion strikes one small, distant armoured figure and breaks apart into dozens of thin green lines that run through a glowing lattice linking the whole line, each figure only rocking slightly on its feet",
+      "pose": "standing at the hub of the lattice with the command pole gripped low in both hands, her armour's struts locked and venting steam",
+      "light": "orange blast light broken up by the cool green lattice",
+      "expression": "jaw set, warm eyes checking on everyone"
+     },
+     "ultimate": {
+      "ko": "마지막까지 선 기둥 — 상위 신호가 끊기고 화면이 모두 꺼진 밤, 그의 장대 하나가 새 중심이 되어 동틀 때까지 선을 지킨다",
+      "scene": "a silent relay tower on a dark plain, its lamps and hanging screens all black; from the foot of the tower a single new green beacon rises and hundreds of small, distant armoured figures relight one after another in widening rings around it, while an enemy line stops short at the edge of the glow",
+      "pose": "standing before the darkened tower with the command pole raised high in one hand, her other arm held out to cover those behind her",
+      "light": "green beacon light spreading through the dark and a thin grey dawn on the horizon",
+      "expression": "grieving and resolute"
+     }
+    },
+    "alt": {
+     "frame": "C",
+     "ko": {
+      "한 줄": "계피빛 단발의 사슴 현장 지휘 조종사 — 황토 광택 슈트와 구리 외골격, 아침 비계 위에서 장대를 어깨에 멘",
+      "얼굴": "갸름한 달걀형 얼굴과 뾰족하지 않은 턱, 시원한 하늘빛 눈과 긴 속눈썹, 짙은 눈썹, 이를 드러낸 웃음(20대 중반)",
+      "머리": "뺨까지 오는 계피빛 층진 단발, 한쪽만 귀 뒤로 넘기고 황토 헤드셋 · 사슴 귀와 꼬리는 회갈색 그대로",
+      "몸": "큰 키, 허리가 길고 다리가 튼튼한 몸",
+      "옷": "황토 · 흰 광택 하이컷 슈트와 허리에 묶은 흰 작업 재킷, 굵은 구리 외골격 지지대와 드러난 유압, 하중 보조 등뼈, 넓은 기계 장화",
+      "색": "황토빛 · 흰색 · 구리, 초록 링크 빛, 눈은 하늘빛, 머리는 계피빛",
+      "자세": "비계 끝에 한 발을 올리고 장대를 어깨에 멘 채 손을 뻗어 아래를 부름",
+      "장면": "맑은 아침의 재건 중인 신호탑 비계, 아래로 넓은 평원과 천막 마을",
+      "빛": "맑은 아침 햇빛과 초록 노드 빛",
+      "노출": "등과 맨 팔, 깊은 목선, 하이컷의 허벅지"
+     },
+     "en": {
+      "person": "an adult woman in her mid-twenties with an egg-shaped face and a soft chin, cool sky-blue eyes with long lashes, dark brows and a wide grin showing her teeth; tall, with a long waist and sturdy, shapely legs",
+      "hair": "cinnamon-brown hair in a layered cheek-length cut, tucked behind one ear under an ochre headset; her elk ears and tail keep their grey-brown fur",
+      "costume": "a glossy ochre and white high-cut pilot leotard-suit with a white work jacket tied around the waist, worn inside an open skeletal exoskeleton frame: thick copper struts along her arms and legs with exposed hydraulics, a load-bearing spine rig and broad mechanical boots; the frame reads as separate machinery around a clearly visible person",
+      "colours": "ochre, white and copper, with green link light, sky-blue eyes and cinnamon-brown hair",
+      "exposure": "the pilot suit is cut bold — bare arms and an open back, a deep neckline with natural cleavage and bare thighs below the high-cut hips; the frame stays on. Intimate areas covered; no corset.",
+      "scene": "the scaffolding of a signal tower under repair on a clear morning, a wide plain and a tent settlement softly out of focus far below",
+      "pose": "one boot up on the edge of the scaffold, the command pole resting across her shoulder, her free hand stretched down as if to pull someone up",
+      "light": "clear morning sunlight and the green glow of the nodes",
+      "expression": "hearty, warm and full of energy"
+     }
+    }
+   }
+  },
+  "saphinell": {
+   "fantasy": {
+    "ko": {
+     "한 줄": "남빛 긴 머리의 인간 책사 — 모래빛 학사 가운에 검은 쇠 등뼈 장식, 한때 버렸던 관인을 내리찍어 돌기둥을 세우는",
+     "얼굴": "갸름하고 반듯한 계란형 얼굴, 곧게 뻗은 헤이즐 눈과 긴 속눈썹, 단정한 눈썹, 굳게 다문 입술(20대 후반)",
+     "머리": "허리까지 오는 곧은 짙은 남빛 머리, 반만 올려 뼈마디 모양 검은 쇠 머리핀으로 고정, 가운데 가르마",
+     "몸": "큰 키, 등이 곧고 허리가 가는 몸",
+     "종족": "인간 — 표지 없음, 검은 쇠와 호박 귀걸이",
+     "옷": "몸에 붙는 모래빛 학사 가운과 척추를 따라 내려가는 검은 쇠 마디 장식, 한쪽 어깨에만 걸친 짧은 겉옷(남청 안감 · 은 끈), 넓은 가죽 띠, 옆이 높이 트인 치마, 무릎까지 오는 끈 장화",
+     "색": "모래빛 · 검은 쇠, 점색으로 남청 안감과 은 끈, 눈은 헤이즐, 머리는 남빛",
+     "무기": "Kendhalen — 뼈 손잡이가 달린 묵직한 황동 관인, 바닥면에는 글자 없는 무늬, 찍은 자리에 황토빛 빛",
+     "자세": "관인을 쥔 주먹을 내리찍고 다른 손은 망토 끝을 젖힘, 발밑에서 돌기둥이 등뼈처럼 줄지어 솟음",
+     "장면": "옛 관아의 버려진 돌 뜰, 해 질 녘 흙먼지, 흐릿한 로마네스크 아치",
+     "빛": "비스듬한 저녁 햇살과 관인의 황토빛",
+     "노출": "등뼈 장식 양옆으로 트인 등, 깊은 목선, 치마 옆트임의 다리"
+    },
+    "en": {
+     "person": "an adult woman in her late twenties with an even, slender oval face, level hazel eyes with long lashes, tidy brows and firmly set lips; tall and straight-backed with a slim waist",
+     "hair": "straight deep indigo hair to her waist, parted in the centre and half drawn up with a black-iron hair clasp shaped like linked vertebrae",
+     "race_mark": "human — no other marks; small earrings of black iron and amber",
+     "costume": "a close-fitting sand-coloured scholar's gown with articulated black-iron plates running down the line of her spine, a short half-mantle on one shoulder lined in navy and tied with a silver cord, a broad leather belt, a skirt slit high at one side and laced knee boots; a Western high-fantasy magistrate-scholar's travelling dress",
+     "colours": "sand and black iron as the main colours, with small accents of navy lining and silver cord, hazel eyes and deep indigo hair",
+     "weapon": "a heavy brass seal of office with a carved bone handle, an abstract emblem without letters on its face, ochre light blazing where it strikes",
+     "pose": "driving the seal downward in her fist while her other hand flings her mantle back, a row of stone pillars bursting up behind her feet like a spine",
+     "scene": "the abandoned stone courtyard of an old magistrate's hall at dusk, Romanesque arches softly out of focus; drifting dust and glowing fragments of stone",
+     "light": "slanting evening sunlight and the ochre glare beneath the seal",
+     "expression": "upright and stern, with a hurt she keeps hidden",
+     "exposure": "her gown shows skin — her back is bare on both sides of the iron spine plates, the neckline is deep with natural cleavage, and the high side slit shows one leg. Intimate areas covered; no corset."
+    },
+    "who": "an upright strategist of the river plains who threw away her seal of office, a sage whose rejected counsel stands on the field like a spine of stone",
+    "cuts": {
+     "ability": {
+      "ko": "등뼈 같은 한마디 — 버려진 계책이 전장에 돌 등뼈로 남아, 무너진 군사들이 돌아올 다리가 된다",
+      "scene": "a broken battlefield under a dust-coloured sky, a wide chasm splitting it in two; a long arched bridge of stone vertebrae glowing ochre rises out of the ruin and spans the gap, and a file of small, distant retreating soldiers turns toward it",
+      "pose": "standing on the first great stone joint, one hand laid on it as on the back of a living animal, the seal held against her chest",
+      "light": "dim dusty daylight and ochre light from inside the stone",
+      "expression": "patient, sad and proven right"
+     },
+     "ultimate": {
+      "ko": "놓아준 손 — 끊긴 사슬이 빛이 되어 떠나는 이에게 감기고, 그 그림자 속에 두 배의 사슬이 기다린다",
+      "scene": "the arched gate of a night prison, broken shackles on the flagstones; a small, distant cloaked figure walks away down the road wreathed in blazing golden power, while in the long shadow behind that figure two heavy chains of dark iron and ochre light lie coiled, ready to spring back",
+      "pose": "standing in the gateway with one hand open and outstretched as if just letting go, the other clenched hard around the glowing seal at her side",
+      "light": "golden light receding down the road, cold moonlight on the stones",
+      "expression": "hope turning into doubt, eyes fixed on the road"
+     }
+    },
+    "alt": {
+     "ko": {
+      "한 줄": "옅은 모래빛 금발을 땋아 올린 책사 — 검은 쇠 가슴 장식의 여행 갑옷, 폭풍 전 무너진 단 위에서 관인을 앞으로 내미는",
+      "얼굴": "광대가 높고 뺨이 살짝 팬 긴 얼굴, 날카로운 강철빛 푸른 눈과 긴 속눈썹, 한쪽이 솟은 눈썹, 냉소가 스친 입꼬리(30세 안팎)",
+      "머리": "옅은 모래빛 금발을 뒤로 땋아 말아 올리고 잔머리가 흘러내림, 이마의 가는 검은 쇠 고리",
+      "몸": "보통 키, 가슴이 풍만하고 허리가 잘록한 몸",
+      "옷": "어깨를 드러낸 검은 가죽 보디스와 검은 쇠 갈비 장식, 모래빛 긴 앞치마형 치마, 은 끈으로 묶은 떼어 단 소매(남청 안감), 문서 통을 단 허리띠, 검은 긴 장화",
+      "색": "검은 쇠 · 모래빛, 점색으로 남청 소매 안감과 은 끈, 눈은 강철빛 푸름, 머리는 모래빛 금발",
+      "자세": "팔을 곧게 뻗어 관인의 면을 앞으로 들이대고, 다른 손은 허리에",
+      "장면": "폭풍 전 황야의 무너진 돌 연단, 바람에 날리는 빈 양피지",
+      "빛": "검은 구름 틈의 창백한 빛과 관인의 황토빛",
+      "노출": "맨 어깨와 깊은 목선, 치마 양옆의 허벅지"
+     },
+     "en": {
+      "person": "an adult woman of about thirty with a long face, high cheekbones and slightly hollow cheeks, keen steel-blue eyes with long lashes, one brow set higher than the other and a trace of irony at her mouth; of average height with a full bust and a narrow waist",
+      "hair": "pale sand-blonde hair braided and rolled up at the back of her head with loose strands escaping, and a thin black-iron circlet across her brow",
+      "costume": "an off-the-shoulder black leather bodice with decorative black-iron ribs, a long sand-coloured skirt of front and back panels, detached sleeves lined in navy and tied with silver cords, a belt hung with document cases and tall black boots; a Western high-fantasy exiled counsellor's field dress",
+      "colours": "black iron and sand as the main colours, with small accents of navy sleeve lining and silver cord, steel-blue eyes and pale sand-blonde hair",
+      "exposure": "her field dress shows skin — bare shoulders and a deep neckline with natural cleavage above the bodice, and bare thighs at both sides between the skirt panels. Intimate areas covered; no corset.",
+      "scene": "a broken stone speaker's platform on a western heath before a storm, blank sheets of parchment flying past on the wind, a dark hill fort softly out of focus",
+      "pose": "thrusting the seal's face straight out in front of her at arm's length, her other hand on her hip, feet squared on the edge of the platform",
+      "light": "pale light through black clouds and the ochre glow of the seal",
+      "expression": "dry, unbending and defiant"
+     }
+    }
+   },
+   "mecha": {
+    "frame": "C",
+    "ko": {
+     "한 줄": "자두빛 단발의 작전 책사 — 모래빛 광택 슈트에 검은 등뼈 외골격, 겹겹이 뜬 폐기 작전안 사이에서 봉인 키를 꽂는",
+     "얼굴": "이마가 높고 턱이 좁은 지적인 얼굴, 옅은 은빛 눈과 긴 속눈썹, 얇은 은테 증강 안경, 차분한 입술(20대 후반)",
+     "머리": "턱까지 오는 자두빛 와인색 직선 단발, 일자 앞머리, 귀 뒤의 작은 안테나 핀",
+     "몸": "보통 키, 가늘고 곧은 몸, 긴 목",
+     "종족": "인간 — 표지 없음, 검은 쇠 이어 통신기",
+     "옷": "모래빛 광택 하이컷 슈트와 검은 어깨 재킷(남청 안감 · 은 배선), 등뼈를 따라 이어진 큼직한 검은 마디의 외골격 척추와 팔다리의 가는 지지대, 허벅지의 데이터 카트리지, 기계 장화",
+     "색": "모래빛 · 검은 쇠, 점색으로 남청 안감과 은 배선, 황토빛 회로 광, 눈은 은빛, 머리는 자두빛",
+     "무기": "Kendhalen — 뼈빛 손잡이의 묵직한 명령 봉인 키, 끝에서 황토빛 봉인 문양",
+     "자세": "공중에 뜬 제어 기둥에 키를 꽂아 비틀며 상체를 숙임, 다른 손은 화면을 밀어냄",
+     "장면": "불 꺼진 이동 작전실, 겹겹이 쌓인 흐린 작전 홀로그램, 하나만 밝아짐",
+     "빛": "황토빛 홀로그램과 어두운 푸른 그늘",
+     "노출": "척추 외골격 옆으로 트인 등, 앞 지퍼의 깊은 목선, 맨 허벅지"
+    },
+    "en": {
+     "person": "an adult woman in her late twenties with a scholarly face, a high forehead and a narrow chin, pale silver eyes with long lashes behind thin silver-rimmed display glasses and calm lips; of average height, slim and upright with a long neck",
+     "hair": "wine-plum hair in a sharp, straight chin-length bob with a blunt fringe and a small antenna pin behind one ear",
+     "race_mark": "human — no other marks; a small black-iron ear comm",
+     "costume": "a glossy sand-coloured high-cut pilot leotard-suit and a cropped black shoulder jacket lined in navy with silver wiring, worn inside an open skeletal exoskeleton frame: a prominent spine of large articulated black vertebrae, thin struts along her arms and legs with exposed joints, data cartridges on the thigh struts and mechanical boots; the frame reads as separate machinery around a clearly visible person",
+     "colours": "sand and black iron as the main colours, with small accents of navy lining and silver wiring, ochre circuit light, silver eyes and wine-plum hair",
+     "weapon": "a heavy command seal key with a bone-white handle, an abstract ochre lock emblem without letters shining at its tip",
+     "pose": "leaning in to drive the key into a floating control column and twist it, her other hand pushing a hologram aside",
+     "scene": "a darkened mobile war room, layer upon layer of dim discarded battle plans hanging as holograms of lines and abstract glyphs, a single one flaring bright",
+     "light": "ochre hologram light against dark blue shadow",
+     "expression": "composed, exact and certain",
+     "exposure": "the pilot suit is cut bold — an open back on both sides of the machine spine, a deep zip-down neckline with natural cleavage and bare thighs below the high-cut hips; the frame stays on. Intimate areas covered; no corset."
+    },
+    "who": "an upright operations strategist who broke her own command key, a sage whose rejected plans keep running until the moment they are needed",
+    "cuts": {
+     "ability": {
+      "ko": "등뼈 같은 한마디 — 본 작전이 무너지는 순간, 묻혀 있던 작전안이 전장 위에 빛의 등뼈로 켜진다",
+      "scene": "a collapsing battle line on a dusty plain at dusk, a great red hologram plan above it shattering to fragments; beneath it a long spine of ochre light segments locks together across the ground, and small, distant armoured figures wheel around to follow it",
+      "pose": "standing on the roof of a halted command vehicle, one arm sweeping the broken red plan aside, the seal key glowing in the other hand",
+      "light": "dying red light giving way to steady ochre",
+      "expression": "no triumph, only readiness"
+     },
+     "ultimate": {
+      "ko": "놓아준 손 — 제한을 푼 기체가 눈부신 힘으로 날아오르고, 수칙을 어기는 순간 숨은 봉인이 켜진다",
+      "scene": "a holding bay at night with opened restraint clamps swinging loose; beyond the open doors a small, distant armoured figure soars away blazing with white-gold power, and around it faint ochre lock rings are already closing, twice as thick as the clamps it left behind",
+      "pose": "standing among the open clamps with one empty hand still extended, slowly turning the seal key with the other",
+      "light": "receding white-gold glare and cold blue floodlights",
+      "expression": "bitter resolve, eyes narrowed"
+     }
+    },
+    "alt": {
+     "frame": "B",
+     "ko": {
+      "한 줄": "얼음빛 머리의 중장 관제 책사 — 검은 쇠 · 모래빛 강화복에 접이식 관제 등판, 모래 폭풍 속에 봉인 키를 땅에 찍는",
+      "얼굴": "각이 부드러운 네모난 얼굴, 깊은 갈색 큰 눈과 긴 속눈썹, 진한 눈썹, 도톰하고 다부진 입술(30세 안팎)",
+      "머리": "허리까지 오는 얼음빛 흰 푸른 머리를 굵게 하나로 땋음, 넘긴 앞머리",
+      "몸": "큰 키, 가슴과 골반이 풍만하고 자세가 곧은 몸",
+      "옷": "목부터 발끝까지 검은 쇠 · 모래빛 전신 강화복 — 갈비뼈처럼 겹친 가슴 외장, 두꺼운 어깨, 등에 펼친 마디 관제 마스트, 허리의 봉인 장치, 남청 관절 덮개와 은 선, 투구는 벗어 허리에",
+      "색": "검은 쇠 · 모래빛, 점색으로 남청 관절과 은 선, 황토빛 회로 광, 눈은 갈색, 머리는 얼음빛",
+      "자세": "한 무릎을 꿇고 두 손으로 키를 땅에 찍음, 등의 마스트가 활짝 펼쳐짐",
+      "장면": "모래 폭풍이 이는 황야의 버려진 검문소, 넘어진 차단 기둥",
+      "빛": "누런 폭풍 빛과 땅에서 솟는 황토빛 회로",
+      "노출": "가슴 유닛의 깊은 V, 허벅지 판을 뗀 한쪽 다리"
+     },
+     "en": {
+      "person": "an adult woman of about thirty with a softly squared face, large, deep brown eyes with long lashes, strong brows and full, determined lips; tall and upright with a full bust and full hips",
+      "hair": "icy white-blue hair in one thick braid to her waist, the front swept back from her forehead",
+      "costume": "a full heavy powered exosuit of black iron and sand-coloured plating covering her from collar to toe: a chest unit layered like ribs, thick shoulder armour, a back unit unfolding into a segmented sensor mast, a seal device at the waist, navy joint covers and thin silver lines; the helmet is off, mag-locked at her hip, her whole head visible",
+      "colours": "black iron and sand as the main colours, with small accents of navy joint covers and silver lines, ochre circuit light, brown eyes and icy white-blue hair",
+      "exposure": "the exosuit covers her body; the chest unit opens in a deep V showing the fitted inner suit with natural cleavage, and one thigh plate is left off, showing a bare thigh above the knee armour. Intimate areas covered; no corset.",
+      "scene": "an abandoned checkpoint on the western wasteland in a rising sandstorm, toppled barrier posts softly out of focus; ochre circuit lines racing across the ground",
+      "pose": "kneeling on one knee and pressing the key into the ground with both hands, the mast on her back fanned fully open",
+      "light": "yellow storm light and ochre light rising from the ground",
+      "expression": "grave, unafraid and unwavering"
+     }
+    }
+   }
+  },
+  "lidrahel": {
+   "fantasy": {
+    "ko": {
+     "한 줄": "짧은 잿빛 은발의 침묵의 기사 — 거울처럼 닦은 쇠 장갑과 어깨 갑옷, 말없이 주먹을 내지르며 돌진하는",
+     "얼굴": "이목구비가 반듯한 길고 단정한 얼굴, 고요한 잿빛 바다색 눈과 긴 속눈썹, 곧은 눈썹, 닫힌 옅은 입술(20대 후반)",
+     "머리": "귀밑까지 짧게 자른 옅은 잿빛 은발, 가지런히 옆으로 넘긴 앞머리",
+     "몸": "큰 키, 어깨가 곧고 군살 없이 길게 뻗은 몸",
+     "종족": "인간 — 표지 없음, 한쪽 귀의 작은 물방울 은 귀걸이",
+     "옷": "모래빛 짧은 갑옷 상의, 넓은 검은 가죽 띠, 허리 뒤로만 내린 모래빛 짧은 망토 자락, 허벅지 옆의 검은 쇠 판, 긴 검은 가죽 장화",
+     "색": "모래빛 · 검은 쇠와 거울빛 은, 물빛 잔물결, 눈은 잿빛 바다색, 머리는 잿빛 은발",
+     "무기": "Meshaltell — 티 없이 닦은 쇠 장갑과 겹 어깨 갑옷 한 벌, 주먹 끝에서 물결 같은 빛",
+     "자세": "낮게 파고들며 오른 주먹을 곧게 내지름, 왼 장갑은 가슴 앞을 막음, 뒤로 물빛 파문",
+     "장면": "새벽 강가의 무너지는 목책, 튀는 나무 조각과 물방울, 흐릿한 줄지은 창끝",
+     "빛": "차가운 새벽 푸른빛과 거울 갑옷의 번쩍임",
+     "노출": "갑옷 상의 아래 맨 배, 허벅지 옆, 깊은 목선"
+    },
+    "en": {
+     "person": "an adult woman in her late twenties with a long, regular, well-ordered face, still sea-grey eyes with long lashes, straight brows and closed pale lips; tall and square-shouldered with a lean, long-lined figure",
+     "hair": "pale ash-silver hair cropped short just below the ears, the fringe combed neatly to one side",
+     "race_mark": "human — no other marks; one small silver drop earring",
+     "costume": "a cropped sand-coloured armoured jacket fastened with black-iron clasps, a wide black leather belt, a short sand-coloured half-skirt falling only at the back, black-iron plates at the sides of her hips and long black leather boots; a Western high-fantasy shock-troop captain's armour",
+     "colours": "sand, black iron and mirror-bright silver, with rippling water-blue light, sea-grey eyes and pale ash-silver hair",
+     "weapon": "a matched set of flawless mirror-polished steel gauntlets and layered steel pauldrons worn on her arms and shoulders, ripples of water-blue light running from the knuckles",
+     "pose": "driving in low and throwing a straight right punch, the left gauntlet guarding her chest, rings of water-blue light trailing behind her",
+     "scene": "a palisade bursting apart on a riverbank at dawn, splinters and drops of water flying, a row of spear points softly out of focus behind her",
+     "light": "cold blue dawn light with hard flashes on the polished steel",
+     "expression": "utterly silent and concentrated, lips closed",
+     "exposure": "her armour shows skin — a bare stomach below the cropped jacket, a deep neckline with natural cleavage, and bare thighs above the long boots; the armour pieces stay on. Intimate areas covered; no corset."
+    },
+    "who": "a silent knight of the river plains who leads seven hundred with a nod, whose polished steel gauntlets break every line they touch",
+    "cuts": {
+     "ability": {
+      "ko": "말 없는 칠백 — 고갯짓 하나에 칠백 군사가 냇물처럼 한 몸으로 휘어 흐른다",
+      "scene": "a pale misty plain at first light; behind her a column of hundreds of small, distant armoured soldiers curves across the grass like a stream, a thin ribbon of water-blue light running through every rank",
+      "pose": "walking ahead of the column seen in three-quarter view, chin dipped in a slight nod, one gauntlet half raised with two fingers extended",
+      "light": "soft grey dawn and water-blue light along the ranks",
+      "expression": "quiet trust, eyes lowered"
+     },
+     "ultimate": {
+      "ko": "닿으면 무너지는 진 — 칠백의 발소리가 하나로 겹친 물결이 성벽 한 점에 닿자 벽이 통째로 주저앉는다",
+      "scene": "a high stone fortress wall splitting open from a single point; a great ring-shaped shock wave of water-blue light has struck it, whole towers tilting and falling in slabs, and behind her the small, distant ranks of hundreds are frozen in the same stride",
+      "pose": "at the instant of impact, one gauntlet buried in the cracking wall, body stretched in a straight line from heel to fist",
+      "light": "a white flash at the point of impact, dust and blue ripples around it",
+      "expression": "calm at the centre of the noise"
+     }
+    },
+    "alt": {
+     "ko": {
+      "한 줄": "짙은 청록빛 땋은 머리의 돌격 기사 — 검은 가죽과 모래빛 사슬, 황야의 노을 아래 두 쇠 주먹을 맞부딪치는",
+      "얼굴": "턱이 강한 넓은 얼굴, 깊은 금갈색 눈과 짙은 속눈썹, 낮고 진한 눈썹, 도톰한 아랫입술(20대 후반)",
+      "머리": "정수리에서 바짝 땋아 내려 허리까지 오는 짙은 청록빛 외가닥 머리, 옆은 매끈하게 붙임",
+      "몸": "보통 키, 허리는 잘록하고 엉덩이와 허벅지가 풍만한 단단한 몸",
+      "옷": "앞을 엮은 검은 가죽 조끼, 허리까지 오는 모래빛 사슬 앞자락, 검은 쇠 고리 허리띠, 한쪽이 트인 짧은 가죽 치마, 은 무릎 갑의 장화, 목에 두른 모래빛 스카프",
+      "색": "검은 쇠 · 모래빛 · 거울빛 은, 물빛 잔물결, 눈은 금갈색, 머리는 짙은 청록",
+      "자세": "다리를 벌리고 서서 두 장갑을 가슴 앞에서 맞부딪침, 충격 고리가 퍼짐",
+      "장면": "노을 지는 황야의 마른 강바닥, 나란히 꽂힌 이름 없는 깃대들",
+      "빛": "붉은 노을의 역광과 장갑 사이의 푸른빛",
+      "노출": "조끼의 깊은 목선, 맨 옆구리, 치마 트임의 허벅지"
+     },
+     "en": {
+      "person": "an adult woman in her late twenties with a broad face and a strong jaw, deep golden-brown eyes with dark lashes, low, thick brows and a full lower lip; of average height, compact and curvy with a narrow waist and full hips and thighs",
+      "hair": "dark blue-green hair braided tightly from the crown into a single rope to her waist, the sides lying sleek against her head",
+      "costume": "a laced black leather vest, an apron of fine sand-gold mail hanging from the waist, a belt of black-iron rings, a short leather skirt open at one side, boots with silver knee armour and a sand-coloured scarf at her throat; a Western high-fantasy veteran breaker's war gear",
+      "colours": "black iron, sand and mirror-bright silver, with rippling water-blue light, golden-brown eyes and dark blue-green hair",
+      "exposure": "her war gear shows skin — a deep laced neckline with natural cleavage, bare flanks below the vest, and one bare thigh at the skirt's open side; the armour pieces stay on. Intimate areas covered; no corset.",
+      "scene": "a dry riverbed on the western heath at sunset, a long row of plain banner poles planted side by side softly out of focus behind her; dust lifting in rings from the ground",
+      "pose": "standing with feet wide and slamming the two gauntlets together before her chest, a ring of force bursting outward",
+      "light": "red sunset behind her and a flare of blue light between the fists",
+      "expression": "wordless, burning resolve"
+     }
+    }
+   },
+   "mecha": {
+    "frame": "B",
+    "ko": {
+     "한 줄": "푸른 잿빛 머리의 중장 돌파대장 — 모래빛 강화복에 거울 은 돌격 장갑, 방벽 한 점에 주먹을 꽂는",
+     "얼굴": "작고 단단한 사각턱 얼굴, 흔들림 없는 호박빛 눈과 긴 속눈썹, 짧은 진한 눈썹, 일자로 다문 입(20대 후반)",
+     "머리": "한쪽 옆을 짧게 민 푸른 잿빛 머리, 반대쪽은 턱까지 쏠려 내려옴",
+     "몸": "중간보다 큰 키, 허리가 가늘고 균형 잡힌 단단한 몸",
+     "종족": "인간 — 표지 없음, 목 옆의 작은 은 골전도 단자 장식",
+     "옷": "목부터 발끝까지 모래빛 · 검은 쇠 전신 강화복 — 충각처럼 각진 가슴, 물결 냉각관이 도는 팔, 종아리의 돌진 추진기, 투구는 벗어 허리에",
+     "색": "모래빛 · 검은 쇠 · 거울 은, 물빛 동조 광, 눈은 호박빛, 머리는 푸른 잿빛",
+     "무기": "Meshaltell — 거울 은으로 닦은 돌격용 큰 장갑 주먹과 어깨 외장 한 벌, 충격 피스톤과 물빛 고리",
+     "자세": "추진기를 켜고 미끄러지듯 돌진하며 뒤로 당긴 주먹을 내지르기 직전",
+     "장면": "밤의 강화 방벽 앞, 쏟아지는 탐조등과 빗줄기, 금이 가는 벽",
+     "빛": "흰 탐조등과 주먹의 물빛",
+     "노출": "가슴 유닛의 깊은 V 와 허벅지 판을 뗀 한쪽 다리"
+    },
+    "en": {
+     "person": "an adult woman in her late twenties with a small, firm face and a square chin, unwavering amber eyes with long lashes, short dark brows and a mouth closed in a straight line; somewhat above average height, trim-waisted and evenly built",
+     "hair": "smoky blue-grey hair shaved close on one side and swept over to jaw length on the other",
+     "race_mark": "human — no other marks; a small silver bone-conduction stud at the side of her neck",
+     "costume": "a full heavy powered exosuit of sand and black-iron plating covering her from collar to toe: an angular ram-shaped chest unit, arms ringed with rippling coolant lines, charge thrusters in the calves, reinforced boots and a compact back unit; the helmet is off, mag-locked at her hip, her whole head visible",
+     "colours": "sand, black iron and mirror silver, with water-blue sync light, amber eyes and smoky blue-grey hair",
+     "weapon": "a matched set of oversized assault gauntlets and shoulder armour polished to mirror silver, impact pistons and rings of water-blue light at the knuckles",
+     "pose": "skimming forward on her calf thrusters with one fist drawn far back, an instant before the punch",
+     "scene": "before a fortified blast wall at night in slanting rain, searchlights glaring down, the first cracks spreading across the wall",
+     "light": "hard white searchlights and water-blue light from the fists",
+     "expression": "wordless and absolutely focused",
+     "exposure": "the exosuit covers her body; the chest unit opens in a deep V showing the fitted inner suit with natural cleavage, and one thigh plate is left off, showing a bare thigh above the knee armour. Intimate areas covered; no corset."
+    },
+    "who": "a silent breakthrough captain of the frontier mercenaries, whose seven hundred follow her every motion without a single signal",
+    "cuts": {
+     "ability": {
+      "ko": "말 없는 칠백 — 통신이 모두 꺼진 하늘 아래, 그가 몸을 기울이면 칠백 기가 똑같이 기운다",
+      "scene": "a dark plain under a sky full of blank, static-filled broadcast lights; hundreds of small, distant armoured figures in perfect rows lean into exactly the same angle as she does, a thin water-blue line at every visor",
+      "pose": "tilting her whole body into a turn at speed, one gauntlet trailing low above the ground",
+      "light": "grey static glow above and hundreds of blue points of light below",
+      "expression": "silent, serene, listening to nothing"
+     },
+     "ultimate": {
+      "ko": "닿으면 무너지는 진 — 칠백 기의 충돌이 한순간 한 점에 겹쳐 거대한 방어선이 통째로 접힌다",
+      "scene": "a colossal defensive line of armoured walls and shield emitters folding inward around one point of impact; rings of water-blue force stack one inside another, and hundreds of small, distant armoured figures strike the wall in the same instant to both sides",
+      "pose": "punching straight through the centre of the wall, arm fully extended, fragments hanging motionless around her",
+      "light": "a blinding white-blue core at the fist against black smoke",
+      "expression": "eyes wide open, mouth still closed"
+     }
+    },
+    "alt": {
+     "frame": "A",
+     "ko": {
+      "한 줄": "검붉은 체리빛 긴 머리의 돌격기 — 검은 보디슈트에 거울 은 팔과 어깨, 정비 사열대에서 장갑을 조이는",
+      "얼굴": "갸름하고 부드러운 얼굴, 크고 또렷한 물빛 눈과 긴 속눈썹, 옅은 눈썹, 작고 단정한 입(20대 중반)",
+      "머리": "허리 아래까지 오는 검붉은 체리빛 생머리를 낮은 양갈래로 묶음, 눈썹 위 일자 앞머리",
+      "몸": "큰 키, 다리가 아주 길고 날씬한 몸",
+      "옷": "검은 보디슈트와 모래빛 줄 위에 가벼운 장갑 — 돌격 장갑과 어깨 외장, 얇은 다리 유닛, 접이식 보조 추진 등 유닛",
+      "색": "검은 쇠 · 모래빛 · 거울 은, 물빛 동조 광, 눈은 물빛, 머리는 검붉은 체리빛",
+      "자세": "한쪽 장갑의 손목 고리를 다른 손으로 조이며 고개를 살짝 숙이고 걸어 나옴",
+      "장면": "출격 직전 격납고 통로, 양옆에 똑같은 장갑이 끝없이 걸린 거치대",
+      "빛": "천장의 줄 조명과 출구의 흰빛",
+      "노출": "등이 트인 슈트, 깊은 목선, 다리 유닛 위 맨 허벅지"
+     },
+     "en": {
+      "person": "an adult woman in her mid-twenties with a soft, slender face, large, clear aqua eyes with long lashes, faint brows and a small, neat mouth; tall and slim with very long legs",
+      "hair": "straight black-cherry red hair falling below her waist in two low tails, with a blunt fringe just above her brows",
+      "costume": "a black pilot bodysuit with sand-coloured stripes, over which light armour units are mounted only on the limbs and back: the assault gauntlets and shoulder armour, slender leg units and a back unit of folding booster vanes; most of her torso stays the fitted suit",
+      "colours": "black iron, sand and mirror silver, with water-blue sync light, aqua eyes and black-cherry red hair",
+      "exposure": "the bodysuit is cut bold — an open back, a deep neckline with natural cleavage and bare thighs between the high-cut suit and the leg units; the armour units stay on. Intimate areas covered; no corset.",
+      "scene": "a hangar corridor just before launch, endless racks of identical empty armour sets on both sides, the bright launch door softly out of focus behind her",
+      "pose": "walking forward while tightening the wrist ring of one gauntlet with the other hand, her head slightly bowed and eyes raised",
+      "light": "rows of ceiling lights and white light from the open door behind",
+      "expression": "composed, unreadable and quietly intense"
+     }
+    }
+   }
+  },
+  "valtian": {
+   "fantasy": {
+    "ko": {
+     "한 줄": "황갈색 갈기 머리의 관문 파수꾼 — 검은 쇠와 짐승 털가죽, 문만큼 큰 외날 대검을 어깨에 멘",
+     "얼굴": "광대와 턱선이 굵은 호탕한 얼굴, 부리부리한 주황빛 눈과 짙은 속눈썹, 치켜선 눈썹, 송곳니가 살짝 보이는 웃음(20대 후반)",
+     "머리": "사자 갈기처럼 부푼 황갈색 긴 머리, 옆머리 몇 가닥을 쇠 구슬로 묶음",
+     "몸": "아주 큰 키, 어깨가 넓고 가슴이 풍만한 위풍당당한 몸",
+     "종족": "인간 — 표지 없음, 짐승 이빨 모양 검은 쇠 귀걸이",
+     "옷": "짐승 머리를 새긴 검은 쇠 가슴갑, 모래빛 털가죽을 두른 한쪽 어깨, 쇠못 박은 넓은 허리띠, 짧은 쇠 판 치마와 붉은 갈색 가죽끈, 털 두른 쇠 장화",
+     "색": "모래빛 · 검은 쇠, 붉은 갈색 가죽, 눈은 주황, 머리는 황갈색",
+     "무기": "Bergastrea — 문빗장만큼 넓고 무거운 외날 대검, 등쪽에 톱니 쇠 테, 날에서 짐승 숨 같은 붉은 김",
+     "자세": "한 발을 부서진 방패 위에 올리고 대검을 어깨에 걸친 채 손가락으로 앞을 도발",
+     "장면": "해 질 녘 거대한 석조 관문 앞, 닫힌 쇠창살 문, 흙먼지",
+     "빛": "낮은 붉은 햇살과 문 안쪽 횃불",
+     "노출": "짧은 가슴갑 아래 맨 배, 깊은 목선, 맨 허벅지"
+    },
+    "en": {
+     "person": "an adult woman in her late twenties with a bold, big-boned face and a strong jaw, blazing orange eyes with dark lashes, rising brows and a broad grin that shows one sharp canine tooth; very tall and imposing, with broad shoulders and a full bust",
+     "hair": "long tawny golden-brown hair as full and wild as a mane, a few side strands bound with iron beads",
+     "race_mark": "human — no other marks; black-iron earrings shaped like animal fangs",
+     "costume": "a short black-iron breastplate embossed with a snarling beast's head, sand-coloured fur over one shoulder, a wide studded belt, a short skirt of iron lames laced with russet leather and fur-trimmed iron boots; a Western high-fantasy gate champion's armour",
+     "colours": "sand and black iron with russet leather, orange eyes and tawny golden-brown hair",
+     "weapon": "an enormous single-edged greatsword as broad as a gate bar, its spine rimmed with notched iron, red vapour curling from the blade like an animal's breath",
+     "pose": "one boot planted on a broken shield, the greatsword resting on her shoulder, beckoning the next challenger with two fingers",
+     "scene": "before a colossal stone gatehouse at sunset, its iron portcullis closed behind her and softly out of focus; dust blowing across the road",
+     "light": "low red sunlight and torchlight from inside the gate",
+     "expression": "roaring confidence, thoroughly enjoying herself",
+     "exposure": "her armour shows skin — a bare stomach below the short breastplate, a deep neckline with natural cleavage, and bare thighs between the iron skirt and the boots; the armour pieces stay on. Intimate areas covered; no corset."
+    },
+    "who": "a gate-warden of the old heartland, a greatsword champion whose low growl turns the timid back before they reach the threshold",
+    "cuts": {
+     "ability": {
+      "ko": "문을 지키는 맹수 — 등진 문 전체가 으르렁거리는 짐승의 그림자가 되고, 길 위의 발걸음이 돌아선다",
+      "scene": "a mountain road before a great gate at night; behind her the dark gateway has become the vast shadow of a crouching beast, its eyes two torches and the portcullis its teeth, and far down the road small, distant travellers and soldiers falter and turn back",
+      "pose": "sitting at ease on the threshold stone with the greatsword planted point-down between her boots, both hands folded over its pommel",
+      "light": "two burning torches above and deep blue night around",
+      "expression": "lazy, half-lidded menace"
+     },
+     "ultimate": {
+      "ko": "관문 앞의 연전 — 꺾을 때마다 커진 그의 그림자가 관문만 해지고, 탁자 위 술잔에서는 아직 김이 오른다",
+      "scene": "the wide field before the gate at high noon; broken lances and fallen riderless banners without emblems lie in a long row, her towering red-lit silhouette looms over the gatehouse behind her, and across the field a wavering host of small, distant soldiers holds back; in the foreground a single steaming cup stands on a small camp table",
+      "pose": "swinging the greatsword round in a full, sweeping horizontal cut, one foot sliding through the dust",
+      "light": "fierce noon sun with a red glow rising from the blade",
+      "expression": "wild exhilaration, mouth open in a battle roar"
+     }
+    },
+    "alt": {
+     "ko": {
+      "한 줄": "눈처럼 흰 긴 머리의 관문 검사 — 검은 쇠 반신 갑주와 모래빛 천, 눈보라 치는 고갯문에서 대검을 땅에 끌며 다가오는",
+      "얼굴": "뺨이 매끈한 갸름한 얼굴, 눈꼬리가 긴 붉은 갈색 눈과 긴 속눈썹, 가는 눈썹, 차갑게 휜 붉은 입술(20대 후반)",
+      "머리": "엉덩이까지 오는 눈처럼 흰 곧은 머리, 뒤로 바짝 넘겨 높은 뿔피리 모양 쇠 고리로 묶음",
+      "몸": "큰 키, 허리가 가늘고 다리가 긴 조각 같은 몸",
+      "옷": "왼쪽 어깨와 팔만 덮은 검은 쇠 갑주, 가슴을 가로지른 모래빛 천과 짐승 이빨 목걸이, 낮게 걸친 쇠 고리 허리띠, 앞뒤로 갈라진 긴 모래빛 치마, 검은 쇠 정강이 갑",
+      "색": "검은 쇠 · 모래빛, 붉은 갈색 가죽, 눈은 붉은 갈색, 머리는 눈빛 흰색",
+      "자세": "대검 끝을 뒤로 끌며 천천히 걸어옴, 칼끝이 돌바닥에 불꽃을 냄",
+      "장면": "눈보라 치는 산 고개의 석조 관문 안쪽, 얼어붙은 쇠사슬",
+      "빛": "푸른 눈빛과 칼끝의 붉은 불꽃",
+      "노출": "맨 오른쪽 어깨와 팔, 맨 배, 치마 옆의 긴 다리"
+     },
+     "en": {
+      "person": "an adult woman in her late twenties with a smooth-cheeked, slender face, long-tailed red-brown eyes with long lashes, thin brows and cool, curved red lips; tall and sculpted with a small waist and long legs",
+      "hair": "snow-white straight hair falling to her hips, drawn back tightly and bound high through an iron ring shaped like a war horn",
+      "costume": "black-iron armour covering only her left shoulder and arm, a band of sand-coloured cloth wrapped across her chest under a necklace of animal fangs, a low-slung belt of iron rings with russet leather straps, a long sand-coloured skirt split at both sides and black-iron greaves; a Western high-fantasy duellist-warden's armour",
+      "colours": "black iron and sand with russet leather, red-brown eyes and snow-white hair",
+      "exposure": "her armour shows skin — her right shoulder and arm, her stomach and the sides of her waist are bare, natural cleavage shows above the chest wrap, and the split skirt shows her long legs; the armour pieces stay on. Intimate areas covered; no corset.",
+      "scene": "the inner arch of a mountain pass gate in a snowstorm, frozen chains hanging from the stone softly out of focus; snow and sparks blowing past",
+      "pose": "walking slowly toward the viewer, dragging the greatsword behind her in one hand so its tip throws sparks from the flagstones",
+      "light": "cold blue snow light and red sparks at the blade's tip",
+      "expression": "icy, unhurried and dangerous"
+     }
+    }
+   },
+   "mecha": {
+    "frame": "B",
+    "ko": {
+     "한 줄": "구릿빛 섞인 짙은 갈색 머리의 중장 관문기 — 짐승 어깨의 검은 강화복, 차단기 대검을 두 손으로 내려찍는",
+     "얼굴": "이마가 시원하고 코가 큼직한 서글서글한 얼굴, 라임빛 초록 눈과 긴 속눈썹, 굵은 눈썹, 씩 웃는 입(20대 후반)",
+     "머리": "어깨 아래까지 오는 짙은 갈색 거친 머리에 구릿빛 가닥, 반을 뒤로 질끈 묶음",
+     "몸": "아주 큰 키, 가슴과 어깨가 큰 당당한 몸",
+     "종족": "인간 — 표지 없음, 송곳니 꼴 이어 통신기",
+     "옷": "목부터 발끝까지 검은 쇠 · 모래빛 전신 강화복 — 짐승 머리 꼴 어깨 외장, 가슴의 공명 코어, 두꺼운 유압 팔, 고정 갈퀴 장화, 등의 증기 배출구, 투구는 벗어 허리에",
+     "색": "검은 쇠 · 모래빛, 붉은 주황 열기, 눈은 라임빛 초록, 머리는 짙은 갈색에 구릿빛",
+     "무기": "Bergastrea — 관문 차단기로 벼린 초중량 외날 블레이드, 등쪽의 반동 실린더와 달아오른 날",
+     "자세": "대검을 머리 위에서 두 손으로 내려찍어 땅이 갈라짐",
+     "장면": "협곡 관문의 거대한 차단문 앞, 밤의 경고등과 증기",
+     "빛": "회전하는 주황 경고등과 붉은 날",
+     "노출": "가슴 유닛의 깊은 V 와 허벅지 판을 뗀 한쪽 다리"
+    },
+    "en": {
+     "person": "an adult woman in her late twenties with an open, friendly face, a wide brow and a strong nose, lime-green eyes with long lashes, thick brows and a lopsided grin; very tall and commanding, with big shoulders and a full bust",
+     "hair": "rough dark brown hair streaked with bronze, falling just past her shoulders, half of it tied back in a careless knot",
+     "race_mark": "human — no other marks; a fang-shaped ear comm",
+     "costume": "a full heavy powered exosuit of black iron and sand plating covering her from collar to toe: shoulder armour shaped like snarling beast heads, a chest unit with a round resonance core, thick hydraulic arms, boots with grappling claws and steam vents on her back unit; the helmet is off, mag-locked at her hip, her whole head visible",
+     "colours": "black iron and sand with red-orange heat, lime-green eyes and dark brown hair streaked with bronze",
+     "weapon": "a super-heavy single-edged blade forged from a gate barrier, recoil cylinders along its spine and a red-hot cutting edge",
+     "pose": "bringing the blade down from overhead with both hands, the ground plating splitting beneath the blow",
+     "scene": "in front of the giant blast gate of a canyon checkpoint at night, warning lamps and jets of steam softly out of focus",
+     "light": "turning orange warning lamps and the red glow of the edge",
+     "expression": "loud, fearless joy",
+     "exposure": "the exosuit covers her body; the chest unit opens in a deep V showing the fitted inner suit with natural cleavage, and one thigh plate is left off, showing a bare thigh above the knee armour. Intimate areas covered; no corset."
+    },
+    "who": "a gate-warden of the frontier mercenaries, a heavy-blade champion who grows stronger with every duel fought before her door",
+    "cuts": {
+     "ability": {
+      "ko": "문을 지키는 맹수 — 관문 전체가 낮게 울리며 다가오는 편대의 계기가 거리마다 하나씩 흔들린다",
+      "scene": "a canyon road leading to a titanic steel gate at dusk; the whole gate vibrates with visible rings of deep orange sound that roll down the canyon, and a column of small, distant armoured figures wavers, their lights flickering more with every ring",
+      "pose": "leaning back against the gate with one palm laid flat on its steel, the heavy blade standing upright beside her",
+      "light": "orange resonance rings through violet dusk",
+      "expression": "a low, knowing half-smile"
+     },
+     "ultimate": {
+      "ko": "관문 앞의 연전 — 이길 때마다 쌓인 출력이 붉은 짐승의 형상으로 등 뒤에 선다",
+      "scene": "a floodlit field of steel plates before the gate, a long row of disabled empty armour frames kneeling with dark lights; each one feeds a stream of red-orange power into her, and a huge beast silhouette of light towers behind her against the gate while small, distant enemy ranks edge backward",
+      "pose": "striding forward out of the streams of power, the blade sweeping up from below in one hand",
+      "light": "red-orange power light against cold white floodlights",
+      "expression": "laughing, eyes bright with hunger for the next opponent"
+     }
+    },
+    "alt": {
+     "frame": "C",
+     "ko": {
+      "한 줄": "타는 주황 머리의 관문 검투사 — 모래빛 광택 슈트에 발톱 달린 검은 외골격, 한낮 차단 레일 위로 대검을 돌리는",
+      "얼굴": "뺨에 볼우물이 팬 둥근 턱 얼굴, 크고 치켜 올라간 보랏빛 눈과 긴 속눈썹, 짧은 눈썹, 도발적인 입매(20대 중반)",
+      "머리": "정수리에 높이 묶어 등 가운데까지 오는 타는 주황빛 곱슬머리, 이마의 검은 바이저 띠",
+      "몸": "보통 키, 가슴과 허벅지가 풍만하고 허리가 잘록한 몸",
+      "옷": "모래빛 · 검은 광택 하이컷 슈트와 소매 없는 털깃 재킷, 발톱 관절의 굵은 검은 외골격 팔다리, 등뼈의 반동 축적기, 갈퀴 장화",
+      "색": "모래빛 · 검은 쇠, 붉은 주황 열기, 눈은 보랏빛, 머리는 타는 주황",
+      "자세": "차단 레일 위에서 몸을 틀어 대검을 옆으로 크게 돌림, 한 발은 뒤로 미끄러짐",
+      "장면": "한낮 황야 검문소의 차단 레일과 콘크리트 장벽, 아지랑이",
+      "빛": "하얀 한낮 햇빛과 달아오른 날",
+      "노출": "맨 배가 보이는 옆트임 슈트, 깊은 목선, 맨 허벅지"
+     },
+     "en": {
+      "person": "an adult woman in her mid-twenties with a round-chinned face and dimples, big, upswept violet eyes with long lashes, short brows and a provoking curl to her lips; of average height with a full bust, a narrow waist and full thighs",
+      "hair": "blazing orange curls tied high on her crown and falling to the middle of her back, a black visor band across her brow",
+      "costume": "a glossy sand and black high-cut pilot leotard-suit with a sleeveless fur-collared jacket, worn inside an open skeletal exoskeleton frame: heavy black struts along her arms and legs with claw-shaped joints, a spine rig holding recoil accumulators and mechanical boots with grappling claws; the frame reads as separate machinery around a clearly visible person",
+      "colours": "sand and black iron with red-orange heat, violet eyes and blazing orange hair",
+      "exposure": "the pilot suit is cut bold — cut-out panels showing her stomach at both sides, a deep neckline with natural cleavage and bare thighs below the high-cut hips; the frame stays on. Intimate areas covered; no corset.",
+      "scene": "a wasteland checkpoint at blazing noon, barrier rails and concrete blast walls softly out of focus in the heat haze",
+      "pose": "twisting at the waist on top of a barrier rail and whirling the heavy blade out sideways, one boot sliding back along the steel",
+      "light": "white noon sunlight and the glowing edge of the blade",
+      "expression": "cocky, daring anyone to come closer"
+     }
+    }
+   }
+  },
+  "jadbessel": {
+   "fantasy": {
+    "ko": {
+     "한 줄": "흰 보르조이 귀의 수인 변경백 — 흰 판금과 얼음빛 망토, 양날 창을 빙글 돌려 앞뒤를 한꺼번에 베는",
+     "얼굴": "콧대가 길고 곧은 귀족적인 얼굴, 옥빛 초록 눈과 긴 속눈썹, 아치형 눈썹, 자부심 어린 옅은 미소(20대 후반)",
+     "머리": "허리 아래까지 오는 얼음빛 옅은 하늘색 비단 머리, 옆머리를 은 고리로 묶어 앞으로 늘어뜨림, 옥 박힌 은 관",
+     "몸": "아주 큰 키, 목과 팔다리가 길고 가는 우아한 몸",
+     "종족": "수인(사냥개 갈래) — 뒤로 접힌 비단결 흰 보르조이 귀(옥 귀걸이), 깃털처럼 긴 털의 흰 꼬리(은 고리)",
+     "옷": "은 테를 두른 흰 판금 가슴갑과 날개꼴 어깨 갑, 얼음 하늘빛 안감의 흰 모피 망토, 옥 브로치, 짧은 흰 갑 치마와 앞이 열린 긴 겉자락, 박차 달린 흰 장화",
+     "색": "흰색 · 얼음 하늘빛 · 은, 옥빛 보석, 눈은 옥빛 초록, 머리는 얼음빛 하늘색",
+     "무기": "Cantelwin — 양쪽 끝에 모두 긴 날을 단 창, 날마다 얼음빛 잔광",
+     "자세": "창 가운데를 잡고 몸 앞에서 크게 돌리며 한 발을 앞으로 뻗음, 망토가 원을 그림",
+     "장면": "눈 덮인 북쪽 초원의 언덕, 멀리 줄지은 높은 석조 누각, 날리는 눈가루",
+     "빛": "맑고 찬 겨울 아침빛과 창날의 얼음빛",
+     "노출": "가슴갑의 깊은 목선, 맨 허리, 앞이 열린 자락 사이 허벅지"
+    },
+    "en": {
+     "person": "an adult woman in her late twenties with an aristocratic face and a long, straight nose, jade-green eyes with long lashes, arched brows and a faint, proud smile; very tall and elegant with a long neck and long, slender limbs",
+     "hair": "silky pale ice-blue hair falling below her waist, two side locks bound with silver rings and drawn forward, and a silver circlet set with jade",
+     "race_mark": "long, silky white borzoi hound ears folded back at the sides of the top of her head, each with a jade earring, and a long, feathered white hound tail with a silver ring",
+     "costume": "a white enamelled steel breastplate edged in silver, wing-shaped pauldrons, a white fur mantle lined in icy sky blue and pinned with a jade brooch, a short white armoured skirt under a long open-fronted overskirt and white spurred boots; a Western high-fantasy border lord's cavalry armour",
+     "colours": "white, icy sky blue and silver with jade gems, jade-green eyes and pale ice-blue hair",
+     "weapon": "a long lance with a full blade at each end, an icy light trailing from both edges",
+     "pose": "gripping the lance at its middle and whirling it in a great circle before her, one leg stretched forward, her mantle spinning out",
+     "scene": "a snowy hill on the far northern grassland, a line of tall stone watchtowers softly out of focus in the distance; powdered snow glittering in the air",
+     "light": "clear, cold winter morning light and the icy gleam of the blades",
+     "expression": "proud, bright and unafraid",
+     "exposure": "her armour shows skin — a deep neckline with natural cleavage, a bare waist below the breastplate, and bare thighs through the open overskirt; the armour pieces stay on. Intimate areas covered; no corset."
+    },
+    "who": "a white-hound-eared margravine of the far northern border, a double-bladed lance rider whose pale host makes raiders turn their horses for home",
+    "cuts": {
+     "ability": {
+      "ko": "열 겹 해자의 누각 — 창끝을 세우자 언덕 둘레에 열 겹 해자가 파이고, 외친 말이 먼 초소까지 빛의 고리로 퍼진다",
+      "scene": "a high snowy hill at dusk ringed by ten concentric moats of ice-blue light, slender white stone towers rising between the rings; from the summit, visible rings of sound travel out to small, distant beacon posts that light up one after another",
+      "pose": "standing at the top of the tallest tower's open parapet, calling out with one hand cupped beside her mouth, the double-bladed lance upright in the other",
+      "light": "violet winter dusk, ice-blue rings and small warm beacon flames",
+      "expression": "clear-voiced and commanding"
+     },
+     "ultimate": {
+      "ko": "흰 갈기의 물결 — 창을 들자 흰 빛의 기병이 날개처럼 펼쳐져 눈벌판을 휩쓴다",
+      "scene": "a vast snowfield under a pale sky; to both sides of her two great wings of galloping white horsemen made of light and blown snow sweep forward, and a far line of small, distant raiders wheels about and flees toward the horizon",
+      "pose": "running at the point of the wedge with the lance levelled in one hand and the other arm flung out as if opening a wing",
+      "light": "dazzling white snow light with ice-blue shadows",
+      "expression": "exultant and fierce"
+     }
+    },
+    "alt": {
+     "ko": {
+      "한 줄": "칠흑 머리의 흰 사냥개 수인 창기사 — 얼음빛 기마 코트와 은 사슬, 높은 누각의 난간에 걸터앉아 국경을 내려다보는",
+      "얼굴": "뺨이 갸름하고 턱이 살짝 갈라진 얼굴, 길고 서늘한 은청색 눈과 긴 속눈썹, 짙은 직선 눈썹, 두툼한 입술(30세 안팎)",
+      "머리": "어깨까지 오는 칠흑의 굵은 물결 머리, 한쪽을 넘겨 은 깃 장식 · 사냥개 귀와 꼬리는 흰 털 그대로",
+      "몸": "큰 키, 가슴이 풍만하고 허리가 잘록한 몸",
+      "옷": "앞을 풀어 헤친 얼음 하늘빛 긴 기마 코트(은 자수), 흰 가죽 보디스 위 은 사슬 가슴받이, 흰 모피 목깃, 옥 단추 띠, 짧은 흰 치마, 허벅지까지 오는 흰 장화",
+      "색": "얼음 하늘빛 · 흰색 · 은, 옥빛 보석, 눈은 은청색, 머리는 칠흑",
+      "자세": "누각 난간에 걸터앉아 한쪽 무릎을 세우고 양날 창을 무릎 위에 비스듬히 얹음",
+      "장면": "가장 높은 누각의 꼭대기, 아래로 겹겹의 언 해자와 눈 덮인 초원, 노을",
+      "빛": "분홍빛 겨울 노을과 눈의 푸른 반사광",
+      "노출": "벌어진 코트 사이 맨 배와 목선, 치마와 장화 사이 허벅지"
+     },
+     "en": {
+      "person": "an adult woman of about thirty with slim cheeks and a faint cleft in her chin, long, cool silver-blue eyes with long lashes, dark straight brows and full lips; tall with a full bust and a narrow waist",
+      "hair": "jet-black hair in heavy waves to her shoulders, one side swept back under a silver feather ornament; her hound ears and tail keep their white fur",
+      "costume": "a long icy sky-blue riding coat embroidered in silver and worn wide open, a chest-piece of silver mail over a cropped white leather bodice, a white fur collar, a belt of jade buttons, a short white skirt and thigh-high white boots; a Western high-fantasy frontier ruler's riding dress",
+      "colours": "icy sky blue, white and silver with jade gems, silver-blue eyes and jet-black hair",
+      "exposure": "her riding dress shows skin — a deep neckline with natural cleavage and a bare stomach between the open sides of the coat, and bare thighs between the short skirt and the boots. Intimate areas covered; no corset.",
+      "scene": "the top of the tallest stone tower at sunset, ring upon ring of frozen moats and snowy grassland softly out of focus far below; a few flakes of snow drifting past",
+      "pose": "sitting on the parapet with one knee drawn up and the double-bladed lance laid slantwise across it, looking down at the viewer",
+      "light": "rose-pink winter sunset and blue light reflected from the snow",
+      "expression": "solitary, haughty and watchful"
+     }
+    }
+   },
+   "mecha": {
+    "frame": "A",
+    "ko": {
+     "한 줄": "옥빛 머리의 사냥개 귀 순찰 기동기 — 흰 보디슈트에 스키형 다리 유닛, 쌍두 창으로 얼음 위를 가르는",
+     "얼굴": "작고 갸름한 얼굴, 끝이 살짝 올라간 하늘빛 눈과 긴 속눈썹, 옅은 주근깨, 자신만만한 웃음(20대 중반)",
+     "머리": "어깨까지 오는 옥빛 초록 층진 머리를 바람에 날리게 넘김, 흰 고글을 이마에 올림",
+     "몸": "큰 키, 다리가 길고 허리가 가는 날랜 몸",
+     "종족": "크림빛 도는 흰 보르조이 귀(하늘빛 통신 클립)와 긴 깃털 같은 흰 꼬리(은 안정 고리)",
+     "옷": "흰 보디슈트 위의 가벼운 장갑 — 날렵한 흰 어깨 외장, 얇은 팔 장갑, 얼음 날이 달린 긴 다리 유닛, 등의 추진 날개 한 쌍과 음향 중계 안테나",
+     "색": "흰색 · 얼음 하늘빛 · 은, 하늘빛 추진 광, 눈은 하늘빛, 머리는 옥빛 초록",
+     "무기": "Cantelwin — 양 끝에 추진 날을 단 쌍두 창, 날에서 하늘빛 분사",
+     "자세": "얼음판을 옆으로 깊게 기울여 미끄러지며 창을 등 뒤로 비껴 듦, 얼음 가루가 부채처럼 튐",
+     "장면": "얼어붙은 국경 강, 멀리 관제탑의 숲, 맑은 한낮",
+     "빛": "눈부신 겨울 햇빛과 하늘빛 분사광",
+     "노출": "등이 트인 슈트, 깊은 목선, 다리 유닛 위 맨 허벅지"
+    },
+    "en": {
+     "person": "an adult woman in her mid-twenties with a small, slim face lightly dusted with freckles, sky-blue eyes tilted up at the corners with long lashes and a self-assured grin; tall and fleet with long legs and a slim waist",
+     "hair": "jade-green layered hair to her shoulders, swept back by the wind, white goggles pushed up on her forehead",
+     "race_mark": "long, silky white borzoi hound ears with a cream tint folded back at the sides of the top of her head, each with a sky-blue comm clip, and a long, feathered white hound tail with a silver stabiliser ring",
+     "costume": "a white pilot bodysuit with icy blue piping, over which light armour units are mounted only on the limbs and back: sleek white shoulder plates, slim gauntlets, long leg units fitted with ice blades, and a back unit with a pair of thruster wings and a slender acoustic relay antenna; most of her torso stays the fitted suit",
+     "colours": "white, icy sky blue and silver, with sky-blue thruster light, sky-blue eyes and jade-green hair",
+     "weapon": "a double-headed lance with a thruster-driven blade at each end, sky-blue exhaust streaming from both",
+     "pose": "skating sideways at a deep lean, the lance held slanting behind her back, a fan of ice spray thrown up by her blades",
+     "scene": "a frozen border river at midday, a forest of control towers softly out of focus on the far heights; glittering ice dust in the air",
+     "light": "dazzling winter sunlight and sky-blue thruster light",
+     "expression": "thrilled, sharp and sure of winning",
+     "exposure": "the bodysuit is cut bold — an open back, a deep neckline with natural cleavage and bare thighs between the high-cut suit and the leg units; the armour units stay on. Intimate areas covered; no corset."
+    },
+    "who": "a white-hound-eared border commander of the far north, a twin-bladed patrol ace whose white squadron clears the sky by its call sign alone",
+    "cuts": {
+     "ability": {
+      "ko": "열 겹 해자의 누각 — 고지에 전개한 관제탑 둘레로 열 겹 감지선이 깔리고, 목소리가 초소에서 초소로 건너간다",
+      "scene": "a snowbound height at night; a white control tower has unfolded from the summit like a flower and ten concentric rings of ice-blue sensor light spread over the slopes, pulses of sound hopping between small, distant outposts under a sky of jammed static",
+      "pose": "standing on the tower's open platform with one hand to her comm clip, the other sweeping the double-headed lance outward toward the border",
+      "light": "ice-blue ring light under a grey aurora of static",
+      "expression": "crisp, watchful authority"
+     },
+     "ultimate": {
+      "ko": "흰 갈기의 물결 — 흰 순찰대가 쐐기를 이뤄 국경선을 휩쓸고, 적 편대가 식별 신호만 보고 돌아선다",
+      "scene": "a long frozen borderline seen from low above the ice; a huge arrowhead of small, distant white armoured figures streams out on both sides behind her like a flying mane, and far ahead a dark enemy formation breaks up and scatters",
+      "pose": "flying flat and fast just above the ice at the very tip of the wedge, the lance thrust straight forward",
+      "light": "white glare and long sky-blue thruster trails",
+      "expression": "fierce delight, teeth bared in a grin"
+     }
+    },
+    "alt": {
+     "frame": "B",
+     "ko": {
+      "한 줄": "짙은 코발트빛 머리의 중장 변경백 — 흰 강화복과 모피 깃, 얼어붙은 요새 성벽 위에서 쌍두 창을 짚고 선",
+      "얼굴": "이마가 넓고 턱이 단단한 위엄 있는 얼굴, 긴 황금빛 눈과 짙은 속눈썹, 짙은 아치 눈썹, 차갑게 다문 입술(30세 안팎)",
+      "머리": "엉덩이까지 오는 짙은 코발트빛 머리를 낮고 굵게 하나로 땋음, 은 안테나 관 · 사냥개 귀와 꼬리는 흰 털 그대로",
+      "몸": "아주 큰 키, 가슴이 크고 골반이 넓은 당당한 몸",
+      "옷": "목부터 발끝까지 흰 에나멜 · 얼음빛 전신 강화복 — 누각의 층처럼 겹친 어깨, 가슴의 옥빛 코어, 흰 방한 털깃, 두꺼운 다리와 얼음 고정 장화, 등의 접이식 관제 안테나, 투구는 벗어 허리에",
+      "색": "흰색 · 얼음 하늘빛 · 은, 옥빛 코어, 눈은 황금빛, 머리는 코발트",
+      "자세": "두 발을 모아 곧게 서서 창을 땅에 짚고 다른 손을 뻗어 국경 너머를 가리킴",
+      "장면": "눈보라 직전의 요새 성벽, 겹겹의 방벽과 감지등",
+      "빛": "납빛 하늘과 하늘빛 감지등",
+      "노출": "가슴 유닛의 깊은 V 와 허벅지 판을 뗀 한쪽 다리"
+     },
+     "en": {
+      "person": "an adult woman of about thirty with a stately face, a wide brow and a firm jaw, long golden eyes with dark lashes, strongly arched dark brows and coolly closed lips; very tall and commanding with a full bust and wide hips",
+      "hair": "deep cobalt-blue hair in one low, thick braid reaching her hips and a silver antenna circlet; her hound ears and tail keep their white fur",
+      "costume": "a full heavy powered exosuit of white enamel and icy blue plating covering her from collar to toe: shoulder armour stacked in tiers like a tower, a jade-lit chest core, a white cold-weather fur collar, thick legs with ice-anchor boots and a folding control antenna on her back; the helmet is off, mag-locked at her hip, her whole head visible",
+      "colours": "white, icy sky blue and silver with a jade core light, golden eyes and deep cobalt-blue hair",
+      "exposure": "the exosuit covers her body; the chest unit opens in a deep V showing the fitted inner suit with natural cleavage, and one thigh plate is left off, showing a bare thigh above the knee armour. Intimate areas covered; no corset.",
+      "scene": "the ramparts of a border fortress just before a blizzard, tier upon tier of blast walls and sensor lamps softly out of focus below",
+      "pose": "standing tall with the lance grounded beside her, her other arm extended to point beyond the border",
+      "light": "leaden sky light and rows of sky-blue sensor lamps",
+      "expression": "severe, lonely and immovable"
+     }
+    }
+   }
+  },
+  "ingela": {
+   "fantasy": {
+    "ko": {
+     "한 줄": "살구빛 금발의 엘프 깃발 기사 — 자주 판금과 금 자수, 덮개 달린 깃발 창을 어깨에 메고 웃으며 앞장서는",
+     "얼굴": "볼이 발그레하고 턱이 부드러운 밝은 얼굴, 크고 따뜻한 갈색 눈과 긴 속눈썹, 웃을 때 휘는 눈매, 환한 입매(20대 중반으로 보임)",
+     "머리": "등 가운데까지 오는 살구빛 금발의 풍성한 웨이브, 양옆을 땋아 뒤로 모으고 자주 보석 핀",
+     "몸": "큰 키, 가슴이 풍만하고 허리가 잘록한 화사한 몸",
+     "종족": "엘프 — 길고 뾰족한 귀, 옅은 금 귀걸이와 자주 보석",
+     "옷": "옅은 금 테의 자주 판금 가슴갑, 겹잎꼴 어깨 갑, 흰 비단 속소매, 술 달린 넓은 띠, 앞이 짧고 뒤가 긴 자주 치마, 금 무릎 갑의 장화",
+     "색": "자주 · 옅은 금 · 흰색, 장밋빛 빛 가루, 눈은 갈색, 머리는 살구빛 금발",
+     "무기": "Brindalen — 긴 창에 문양 없는 자주 깃발과 술 달린 작은 덮개를 함께 단 것, 창날이 금빛",
+     "자세": "깃발 창을 어깨에 메고 뒤를 돌아보며 다른 손으로 따라오라 손짓함",
+     "장면": "맑은 아침 강가의 군영 앞길, 흐릿한 천막과 나루, 날리는 꽃잎과 빛 가루",
+     "빛": "맑은 아침 햇살과 깃발에 비친 장밋빛",
+     "노출": "깊은 목선, 맨 허벅지, 어깨와 팔 사이 살갗"
+    },
+    "en": {
+     "person": "an adult woman who looks in her mid-twenties, with a bright, rosy-cheeked face and a soft chin, large, warm brown eyes with long lashes that curve when she smiles, and a radiant open smile; tall with a full bust and a narrow waist",
+     "hair": "abundant apricot-blonde waves to the middle of her back, the sides braided and gathered behind with purple-jewelled pins",
+     "race_mark": "long pointed elf ears with pale gold earrings set with small purple gems",
+     "costume": "a royal purple steel breastplate edged in pale gold, petal-layered pauldrons, white silk undersleeves, a broad tasselled belt, a purple skirt short in front and long behind and boots with gold knee armour; a Western high-fantasy ducal champion's parade armour",
+     "colours": "royal purple, pale gold and white, with rosy motes of light, warm brown eyes and apricot-blonde hair",
+     "weapon": "a long lance carrying a plain purple banner without an emblem beneath a small tasselled canopy, its spearhead gleaming gold",
+     "pose": "walking ahead with the banner lance over her shoulder, looking back over her shoulder and beckoning onward with her free hand",
+     "scene": "the road out of a riverside camp on a clear morning, tents and a ferry landing softly out of focus; petals and motes of light on the breeze",
+     "light": "clear morning sunlight, rosy light coming through the banner cloth",
+     "expression": "sunny, laughing and completely unafraid",
+     "exposure": "her armour shows skin — a deep neckline with natural cleavage, bare skin between the pauldrons and the undersleeves, and bare thighs below the short front of the skirt; the armour pieces stay on. Intimate areas covered; no corset."
+    },
+    "who": "an elven first champion of a wealthy northern duchy, a banner knight whose laughter loosens the shoulders of frightened soldiers",
+    "cuts": {
+     "ability": {
+      "ko": "웃음이 여는 앞줄 — 그가 웃자 장밋빛이 앞줄을 따라 번지고 떨던 창끝들이 멎는다",
+      "scene": "a grey, foggy battlefield before the fighting starts; a wave of soft rose-gold light spreads outward from her along the front line, and wherever it passes, small, distant soldiers straighten their backs and their trembling spears grow still",
+      "pose": "strolling along the front of the line in three-quarter view, the banner lance in one hand, the other laid over her heart",
+      "light": "rose-gold light pushing back cold grey fog",
+      "expression": "tender, laughing encouragement"
+     },
+     "ultimate": {
+      "ko": "나루에 선 깃발 — 깃발을 꽂은 자리에 빛의 원이 그려지고, 그 안에 든 장수마다 홀로 그와 맞서야 한다",
+      "scene": "a broad river landing at midday, the plain purple banner planted upright at its centre; a great ring of golden light burns on the ground around it, broken shields lie along the edge, and small, distant armoured knights hesitate one by one outside the ring",
+      "pose": "standing beside the planted banner lance with one hand on its shaft, the other hand turned palm up in invitation to the next challenger, one foot forward",
+      "light": "high bright sun, the golden ring lighting her from below",
+      "expression": "smiling still, but the eyes of a champion"
+     }
+    },
+    "alt": {
+     "ko": {
+      "한 줄": "장밋빛 짧은 머리의 엘프 으뜸 기사 — 흰 갑옷 드레스와 자주 망토, 무도회장 같은 대공성 계단에서 깃발 창을 펼치는",
+      "얼굴": "이마가 시원하고 광대가 고운 성숙한 얼굴, 가늘고 긴 잎빛 초록 눈과 긴 속눈썹, 둥근 눈썹, 너그러운 미소(20대 후반으로 보임)",
+      "머리": "턱까지 오는 장밋빛 분홍 단발을 안으로 말고 한쪽에 흰 깃털과 옅은 금 핀",
+      "몸": "보통 키, 부드럽고 풍만한 곡선의 몸",
+      "옷": "어깨를 드러낸 흰 비단과 옅은 금 판금의 갑옷 드레스, 한쪽 어깨에 걸친 자주 망토, 가슴 아래 금 띠, 옆이 높이 트인 긴 치마, 긴 자주 장갑, 금 굽 신",
+      "색": "흰색 · 옅은 금 · 자주, 장밋빛 빛 가루, 눈은 잎빛 초록, 머리는 장밋빛 분홍",
+      "자세": "계단 중간에서 깃발 창을 옆으로 크게 휘둘러 천을 펼치고 다른 손으로 치맛자락을 듦",
+      "장면": "저녁 대공성의 넓은 대리석 계단, 흐릿한 샹들리에와 높은 고딕 창",
+      "빛": "따뜻한 촛불빛과 창으로 드는 푸른 저녁빛",
+      "노출": "맨 어깨와 등, 깊은 목선, 옆트임의 긴 다리"
+     },
+     "en": {
+      "person": "an adult woman who looks in her late twenties, with a mature face, a clear brow and fine cheekbones, long, narrow leaf-green eyes with long lashes, rounded brows and a generous smile; of average height with a soft, full, curvy figure",
+      "hair": "rose-pink hair in a chin-length bob curled under, a white feather and a pale gold pin at one side",
+      "costume": "an off-the-shoulder armoured gown of white silk and pale gold plate, a royal purple cloak hung from one shoulder, a gold band beneath the bust, a long skirt slit high at the side, long purple gloves and gold-heeled shoes; a Western high-fantasy court champion's dress armour",
+      "colours": "white, pale gold and royal purple, with rosy motes of light, leaf-green eyes and rose-pink hair",
+      "exposure": "her dress armour shows skin — bare shoulders and upper back, a deep neckline with natural cleavage, and one long leg through the high side slit; the armour pieces stay on. Intimate areas covered; no corset.",
+      "scene": "the wide marble staircase of a ducal castle in the evening, chandeliers and tall Gothic windows softly out of focus behind her",
+      "pose": "halfway down the stairs, sweeping the banner lance out to one side so its cloth unfurls, her other hand lifting the edge of her skirt",
+      "light": "warm candlelight and blue evening light from the windows",
+      "expression": "gracious, warm and quietly formidable"
+     }
+    }
+   },
+   "mecha": {
+    "frame": "A",
+    "ko": {
+     "한 줄": "아쿠아빛 머리의 엘프 깃발 강습기 — 자주 보디슈트에 꽃잎꼴 등 유닛, 빛 깃발 장창을 들고 강 위로 날아오르는",
+     "얼굴": "통통한 뺨의 하트형 얼굴, 크고 반짝이는 꿀빛 눈과 긴 속눈썹, 옅은 볼 홍조, 활짝 웃는 입(20대 초반으로 보임)",
+     "머리": "허리까지 오는 밝은 아쿠아빛 머리를 높은 외가닥 말총으로, 옅은 금 헤드셋",
+     "몸": "중간보다 작은 키, 가슴이 풍만하고 다리가 날렵한 몸",
+     "종족": "엘프 — 길고 뾰족한 귀, 옅은 금 통신 커프와 작은 장밋빛 상태등",
+     "옷": "자주 보디슈트 위의 가벼운 장갑 — 옅은 금 어깨 외장, 하트 박동 표시등이 달린 가는 팔 장갑, 굽 추진기의 다리 유닛, 꽃잎 다섯 장꼴 등 추진 유닛",
+     "색": "자주 · 옅은 금 · 흰색, 장밋빛 동조 광, 눈은 꿀빛, 머리는 아쿠아",
+     "무기": "Brindalen — 지휘 캐노피 돔과 빛으로 된 무늬 없는 자주 깃발을 펼치는 장창",
+     "자세": "한 무릎을 접고 공중으로 떠오르며 창을 하늘로 치켜들어 빛 깃발을 펼침",
+     "장면": "아침 강 위 도하 플랫폼, 흐릿한 바지선과 물보라의 무지개",
+     "빛": "눈부신 아침 햇빛과 장밋빛 깃발 광",
+     "노출": "맨 어깨, 깊은 목선, 다리 유닛 위 허벅지"
+    },
+    "en": {
+     "person": "an adult woman who looks in her early twenties, with a full-cheeked heart-shaped face, big, sparkling honey-coloured eyes with long lashes, a light natural flush and a beaming smile; a little below average height with a full bust and nimble legs",
+     "hair": "bright aquamarine hair in one high ponytail to her waist and a pale gold headset",
+     "race_mark": "long pointed elf ears, each fitted with a pale gold comm cuff and a tiny rose status light",
+     "costume": "a royal purple pilot bodysuit with white panels, over which light armour units are mounted only on the limbs and back: pale gold shoulder plates, slim gauntlets with pulse indicator lights, leg units with thruster heels and a back unit of five petal-shaped thruster vanes; most of her torso stays the fitted suit",
+     "colours": "royal purple, pale gold and white, with rose sync light, honey-coloured eyes and bright aquamarine hair",
+     "weapon": "a long command lance that opens a small canopy dome and projects a plain banner of purple light from its shaft",
+     "pose": "rising into the air with one knee folded, the lance thrust skyward as its banner of light unfurls",
+     "scene": "a crossing platform over a wide river in the morning, barges softly out of focus and a rainbow in the spray",
+     "light": "brilliant morning sunlight and the rosy glow of the banner",
+     "expression": "joyful, brave and full of life",
+     "exposure": "the bodysuit is cut bold — bare shoulders beneath the shoulder plates, a deep neckline with natural cleavage and bare thighs between the high-cut suit and the leg units; the armour units stay on. Intimate areas covered; no corset."
+    },
+    "who": "an elven lead ace of a wealthy northern combine, a banner pilot whose steady heartbeat calms every rookie in the line",
+    "cuts": {
+     "ability": {
+      "ko": "웃음이 여는 앞줄 — 그의 고른 맥박이 장밋빛 파형으로 흘러 신병들의 흔들리던 계기를 가라앉힌다",
+      "scene": "a rain-dark staging ground before a sortie; a calm rose-coloured pulse line flows out from her chest through the air to a long row of small, distant armoured pilots, and the jagged red waveforms floating above each of them smooth into the same gentle rhythm",
+      "pose": "turned toward the row with her hand over her heart, the command lance resting easily against her shoulder",
+      "light": "soft rose light in cold blue rain",
+      "expression": "warm, steady and reassuring"
+     },
+     "ultimate": {
+      "ko": "나루에 선 깃발 — 깃발 둘레로 닫힌 결투 구역이 적 장갑을 한 기씩만 들여보낸다",
+      "scene": "a steel river landing at noon; the lance stands planted and projects a towering banner of purple light above a closed circular arena of golden barrier light, disabled empty armour frames lie outside it, and a line of small, distant enemy armoured figures waits, only one gate in the ring open",
+      "pose": "dropping into a low ready stance in front of the planted lance, both fists raised, light gathering along her arms",
+      "light": "noon sun with golden barrier light and the purple banner overhead",
+      "expression": "a champion's smile, eyes sharp"
+     }
+    },
+    "alt": {
+     "frame": "B",
+     "ko": {
+      "한 줄": "밤색 머리의 엘프 중장 선봉 — 자주 · 옅은 금 강화복에 커다란 지휘 캐노피, 포연 속에서 깃발 장창을 땅에 꽂는",
+      "얼굴": "턱이 갸름한 다이아몬드형 얼굴, 부드러운 라벤더빛 눈과 긴 속눈썹, 짙은 눈썹, 왼뺨의 보조개와 여유로운 미소(20대 후반으로 보임)",
+      "머리": "어깨까지 오는 윤나는 밤색 머리를 반만 묶고 한쪽 어깨로 넘김, 넓은 옅은 금 머리띠형 안테나",
+      "몸": "큰 키, 가슴과 골반이 풍만한 듬직한 몸",
+      "옷": "목부터 발끝까지 자주 에나멜 · 옅은 금 전신 강화복 — 둥근 겹판 가슴과 장밋빛 코어, 큰 어깨 방패, 굵은 다리, 등에 접힌 지휘 캐노피와 표지 깃대, 투구는 벗어 허리에",
+      "색": "자주 · 옅은 금 · 흰색, 장밋빛 동조 광, 눈은 라벤더빛, 머리는 밤색",
+      "자세": "두 손으로 장창을 땅에 꽂으며 몸을 낮춤, 뒤에서 캐노피가 펼쳐짐",
+      "장면": "포연이 깔린 강둑 참호, 흐릿한 부교, 흩날리는 금빛 불티",
+      "빛": "연기 사이의 금빛 햇살과 장밋빛 코어",
+      "노출": "가슴 유닛의 깊은 V 와 허벅지 판을 뗀 한쪽 다리"
+     },
+     "en": {
+      "person": "an adult woman who looks in her late twenties, with a diamond-shaped face and a slender chin, gentle lavender eyes with long lashes, dark brows, a dimple in her left cheek and an easy smile; tall and sturdy with a full bust and full hips",
+      "hair": "glossy chestnut hair to her shoulders, half tied back and brushed over one shoulder, with a wide pale gold hairband antenna",
+      "costume": "a full heavy powered exosuit of royal purple enamel and pale gold plating covering her from collar to toe: a rounded, layered chest unit with a rose core, large shoulder shields, thick armoured legs and a back unit carrying a folding command canopy and a signal mast; the helmet is off, mag-locked at her hip, her whole head visible",
+      "colours": "royal purple, pale gold and white, with rose sync light, lavender eyes and glossy chestnut hair",
+      "exposure": "the exosuit covers her body; the chest unit opens in a deep V showing the fitted inner suit with natural cleavage, and one thigh plate is left off, showing a bare thigh above the knee armour. Intimate areas covered; no corset.",
+      "scene": "a riverbank trench line under drifting gun smoke, a pontoon bridge softly out of focus; golden sparks in the air",
+      "pose": "driving the lance into the ground with both hands and sinking her weight behind it, the canopy opening out above her back",
+      "light": "golden sunbeams through smoke and the rose glow of the core",
+      "expression": "cheerful in the middle of danger, solid as a wall"
+     }
+    }
+   }
+  },
+  "whitesong": {
+   "fantasy": {
+    "ko": {
+     "한 줄": "안개처럼 흰 머리의 가시 일족 추격자 — 자주 가죽과 옅은 금, 달빛 다리 위에서 강궁을 끝까지 당긴",
+     "얼굴": "광대가 섬세한 창백한 얼굴, 가늘고 긴 와인빛 붉은 눈과 긴 속눈썹, 옅은 눈썹, 검붉은 입술의 나른한 미소(20대 후반)",
+     "머리": "허벅지까지 오는 안개처럼 흰 물결 머리, 포도 덩굴과 작은 검은 포도송이가 섞여 돋음",
+     "몸": "큰 키, 가늘고 길며 어깨선이 우아한 몸",
+     "종족": "가시 일족 — 머리에 돋은 포도 잎 · 덩굴과 작은 검은 포도, 손등과 팔의 옅은 나뭇결 무늬",
+     "옷": "몸에 붙는 자주 가죽 사냥 보디스(옅은 금 덩굴 자수), 한쪽 어깨의 짧은 검은 망토, 활팔의 금 테 팔 보호대, 허벅지 화살통 띠, 앞뒤로 갈라진 어두운 자주 치마, 긴 부드러운 장화",
+     "색": "자주 · 옅은 금, 검은 와인빛 안개, 눈은 와인빛 붉음, 머리는 안개 흰색",
+     "무기": "Brucastor — 덩굴이 감긴 커다란 검은 나무 강궁, 메긴 화살에 와인빛 안개",
+     "자세": "다리 난간 위에 한 발을 올리고 시위를 뺨까지 당김, 상체를 비스듬히 틈",
+     "장면": "밤안개가 깔린 돌다리와 가시나무 숲, 흐릿한 달",
+     "빛": "차가운 달빛과 화살의 와인빛",
+     "노출": "맨 어깨와 등, 깊은 목선, 치마 사이 허벅지"
+    },
+    "en": {
+     "person": "an adult woman in her late twenties with a pale face and delicate cheekbones, long, narrow wine-red eyes with long lashes, faint brows and a languid smile on dark red lips; tall, slender and long-lined with graceful shoulders",
+     "hair": "mist-white wavy hair falling to her thighs, grapevine tendrils twining through it",
+     "race_mark": "vine leaves, curling tendrils and tiny clusters of black grapes growing from her hair, and a faint pale woodgrain pattern on the backs of her hands and forearms",
+     "costume": "a close-fitting royal purple leather hunting bodice embroidered with pale gold vines, a short black cape on one shoulder, a gold-edged bracer on her bow arm, a quiver strapped to her thigh, a dark purple skirt split front and back and long soft boots; a Western high-fantasy ducal huntress's dress",
+     "colours": "royal purple and pale gold with wine-black mist, wine-red eyes and mist-white hair",
+     "weapon": "a huge war bow of black wood entwined with vines, a nocked arrow trailing wine-dark mist",
+     "pose": "one foot up on the parapet of the bridge, body turned aslant, the bowstring drawn all the way to her cheek",
+     "scene": "an old stone bridge over a dark river in the briar woods at night, heavy mist around the piers and a blurred moon softly out of focus",
+     "light": "cold moonlight and the wine-red glow of the arrow",
+     "expression": "languid and predatory, half a smile",
+     "exposure": "her hunting dress shows skin — bare shoulders and an open back, a deep neckline with natural cleavage, and bare thighs through the split skirt. Intimate areas covered; no corset."
+    },
+    "who": "a sylvan night-mist archer of the briar woods, a pursuer whose wine-dark haze keeps her prey forever within the sound of her bowstring",
+    "cuts": {
+     "ability": {
+      "ko": "취한 듯한 추격 — 와인빛 어둠이 길을 감아, 달아나는 이가 아무리 달려도 활시위 소리가 같은 거리에서 들린다",
+      "scene": "a moonlit forest road that curls back on itself in a spiral of wine-dark mist; one small, distant fleeing figure runs along it and never gets any farther away, rings of trembling sound hanging in the air like ripples in a cup",
+      "pose": "walking without haste through the mist, plucking the bowstring once with a single finger, the great bow held low at her side",
+      "light": "dim moonlight tinted wine red by the mist",
+      "expression": "tipsy, tender and terrifying"
+     },
+     "ultimate": {
+      "ko": "다리 너머의 추격 — 막아선 이들이 하나씩 비켜난 다리 위로 와인빛 화살 한 줄기가 골짜기까지 쫓아간다",
+      "scene": "a long stone bridge leading into a mountain gorge before dawn; four small, distant guardsmen reel aside to left and right, and a single arrow of wine-red light streaks over the whole length of the bridge after one tiny fleeing rider's silhouette in the gorge",
+      "pose": "sprinting along the top of the parapet, the bow still trembling in her outstretched hand just after the shot, the other hand open behind her ear",
+      "light": "a blazing wine-red streak through blue pre-dawn dark",
+      "expression": "eyes locked on one target alone"
+     }
+    },
+    "alt": {
+     "ko": {
+      "한 줄": "짙은 와인빛 땋은 머리의 가시 일족 궁사 — 옅은 금 갑옷 조각과 자주 비단, 포도밭 폐허의 잔을 등지고 화살을 고르는",
+      "얼굴": "뺨이 둥글고 턱이 작은 고혹적인 얼굴, 크고 졸린 옅은 회녹색 눈과 짙은 속눈썹, 눈 밑의 점, 도톰한 입술(20대 중반)",
+      "머리": "가슴 앞으로 늘어뜨린 짙은 와인빛 굵은 땋은 머리 한 쌍, 짧은 곱슬 앞머리 · 포도 잎과 검은 포도송이는 그대로",
+      "몸": "보통 키, 가슴과 엉덩이가 풍만한 몸",
+      "옷": "목 뒤로 묶은 자주 비단 상의, 옅은 금 갈비 갑과 한쪽 어깨 갑, 포도 잎 꼴 금 허리띠, 무릎 위로 걷은 검은 자주 치마, 샌들형 끈 장화, 등의 화살통",
+      "색": "자주 · 옅은 금 · 검은 와인빛, 눈은 회녹색, 머리는 짙은 와인빛",
+      "자세": "무너진 기둥에 등을 기대고 활을 무릎에 걸친 채 화살 끝을 눈높이로 들어 살핌",
+      "장면": "황혼의 폐허가 된 포도밭 저택, 뒹구는 나무 술통, 낮은 안개",
+      "빛": "보랏빛 황혼과 등불 하나",
+      "노출": "맨 등과 어깨, 맨 배, 걷어 올린 치마 아래 다리"
+     },
+     "en": {
+      "person": "an adult woman in her mid-twenties with an alluring, round-cheeked face and a small chin, large, sleepy pale grey-green eyes with thick lashes, a beauty mark beneath one eye and plump lips; of average height with a full bust and full hips",
+      "hair": "a pair of thick, deep wine-purple braids drawn forward over her chest and a short curly fringe; her vine leaves and black grapes stay among the braids",
+      "costume": "a royal purple silk halter tied behind her neck, pale gold rib armour and a single pauldron, a gold belt of vine leaves, a dark purple skirt gathered up above the knee, laced sandal-boots and a quiver at her back; a Western high-fantasy vineyard huntress's armour",
+      "colours": "royal purple, pale gold and wine black, with grey-green eyes and deep wine-purple hair",
+      "exposure": "her huntress's armour shows skin — a bare back and shoulders, a bare stomach below the halter, natural cleavage, and bare legs below the gathered skirt. Intimate areas covered; no corset.",
+      "scene": "the ruins of a vineyard manor at twilight, fallen wooden wine casks and wild vines softly out of focus, low mist over the grass",
+      "pose": "leaning back against a broken column with the bow resting across her raised knee, holding an arrow up at eye level to check its tip",
+      "light": "violet dusk and a single warm lantern",
+      "expression": "drowsy, amused and in no hurry at all"
+     }
+    }
+   },
+   "mecha": {
+    "frame": "C",
+    "ko": {
+     "한 줄": "끝이 와인빛인 검은 머리의 추적 저격 조종사 — 어두운 자주 광택 슈트와 옅은 금 외골격, 강철 활대를 당긴 채 고가 레일을 질주하는",
+     "얼굴": "턱이 뾰족하고 눈이 큰 고양이상 얼굴, 옅은 금빛 눈과 짙은 속눈썹, 날카로운 눈썹, 얇은 웃음(20대 중반)",
+     "머리": "어깨 아래까지 오는 잿빛 도는 검은 삐침 머리, 끝이 와인빛, 한쪽 눈에 자주 조준 렌즈",
+     "몸": "보통 키, 날씬하고 다리가 긴 몸",
+     "종족": "가시 일족 — 머리에 돋은 짙은 포도 잎과 덩굴(가는 광섬유가 섞임), 작은 검은 포도, 손등과 팔의 옅은 나뭇결",
+     "옷": "어두운 자주 광택 하이컷 슈트와 짧은 투명 검은 재킷, 옅은 금빛 가는 외골격 지지대, 활팔의 고정 지지대, 등뼈의 안개 분사기와 화살 탄창, 레일용 바퀴 장화",
+     "색": "자주 · 옅은 금 · 검정, 와인빛 교란 광, 눈은 옅은 금빛, 머리는 검정에 와인빛 끝",
+     "무기": "Brucastor — 고장력 합금 활대의 추적 사격기, 와인빛 빛살 화살",
+     "자세": "레일 위를 낮게 미끄러지며 상체만 옆으로 돌려 활대를 당김",
+     "장면": "비 오는 밤의 고가 화물 레일, 흐릿한 가시나무 숲과 신호등",
+     "빛": "와인빛 화살 광과 젖은 레일의 반사",
+     "노출": "옆구리 트임, 깊은 목선, 맨 허벅지"
+    },
+    "en": {
+     "person": "an adult woman in her mid-twenties with a feline face, a pointed chin and big pale gold eyes with dark lashes, sharp brows and a thin smile; of average height, slim and long-legged",
+     "hair": "shaggy ash-black hair just past her shoulders with wine-red tips and a small purple targeting lens over one eye",
+     "race_mark": "dark vine leaves and curling tendrils laced with fine optical fibres and tiny clusters of black grapes growing from her hair, and a faint pale woodgrain pattern on the backs of her hands and forearms",
+     "costume": "a glossy dark purple high-cut pilot leotard-suit under a cropped sheer black jacket, worn inside an open skeletal exoskeleton frame: slender pale gold struts along her arms and legs with exposed joints, a bracing rig on the bow arm, a spine rig with haze emitters and an arrow magazine, and mechanical boots with rail wheels; the frame reads as separate machinery around a clearly visible person",
+     "colours": "royal purple, pale gold and black with wine-red jamming light, pale gold eyes and ash-black hair with wine-red tips",
+     "weapon": "a high-tension alloy bow launcher, a bolt of wine-red light drawn on its string",
+     "pose": "gliding low along a rail with only her upper body turned to the side, the bow launcher at full draw",
+     "scene": "an elevated freight rail on a rainy night, briar woods and signal lamps softly out of focus below; wine-red haze streaming behind her",
+     "light": "the wine-red glow of the bolt and reflections on wet steel",
+     "expression": "thin-smiled and utterly fixed on her target",
+     "exposure": "the pilot suit is cut bold — open sides at the waist, a deep neckline with natural cleavage and bare thighs below the high-cut hips; the frame stays on. Intimate areas covered; no corset."
+    },
+    "who": "a sylvan pursuit sniper of the briar woods, a single-target hunter whose haze makes every distance a lie",
+    "cuts": {
+     "ability": {
+      "ko": "취한 듯한 추격 — 거리 표시가 물결치며 어긋나고, 도주기는 아무리 속도를 올려도 같은 자리의 표식을 떨치지 못한다",
+      "scene": "a neon-lit freight canyon at night where space itself seems to ripple in wine-red waves; several false afterimages of light in her shape hang at different distances, and one small, distant fleeing armoured figure pushes its thrusters to the limit without gaining any ground",
+      "pose": "drifting weightlessly on the haze with one leg trailing, the bow launcher loose in one hand, a fingertip pressed to her lips",
+      "light": "wine-red ripples over blue-black night",
+      "expression": "dizzy, sweet and cruel"
+     },
+     "ultimate": {
+      "ko": "다리 너머의 추격 — 호위기를 모두 지나쳐, 표적의 추진기가 꺼질 때까지 와인빛 궤적이 다리를 건넌다",
+      "scene": "a colossal suspension bridge over a gorge at night; four small, distant escort figures spin away harmlessly to both sides as a long wine-red trail passes between them, and far at the other end the thrusters of one fleeing target flicker and die",
+      "pose": "flying headlong at full speed just above the bridge deck, the bow launcher levelled ahead in one hand and the string hand flung back after the shot",
+      "light": "streaking bridge lamps and one blazing wine-red line",
+      "expression": "blank to everything except the target"
+     }
+    },
+    "alt": {
+     "frame": "A",
+     "ko": {
+      "한 줄": "안개 낀 은보랏빛 머리의 가벼운 저격기 — 옅은 금 · 자주 장갑과 긴 스태빌라이저, 송신탑 끝에서 거꾸로 매달려 겨누는",
+      "얼굴": "이마가 둥글고 콧날이 가는 인형 같은 얼굴, 크고 텅 빈 듯한 진홍빛 눈과 긴 속눈썹, 옅은 눈썹, 작은 입(20대 후반)",
+      "머리": "허리까지 오는 안개 낀 은보랏빛 생머리, 양옆 긴 머리를 옅은 금 관으로 묶음 · 포도 잎과 덩굴은 그대로",
+      "몸": "큰 키, 가슴이 풍만하고 팔다리가 긴 몸",
+      "옷": "검은 · 자주 보디슈트 위의 가벼운 장갑 — 활팔의 큰 어깨 방패와 반대쪽 작은 외장, 긴 다리 유닛의 갈고리 굽, 길게 뻗은 꼬리형 안정 날개의 등 유닛",
+      "색": "자주 · 옅은 금 · 검정, 와인빛 교란 광, 눈은 진홍, 머리는 은보랏빛",
+      "자세": "철골에 다리를 걸고 거꾸로 매달려 활대를 당김, 머리카락이 아래로 흐름",
+      "장면": "안개 바다 위로 솟은 송신탑 꼭대기, 보름달",
+      "빛": "달빛과 와인빛 화살 광",
+      "노출": "등이 트인 슈트, 맨 어깨, 다리 유닛 위 허벅지"
+     },
+     "en": {
+      "person": "an adult woman in her late twenties with a doll-like face, a rounded forehead and a fine nose, large, vacant-looking crimson eyes with long lashes, pale brows and a small mouth; tall and long-limbed with a full bust",
+      "hair": "straight misty silver-mauve hair to her waist, the two long side locks held in pale gold tubes; her vine leaves and tendrils stay among the strands",
+      "costume": "a black and royal purple pilot bodysuit, over which light armour units are mounted only on the limbs and back: a large pale gold shoulder shield on the bow arm and a small plate on the other, long leg units with hooked heels and a back unit trailing long tail-like stabiliser fins; most of her torso stays the fitted suit",
+      "colours": "royal purple, pale gold and black with wine-red jamming light, crimson eyes and misty silver-mauve hair",
+      "exposure": "the bodysuit is cut bold — an open back, one bare shoulder, a deep neckline with natural cleavage and bare thighs between the high-cut suit and the leg units; the armour units stay on. Intimate areas covered; no corset.",
+      "scene": "the very top of a transmission tower rising out of a sea of fog, a full moon softly out of focus behind the steelwork",
+      "pose": "hanging upside down from a girder by her hooked legs, the bow launcher at full draw toward the viewer's side, her hair streaming down",
+      "light": "silver moonlight and the wine-red glow of the bolt",
+      "expression": "empty-eyed, patient and eerie"
+     }
+    }
+   }
   }
  },
  "beast": {
@@ -4988,6 +6302,10 @@
   "martloch": "tiger",
   "domnawen": "bear",
   "lowenamor": "cat",
-  "gedhoren": "deer"
+  "gedhoren": "deer",
+  "velmatiel": "stoat",
+  "aurester": "deer",
+  "bema": "deer",
+  "jadbessel": "hound"
  }
 }
