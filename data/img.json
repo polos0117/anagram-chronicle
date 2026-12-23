@@ -1837,6 +1837,46 @@
      "casual11": "lidrahel_mecha_kr_game_gloss_25_casual11.webp"
     }
    }
+  },
+  "saphinell": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "saphinell_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "saphinell_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "saphinell_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "saphinell_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "saphinell_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "saphinell_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "saphinell_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "saphinell_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "saphinell_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "saphinell_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "saphinell_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "saphinell_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "saphinell_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "saphinell_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "saphinell_fantasy_kr_game_gloss_25_casual11.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "saphinell_mecha_kr_game_gloss_25_main.webp",
+     "ability": "saphinell_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "saphinell_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "saphinell_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "saphinell_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "saphinell_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "saphinell_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "saphinell_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "saphinell_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "saphinell_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "saphinell_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "saphinell_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "saphinell_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "saphinell_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "saphinell_mecha_kr_game_gloss_25_casual11.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -2493,6 +2533,18 @@
    "mecha": {
     "kr_game_gloss_25": {
      "design": "ours1"
+    }
+   }
+  },
+  "saphinell": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "ours2"
     }
    }
   }
