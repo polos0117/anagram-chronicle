@@ -1637,6 +1637,46 @@
      "casual11": "gedhoren_mecha_kr_game_gloss_25_casual11.webp"
     }
    }
+  },
+  "madrenda": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "madrenda_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "madrenda_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "madrenda_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "madrenda_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "madrenda_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "madrenda_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "madrenda_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "madrenda_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "madrenda_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "madrenda_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "madrenda_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "madrenda_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "madrenda_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "madrenda_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "madrenda_fantasy_kr_game_gloss_25_casual11.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "madrenda_mecha_kr_game_gloss_25_main.webp",
+     "ability": "madrenda_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "madrenda_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "madrenda_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "madrenda_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "madrenda_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "madrenda_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "madrenda_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "madrenda_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "madrenda_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "madrenda_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "madrenda_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "madrenda_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "madrenda_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "madrenda_mecha_kr_game_gloss_25_casual11.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -2233,6 +2273,18 @@
    "mecha": {
     "kr_game_gloss_25": {
      "design": "ours1"
+    }
+   }
+  },
+  "madrenda": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "ours2"
     }
    }
   }
