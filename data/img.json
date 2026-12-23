@@ -1717,6 +1717,46 @@
      "casual11": "velmatiel_mecha_kr_game_gloss_25_casual11.webp"
     }
    }
+  },
+  "aurester": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "aurester_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "aurester_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "aurester_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "aurester_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "aurester_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "aurester_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "aurester_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "aurester_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "aurester_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "aurester_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "aurester_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "aurester_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "aurester_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "aurester_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "aurester_fantasy_kr_game_gloss_25_casual11.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "aurester_mecha_kr_game_gloss_25_main.webp",
+     "ability": "aurester_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "aurester_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "aurester_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "aurester_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "aurester_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "aurester_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "aurester_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "aurester_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "aurester_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "aurester_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "aurester_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "aurester_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "aurester_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "aurester_mecha_kr_game_gloss_25_casual11.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -2337,6 +2377,18 @@
    "mecha": {
     "kr_game_gloss_25": {
      "design": "ours2"
+    }
+   }
+  },
+  "aurester": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours2"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
     }
    }
   }
