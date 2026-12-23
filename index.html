@@ -6,7 +6,7 @@
 <title>아나그램 크로니클 — 도감</title>
 <style>
 :root{--bg:#11131a;--bg2:#181b25;--panel:#1e2230;--line:#3a3f52;--ink:#ece6d6;--dim:#9a9fb0;--gold:#d2b26a;--gold2:#f0dca0;
-  --shu:#3fae84;--wei:#5d86d6;--wu:#d9525c;--west:#c79b56;--han:#a763c0;--turban:#d8b84a;--acc:var(--gold)}
+  --shu:#3fae84;--wei:#5d86d6;--wu:#d9525c;--west:#c79b56;--han:#a763c0;--yuan:#cf6a9c;--gongsun:#93cbe3;--turban:#d8b84a;--acc:var(--gold)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#232840 0,var(--bg) 60%) fixed,var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif}
 h1,h2,h3,.serif{font-family:"Cormorant Garamond","Noto Serif KR",Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:.02em}
@@ -26,6 +26,7 @@ main{padding:24px clamp(14px,4vw,40px) 80px;max-width:1500px;margin:0 auto}
 .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 12%}
 .seal{font:600 2.6rem "Cormorant Garamond",Georgia,serif;color:var(--acc);opacity:.75;border:1px solid currentColor;border-radius:50%;width:110px;height:110px;display:grid;place-items:center}
 .card .meta{padding:10px 12px 12px;border-top:2px solid var(--acc)}
+.way{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px}.way b{font-weight:600}.way i{font-style:normal;color:var(--dim)}.passed{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-top:14px;font-size:.88rem;color:var(--dim)}.passed button{background:none;border:1px solid var(--line);border-left:3px solid var(--pt);border-radius:8px;padding:3px 12px;color:var(--ink)}.passed button:hover{border-color:var(--pt)}
 .card .nm{font:600 1.15rem/1.25 "Cormorant Garamond","Noto Serif KR",Georgia,serif;color:var(--gold2)}.card .ko{font-size:.82rem;color:var(--dim)}
 .card .cls{font-size:.82rem;margin-top:4px}.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
 .chip{font-size:.72rem;padding:1px 8px;border:1px solid var(--line);border-radius:999px;color:var(--dim)}.chip.el{color:var(--gold2);border-color:#5d5333}
@@ -90,6 +91,7 @@ button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}butto
 .card.none,.card.solo{grid-column:1/-1;flex-direction:row;align-items:stretch}
 .card.none .pic{flex:none;width:72px;aspect-ratio:auto}.card.none .seal{width:50px;height:50px;font-size:1.25rem}.card.none .meta,.card.solo .meta{border-top:0;border-left:2px solid var(--acc);padding:12px 14px}
 .card.none .nm .g,.card.none .nm .f{display:inline}.card.none .nm{line-height:1.2}.card.none .cls{margin-top:1px}.card.solo .pic{flex:none;width:44%}.card.solo .meta{justify-content:center}.card.solo .chips{margin-top:4px}
+.passed button{min-height:44px;padding:0 14px}
 /* 인물 장 — 이름을 그림 위에 얹고, 고르는 단추 · 설정은 그 아래 카드로 */
 .sheet{display:grid;grid-template-columns:minmax(0,1fr);height:auto;padding-bottom:calc(var(--bar) + 20px)}.sheet .left,.sheet .right{display:contents}
 .sheet .left .big{grid-area:1/1;background:#0e1016;min-height:210px}.sheet .left .big .seal{width:112px!important;height:112px!important;font-size:2.7rem!important;margin:22px auto 0}
@@ -152,15 +154,19 @@ const nameOf = c => S.world === 'mecha' ? c.mecha : c.fantasy, koOf = c => S.wor
 /* 이름을 두 겹으로 — 좁은 화면에서 이름은 크게 · 성은 작게(메카 호출명은 한 덩어리). 글자는 nameOf 그대로 */
 const nameTag = c => { if (S.world === 'mecha') return `<span class="g">${esc(c.mecha)}</span>`; const i = c.fantasy.lastIndexOf(' '); return i < 0 ? `<span class="g">${esc(c.fantasy)}</span>` : `<span class="g">${esc(c.fantasy.slice(0, i))}</span> <span class="f">${esc(c.fantasy.slice(i + 1))}</span>`; };
 const by = (arr, k) => Object.fromEntries(arr.map(x => [x.key, x]));
+const passed = f => { const L = D.characters.filter(c => wayOf(c).includes(f.key) && (!S.ed || hasEd(c, S.ed))); return L.length ? `<div class="passed"><span>이 깃발을 거쳐 간 이</span>${L.map(c => `<button data-id="${c.id}" style="--pt:var(--${c.faction})">${esc(nameOf(c))}</button>`).join('')}</div>` : ''; };
 const hasEd = (c, k) => !!((((IM.img[c.id] || {})[S.world] || {})[k]) || {}).main;   /* 지금 세계에 그 판의 대표가 있나 */
+/* 거쳐 온 길 — 대표 소속(c.faction)이 주색, 거쳐 온 세력은 점색(사용자 2026-12-23 「대표 소속을 메인색 ,거쳐온 길에 해당 하는 세력 색을 포인트로」). 카드 띠의 왼쪽 넓은 데가 대표, 오른쪽 짧은 토막이 거쳐 온 곳 */
+const wayOf = c => (c.path || []).filter(k => k !== c.faction);
+const band = c => { const w = wayOf(c); if (!w.length) return ''; const n = 12, a = 100 - n * w.length; return ` style="border-image:linear-gradient(90deg,var(--${c.faction}) 0 ${a}%,${w.map((k, i) => `var(--${k}) ${a + n * i}% ${a + n * (i + 1)}%`).join(',')}) 1;border-top-width:3px"`; };
 function codex() {
   const EL = by(D.elements), RC = by(D.races), RL = by(D.roles);
   return D.factions.map(f => { const cs = D.characters.filter(c => c.faction === f.key && (!S.ed || hasEd(c, S.ed))); if (!cs.length) return '';
     return `<section class="faction" style="--acc:var(--${f.key})"><h2>${esc(f.name)}<span>${esc(f.title.replace(/\s*\(.*$/, ''))} · 도읍 ${esc((f.capital || {}).name || '')}</span></h2><p>${esc(S.world === 'mecha' ? f.mecha : f.fantasy)}</p><div class="grid">`
       + cs.map(c => { const p = pics(c)[0], has = p && p.main, withPic = cs.filter(x => (pics(x)[0] || {}).main), solo = has && withPic.length % 2 && withPic[withPic.length - 1] === c;   /* none · solo 는 좁은 화면 꾸밈만 쓴다 */
         return `<button class="card${has ? solo ? ' solo' : '' : ' none'}" data-id="${c.id}" style="--acc:var(--${f.key})"><div class="pic">${p && p.main ? imgTag(p.main, nameOf(c), true) : `<span class="seal">${esc(c.initials.replace(/\./g, ''))}</span>`}</div>
-        <div class="meta"><div class="nm">${nameTag(c)}</div><div class="ko">${esc(koOf(c))}</div><div class="cls">${esc(S.world === 'mecha' ? RL[c.role].mecha : c.class)}</div>
-        <div class="chips"><span class="chip">${esc(RC[c.race].name || RC[c.race].ko)}</span>${c.elements.map(e => `<span class="chip el">${esc(EL[e].ko)}</span>`).join('')}</div></div></button>`; }).join('') + '</div></section>'; }).join('') || '<p class="note">이 판의 그림은 아직 없다.</p>';
+        <div class="meta"${band(c)}><div class="nm">${nameTag(c)}</div><div class="ko">${esc(koOf(c))}</div><div class="cls">${esc(S.world === 'mecha' ? RL[c.role].mecha : c.class)}</div>
+        <div class="chips"><span class="chip">${esc(RC[c.race].name || RC[c.race].ko)}</span>${c.elements.map(e => `<span class="chip el">${esc(EL[e].ko)}</span>`).join('')}</div></div></button>`; }).join('') + '</div>' + passed(f) + '</section>'; }).join('') || '<p class="note">이 판의 그림은 아직 없다.</p>';
 }
 function secretHtml(c) {
   const F = D.families.find(f => f.key === c.family), W = D.weapons.find(w => w.key === c.weapon), n = S.open[c.id] || 0, P = a => `<code>${a.map(esc).join(' + ')}</code>`;
@@ -187,7 +193,7 @@ function sheet(c, cut, ed) {
     ${p ? `<div class="tabs"><div class="cutg">${cuts.filter(([k]) => p[k]).map(([k, t]) => `<button data-cut="${k}" aria-pressed="${k === cut}">${t}</button>`).join('')}</div>${ps.length > 1 ? '<div class="edg">' + ps.map(x => `<button data-ed="${x.key}" aria-pressed="${x.key === p.key}">${edKo(x.key)}</button>`).join('') + '</div>' : ''}</div>${cas.length ? `<div class="strip"><span class="lab">일상컷 ${cas.length}</span>${cas.map(k => `<button data-cut="${k}" aria-pressed="${k === cut}" title="${casName(k)}" aria-label="${casName(k)}">${imgTag(p[k], nameOf(c) + ' ' + casName(k), true)}<span class="n">${k === 'casual90' ? '직' : k.slice(6)}</span></button>`).join('')}</div>` : ''}` : `<div class="tabs"><span class="note">${mecha ? '메카 그림은 아직 없다' : '그림은 아직 없다'}</span></div>`}</div>
     <div class="right"><h2>${nameTag(c)}</h2><div class="sub">${esc(koOf(c))} · 인장 ${esc(c.initials)}${mecha ? ' · 판타지 이름 ' + esc(c.fantasy) : ' · 메카 호출명 ' + esc(c.mecha)}</div>
     <dl class="facts"><dt>${mecha ? '병과' : '클래스'}</dt><dd>${esc(mecha ? RL.mecha + ' (' + RL.ko + ')' : c.class + ' (' + RL.ko + ')')}</dd>
-      <dt>세력</dt><dd>${esc(f.title.replace(/\s*\(.*$/, ''))}</dd><dt>본적 · 종족</dt><dd>${esc(RG.name)} (${esc(RG.ko)}) · ${esc(RC.name || '')} ${esc(RC.ko)}${mecha ? ' — ' + esc(RC.mecha) : ''}</dd>
+      <dt>세력</dt><dd>${esc(f.title.replace(/\s*\(.*$/, ''))}</dd>${wayOf(c).length ? `<dt>거쳐 온 깃발</dt><dd class="way">${c.path.map(k => { const x = D.factions.find(y => y.key === k); return k === c.faction ? `<b style="color:var(--${k})">${esc(x.name)}</b>` : `<span style="color:var(--${k})">${esc(x.name)}</span>`; }).join('<i>→</i>')}</dd>` : ''}<dt>본적 · 종족</dt><dd>${esc(RG.name)} (${esc(RG.ko)}) · ${esc(RC.name || '')} ${esc(RC.ko)}${mecha ? ' — ' + esc(RC.mecha) : ''}</dd>
       <dt>결</dt><dd>${c.elements.map(e => esc(EL[e].ko) + ' <span class="note">' + esc(mecha ? EL[e].mecha : EL[e].fantasy) + '</span>').join(' · ')}</dd>
       ${c.epithet ? `<dt>${mecha ? '개발 프로젝트명' : '이명'}</dt><dd>${esc(c.epithet.name)} (${esc(c.epithet.ko)})</dd>` : ''}${lookKo ? `<dt>모습</dt><dd>${esc(lookKo)}</dd>` : ''}</dl>
     <div class="blk"><h3>${esc(F.name)} 가문</h3><p class="motto">${esc(F.motto)}</p><p>${esc(F.motto_ko)}</p></div>

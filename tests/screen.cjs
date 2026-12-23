@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* 도감 화면 검사 — 카드 서른넷 · 원래 인물이 처음엔 어디에도 안 보이나 · 인물 장 · 이름의 비밀 네 겹 · 세계 보기 · 메카 전환. Run: node tests/screen.cjs */
+/* 도감 화면 검사 — 카드 수 · 원래 인물이 처음엔 어디에도 안 보이나 · 인물 장 · 이름의 비밀 네 겹 · 세계 보기 · 메카 전환. Run: node tests/screen.cjs */
 'use strict';
 const { shows } = require('../tools/source-name.cjs');
 const http = require('node:http'), fs = require('node:fs'), path = require('node:path'), assert = require('node:assert');
@@ -18,7 +18,7 @@ const srv = http.createServer((q, s) => { const f = path.join(ROOT, decodeURICom
   await p.route(/data\/img\.json/, r => r.fulfill({ contentType: 'application/json', body: JSON.stringify(IMJ) }));
   await p.goto(url); await p.waitForSelector('.card');
   assert.strictEqual(await p.locator('.card').count(), D.characters.length, '카드 수');
-  const hidden = async where => { const t = await p.evaluate(() => document.body.innerText + ' ' + document.body.innerHTML); for (const c of D.characters) assert.strictEqual(shows(t, c), '', where + ': 원본 이름이 보인다'); for (const w of ['장판', '정군산', '소요진', '번성', '유수구', '적벽', '봉의정', '적토', '성도', '서천', '한중', '이릉', '형주', '하비', '강동', '관도', '동관', '오장원', '와룡', '봉추', '도원']) assert(!t.includes(w), where + ': 원작의 고유명사가 보인다 — ' + w); };
+  const hidden = async where => { const t = await p.evaluate(() => document.body.innerText + ' ' + document.body.innerHTML); for (const c of D.characters) assert.strictEqual(shows(t, c), '', where + ': 원본 이름이 보인다'); for (const w of ['장판', '정군산', '소요진', '번성', '유수구', '적벽', '봉의정', '적토', '성도', '서천', '한중', '이릉', '형주', '하비', '강동', '관도', '동관', '오장원', '와룡', '봉추', '도원', '사수관', '함진영', '광종', '마속']) assert(!t.includes(w), where + ': 원작의 고유명사가 보인다 — ' + w); };
   await hidden('첫 화면');
   /* 모습 — 보고 있는 화풍에서 고른 안의 글(설계표 · 등록부 그대로 견준다) */
   { const LKJ = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'looks.json'), 'utf8')).looks; let two = 0;
@@ -35,6 +35,10 @@ const srv = http.createServer((q, s) => { const f = path.join(ROOT, decodeURICom
         assert.deepStrictEqual((await p.locator('.card').evaluateAll(b => b.map(x => x.dataset.id))).sort(), want, w + ' ' + f + ' 판 목록'); assert.strictEqual(await p.locator(`#ed [data-f="${f}"] small`).innerText(), String(want.length), '판 수');
         await p.locator('.card[data-id="layadrel"]').click(); assert.strictEqual(await p.locator('#dlg').getAttribute('data-ed'), k, '인물 장도 고른 판부터'); await p.locator('#dlg [data-act="close"]').click(); } }
     await p.locator('#world [data-w="fantasy"]').click(); await p.locator('#ed [data-f=""]').click(); assert.strictEqual(await p.locator('.card').count(), D.characters.length, '모두'); }
+  /* 거쳐 온 길(2026-12-23 사용자 「대표소속 + 거쳐온 길로」) — 카드는 대표 소속에 한 장, 거쳐 온 세력 끝에는 이름만, 인물 장에 차례로 */
+  { const F = Object.fromEntries(D.factions.map(f => [f.key, f.name])), secs = await p.locator('section.faction').evaluateAll(L => L.map(s => ({ name: s.querySelector('h2').firstChild.textContent, cards: [...s.querySelectorAll('.card')].map(x => x.dataset.id), passed: [...s.querySelectorAll('.passed button')].map(x => x.dataset.id) })));
+    for (const f of D.factions) { const s = secs.find(x => x.name === f.name); assert(s, '세력 ' + f.name); assert.deepStrictEqual(s.cards, D.characters.filter(c => c.faction === f.key).map(c => c.id), f.name + ' 카드'); assert.deepStrictEqual(s.passed, D.characters.filter(c => c.faction !== f.key && c.path.includes(f.key)).map(c => c.id), f.name + ' 를 거쳐 간 이'); }
+    const c = D.characters.find(x => x.source === '장합'); await p.locator('.passed [data-id="' + c.id + '"]').click(); assert.strictEqual(await p.locator('#dlg .way').innerText().then(t => t.replace(/\s+/g, '')), c.path.map(k => F[k]).join('→'), '거쳐 온 깃발'); await hidden('거쳐 온 깃발'); await p.locator('#dlg [data-act="close"]').click(); }
   await p.locator('.card[data-id="layadrel"]').click(); await p.waitForSelector('dialog[open] .strip');
   assert.deepStrictEqual(await p.locator('.strip button').evaluateAll(b => b.map(x => x.dataset.cut)), Object.keys(slot).filter(k => /^casual\d+$/.test(k)).sort((x, y) => x.slice(6) - y.slice(6)), '일상컷 줄 — 번호 순 · 90 번이 끝');
   await p.locator('.strip [data-cut="casual90"]').click(); assert.strictEqual(await p.locator('dialog#dlg').getAttribute('data-cut'), 'casual90', '일상컷 고르기');
@@ -85,5 +89,5 @@ const srv = http.createServer((q, s) => { const f = path.join(ROOT, decodeURICom
     await g.evaluate(() => document.querySelectorAll('#dlg .strip img').forEach(i => { i.keep = 1; }));
     for (const sel of ['.strip [data-cut="casual2"]', '.tabs [data-cut="ability"]', '[data-act="next"]']) { await g.locator('#dlg ' + sel).click(); assert(await g.evaluate(() => { const L = [...document.querySelectorAll('#dlg .strip img')]; return L.length > 1 && L.every(i => i.keep); }), '작은 그림이 새로 만들어진다(깜빡임) — ' + sel); }
     assert.deepStrictEqual(dead, [], '죽은 그림 주소를 두드린다'); assert.deepStrictEqual(errs, [], '배포 주소 화면 오류'); }
-  await b.close(); srv.close(); console.log('PASS 도감 화면: 카드 ' + D.characters.length + ' · 숨김 · 일상컷 줄 · 크게 보기 · 인물 장 · 이름의 비밀 네 겹 · 세계 · 메카 · 덮은 화면 · 판 나눠 보기 · 작은 그림 안 깜빡임');
+  await b.close(); srv.close(); console.log('PASS 도감 화면: 카드 ' + D.characters.length + ' · 숨김 · 일상컷 줄 · 크게 보기 · 인물 장 · 이름의 비밀 네 겹 · 세계 · 메카 · 덮은 화면 · 판 나눠 보기 · 거쳐 온 길 · 작은 그림 안 깜빡임');
 })().catch(e => { console.error('FAIL', e.message); process.exit(1); });

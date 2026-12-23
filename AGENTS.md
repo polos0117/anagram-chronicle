@@ -1,9 +1,10 @@
 # anagram-chronicle 작업 안내
 
-삼국지 인물 서른네 명(모두 여성 의인화)을 판타지 · 메카 두 세계의 인물로 옮기는 설정집과 그림. 이름은 전부 **한자 파자 → 영어 조각 → 애너그램**. 규칙은 [docs/RULES.md](docs/RULES.md), 그림은 [IMAGE_RULES.md](IMAGE_RULES.md).
+삼국지 인물 마흔세 명(모두 여성 의인화)을 판타지 · 메카 두 세계의 인물로 옮기는 설정집과 그림. 이름은 전부 **한자 파자 → 영어 조각 → 애너그램**. 규칙은 [docs/RULES.md](docs/RULES.md), 그림은 [IMAGE_RULES.md](IMAGE_RULES.md).
 
 ## 저장소
 - `tools/build.py` — **설정의 원본.** 인물 · 성씨 · 세력 · 땅 · 무기 · 이명 · 능력 · 관계 · 역사 표가 여기 있고, `python3 tools/build.py` 가 `data/characters.json` · `docs/CODEX.md` · `docs/WORLD.md` 를 짓는다(이 셋은 손으로 고치지 않는다).
+- 인물의 세력은 **대표 소속** 하나(가장 이름난 때), 여러 세력을 거친 인물은 `tools/build.py` 의 `PATHS` 에 **거쳐 온 길**을 차례로(docs/RULES.md 2절). 외형 설계를 아직 안 쓴 인물은 `data/looks.json` 의 `pending`(그림은 설계가 있어야 그린다).
 - `data/looks.json`(외형 설계) · `data/style.json`(화풍) — 손으로 쓰는 표.
 - `data/img.json` — 그림 등록부(`tools/register.py` 가 쓴다).
 - `tools/check.cjs` — 검사. 무엇이든 고친 뒤 `python3 tools/build.py && node tools/check.cjs` 가 PASS(오류 0 · 알림 0)여야 한다.

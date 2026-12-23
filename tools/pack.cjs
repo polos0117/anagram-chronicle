@@ -14,6 +14,7 @@ for (let i = 0; i < rest.length; i++) { if (rest[i].startsWith('--')) opt[rest[i
 if (!['build', 'check', 'slots'].includes(cmd) || !who) { console.error(fs.readFileSync(__filename, 'utf8').split('\n').slice(1, 7).join('\n')); process.exit(2); }
 const D = R('characters.json'), ST = R('style.json'), IM = R('img.json'), LK = R('looks.json');
 const c = D.characters.find(x => x.id === who || x.source === who || x.given === who || x.given.toLowerCase() === String(who).toLowerCase());
+const way = ((c || {}).path || []).filter(k => k !== c.faction);   /* 거쳐 온 길 — 대표 소속이 주색, 나머지는 점색(사용자 2026-12-23) */
 if (!c) { console.error('모르는 인물: ' + who + ' — 열쇠는 data/characters.json 의 id'); process.exit(2); }
 const world = opt.world || 'fantasy', X = (LK.looks[c.id] || {})[world];
 if (!X) { console.error(c.id + ' ' + world + ' 외형 설계가 없다(data/looks.json)'); process.exit(2); }
@@ -61,7 +62,7 @@ rows.push(`| 대표 5 · 6 (GPT 설계) | ${put(world + '-free.txt', () => `# GP
 - **같은 인물이다** — 누구인지(첫 줄) · 종족 표지 · 무기 · 화풍 · 구도 · 금지는 틀에 박혀 있다. 고치지 않는다.
 - **새 사람으로** — [PERSON](나이대 · 얼굴형 · 눈매와 눈색 · 눈썹 · 코 · 입술 · 인상; 몸) · [HAIR](머리 모양 · 머리색 · 머리 장식)는 우리 두 안과 다르게. 눈색 · 머리색은 우리 두 안의 색 갈래를 피하고 gpt1 · gpt2 끼리도 다르게.
 - [COSTUME] — ${G.costume}.
-- [COLOURS] — 세력 색(${(LK.faction_colours || {})[c.faction] || ''}) 안에서 주색 · 덧색을 새로. 눈색 · 머리색도 같이 적는다.
+- [COLOURS] — 세력 색(${(LK.faction_colours || {})[c.faction] || ''}) 안에서 주색 · 덧색을 새로${way.length ? `, 거쳐 온 세력의 색(${way.map(k => LK.faction_colours[k]).join(' / ')})은 **점색**으로만 — 안감 · 끈 · 보석 · 자수 같은 작은 곳 한두 군데, 주색을 넘지 않게` : ''}. 눈색 · 머리색도 같이 적는다.
 - [EXPOSURE] — ${G.exposure}. **「Intimate areas covered; no corset.」 로 끝낸다.**
 - [SCENE] · [POSE] · [LIGHT] · [EXPRESSION] — 우리 두 안과 다른 곳 · 다른 순간. ${G.scene}.
 - 쓰지 않는 것: ${G.ban}. 글 전체 900 낱말 안.

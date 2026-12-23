@@ -7,8 +7,11 @@
   "wu": "진홍 · 금",
   "west": "모래빛 · 검은 쇠",
   "han": "자주 · 옅은 금",
-  "turban": "누런 흙빛 · 흰색"
+  "turban": "누런 흙빛 · 흰색",
+  "yuan": "자주 · 옅은 금",
+  "gongsun": "흰색 · 얼음 하늘빛"
  },
+ "pending": ["velmatiel", "aurester", "bema", "saphinell", "lidrahel", "valtian", "jadbessel", "ingela", "whitesong"],
  "looks": {
   "layadrel": {
    "fantasy": {
