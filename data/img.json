@@ -1277,6 +1277,46 @@
      "casual11": "thelona_mecha_kr_game_gloss_25_casual11.webp"
     }
    }
+  },
+  "parmina": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "parmina_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "parmina_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "parmina_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "parmina_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "parmina_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "parmina_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "parmina_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "parmina_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "parmina_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "parmina_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "parmina_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "parmina_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "parmina_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "parmina_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "parmina_fantasy_kr_game_gloss_25_casual11.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "parmina_mecha_kr_game_gloss_25_main.webp",
+     "ability": "parmina_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "parmina_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "parmina_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "parmina_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "parmina_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "parmina_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "parmina_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "parmina_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "parmina_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "parmina_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "parmina_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "parmina_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "parmina_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "parmina_mecha_kr_game_gloss_25_casual11.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -1717,6 +1757,34 @@
    "mecha": {
     "kr_game_gloss_25": {
      "design": "ours2"
+    }
+   }
+  },
+  "parmina": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "gpt1",
+     "look": {
+      "person": "a strong yet gentle oval face with a firm rounded chin, large green eyes with long lashes and a calm steadfast gaze, straight dark brows, a straight nose and full soft lips in a firm line, mid twenties; a tall strong-looking yet curvy figure",
+      "hair": "long jet-black hair in a thick high ponytail wrapped with a silver cord, a short side fringe and a small silver ring at the temple",
+      "expression": "a resolute, protective look with steady green eyes",
+      "costume": "a polished navy-and-silver plate cuirass with a deep scooped neckline and engraved clasped-hand emblem, a single large round pauldron on the left shoulder, a bare right arm with a silver vambrace, a short navy tabard skirt split at the sides over articulated silver tassets, and silver greaves over knee-high boots",
+      "colours": "primary deep navy with polished silver and warm white linen, small cool-white light threads from the shield; green eyes and jet-black hair",
+      "exposure": "a deep scooped neckline, a bare right arm and shoulder, a bare midriff and thighs through the split tabard; armour stays in place. Intimate areas covered; no corset.",
+      "scene": "a flooded stone bridge in a storm with churning brown water, a far fortress wall and dark clouds softly out of focus, spray and rain",
+      "pose": "braced low with her weight on her back leg and the tower shield planted in front of her in her left hand, silver threads of light reaching back from it, her right hand gripping the longsword at her hip as she looks back over her shoulder",
+      "light": "dim stormy blue light with silver glow from the shield threads and a bright rim"
+     },
+     "signs": {
+      "head": "a silver cord-wrapped ponytail with a small silver temple ring",
+      "worn": "a navy-and-silver plate cuirass with a large round left pauldron and silver greaves"
+     },
+     "ko": "길게 묶은 칠흑 머리와 초록 눈 — 남청 · 은 판금 흉갑과 큰 어깨 갑, 거대한 탑 방패와 장검"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
     }
    }
   }
