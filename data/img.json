@@ -1317,6 +1317,46 @@
      "casual11": "parmina_mecha_kr_game_gloss_25_casual11.webp"
     }
    }
+  },
+  "rysuna": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "rysuna_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "rysuna_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "rysuna_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "rysuna_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "rysuna_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "rysuna_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "rysuna_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "rysuna_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "rysuna_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "rysuna_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "rysuna_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "rysuna_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "rysuna_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "rysuna_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "rysuna_fantasy_kr_game_gloss_25_casual11.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "rysuna_mecha_kr_game_gloss_25_main.webp",
+     "ability": "rysuna_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "rysuna_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "rysuna_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "rysuna_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "rysuna_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "rysuna_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "rysuna_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "rysuna_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "rysuna_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "rysuna_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "rysuna_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "rysuna_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "rysuna_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "rysuna_mecha_kr_game_gloss_25_casual11.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -1785,6 +1825,18 @@
    "mecha": {
     "kr_game_gloss_25": {
      "design": "ours1"
+    }
+   }
+  },
+  "rysuna": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours2"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "ours2"
     }
    }
   }
