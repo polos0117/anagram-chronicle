@@ -1597,6 +1597,46 @@
      "casual11": "chalidor_mecha_kr_game_gloss_25_casual11.webp"
     }
    }
+  },
+  "gedhoren": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "gedhoren_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "gedhoren_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "gedhoren_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "gedhoren_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "gedhoren_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "gedhoren_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "gedhoren_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "gedhoren_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "gedhoren_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "gedhoren_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "gedhoren_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "gedhoren_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "gedhoren_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "gedhoren_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "gedhoren_fantasy_kr_game_gloss_25_casual11.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "gedhoren_mecha_kr_game_gloss_25_main.webp",
+     "ability": "gedhoren_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "gedhoren_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "gedhoren_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "gedhoren_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "gedhoren_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "gedhoren_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "gedhoren_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "gedhoren_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "gedhoren_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "gedhoren_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "gedhoren_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "gedhoren_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "gedhoren_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "gedhoren_mecha_kr_game_gloss_25_casual11.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -2173,6 +2213,18 @@
    }
   },
   "chalidor": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
+    }
+   }
+  },
+  "gedhoren": {
    "fantasy": {
     "kr_game_gloss_25": {
      "design": "ours1"
