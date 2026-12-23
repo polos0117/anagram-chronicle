@@ -1437,6 +1437,46 @@
      "casual11": "belhevir_mecha_kr_game_gloss_25_casual11.webp"
     }
    }
+  },
+  "dominfor": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "dominfor_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "dominfor_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "dominfor_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "dominfor_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "dominfor_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "dominfor_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "dominfor_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "dominfor_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "dominfor_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "dominfor_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "dominfor_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "dominfor_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "dominfor_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "dominfor_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "dominfor_fantasy_kr_game_gloss_25_casual11.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "dominfor_mecha_kr_game_gloss_25_main.webp",
+     "ability": "dominfor_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "dominfor_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "dominfor_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "dominfor_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "dominfor_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "dominfor_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "dominfor_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "dominfor_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "dominfor_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "dominfor_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "dominfor_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "dominfor_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "dominfor_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "dominfor_mecha_kr_game_gloss_25_casual11.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -1941,6 +1981,50 @@
    "mecha": {
     "kr_game_gloss_25": {
      "design": "ours2"
+    }
+   }
+  },
+  "dominfor": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "gpt2",
+     "look": {
+      "person": "a sultry long oval face with high cheekbones, half-lidded sea-blue eyes with heavy dark lashes and a lazy dangerous gaze, sharply arched brows, a straight nose and full wine-tinted lips, mid twenties; a tall lithe figure",
+      "hair": "long chestnut-brown hair in a loose low side braid with brass bells woven in, a feather tucked behind one ear",
+      "expression": "a lazy, dangerous smile with half-lidded sea-blue eyes",
+      "costume": "a loose white silk shirt slipping off both shoulders tied under the bust over a crimson laced bodice plate, a gold sash belt hung with bells, a crimson half-skirt slit to the hip over tight leather leggings, and tall cuffed boots with gold buckles",
+      "colours": "primary crimson with warm gold and white silk, deep teal accents from the water-light; sea-blue eyes and chestnut-brown hair",
+      "exposure": "a deep laced neckline, bare shoulders and collarbones, a bare waist between shirt and sash, a skirt slit to the hip; armour stays in place. Intimate areas covered; no corset.",
+      "scene": "the lantern-lit deck of a moored river galleon at night with rigging and a moonlit river softly out of focus",
+      "pose": "sitting sideways on the ship's rail with one boot propped on a crate, the cutlass resting on her right shoulder and her left hand twirling a bell on her belt",
+      "light": "warm lantern glow from the left with cool moonlight and soft teal water-light along the blade"
+     },
+     "signs": {
+      "head": "a brass-bell braid and a feather behind one ear",
+      "worn": "a loose white silk shirt over a crimson laced bodice plate with a gold sash belt hung with brass bells and tall cuffed boots"
+     },
+     "ko": "허리 아래로 땋아 내린 밤색 머리에 놋쇠 방울과 깃털, 바다빛 눈 — 흰 비단 셔츠와 진홍 끈 보디스, 방울 달린 금 허리띠와 커틀러스"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "gpt2",
+     "look": {
+      "person": "a sultry long oval face with high cheekbones, half-lidded teal-green eyes with heavy dark lashes and a lazy appraising gaze, sharply arched brows, a straight nose and full berry lips, mid twenties; a tall slender figure",
+      "hair": "long chestnut-brown hair in a high ponytail with a short ragged fringe, small gold antenna sheaths on the horns",
+      "expression": "a lazy, amused half-smile with half-lidded teal eyes",
+      "costume": "form C pilot suit with an open exoskeleton: a glossy crimson high-cut leotard suit with gold trim, a short white cropped jacket worn off one shoulder, a slim brass-and-graphite exo-frame along the arms and legs with exposed joints and braided cables, hydro-pad boots, a gold girdle hung with round brass bells, and a hip tail-plate of two curved panels; no letters or numbers",
+      "colours": "primary crimson with warm brass and gold, white jacket, graphite joints, small cyan status lights; teal eyes and chestnut-brown hair",
+      "exposure": "a deep neckline, a bare shoulder where the jacket slips, and bare upper thighs between suit and boots; armour units stay in place. Intimate areas covered; no corset.",
+      "scene": "a small river skiff drifting in a mist-covered gorge at dawn with sheer cliffs and far cranes softly out of focus, floating light motes",
+      "pose": "sitting on the skiff's gunwale with one boot propped on the bench and her elbows on her knee, her fingers flicking a bell so cyan rings spread across the water",
+      "light": "pale pink-gold dawn light from the side with cyan sound-wave glow and a cool rim"
+     },
+     "signs": {
+      "head": "a high ponytail with gold antenna sheaths on the horns",
+      "worn": "a crimson pilot suit with a brass-and-graphite exo-frame, a white cropped jacket and a gold bell girdle"
+     },
+     "ko": "높이 묶은 밤색 꽁지머리와 청록 눈, 금 안테나 덮개를 씌운 뿔 — 진홍 파일럿 슈트와 놋쇠 외골격, 방울 달린 금 허리띠"
     }
    }
   }
