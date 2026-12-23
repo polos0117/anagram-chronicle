@@ -1477,6 +1477,46 @@
      "casual11": "dominfor_mecha_kr_game_gloss_25_casual11.webp"
     }
    }
+  },
+  "kaldorus": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "kaldorus_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "kaldorus_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "kaldorus_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "kaldorus_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "kaldorus_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "kaldorus_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "kaldorus_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "kaldorus_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "kaldorus_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "kaldorus_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "kaldorus_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "kaldorus_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "kaldorus_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "kaldorus_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "kaldorus_fantasy_kr_game_gloss_25_casual11.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "kaldorus_mecha_kr_game_gloss_25_main.webp",
+     "ability": "kaldorus_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "kaldorus_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "kaldorus_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "kaldorus_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "kaldorus_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "kaldorus_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "kaldorus_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "kaldorus_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "kaldorus_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "kaldorus_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "kaldorus_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "kaldorus_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "kaldorus_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "kaldorus_mecha_kr_game_gloss_25_casual11.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -2025,6 +2065,18 @@
       "worn": "a crimson pilot suit with a brass-and-graphite exo-frame, a white cropped jacket and a gold bell girdle"
      },
      "ko": "높이 묶은 밤색 꽁지머리와 청록 눈, 금 안테나 덮개를 씌운 뿔 — 진홍 파일럿 슈트와 놋쇠 외골격, 방울 달린 금 허리띠"
+    }
+   }
+  },
+  "kaldorus": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours2"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
     }
    }
   }
