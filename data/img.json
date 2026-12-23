@@ -1877,6 +1877,46 @@
      "casual11": "saphinell_mecha_kr_game_gloss_25_casual11.webp"
     }
    }
+  },
+  "jadbessel": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "jadbessel_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "jadbessel_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "jadbessel_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "jadbessel_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "jadbessel_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "jadbessel_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "jadbessel_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "jadbessel_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "jadbessel_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "jadbessel_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "jadbessel_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "jadbessel_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "jadbessel_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "jadbessel_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "jadbessel_fantasy_kr_game_gloss_25_casual11.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "jadbessel_mecha_kr_game_gloss_25_main.webp",
+     "ability": "jadbessel_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "jadbessel_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "jadbessel_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "jadbessel_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "jadbessel_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "jadbessel_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "jadbessel_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "jadbessel_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "jadbessel_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "jadbessel_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "jadbessel_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "jadbessel_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "jadbessel_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "jadbessel_mecha_kr_game_gloss_25_casual11.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -2537,6 +2577,18 @@
    }
   },
   "saphinell": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "ours2"
+    }
+   }
+  },
+  "jadbessel": {
    "fantasy": {
     "kr_game_gloss_25": {
      "design": "ours1"
