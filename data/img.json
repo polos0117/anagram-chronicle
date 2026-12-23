@@ -1677,6 +1677,46 @@
      "casual11": "madrenda_mecha_kr_game_gloss_25_casual11.webp"
     }
    }
+  },
+  "velmatiel": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "velmatiel_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "velmatiel_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "velmatiel_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "velmatiel_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "velmatiel_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "velmatiel_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "velmatiel_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "velmatiel_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "velmatiel_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "velmatiel_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "velmatiel_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "velmatiel_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "velmatiel_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "velmatiel_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "velmatiel_fantasy_kr_game_gloss_25_casual11.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "velmatiel_mecha_kr_game_gloss_25_main.webp",
+     "ability": "velmatiel_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "velmatiel_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "velmatiel_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "velmatiel_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "velmatiel_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "velmatiel_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "velmatiel_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "velmatiel_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "velmatiel_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "velmatiel_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "velmatiel_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "velmatiel_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "velmatiel_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "velmatiel_mecha_kr_game_gloss_25_casual11.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -2280,6 +2320,18 @@
    "fantasy": {
     "kr_game_gloss_25": {
      "design": "ours1"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "ours2"
+    }
+   }
+  },
+  "velmatiel": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours2"
     }
    },
    "mecha": {
