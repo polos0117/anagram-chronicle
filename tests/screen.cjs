@@ -28,6 +28,13 @@ const srv = http.createServer((q, s) => { const f = path.join(ROOT, decodeURICom
         const got = await p.evaluate(() => { const t = [...document.querySelectorAll('#dlg dt')].find(e => e.textContent === '모습'); return t ? t.nextElementSibling.textContent : null; }); assert.strictEqual(got, want, id + ' ' + w + ' ' + st + ' 모습 줄'); two++; }
       await p.locator('#dlg [data-act="close"]').click(); }
     assert(two > 0); await p.locator('#world [data-w="fantasy"]').click(); }
+  /* 판 나눠 보기(2026-12-23 사용자 「2.5api 와 gpt 세션 작업 이미지를 나눠서 볼 수 있게」) — 그 판의 대표가 있는 인물만 · 그 판의 그림으로 · 인물 장도 그 판부터 */
+  { const MD = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'style.json'), 'utf8')).models;
+    for (const w of ['fantasy', 'mecha']) { await p.locator(`#world [data-w="${w}"]`).click();
+      for (const f of ['26', '25']) { const k = MD[f].style_key, want = D.characters.filter(c => (((IMJ.img[c.id] || {})[w] || {})[k] || {}).main).map(c => c.id).sort(); await p.locator(`#ed [data-f="${f}"]`).click();
+        assert.deepStrictEqual((await p.locator('.card').evaluateAll(b => b.map(x => x.dataset.id))).sort(), want, w + ' ' + f + ' 판 목록'); assert.strictEqual(await p.locator(`#ed [data-f="${f}"] small`).innerText(), String(want.length), '판 수');
+        await p.locator('.card[data-id="layadrel"]').click(); assert.strictEqual(await p.locator('#dlg').getAttribute('data-ed'), k, '인물 장도 고른 판부터'); await p.locator('#dlg [data-act="close"]').click(); } }
+    await p.locator('#world [data-w="fantasy"]').click(); await p.locator('#ed [data-f=""]').click(); assert.strictEqual(await p.locator('.card').count(), D.characters.length, '모두'); }
   await p.locator('.card[data-id="layadrel"]').click(); await p.waitForSelector('dialog[open] .strip');
   assert.deepStrictEqual(await p.locator('.strip button').evaluateAll(b => b.map(x => x.dataset.cut)), Object.keys(slot).filter(k => /^casual\d+$/.test(k)).sort((x, y) => x.slice(6) - y.slice(6)), '일상컷 줄 — 번호 순 · 90 번이 끝');
   await p.locator('.strip [data-cut="casual90"]').click(); assert.strictEqual(await p.locator('dialog#dlg').getAttribute('data-cut'), 'casual90', '일상컷 고르기');
@@ -70,5 +77,13 @@ const srv = http.createServer((q, s) => { const f = path.join(ROOT, decodeURICom
   await q.locator('.rel button').first().click(); assert.strictEqual(await q.evaluate(() => document.querySelector('#dlg').scrollTop), 0, '다른 인물로 가면 맨 위부터');
   await q.locator('#dlg [data-act="close"]').click(); await q.locator('#view [data-v="world"]').click(); await q.waitForSelector('.world'); await fits('세계');
   assert.deepStrictEqual(errs, [], '덮은 화면 오류');
-  await b.close(); srv.close(); console.log('PASS 도감 화면: 카드 ' + D.characters.length + ' · 숨김 · 일상컷 줄 · 크게 보기 · 인물 장 · 이름의 비밀 네 겹 · 세계 · 메카 · 덮은 화면');
+  /* 작은 그림 깜빡임(2026-12-23 사용자) — 배포 주소로 열어: 죽은 주소(그림 저장소 Pages)를 두드리지 않고, 다시 그려도 이미 뜬 그림은 같은 요소로 남는다 */
+  { const g = await b.newPage({ viewport: { width: 1400, height: 900 } }), dead = [], SVG = '<svg xmlns="http://www.w3.org/2000/svg" width="2" height="3"/>'; g.on('pageerror', e => errs.push(String(e)));
+    await g.route(/^https:/, r => { const u = new URL(r.request().url()); if (u.host === 'raw.githubusercontent.com') return r.fulfill({ contentType: 'image/svg+xml', body: SVG }); if (u.pathname.startsWith('/anagram-chronicle-img/')) { dead.push(u.pathname); return r.fulfill({ status: 404, body: '' }); }
+      const f = path.join(ROOT, u.pathname.replace('/anagram-chronicle/', '') || 'index.html'); return fs.existsSync(f) ? r.fulfill({ contentType: TYPES[path.extname(f)] || 'text/javascript', body: fs.readFileSync(f) }) : r.fulfill({ status: 404, body: '' }); });
+    await g.goto('https://polos0117.github.io/anagram-chronicle/'); await g.locator('.card[data-id="layadrel"]').click(); await g.waitForSelector('#dlg .strip img');
+    await g.evaluate(() => document.querySelectorAll('#dlg .strip img').forEach(i => { i.keep = 1; }));
+    for (const sel of ['.strip [data-cut="casual2"]', '.tabs [data-cut="ability"]', '[data-act="next"]']) { await g.locator('#dlg ' + sel).click(); assert(await g.evaluate(() => { const L = [...document.querySelectorAll('#dlg .strip img')]; return L.length > 1 && L.every(i => i.keep); }), '작은 그림이 새로 만들어진다(깜빡임) — ' + sel); }
+    assert.deepStrictEqual(dead, [], '죽은 그림 주소를 두드린다'); assert.deepStrictEqual(errs, [], '배포 주소 화면 오류'); }
+  await b.close(); srv.close(); console.log('PASS 도감 화면: 카드 ' + D.characters.length + ' · 숨김 · 일상컷 줄 · 크게 보기 · 인물 장 · 이름의 비밀 네 겹 · 세계 · 메카 · 덮은 화면 · 판 나눠 보기 · 작은 그림 안 깜빡임');
 })().catch(e => { console.error('FAIL', e.message); process.exit(1); });
