@@ -1499,7 +1499,7 @@
    "mode": "per_world",
    "worlds": {
     "fantasy": {
-     "job_ko": "냇가 빨래 · 무두 가죽 장인",
+     "job_ko": "냇가의 무두 가죽 장인",
      "base": "water_river",
      "place": "a tanner's drying ground beside a stream in Thenos — tall wooden frames, lines strung between willows and wet stones in the sun",
      "activity": "she stands at a wooden frame by the stream with both hands on a wide sheet of pale leather, pulling it taut and smooth",
