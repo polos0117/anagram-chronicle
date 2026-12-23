@@ -1797,6 +1797,46 @@
      "casual11": "bema_mecha_kr_game_gloss_25_casual11.webp"
     }
    }
+  },
+  "lidrahel": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "lidrahel_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "lidrahel_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "lidrahel_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "lidrahel_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "lidrahel_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "lidrahel_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "lidrahel_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "lidrahel_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "lidrahel_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "lidrahel_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "lidrahel_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "lidrahel_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "lidrahel_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "lidrahel_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "lidrahel_fantasy_kr_game_gloss_25_casual11.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "lidrahel_mecha_kr_game_gloss_25_main.webp",
+     "ability": "lidrahel_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "lidrahel_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "lidrahel_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "lidrahel_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "lidrahel_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "lidrahel_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "lidrahel_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "lidrahel_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "lidrahel_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "lidrahel_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "lidrahel_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "lidrahel_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "lidrahel_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "lidrahel_mecha_kr_game_gloss_25_casual11.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -2433,6 +2473,18 @@
    }
   },
   "bema": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "ours1"
+    }
+   }
+  },
+  "lidrahel": {
    "fantasy": {
     "kr_game_gloss_25": {
      "design": "ours1"
