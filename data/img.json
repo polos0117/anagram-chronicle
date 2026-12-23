@@ -1957,6 +1957,46 @@
      "casual11": "valtian_mecha_kr_game_gloss_25_casual11.webp"
     }
    }
+  },
+  "ingela": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "ingela_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "ingela_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "ingela_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "ingela_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "ingela_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "ingela_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "ingela_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "ingela_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "ingela_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "ingela_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "ingela_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "ingela_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "ingela_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "ingela_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "ingela_fantasy_kr_game_gloss_25_casual11.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "ingela_mecha_kr_game_gloss_25_main.webp",
+     "ability": "ingela_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "ingela_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "ingela_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "ingela_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "ingela_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "ingela_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "ingela_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "ingela_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "ingela_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "ingela_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "ingela_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "ingela_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "ingela_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "ingela_mecha_kr_game_gloss_25_casual11.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -2641,6 +2681,18 @@
    }
   },
   "valtian": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours2"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "ours2"
+    }
+   }
+  },
+  "ingela": {
    "fantasy": {
     "kr_game_gloss_25": {
      "design": "ours2"
