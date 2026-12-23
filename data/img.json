@@ -1397,6 +1397,46 @@
      "casual11": "rhiadore_mecha_kr_game_gloss_25_casual11.webp"
     }
    }
+  },
+  "belhevir": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "main": "belhevir_fantasy_kr_game_gloss_25_main.webp",
+     "ability": "belhevir_fantasy_kr_game_gloss_25_ability.webp",
+     "ultimate": "belhevir_fantasy_kr_game_gloss_25_ultimate.webp",
+     "casual1": "belhevir_fantasy_kr_game_gloss_25_casual1.webp",
+     "casual2": "belhevir_fantasy_kr_game_gloss_25_casual2.webp",
+     "casual3": "belhevir_fantasy_kr_game_gloss_25_casual3.webp",
+     "casual4": "belhevir_fantasy_kr_game_gloss_25_casual4.webp",
+     "casual5": "belhevir_fantasy_kr_game_gloss_25_casual5.webp",
+     "casual6": "belhevir_fantasy_kr_game_gloss_25_casual6.webp",
+     "casual7": "belhevir_fantasy_kr_game_gloss_25_casual7.webp",
+     "casual8": "belhevir_fantasy_kr_game_gloss_25_casual8.webp",
+     "casual9": "belhevir_fantasy_kr_game_gloss_25_casual9.webp",
+     "casual90": "belhevir_fantasy_kr_game_gloss_25_casual90.webp",
+     "casual10": "belhevir_fantasy_kr_game_gloss_25_casual10.webp",
+     "casual11": "belhevir_fantasy_kr_game_gloss_25_casual11.webp"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "main": "belhevir_mecha_kr_game_gloss_25_main.webp",
+     "ability": "belhevir_mecha_kr_game_gloss_25_ability.webp",
+     "ultimate": "belhevir_mecha_kr_game_gloss_25_ultimate.webp",
+     "casual1": "belhevir_mecha_kr_game_gloss_25_casual1.webp",
+     "casual2": "belhevir_mecha_kr_game_gloss_25_casual2.webp",
+     "casual3": "belhevir_mecha_kr_game_gloss_25_casual3.webp",
+     "casual4": "belhevir_mecha_kr_game_gloss_25_casual4.webp",
+     "casual5": "belhevir_mecha_kr_game_gloss_25_casual5.webp",
+     "casual6": "belhevir_mecha_kr_game_gloss_25_casual6.webp",
+     "casual7": "belhevir_mecha_kr_game_gloss_25_casual7.webp",
+     "casual8": "belhevir_mecha_kr_game_gloss_25_casual8.webp",
+     "casual9": "belhevir_mecha_kr_game_gloss_25_casual9.webp",
+     "casual90": "belhevir_mecha_kr_game_gloss_25_casual90.webp",
+     "casual10": "belhevir_mecha_kr_game_gloss_25_casual10.webp",
+     "casual11": "belhevir_mecha_kr_game_gloss_25_casual11.webp"
+    }
+   }
   }
  },
  "picked": {
@@ -1889,6 +1929,18 @@
    "mecha": {
     "kr_game_gloss_25": {
      "design": "ours1"
+    }
+   }
+  },
+  "belhevir": {
+   "fantasy": {
+    "kr_game_gloss_25": {
+     "design": "ours2"
+    }
+   },
+   "mecha": {
+    "kr_game_gloss_25": {
+     "design": "ours2"
     }
    }
   }
