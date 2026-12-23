@@ -19572,6 +19572,3601 @@
      ]
     }
    ]
+  },
+  "velmatiel": {
+   "from": "본적 Sapire(넓은 북쪽 들판) · 윈터고 도읍 Selithen · 가문 Rosencair(활은 오래되고, 손은 정확하다) · 거쳐 온 깃발 베린토르 · 갈래 기창 · 무기 Bernidon(갈고리 창) · 능력 바뀌는 진형 · 일화 끊긴 물길 · 옛 주인이 옳은 계책을 물리침 · 산골짜기에서 오십 일을 맞버팀",
+   "worlds": {
+    "fantasy": {
+     "head": "a silver hairpin shaped like a compass needle",
+     "worn": "a layered silver pauldron engraved with flowing contour lines",
+     "alt": {
+      "head": "silver temple ornaments and a narrow purple ribbon",
+      "worn": "a silver gorget and long navy gloves"
+     },
+     "traits_label": "small rounded russet stoat ears and a slim black-tipped tail",
+     "hide": {
+      "conceal": "a soft felt cap hides her small stoat ears and a long travelling cloak falls over her slim tail",
+      "giveaway": "the black tip of her tail peeking out below the hem of the cloak"
+     },
+     "places": [
+      {
+       "key": "sluice_meadow",
+       "ko": "Sapire 들판의 돌 수문",
+       "base": "water_river",
+       "en": "an old stone sluice on the plains of Sapire — wooden gates on iron wheels, mill channels fanning out through the meadow, willows and a plank footbridge"
+      },
+      {
+       "key": "sand_table_room",
+       "ko": "Selithen 사령부의 모래판 방",
+       "base": "street_office",
+       "en": "a war college room in Selithen — a great sand table shaped into hills and rivers, small wooden markers, pointer rods and high windows over the rooftops",
+       "indoor": true
+      },
+      {
+       "key": "rosencair_range",
+       "ko": "Rosencair 가문의 활터 회랑",
+       "base": "sports_range",
+       "en": "the covered archery walk of the Rosencair house — a row of straw butts, worn stone arches, climbing white roses and a rack of old family bows"
+      },
+      {
+       "key": "mountain_springs",
+       "ko": "산기슭 샘터 마을",
+       "base": "street_market",
+       "en": "a hill village built around three springs — stone troughs, stalls of bread and cheese, water carriers with yokes and washing lines between the houses",
+       "hide": true
+      },
+      {
+       "key": "duchy_road_inn",
+       "ko": "두 나라 사이 국경 여관",
+       "base": "street_diner",
+       "en": "a border inn between two realms — two different signboards over one door, long tables, a wide hearth and travellers of every colour of cloak",
+       "indoor": true,
+       "hide": true
+      }
+     ]
+    },
+    "mecha": {
+     "head": "a silver ear antenna on one side",
+     "worn": "a cropped navy jacket with pale gold wiring",
+     "alt": {
+      "head": "a slim silver visor band across her brow",
+      "worn": "layered silver shoulder shields edged in pale gold"
+     },
+     "traits_label": "small rounded white stoat ears and a slim black-tipped white tail",
+     "hide": {
+      "conceal": "a knitted crew hat hides her small stoat ears and a long utility coat falls over her slim tail",
+      "giveaway": "a small navy sensor clip glinting at the edge of the hat"
+     },
+     "places": [
+      {
+       "key": "aqueduct_top",
+       "ko": "평원 고가 수로의 꼭대기",
+       "base": "travel_lookout",
+       "en": "the maintenance walkway on top of a giant aqueduct crossing the plains — a railed steel path, humming valves, water rushing under grating and fields to the horizon"
+      },
+      {
+       "key": "terrain_deck",
+       "ko": "Selithen 지형 투영 훈련장",
+       "base": "sports_studio",
+       "en": "a terrain simulation deck in Selithen — a floor of thousands of small rising columns, white contour light and a control desk behind glass",
+       "indoor": true
+      },
+      {
+       "key": "winch_bay",
+       "ko": "외골격 윈치 정비 칸",
+       "base": "maintenance_shed",
+       "en": "a frame bay for cable winches — drums of steel line, an empty pilot frame on its stand, hooks on a pegboard and a magnetic parts tray",
+       "indoor": true,
+       "gear": true
+      },
+      {
+       "key": "canal_market",
+       "ko": "Selithen 수로 옆 야시장",
+       "base": "street_noodle_stall",
+       "en": "a crowded evening market along a covered service canal in Selithen — grill smoke, folding stools, strings of work lamps and delivery boats sliding past",
+       "hide": true,
+       "times": [
+        "commute_pm",
+        "night_out"
+       ]
+      },
+      {
+       "key": "border_station",
+       "ko": "두 나라 열차가 만나는 국경역",
+       "base": "street_station",
+       "en": "a border transfer station where two rail networks meet — twin platforms in different paint, luggage robots and a long waiting bench down the middle",
+       "hide": true
+      }
+     ]
+    }
+   },
+   "events": [
+    {
+     "key": "vm_toy_boats",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "encounter",
+     "from": "능력 — 물길 읽기",
+     "ko": "종이배가 걸린 물길을 돌멩이 하나로 틀어 준다",
+     "en": "a fleet of tiny folded-leaf boats has run aground in the mill channel and she has crouched to set one stone in the water, turning the current so they all sail on",
+     "world": "villagers on the footbridge cheer the little fleet along",
+     "exprs": [
+      "amused",
+      "soft_smile",
+      "focused"
+     ],
+     "places": [
+      "@sluice_meadow"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "vm_sand_sneeze",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "mishap",
+     "from": "사령부의 모래판",
+     "ko": "재채기 한 번에 공들인 모래 산맥이 날아간다",
+     "en": "she has sneezed over the great sand table and a whole mountain range has blown across the room — she stands frozen with one hand still over her nose, sand settling on her eyelashes",
+     "world": "two aides seen only from behind slowly lower their pointer rods",
+     "exprs": [
+      "flustered",
+      "surprised",
+      "amused"
+     ],
+     "places": [
+      "@sand_table_room"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "vm_same_signboard",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "stillness",
+     "from": "거쳐 온 길 — 옛 깃발에서 새 깃발로",
+     "ko": "두 나라 간판이 걸린 문 앞에서 어느 쪽으로도 들어가지 않고 선다",
+     "en": "she has paused on the inn's threshold beneath its two signboards, one hand on the doorpost, looking from the one to the other before she steps in",
+     "world": "the innkeeper holds the door and does not hurry her",
+     "exprs": [
+      "nostalgic",
+      "wistful",
+      "calm"
+     ],
+     "places": [
+      "@duchy_road_inn"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "environmental"
+     ]
+    },
+    {
+     "key": "vm_dance_change",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "festival",
+     "from": "능력 — 바뀌는 진형",
+     "ko": "엉킨 원무를 손짓 몇 번으로 새 춤으로 바꿔 놓는다",
+     "en": "the village round dance has tangled into a knot and she has stepped into the middle, turning one dancer by the shoulder and pointing another left until the whole muddle becomes a brand new figure",
+     "world": "the dancers laugh as the ring opens like a flower",
+     "exprs": [
+      "playful",
+      "laughing",
+      "confident"
+     ],
+     "places": [
+      "wd_fantasy_midsummer_green"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "vm_dry_trough",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "discovery",
+     "from": "궁극기 일화 — 끊긴 물길",
+     "ko": "마른 구유 밑돌에 귀를 대고 물이 숨은 곳을 찾는다",
+     "en": "one of the village springs has gone dry and she is lying on her side on the flagstones with an ear to the stone, one finger raised as she follows the sound of water moving somewhere below",
+     "world": "the water carriers wait around her holding empty buckets",
+     "exprs": [
+      "curious",
+      "focused",
+      "pensive"
+     ],
+     "places": [
+      "@mountain_springs"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "vm_fiftieth_day",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "challenge",
+     "from": "관계 — 산골짜기에서 오십 일 넘게 맞버틴 맞수",
+     "ko": "맞수와 한 의자를 두고 누가 먼저 일어나나 버틴다",
+     "en": "she and a broad-shouldered rival seen only from behind are sharing one narrow bench and neither will be the first to get up — a small row of fifty chalk strokes runs along the wall beside her and she is chalking one more",
+     "world": "a page asleep against the wall has dropped the tray of cold tea",
+     "exprs": [
+      "determined",
+      "half_smile",
+      "exhausted"
+     ],
+     "places": [
+      "@rosencair_range"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "vm_column_steps",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "challenge",
+     "from": "능력 — 바뀌는 진형",
+     "ko": "솟았다 꺼지는 바닥 기둥을 징검다리 삼아 뛴다",
+     "en": "the floor of the terrain deck has begun to rise and sink in waves and she is hopping from column to column with her arms out, always landing on the one that is just about to rise",
+     "world": "the operator behind the glass keeps speeding it up",
+     "exprs": [
+      "playful",
+      "determined",
+      "laughing"
+     ],
+     "places": [
+      "@terrain_deck"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "vm_valve_tune",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "work_moment",
+     "from": "일화 — 끊긴 물길",
+     "ko": "고가 수로 밸브 넷을 돌려 물소리를 고르게 맞춘다",
+     "en": "she is turning the last of four big valve wheels on the aqueduct, head cocked, easing it back a finger's width until the roar beneath the grating settles into one even note",
+     "world": "a maintenance robot beside her holds up a green lamp",
+     "exprs": [
+      "focused",
+      "calm",
+      "confident"
+     ],
+     "places": [
+      "@aqueduct_top"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "vm_cable_swing",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "mishap",
+     "from": "장비 — 케이블 윈치",
+     "ko": "윈치 시험 줄이 감기며 천장까지 끌려 올라가 매달린다",
+     "en": "the winch she was testing has reeled in a good deal faster than planned and she is dangling from its line just below the ceiling, turning slowly, one foot still hooked in the strap",
+     "world": "a mechanic seen only from behind reaches for the release lever",
+     "exprs": [
+      "surprised",
+      "flustered",
+      "laughing"
+     ],
+     "places": [
+      "@winch_bay"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "vm_wrong_platform",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "encounter",
+     "from": "거쳐 온 길 — 옛 깃발의 동료",
+     "ko": "건너편 승강장의 옛 동료들이 옛 부대 손짓으로 인사한다",
+     "en": "across the tracks a group of old squadron comrades has recognised her and thrown her their former formation hand sign, and after a heartbeat she has lifted a hand and answered it",
+     "world": "a train of the other network is already pulling in between them",
+     "exprs": [
+      "nostalgic",
+      "surprised",
+      "soft_smile"
+     ],
+     "places": [
+      "@border_station"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "environmental"
+     ]
+    },
+    {
+     "key": "vm_queue_shuffle",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "prank",
+     "from": "능력 — 바뀌는 진형",
+     "ko": "꼬인 노점 줄을 슬쩍 갈라 두 줄로 만들어 놓는다",
+     "en": "the queues for two grill stalls have tangled into one hopeless crowd, and with a tap on a shoulder here and a pointed finger there she has quietly sorted them into two neat lines — and ended up at the front of one",
+     "world": "the stall cooks stare at the sudden order",
+     "exprs": [
+      "mischievous",
+      "smug",
+      "playful"
+     ],
+     "places": [
+      "@canal_market"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "vm_coat_change",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "seasonal",
+     "from": "종족 — 담비(철 따라 바뀌는 털)",
+     "ko": "철이 바뀌어 온 탈의실이 흰 털투성이가 된다",
+     "en": "the season has turned and she has caught sight of the drift of fine white fluff around her on the locker room floor, the grooming brush in her hand as round as a snowball",
+     "world": "a small cleaning robot has stopped at the edge of it, reconsidering",
+     "exprs": [
+      "mildly_annoyed",
+      "amused",
+      "surprised"
+     ],
+     "places": [
+      "wd_mecha_locker_room"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ],
+     "cseason": "spring|autumn"
+    }
+   ]
+  },
+  "aurester": {
+   "from": "본적 Sapire(기도와 계시의 땅) · 황건 도읍 Davester(새벽 기도의 도읍) · 가문 Celdrear · 갈래 술사 · 세 자매의 둘째(땅의 장군) · 무기 Thandracel(종이 군사) · 능력 땅에서 솟는 안개 · 일화 하늘에서 쏟아지는 기병 · 종이는 젖으면 도로 종이",
+   "worlds": {
+    "fantasy": {
+     "head": "a chain of small silver coins across her brow",
+     "worn": "an ochre hooded cloak hanging off her shoulders",
+     "alt": {
+      "head": "a wide ochre cloth band with small silver bell pins",
+      "worn": "a shoulder ornament of white feathers and silver coins"
+     },
+     "traits_label": "charcoal deer ears flecked with white spots and a short black deer tail",
+     "hide": {
+      "conceal": "a wide straw hat with a trailing scarf hides her spotted deer ears and a full wool cloak covers her short tail",
+      "giveaway": "one white-spotted ear tip lifting the brim of the hat"
+     },
+     "places": [
+      {
+       "key": "paper_loft",
+       "ko": "Davester 종이 뜨는 다락",
+       "base": "studio_art",
+       "en": "a papermaker's loft in Davester — vats of pulp, sheets drying on lines beneath the rafters, a cutting table strewn with scraps and a round window",
+       "indoor": true
+      },
+      {
+       "key": "mist_hollow",
+       "ko": "안개 고이는 선돌 골짜기",
+       "base": "travel_trail",
+       "en": "a hollow of old standing stones where mist always gathers — wet grass, a ring of leaning stones, a single thorn tree and a faint path"
+      },
+      {
+       "key": "puppet_booth",
+       "ko": "Davester 광장의 종이 인형극장",
+       "base": "puppet_theatre",
+       "en": "a little shadow-puppet booth on the square of Davester — a striped canopy, a lamplit sheet, rows of low benches and a crowd pressing close",
+       "hide": true
+      },
+      {
+       "key": "sisters_kitchen",
+       "ko": "세 자매의 부엌",
+       "base": "home_kitchen",
+       "en": "the kitchen of the three Celdrear sisters — three mismatched stools, bunches of drying sage, a black iron stove and a window over the northern fields",
+       "indoor": true
+      },
+      {
+       "key": "rain_cloister",
+       "ko": "빗소리 나는 예배당 회랑",
+       "base": "stair_landing",
+       "en": "the cloister of a plains chapel in the rain — dripping gutters, worn flagstones, a stone bench and grey light over a small garden",
+       "indoor": true,
+       "seasons": [
+        "spring",
+        "rainy",
+        "summer",
+        "autumn"
+       ]
+      }
+     ]
+    },
+    "mecha": {
+     "head": "white ceramic rings around her hair",
+     "worn": "drone cartridges at her wrists and a pair of translucent white wing panels",
+     "alt": {
+      "head": "a white headset",
+      "worn": "a cropped translucent amber rain jacket"
+     },
+     "traits_label": "cream deer ears dappled with brown spots and a short cream deer tail",
+     "hide": {
+      "conceal": "a big fur-lined parka hood hides her dappled deer ears and the long parka covers her short tail",
+      "giveaway": "a tiny silver signal clip winking inside the hood"
+     },
+     "places": [
+      {
+       "key": "drone_foldery",
+       "ko": "박막 드론 접는 공방",
+       "base": "repair_kiosk",
+       "en": "a workshop where film drones are folded by hand — light tables, stacks of paper-thin silver sheets, tweezers and a wall of finished cranes and riders",
+       "indoor": true,
+       "gear": true
+      },
+      {
+       "key": "fog_yard",
+       "ko": "버려진 송신소의 안개 마당",
+       "base": "street_rooftop",
+       "en": "the yard of a disused relay station — rusted dishes, rows of ground vents breathing low fog, a chain-link gate and one amber lamp"
+      },
+      {
+       "key": "pilgrim_arcade",
+       "ko": "Davester 순례객 상가",
+       "base": "street_market",
+       "en": "a covered arcade for pilgrims in Davester — ochre banners without lettering, stalls of charms and hot buns, prayer music from small speakers and a slow crowd",
+       "hide": true
+      },
+      {
+       "key": "weather_dome",
+       "ko": "날씨 시험 돔",
+       "base": "greenhouse",
+       "en": "a weather test dome — a high curved ceiling with cloud nozzles, a round lawn, wind fans and a control booth on stilts",
+       "indoor": true
+      },
+      {
+       "key": "night_tram",
+       "ko": "막차 순환 트램",
+       "base": "tram_inside",
+       "en": "the last loop tram through Davester — long benches, hanging straps, rain on the windows and a few drowsy passengers",
+       "indoor": true,
+       "hide": true,
+       "times": [
+        "night_out",
+        "past_midnight"
+       ]
+      }
+     ]
+    }
+   },
+   "events": [
+    {
+     "key": "au_rain_on_riders",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "mishap",
+     "from": "무기 — 젖으면 도로 종이",
+     "ko": "처마 물방울에 종이 기사들이 하나씩 풀이 죽어 눕는다",
+     "en": "a drip from the gutter has found her little troop of paper knights on the bench, and one by one they are going limp and lying down while she cups both hands over the last one standing",
+     "world": "a chapel cat watches the defeat with interest",
+     "exprs": [
+      "surprised",
+      "pout",
+      "laughing"
+     ],
+     "places": [
+      "@rain_cloister"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "au_third_stool",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "stillness",
+     "from": "관계 — 세 자매",
+     "ko": "빈 세 번째 의자에 종이로 접은 언니를 앉혀 둔다",
+     "en": "the eldest sister is late again, so she has folded one out of paper and sat it on the empty third stool, and is now solemnly setting a bowl of soup in front of it",
+     "world": "the youngest, seen only from behind, is shaking with laughter",
+     "exprs": [
+      "soft_smile",
+      "nostalgic",
+      "calm"
+     ],
+     "places": [
+      "@sisters_kitchen"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "au_puppet_escape",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "prank",
+     "from": "무기 — 살아 움직이는 종이",
+     "ko": "그림자 인형 하나가 막 밖으로 걸어 나와 객석을 놀라게 한다",
+     "en": "the shadow knight on the lamplit sheet has stepped right out of the show and is marching along the front of the booth, and she sits in the second row with one finger moving very slightly on her knee",
+     "world": "the puppeteer peers over the top, holding two empty sticks",
+     "exprs": [
+      "mischievous",
+      "playful",
+      "smug"
+     ],
+     "places": [
+      "@puppet_booth"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "environmental"
+     ]
+    },
+    {
+     "key": "au_ask_the_way",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "encounter",
+     "from": "능력 — 땅에서 솟는 안개",
+     "ko": "안개 속에서 길 잃은 나그네에게 엉뚱한 쪽을 먼저 가리킨다",
+     "en": "a lost traveller has stumbled out of the mist to ask the way and she has pointed off one way with great confidence, then, after a moment, crooked her finger and pointed the other",
+     "world": "the traveller, seen only from behind, turns in a full circle",
+     "exprs": [
+      "knowing_smirk",
+      "gentle",
+      "playful"
+     ],
+     "places": [
+      "@mist_hollow"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "au_gust_in_loft",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "weather",
+     "from": "종이 공방",
+     "ko": "다락 창이 열리며 마르던 종이 수백 장이 소용돌이친다",
+     "en": "the round window has blown open and hundreds of drying sheets have torn loose at once, and she stands in the middle of the white whirl snatching at them with both hands and catching none",
+     "world": "the papermaker holds down the last pile with both elbows",
+     "exprs": [
+      "surprised",
+      "laughing",
+      "flustered"
+     ],
+     "places": [
+      "@paper_loft"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "au_ghost_story",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "festival",
+     "from": "갈래 — 술사",
+     "ko": "무서운 이야기의 끝을 앞두고 모두가 숨죽이자 하품을 한다",
+     "en": "she has been telling a ghost story by lantern light and has brought the whole circle to the edge of their seats — and there, one word before the end, she has stopped to yawn behind her hand",
+     "world": "the listeners clutch one another's arms",
+     "exprs": [
+      "sleepy",
+      "mischievous",
+      "cold_smile"
+     ],
+     "places": [
+      "wd_fantasy_spirit_market"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "au_crane_flock",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "discovery",
+     "from": "무기 — 박막 드론",
+     "ko": "접어 둔 불량 드론들이 저희끼리 떼를 지어 난다",
+     "en": "the rejects she had tossed in the bin have unfolded themselves and are flying in a wobbly little flock around the lamp, and she has put down the tweezers to watch, chin on her fist",
+     "world": "a workmate seen only from behind quietly dims the overhead light",
+     "exprs": [
+      "soft_smile",
+      "surprised",
+      "curious"
+     ],
+     "places": [
+      "@drone_foldery"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "au_private_cloud",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "breakdown",
+     "from": "능력 — 안개 분사",
+     "ko": "고장 난 구름 노즐이 그녀만 따라다니며 비를 뿌린다",
+     "en": "a single cloud nozzle has jammed on and tracked onto her, so she stands on the dry sunny lawn under one small grey cloud of her own, arms folded, while it rains on nobody else",
+     "world": "the booth technician is slapping the console",
+     "exprs": [
+      "mildly_annoyed",
+      "amused",
+      "unimpressed"
+     ],
+     "places": [
+      "@weather_dome"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "au_double_exposure",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "prank",
+     "from": "무기 — 허상을 입는 드론",
+     "ko": "제 허상 하나를 줄에 세워 두고 빵을 먼저 먹는다",
+     "en": "she has left a film-drone image of herself standing patiently in the bun queue and is leaning on the pillar behind it, already eating a bun",
+     "world": "the vendor looks from one of her to the other",
+     "exprs": [
+      "playful",
+      "mischievous",
+      "wink"
+     ],
+     "places": [
+      "@pilgrim_arcade"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "environmental"
+     ]
+    },
+    {
+     "key": "au_asleep_on_loop",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "stillness",
+     "from": "막차",
+     "ko": "막차에서 졸다가 벌써 세 바퀴째 같은 정거장이다",
+     "en": "she has dozed off against the window of the loop tram and the same stop is sliding past for the third time, a chain of tiny film cranes nodding on the seat rail beside her",
+     "world": "the conductor robot has tucked a transit blanket over her knees",
+     "exprs": [
+      "sleepy",
+      "calm",
+      "heavy_lidded"
+     ],
+     "places": [
+      "@night_tram"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "au_lost_in_fog",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "mishap",
+     "from": "능력 — 땅에서 솟는 안개",
+     "ko": "제가 깐 안개에서 출구를 못 찾고 안테나 기둥에 인사한다",
+     "en": "she has filled the relay yard with her own fog a little too well, and is feeling her way along with one arm stretched out, having just apologised politely to an antenna post",
+     "world": "somewhere in the white, a colleague is ringing a hand bell",
+     "exprs": [
+      "flustered",
+      "amused",
+      "surprised"
+     ],
+     "places": [
+      "@fog_yard"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "au_sky_letter",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "celebration",
+     "from": "일화 — 하늘에서 쏟아지는 기병",
+     "ko": "생일인 동료에게 구름에서 은빛 말 떼를 쏟아 준다",
+     "en": "she has thrown both arms up and out of the evening cloud a herd of small silver horses made of film drones is galloping down the air toward a colleague's birthday table",
+     "world": "the guests on the roof have forgotten to blow out the candles",
+     "exprs": [
+      "proud",
+      "laughing_open",
+      "soft_smile"
+     ],
+     "places": [
+      "wd_mecha_academy_roof"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "times": [
+      "commute_pm",
+      "night_out"
+     ]
+    }
+   ]
+  },
+  "bema": {
+   "from": "본적 Sapire(기도와 계시의 땅) · 황건 도읍 Davester · 가문 Celdrear · 갈래 수호 · 세 자매의 막내(사람의 장군) · 무기 Enidonne(아홉 마디 지팡이) · 이름 들보(BEAM) · 능력 짐을 나눠 지는 들보 · 일화 마지막까지 선 기둥",
+   "worlds": {
+    "fantasy": {
+     "head": "copper rings shaped like oak leaves in her hair",
+     "worn": "white steel pauldrons engraved with woodgrain",
+     "alt": {
+      "head": "an ochre cloth band tied across her forehead",
+      "worn": "a white fur collar and copper plate armour on one arm"
+     },
+     "traits_label": "large chestnut elk ears and a stubby chestnut tail",
+     "hide": {
+      "conceal": "a broad shepherd's hood hides her large elk ears and a thick wool cloak falls over her stubby tail",
+      "giveaway": "the soft edge of one big ear pushing the hood out of shape"
+     },
+     "places": [
+      {
+       "key": "beam_barn",
+       "ko": "반쯤 세운 마을 헛간",
+       "base": "maintenance_shed",
+       "en": "a half-raised timber barn on the plains of Sapire — fresh oak beams, ladders and rope, wood shavings in the grass and a long picnic table for the builders"
+      },
+      {
+       "key": "sapling_grove",
+       "ko": "Davester 언덕의 참나무 묘목 숲",
+       "base": "travel_trail",
+       "en": "a new oak grove planted by the faithful on a hill above Davester — staked saplings with ochre ribbons, a water barrel and a view over the roofs",
+       "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+       ]
+      },
+      {
+       "key": "refectory",
+       "ko": "교단의 긴 식당",
+       "base": "street_diner",
+       "en": "the long refectory of the faith — one table running the whole length of a timbered hall, stacks of wooden bowls, steaming cauldrons and benches full of people",
+       "indoor": true,
+       "hide": true
+      },
+      {
+       "key": "stockade_gate",
+       "ko": "들판 목책 요새의 안뜰",
+       "base": "sports_court",
+       "en": "the yard inside a timber stockade — a heavy barred gate, a well with a wooden wheel, hay carts, hens and a watch platform",
+       "hide": true
+      },
+      {
+       "key": "carpenter_shop",
+       "ko": "들보 깎는 목수간",
+       "base": "museum_workshop",
+       "en": "a carpenter's workshop — a great beam across two trestles, planes and mallets on the wall, curls of pale shavings and warm dusty light",
+       "indoor": true,
+       "gear": true
+      }
+     ]
+    },
+    "mecha": {
+     "head": "a white workshop pin through her knotted hair",
+     "worn": "broad white forearm shields with ochre stripes",
+     "alt": {
+      "head": "an ochre headset",
+      "worn": "a white work jacket and thick copper struts"
+     },
+     "traits_label": "large grey-brown elk ears and a stubby grey-brown tail",
+     "hide": {
+      "conceal": "an oversized work hood hides her large elk ears and a long rain poncho covers her stubby tail",
+      "giveaway": "a copper sensor clip poking a small point in the fabric of the hood"
+     },
+     "places": [
+      {
+       "key": "shelter_hall",
+       "ko": "Davester 지하 대피소",
+       "base": "gymnastics_hall",
+       "en": "an underground community shelter in Davester — rows of cots, a tea counter, thick support pillars painted ochre and people chatting over card tables",
+       "indoor": true,
+       "hide": true
+      },
+      {
+       "key": "tower_scaffold",
+       "ko": "재건 중인 신호탑 비계",
+       "base": "travel_lookout",
+       "en": "the high scaffolding of a signal tower being rebuilt on the plains — plank walkways, safety netting, a lunch basket on a rope and larks over the fields"
+      },
+      {
+       "key": "exo_dock",
+       "ko": "중장 강화복 하역 정비장",
+       "base": "maintenance_shed",
+       "en": "a heavy exosuit dock — an empty white and ochre suit in its cradle, overhead hoists, load gauges and a bench of hydraulic parts",
+       "indoor": true,
+       "gear": true
+      },
+      {
+       "key": "village_square",
+       "ko": "평원 천막 마을의 광장",
+       "base": "street_park",
+       "en": "the square of a tent settlement on the plains — solar awnings, a shared water tap, folding tables, kites and laundry snapping in the wind",
+       "hide": true
+      },
+      {
+       "key": "moss_garden",
+       "ko": "신호탑 아래 이끼 정원",
+       "base": "greenhouse",
+       "en": "a small garden at the foot of a relay tower — raised beds, a bench made from a steel girder, green node lights and beans climbing a cable"
+      }
+     ]
+    }
+   },
+   "events": [
+    {
+     "key": "be_barn_raising",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "work_moment",
+     "from": "이름 — 들보(BEAM)",
+     "ko": "마지막 들보가 올라가는 동안 혼자 기둥을 끌어안고 버틴다",
+     "en": "the last oak beam is going up and she has wrapped both arms around the corner post to hold it plumb, cheek pressed to the wood, calling the count for the rope teams",
+     "world": "the villagers lean back on the ropes in time",
+     "exprs": [
+      "determined",
+      "laughing",
+      "proud"
+     ],
+     "places": [
+      "@beam_barn"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "be_ear_nests",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "encounter",
+     "from": "종족 — 말코손바닥사슴 귀",
+     "ko": "작은 새가 커다란 귀를 나뭇잎으로 알고 내려앉는다",
+     "en": "a tiny wren has taken one of her big ears for a branch and settled on it, and she has gone perfectly still with a watering can in her hand, only her eyes rolled upward",
+     "world": "a second wren is already considering the other ear",
+     "exprs": [
+      "surprised",
+      "gentle",
+      "soft_smile"
+     ],
+     "places": [
+      "@sapling_grove"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "be_nine_bowls",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "challenge",
+     "from": "무기 — 아홉 마디",
+     "ko": "국그릇 아홉 개를 팔에 줄지어 올리고 한 방울도 안 흘린다",
+     "en": "she is carrying nine full soup bowls down the long hall at once, lined up along both arms, walking heel to toe with her tongue between her teeth",
+     "world": "the whole table has stopped eating to watch the ninth bowl",
+     "exprs": [
+      "focused",
+      "proud",
+      "flustered"
+     ],
+     "places": [
+      "@refectory"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "be_gate_nap",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "stillness",
+     "from": "일화 — 마지막까지 선 기둥",
+     "ko": "밤새 지킨 문에 등을 대고 선 채로 잠들어 있다",
+     "en": "the night watch is over and she has fallen asleep standing straight up with her back against the barred gate, arms folded, a hen settled comfortably on the toes of one foot",
+     "world": "the morning guards tiptoe past carrying the bread",
+     "exprs": [
+      "sleepy",
+      "calm",
+      "relieved"
+     ],
+     "places": [
+      "@stockade_gate"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body"
+     ],
+     "times": [
+      "dawn"
+     ]
+    },
+    {
+     "key": "be_splinter",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "mishap",
+     "from": "작업장",
+     "ko": "산만 한 들보는 거뜬한데 손끝 가시 하나에 울상이다",
+     "en": "she shouldered the great beam onto its trestles without a word, but now she sits on the end of it holding out one fingertip with a tiny splinter in it, ears drooping",
+     "world": "the old carpenter seen only from behind is threading a very small needle",
+     "exprs": [
+      "pout",
+      "mildly_annoyed",
+      "flustered"
+     ],
+     "places": [
+      "@carpenter_shop"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "be_seesaw",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "encounter",
+     "from": "능력 — 짐을 나눠 지는 들보",
+     "ko": "널 시소 한쪽에 앉자 맞은편에 네 사람이 매달린다",
+     "en": "she has sat down on one end of a plank seesaw at the fair and it has not moved at all, though four grown farmers are now hanging off the other end",
+     "world": "a fifth is taking a running start",
+     "exprs": [
+      "amused",
+      "laughing",
+      "playful"
+     ],
+     "places": [
+      "wd_fantasy_midsummer_green"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "be_power_share",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "breakdown",
+     "from": "능력 — 짐을 나눠 지는 들보",
+     "ko": "정전된 대피소의 주전자에 제 전지를 이어 준다",
+     "en": "the shelter's power has dropped out and she has run a cable from a spare suit battery to the tea counter, crouching to hold the loose plug in place while the first kettle begins to sing",
+     "world": "people hold up their cups in the green glow",
+     "exprs": [
+      "gentle",
+      "calm",
+      "determined"
+     ],
+     "places": [
+      "@shelter_hall"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "environmental"
+     ]
+    },
+    {
+     "key": "be_lunch_rope",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "mishap",
+     "from": "재건 현장",
+     "ko": "밧줄 바구니의 도시락을 까마귀가 먼저 연다",
+     "en": "she has hauled the lunch basket all the way up the tower on its rope only to find a crow already sitting inside with the lid open, and the two of them are looking at each other over half a sandwich",
+     "world": "the workers on the plank below are still asking what is for lunch",
+     "exprs": [
+      "surprised",
+      "laughing",
+      "pout"
+     ],
+     "places": [
+      "@tower_scaffold"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "be_gentle_grip",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "challenge",
+     "from": "중장 강화복",
+     "ko": "중장 팔로 달걀 한 알을 집어 옮기는 시험을 한다",
+     "en": "she is working a detached heavy manipulator arm from its control glove, lowering a single egg toward a cup with her breath held and her ears folded flat in concentration",
+     "world": "a row of eleven broken eggs lies along the bench",
+     "exprs": [
+      "focused",
+      "determined",
+      "soft_smile"
+     ],
+     "places": [
+      "@exo_dock"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "be_tent_storm",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "weather",
+     "from": "평원의 돌풍",
+     "ko": "돌풍에 날아오르려는 큰 천막을 두 팔로 붙든다",
+     "en": "a squall has got under the big awning and she has caught two of its ropes, one in each fist, leaning back with her heels ploughing furrows while the whole canopy strains like a kite",
+     "world": "the neighbours come running with sandbags",
+     "exprs": [
+      "determined",
+      "laughing",
+      "exhausted"
+     ],
+     "places": [
+      "@village_square"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ],
+     "cweather": "windy"
+    },
+    {
+     "key": "be_bean_measure",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "stillness",
+     "from": "가문 · 결 — 나무",
+     "ko": "중계 케이블을 타고 오른 콩 덩굴과 키를 잰다",
+     "en": "she is standing back to back with the bean vine on the relay cable, one flat hand laid across the top of her head, twisting to see which of them is taller today",
+     "world": "a garden robot holds up a measuring tape",
+     "exprs": [
+      "calm",
+      "soft_smile",
+      "curious"
+     ],
+     "places": [
+      "@moss_garden"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "be_line_of_hands",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "rush",
+     "from": "능력 — 짐을 나눠 지는 들보",
+     "ko": "비 오기 전 사람들을 한 줄로 세워 상자를 손에서 손으로 넘긴다",
+     "en": "rain is minutes away and she has pulled everyone in the court into one long line, and is swinging the crates from the person on her left to the person on her right without a pause",
+     "world": "the first drops are darkening the pavement",
+     "exprs": [
+      "confident",
+      "laughing",
+      "determined"
+     ],
+     "places": [
+      "wd_mecha_cargo_court"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    }
+   ]
+  },
+  "saphinell": {
+   "from": "본적 Thenos(강과 나루가 얽힌 들판) · 코스트월 도읍 Vellister · 가문 Maudeston(언덕 위로 동이 튼다) · 거쳐 온 깃발 윈터고 · 갈래 책사 · 무기 Kendhalen(버린 관인) · 능력 등뼈 같은 한마디 · 일화 놓아준 손 · 옳은 계책을 주군이 듣지 않음",
+   "worlds": {
+    "fantasy": {
+     "head": "a black-iron hair clasp shaped like linked vertebrae",
+     "worn": "a short half-mantle on one shoulder tied with a silver cord",
+     "alt": {
+      "head": "a thin black-iron circlet across her brow",
+      "worn": "detached sleeves tied with silver cords"
+     },
+     "traits_label": "",
+     "hide": {},
+     "places": [
+      {
+       "key": "old_magistracy",
+       "ko": "버리고 온 옛 관아",
+       "base": "street_office",
+       "en": "a small-town magistrate's hall on the river plains of Thenos — a high bench, a dusty desk with an empty seal box, tall shutters and ivy at the windows",
+       "indoor": true
+      },
+      {
+       "key": "hill_of_dawn",
+       "ko": "Maudeston 가문의 언덕",
+       "base": "travel_lookout",
+       "en": "the hill of the Maudeston family above the river plains — a lone stone bench, a wind-bent hawthorn, sheep below and an open eastern sky",
+       "times": [
+        "dawn"
+       ]
+      },
+      {
+       "key": "council_corner",
+       "ko": "Vellister 군막의 회의 탁자",
+       "base": "travel_camp",
+       "en": "the war council's corner of a camp under the walls of Vellister — a canvas awning, a map-strewn trestle, folding stools and lanterns on poles"
+      },
+      {
+       "key": "roadside_farmhouse",
+       "ko": "옛 벗의 외딴 농가",
+       "base": "home_kitchen",
+       "en": "a lonely farmhouse by the high road — a low door, a scrubbed table laid for guests, a whetstone by the hearth and strings of onions",
+       "indoor": true
+      },
+      {
+       "key": "petition_stairs",
+       "ko": "청원하는 이들의 돌계단",
+       "base": "stair_landing",
+       "en": "the broad stone steps where petitioners wait in Vellister — people with rolled papers, a bread seller, pigeons and a closed bronze door",
+       "hide": true
+      }
+     ]
+    },
+    "mecha": {
+     "head": "thin silver-rimmed display glasses",
+     "worn": "a cropped black shoulder jacket with silver wiring",
+     "alt": {
+      "head": "a slim silver comb in her braided hair",
+      "worn": "rib-layered black shoulder armour with navy joint covers"
+     },
+     "traits_label": "",
+     "hide": {},
+     "places": [
+      {
+       "key": "dead_plan_archive",
+       "ko": "폐기 작전안 보관실",
+       "base": "library_reading",
+       "en": "an archive of discarded battle plans — dim rows of glowing slabs without readable text, a rolling ladder, a reading cradle and one flickering lamp",
+       "indoor": true
+      },
+      {
+       "key": "wasteland_checkpoint",
+       "ko": "황야의 버려진 검문소",
+       "base": "travel_dunes",
+       "en": "an abandoned checkpoint on the western wasteland — a raised barrier, a sand-filled booth, a row of dead lamps and a long empty road"
+      },
+      {
+       "key": "command_crawler",
+       "ko": "이동 작전 차량의 지휘칸",
+       "base": "camper_van",
+       "en": "the cramped command cabin of a desert crawler — two bucket seats, fold-down map table, a tin kettle on a hook and dust on the windscreen",
+       "indoor": true
+      },
+      {
+       "key": "key_forge",
+       "ko": "봉인 키 정비대",
+       "base": "repair_kiosk",
+       "en": "a security workshop for seal keys — a magnifier arm, trays of tiny pins, a small vice and lock plates hung on the wall",
+       "indoor": true,
+       "gear": true
+      },
+      {
+       "key": "mercenary_mess",
+       "ko": "용병단의 심야 배식대",
+       "base": "street_diner",
+       "en": "the late-night counter of a mercenary mess — steel stools, a grill, mismatched mugs and off-duty crews arguing over cards",
+       "indoor": true,
+       "hide": true,
+       "times": [
+        "night_out",
+        "past_midnight"
+       ]
+      }
+     ]
+    }
+   },
+   "events": [
+    {
+     "key": "sp_empty_box",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "stillness",
+     "from": "무기 — 버린 관인",
+     "ko": "두고 간 빈 도장 함을 열어 보고 다시 닫는다",
+     "en": "she has come back to the old desk and lifted the lid of the empty seal box, and stands looking at the square dent in its velvet before gently closing it again",
+     "world": "another clerk's coat hangs on what was once her peg",
+     "exprs": [
+      "wistful",
+      "calm",
+      "serious"
+     ],
+     "places": [
+      "@old_magistracy"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "sp_told_you_bridge",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "mishap",
+     "from": "듣지 않은 계책",
+     "ko": "건너지 말라던 널다리가 꺼지자 말없이 밧줄을 내민다",
+     "en": "the rotten gangplank she advised against has given way under someone, and she is holding out the coil of rope she had already fetched, one eyebrow raised, not saying a word",
+     "world": "a pair of wet hands reaches up over the edge of the quay",
+     "exprs": [
+      "unimpressed",
+      "smug",
+      "amused"
+     ],
+     "places": [
+      "wd_fantasy_harbour"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "sp_let_it_go",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "encounter",
+     "from": "궁극기 일화 — 놓아준 손",
+     "ko": "벽난로 집게에 걸린 여우 새끼를 풀어 주고 문을 열어 둔다",
+     "en": "she has worked a fox cub free of the garden netting on the farmhouse table and set it down by the open door, one hand still held out where it was a moment ago",
+     "world": "the cub has stopped on the step to look back at her",
+     "exprs": [
+      "gentle",
+      "pensive",
+      "soft_smile"
+     ],
+     "places": [
+      "@roadside_farmhouse"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "sp_third_draft",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "challenge",
+     "from": "능력 — 등뼈 같은 한마디",
+     "ko": "구겨 버려진 계책을 펴서 세 번째로 다시 내민다",
+     "en": "her plan has been crumpled and thrown over the table for the second time, and she has picked it up, smoothed it flat with the side of her fist and slid it back across, looking the owner of the chair in the eye",
+     "world": "only the owner's drumming fingers are seen",
+     "exprs": [
+      "mildly_annoyed",
+      "determined",
+      "focused"
+     ],
+     "places": [
+      "@council_corner"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "sp_wrong_guest",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "mishap",
+     "from": "일화 — 칼 가는 소리의 오해",
+     "ko": "칼 가는 소리에 벌떡 일어났다가 저녁거리 손질임을 안다",
+     "en": "the scrape of a whetstone has brought her to her feet with a stool held up like a shield, and she is only now taking in the apron, the big carving knife and the enormous roast",
+     "world": "the host, seen only from behind, politely offers her the first slice",
+     "exprs": [
+      "flustered",
+      "surprised",
+      "relieved"
+     ],
+     "places": [
+      "@roadside_farmhouse"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "sp_dawn_bench",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "seasonal",
+     "from": "가문 — 언덕 위로 동이 튼다",
+     "ko": "언덕 의자에서 첫해를 기다리다 양에게 빵을 뺏긴다",
+     "en": "she has climbed the family hill to wait for the sun, and at the very moment it breaks over the rim a sheep has taken the bread out of her hand, and she lets it",
+     "world": "the whole plain below turns gold",
+     "exprs": [
+      "calm",
+      "soft_smile",
+      "nostalgic"
+     ],
+     "places": [
+      "@hill_of_dawn"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "sp_plan_twelve",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "breakdown",
+     "from": "능력 — 등뼈 같은 한마디",
+     "ko": "길 안내가 먹통이 되자 접어 둔 종이 지도를 꺼낸다",
+     "en": "the crawler's navigation has gone blank in the middle of the desert, and she has reached under her seat without looking and drawn out a folded paper map, already marked in pencil",
+     "world": "the driver's hands lift slowly off the wheel",
+     "exprs": [
+      "smug",
+      "calm",
+      "unimpressed"
+     ],
+     "places": [
+      "@command_crawler"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "sp_open_clamp",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "encounter",
+     "from": "오버드라이브 — 놓아준 손",
+     "ko": "차단기에 다리가 낀 야생 정찰 로봇을 풀어 보낸다",
+     "en": "a stray scout robot has been stuck under the fallen barrier for who knows how long, and she has levered it up with a pipe to let it scramble out, watching it hesitate on the open road",
+     "world": "it gives one blink of its lamp before it goes",
+     "exprs": [
+      "gentle",
+      "pensive",
+      "calm"
+     ],
+     "places": [
+      "@wasteland_checkpoint"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "sp_ladder_ride",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "discovery",
+     "from": "폐기 작전안",
+     "ko": "사다리를 타고 미끄러지다 제 첫 작전안을 찾아낸다",
+     "en": "she has pushed off along the archive shelves on the rolling ladder and caught at a slab to stop herself, and the slab that has lit up in her hand is the very first plan she ever wrote, full of crossed-out lines",
+     "world": "a sleepy archive drone floats up with a lamp",
+     "exprs": [
+      "curious",
+      "playful",
+      "surprised"
+     ],
+     "places": [
+      "@dead_plan_archive"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "sp_locked_lunch",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "prank",
+     "from": "무기 — 봉인 키",
+     "ko": "점심을 훔쳐 먹는 동료를 잡으려 도시락에 봉인을 건다",
+     "en": "she has fitted her lunch tin with a military-grade seal and is sitting beside it with her chin on her hand, listening to the approaching footsteps of whoever has been stealing her sandwiches",
+     "world": "a hand comes creeping around the door frame",
+     "exprs": [
+      "mischievous",
+      "smug",
+      "amused"
+     ],
+     "places": [
+      "@key_forge"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "sp_sand_in_mug",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "weather",
+     "from": "황야의 모래바람",
+     "ko": "문이 열릴 때마다 커피에 모래가 쌓여 받침으로 덮는다",
+     "en": "the door has banged open on the sandstorm yet again and she has clapped the saucer over her mug just in time, her glare travelling slowly from the mug to the door",
+     "world": "a row of crew members sheepishly pull it shut",
+     "exprs": [
+      "unimpressed",
+      "mildly_annoyed",
+      "amused"
+     ],
+     "places": [
+      "@mercenary_mess"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "sp_the_rule_card",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "work_moment",
+     "from": "정해 둔 교전 수칙",
+     "ko": "훈련에서 규칙을 어긴 최고 점수를 말없이 0점으로 되돌린다",
+     "en": "the simulator is showing the highest score of the season and she has just reached over and turned it back to a row of empty bars, tapping the one lamp for the rule that was broken",
+     "world": "the pilot's groan can be heard from inside the pod",
+     "exprs": [
+      "focused",
+      "determined",
+      "proud"
+     ],
+     "places": [
+      "wd_mecha_sim_room"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    }
+   ]
+  },
+  "lidrahel": {
+   "from": "본적 Thenos(강과 나루가 얽힌 들판) · 코스트월 도읍 Vellister · 가문 Pellistra(높은 탑은 멀리 본다) · 갈래 선봉 · 무기 Meshaltell(쇠 장갑과 어깨 갑옷) · 능력 말 없는 칠백 · 일화 닿으면 무너지는 진 · 말수가 적고 술을 마시지 않음 · 군사를 빼앗겨도 원망하지 않음",
+   "worlds": {
+    "fantasy": {
+     "head": "one small silver drop earring",
+     "worn": "layered mirror-polished steel pauldrons",
+     "alt": {
+      "head": "a sand-coloured scarf and one small silver drop earring",
+      "worn": "a laced black leather vest with black-iron rings"
+     },
+     "traits_label": "",
+     "hide": {},
+     "places": [
+      {
+       "key": "pellistra_tower",
+       "ko": "Pellistra 가문의 높은 탑",
+       "base": "street_rooftop",
+       "en": "the top of the tall Pellistra tower on the river plains — a slate parapet, swifts wheeling, a brass spyglass on a stand and rivers winding below"
+      },
+      {
+       "key": "polishing_room",
+       "ko": "칠백 벌 갑옷 닦는 방",
+       "base": "maintenance_shed",
+       "en": "an armour-polishing room in Vellister — seven long racks of identical steel, pots of polish, soft cloths and one wooden stool",
+       "indoor": true,
+       "gear": true
+      },
+      {
+       "key": "stepping_stream",
+       "ko": "들판의 징검다리 냇가",
+       "base": "water_river",
+       "en": "a clear stream crossing the plains of Thenos — a line of flat stepping stones, willow shade, minnows and a grassy bank",
+       "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+       ]
+      },
+      {
+       "key": "quiet_table",
+       "ko": "주막의 조용한 구석 자리",
+       "base": "night_bar",
+       "en": "the quiet corner of a crowded garrison tavern in Vellister — a small table under the stairs, a candle stub, a jug of milk and noise from the bar",
+       "indoor": true,
+       "hide": true
+      },
+      {
+       "key": "drill_field",
+       "ko": "새벽 훈련 들판",
+       "base": "sports_track",
+       "en": "a dew-wet drill field at first light — long straight lines chalked on the grass, a row of spare shields and mist along the river",
+       "times": [
+        "dawn"
+       ]
+      }
+     ]
+    },
+    "mecha": {
+     "head": "a small silver bone-conduction stud at the side of her neck",
+     "worn": "angular sand and black-iron shoulder plating",
+     "alt": {
+      "head": "a pair of small silver hair ties on her low tails",
+      "worn": "mirror-silver shoulder armour"
+     },
+     "traits_label": "",
+     "hide": {},
+     "places": [
+      {
+       "key": "sync_floor",
+       "ko": "동조 기동 훈련장",
+       "base": "sports_studio",
+       "en": "a formation-sync hall — a wide mirrored floor, rows of foot markers in blue light, no speakers at all and a silent countdown lamp",
+       "indoor": true
+      },
+      {
+       "key": "seven_hundred_racks",
+       "ko": "칠백 기의 장갑 거치대",
+       "base": "maintenance_shed",
+       "en": "a cavernous hangar of identical empty armour sets on racks — aisle after aisle in sand and black iron, a cleaning cart and soft strip lights",
+       "indoor": true,
+       "gear": true
+      },
+      {
+       "key": "water_walk",
+       "ko": "냉각수 배수로 산책길",
+       "base": "bike_riverside",
+       "en": "a footpath beside a clear coolant channel at the edge of the base — low lamps, reeds planted by the crew and a footbridge of grating",
+       "times": [
+        "commute_pm",
+        "night_out",
+        "past_midnight",
+        "dawn"
+       ]
+      },
+      {
+       "key": "static_booth",
+       "ko": "전파 차단된 무음실",
+       "base": "listening_room",
+       "en": "an anechoic test chamber — walls of soft foam wedges, one chair on a wire floor and absolute quiet",
+       "indoor": true
+      },
+      {
+       "key": "gate_kiosk",
+       "ko": "Vellister 방벽 앞 매점",
+       "base": "food_truck",
+       "en": "a snack kiosk under the great blast wall of Vellister — a hatch window, standing tables, off-shift guards and steam from a soup urn",
+       "hide": true
+      }
+     ]
+    }
+   },
+   "events": [
+    {
+     "key": "ld_nod_order",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "encounter",
+     "from": "능력 — 말 없는 칠백",
+     "ko": "고갯짓 한 번에 주인이 늘 먹던 것을 통째로 차려 온다",
+     "en": "she has given one small nod and the innkeeper has set down bread, cheese, an apple and a mug of warm milk exactly as she likes them, while the loud table beside her is still shouting its first order",
+     "world": "the others turn to stare at her plate",
+     "exprs": [
+      "calm",
+      "amused",
+      "unimpressed"
+     ],
+     "places": [
+      "@quiet_table"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "ld_milk_toast",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "celebration",
+     "from": "술을 마시지 않는 이",
+     "ko": "건배에 우유 잔을 똑같이 진지하게 들어 올린다",
+     "en": "every tankard in the tavern has gone up and so has her mug of milk, held just as high and just as solemnly, with a thin white line left on her upper lip",
+     "world": "a grizzled soldier seen only from behind touches his cup to hers",
+     "exprs": [
+      "half_smile",
+      "proud",
+      "calm"
+     ],
+     "places": [
+      "@quiet_table"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "ld_same_step",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "discovery",
+     "from": "능력 — 냇물처럼 따르는 군사",
+     "ko": "징검다리를 건너는데 오리 가족이 발을 맞춰 뒤따른다",
+     "en": "halfway over the stepping stones she has noticed the row of ducklings behind her stopping whenever she stops, and she has lifted one foot very slowly, to see",
+     "world": "the whole row has lifted one foot too",
+     "exprs": [
+      "surprised",
+      "playful",
+      "soft_smile"
+     ],
+     "places": [
+      "@stepping_stream"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "ld_last_smudge",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "work_moment",
+     "from": "무기 — 티 하나 없는 갑옷",
+     "ko": "칠백 번째 어깨 갑옷에 찍힌 손자국 하나를 노려본다",
+     "en": "every plate on seven racks is gleaming except the last, where someone has left one perfect thumbprint in the very middle, and she is leaning close to it with the cloth already folded",
+     "world": "a guilty recruit is edging out of the doorway",
+     "exprs": [
+      "focused",
+      "mildly_annoyed",
+      "determined"
+     ],
+     "places": [
+      "@polishing_room"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "ld_door_push",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "mishap",
+     "from": "일화 — 닿으면 무너지는 진",
+     "ko": "당기는 문을 밀었다가 문짝째 넘어뜨린다",
+     "en": "she has pushed at a door meant to be pulled, and it has gone down flat in front of her, hinges and all, leaving her standing in the empty frame with one palm still raised",
+     "world": "the clerks inside have stopped with their quills in the air",
+     "exprs": [
+      "flustered",
+      "surprised",
+      "unimpressed"
+     ],
+     "places": [
+      "wd_fantasy_guild_hall"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "ld_borrowed_band",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "stillness",
+     "from": "관계 — 군사를 빼앗겼다 싸울 때만 돌려받음",
+     "ko": "다른 이가 이끄는 제 부대를 멀리서 보며 박자만 센다",
+     "en": "her own company is drilling under someone else this morning, and she stands apart at the edge of the field with her hands behind her back, one fingertip quietly keeping the count",
+     "world": "far down the line one soldier turns his head and stands a little straighter",
+     "exprs": [
+      "calm",
+      "wistful",
+      "gentle"
+     ],
+     "places": [
+      "@drill_field"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "ld_no_words",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "encounter",
+     "from": "능력 — 말 없는 칠백",
+     "ko": "말 한마디 없이 손짓만으로 복잡한 주문을 끝낸다",
+     "en": "with two fingers, a tilt of the hand and one raised eyebrow she has ordered soup with no onion, extra bread and a lid, and it has arrived exactly right",
+     "world": "the guard next in line opens his mouth and shuts it again",
+     "exprs": [
+      "calm",
+      "amused",
+      "soft_smile"
+     ],
+     "places": [
+      "@gate_kiosk"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "ld_mirror_crew",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "prank",
+     "from": "능력 — 동조 기동",
+     "ko": "기지개를 켰더니 훈련생 전원이 똑같이 기지개를 켠다",
+     "en": "she only meant to stretch, but the whole rank of trainees behind her has raised its arms in perfect unison, and she has frozen on tiptoe, deciding whether to try hopping",
+     "world": "every reflection in the long mirror is waiting for her",
+     "exprs": [
+      "smug",
+      "playful",
+      "surprised"
+     ],
+     "places": [
+      "@sync_floor"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "ld_heartbeat_room",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "stillness",
+     "from": "침묵의 기사",
+     "ko": "무음실에서 제 심장 소리를 들으며 처음으로 길게 쉰다",
+     "en": "the door of the silent chamber has closed and she is sitting with two fingers at her own throat, eyes nearly shut, listening to the only sound left in the world",
+     "world": "through the small window a technician holds up a card with a smile drawn on it",
+     "exprs": [
+      "calm",
+      "heavy_lidded",
+      "pensive"
+     ],
+     "places": [
+      "@static_booth"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "ld_paper_wall",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "challenge",
+     "from": "일화 — 닿으면 무너지는 진",
+     "ko": "잔치의 골판지 성벽을 주먹 한 번으로 전부 무너뜨린다",
+     "en": "the festival's great cardboard castle was meant to last the whole afternoon, but she was invited to have a go and has tapped it once with her knuckles, and tower after tower is now folding down behind her",
+     "world": "the builders applaud with their mouths open",
+     "exprs": [
+      "determined",
+      "laughing",
+      "confident"
+     ],
+     "places": [
+      "wd_mecha_colony_park"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "ld_rack_name",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "discovery",
+     "from": "칠백 기의 부대원",
+     "ko": "똑같은 장갑마다 안쪽에 붙은 작은 그림들을 처음 본다",
+     "en": "cleaning the last aisle she has turned one helmet over and found a tiny drawing of a house stuck inside it, and now she is looking down the endless row, wondering",
+     "world": "the next helmet along has a pressed flower",
+     "exprs": [
+      "surprised",
+      "gentle",
+      "nostalgic"
+     ],
+     "places": [
+      "@seven_hundred_racks"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "ld_lamp_steps",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "discovery",
+     "from": "결 — 물 · 침묵의 기사",
+     "ko": "산책길 등이 발걸음마다 하나씩 켜지자 까치발로 속여 본다",
+     "en": "the low lamps along the channel have been coming on one by one with each of her footfalls, and she has gone up on tiptoe with her arms held out to find out whether she can slip past the next one unnoticed",
+     "world": "the next lamp gives a hesitant half-glow",
+     "exprs": [
+      "playful",
+      "curious",
+      "amused"
+     ],
+     "places": [
+      "@water_walk"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    }
+   ]
+  },
+  "valtian": {
+   "from": "본적 Wardest(옛 황실의 도읍을 둘러싼 한가운데 땅) · 코스트월 도읍 Vellister · 가문 Pheniastel(꽃잎은 져도 빛은 남는다) · 갈래 수호 · 무기 Bergastrea(외날 대검) · 능력 문을 지키는 맹수 · 일화 관문 앞의 연전 · 식지 않은 술잔",
+   "worlds": {
+    "fantasy": {
+     "head": "black-iron earrings shaped like animal fangs",
+     "worn": "sand-coloured fur over one shoulder",
+     "alt": {
+      "head": "a high iron hair ring shaped like a war horn",
+      "worn": "a necklace of animal fangs and a black-iron shoulder guard"
+     },
+     "traits_label": "",
+     "hide": {},
+     "places": [
+      {
+       "key": "gate_bench",
+       "ko": "관문 문턱의 돌 의자",
+       "base": "street_bus_stop",
+       "en": "the stone bench beside a great mountain gate — an open portcullis, carts queueing, a brazier, a sleepy mule and travellers showing their papers",
+       "hide": true
+      },
+      {
+       "key": "pheniastel_garden",
+       "ko": "Pheniastel 가문의 꽃잎 지는 뜰",
+       "base": "blossom_lane",
+       "en": "the courtyard garden of the Pheniastel house in Wardest — white magnolias shedding their petals, a dry fountain, mossy statues and lanterns in the branches",
+       "seasons": [
+        "spring"
+       ]
+      },
+      {
+       "key": "duel_ring",
+       "ko": "성 밖 모래 결투장",
+       "base": "wrestling_room",
+       "en": "a sand duelling ring outside the walls — a rope fence, wooden benches, a table with a single cup on it and banners without emblems"
+      },
+      {
+       "key": "warm_cellar",
+       "ko": "데운 술 냄새 나는 술 창고",
+       "base": "wine_cellar",
+       "en": "a vaulted cellar beneath the gatehouse — great oak casks, a copper pot of mulled wine over coals, a ladder and candlelight",
+       "indoor": true
+      },
+      {
+       "key": "sword_hall",
+       "ko": "큰 칼을 거는 벽난로 방",
+       "base": "evening_museum",
+       "en": "a gatehouse hall — a hearth big enough to stand in, iron brackets for a huge blade above it, bear rugs and a table of whetstones",
+       "indoor": true,
+       "gear": true
+      }
+     ]
+    },
+    "mecha": {
+     "head": "a fang-shaped ear comm",
+     "worn": "black shoulder armour shaped like snarling beast heads",
+     "alt": {
+      "head": "a black visor band across her brow",
+      "worn": "a sleeveless fur-collared jacket"
+     },
+     "traits_label": "",
+     "hide": {},
+     "places": [
+      {
+       "key": "canyon_gate",
+       "ko": "협곡 관문의 통제 데크",
+       "base": "travel_lookout",
+       "en": "the control deck above a giant canyon blast gate — levers, warning lamps, a railed ledge and a queue of haulers far below"
+      },
+      {
+       "key": "arena_pit",
+       "ko": "용병단 모의전 경기장",
+       "base": "wrestling_room",
+       "en": "a mercenary sparring arena — a scuffed steel ring, floodlights, stands of cheering crews and a score lamp",
+       "indoor": true,
+       "hide": true
+      },
+      {
+       "key": "resonance_room",
+       "ko": "관문의 울림 조정실",
+       "base": "studio_sound",
+       "en": "the resonance room inside a great gate — thick steel walls that hum, rows of dampers, a padded chair and a dial as wide as a table",
+       "indoor": true
+      },
+      {
+       "key": "blade_dock",
+       "ko": "대검 냉각 거치대",
+       "base": "maintenance_shed",
+       "en": "a cooling dock for heavy blades — a steam trough, hoist chains, recoil cylinders on a bench and warning stripes on the floor",
+       "indoor": true,
+       "gear": true
+      },
+      {
+       "key": "guard_canteen",
+       "ko": "차단문 옆 교대 식당",
+       "base": "street_diner",
+       "en": "a shift canteen beside the blast gate — long steel counters, trays of stew, boots drying on a pipe and guards playing dice",
+       "indoor": true,
+       "hide": true
+      }
+     ]
+    }
+   },
+   "events": [
+    {
+     "key": "vl_growling_gate",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "prank",
+     "from": "능력 — 문을 지키는 맹수",
+     "ko": "문에서 나는 으르렁 소리의 정체는 그녀의 배 속이다",
+     "en": "a deep growl has rolled out of the gateway and half the queue has stepped back, and she is sitting on the stone bench with one hand spread over her empty stomach, looking the other way",
+     "world": "a pie seller at the head of the queue slowly holds one out to her",
+     "exprs": [
+      "mischievous",
+      "amused",
+      "smug"
+     ],
+     "places": [
+      "@gate_bench"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "vl_cup_still_warm",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "challenge",
+     "from": "일화 — 식지 않은 술잔",
+     "ko": "잔이 식기 전에 돌아오겠다며 울타리를 넘는다",
+     "en": "she has put a steaming cup down on the ringside table, pointed two fingers at it as if telling it to wait, and vaulted the rope into the sand",
+     "world": "the next opponent is looking at the cup too",
+     "exprs": [
+      "confident",
+      "laughing",
+      "playful"
+     ],
+     "places": [
+      "@duel_ring"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "vl_petal_head",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "stillness",
+     "from": "가문 — 꽃잎은 져도 빛은 남는다",
+     "ko": "꽃잎이 온몸에 쌓이도록 나무 밑에서 꼼짝 않고 있다",
+     "en": "she has been sitting so still beneath the magnolia that petals have gathered on her head, both shoulders and the backs of her hands, and she is trying not to breathe on the one that has landed on her nose",
+     "world": "a gardener sweeps carefully around her",
+     "exprs": [
+      "soft_smile",
+      "wistful",
+      "calm"
+     ],
+     "places": [
+      "@pheniastel_garden"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "vl_kitten_guard",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "encounter",
+     "from": "관문의 맹장",
+     "ko": "빈 벽 걸이에 새끼 고양이가 자리를 잡아 칼을 못 건다",
+     "en": "a kitten has curled up in the iron brackets above the hearth where the great blade belongs, and she has been standing there with her arms full of whetstones, asking it very politely to move",
+     "world": "the kitten puts one paw over its eyes",
+     "exprs": [
+      "flustered",
+      "gentle",
+      "surprised"
+     ],
+     "places": [
+      "@sword_hall"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "vl_mulled_steam",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "craft_fail",
+     "from": "데운 술",
+     "ko": "향신료를 자루째 쏟은 술 냄비가 붉은 김을 뿜는다",
+     "en": "she has emptied a whole sack of cinnamon into the copper pot instead of a pinch, and a red cloud has gone up in her face — she is waving it off with a ladle, eyes streaming",
+     "world": "the cellar master clutches his forehead",
+     "exprs": [
+      "surprised",
+      "laughing",
+      "pout"
+     ],
+     "places": [
+      "@warm_cellar"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "vl_toll_apple",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "rush",
+     "from": "관문의 파수꾼",
+     "ko": "달려가는 심부름꾼이 던진 사과를 통행세로 받는다",
+     "en": "a messenger who cannot stop has tossed an apple over the heads of the queue as she runs, and she has caught it one-handed without getting up and tipped it in salute",
+     "world": "the whole line has cleared a path",
+     "exprs": [
+      "amused",
+      "confident",
+      "playful"
+     ],
+     "places": [
+      "@gate_bench"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "vl_big_yawn",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "mishap",
+     "from": "고유 시스템 — 관문 공명",
+     "ko": "공명판을 켠 채 하품해 협곡 전체가 울린다",
+     "en": "she has yawned with the resonance panel still live, and the sound has gone out through the whole gate as one enormous roar — she sits bolt upright with both hands over her mouth",
+     "world": "every hauler in the canyon has switched its lights on",
+     "exprs": [
+      "surprised",
+      "flustered",
+      "laughing"
+     ],
+     "places": [
+      "@resonance_room"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "vl_thumb_war",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "challenge",
+     "from": "관문 앞의 연전",
+     "ko": "엄지 씨름으로 식당 전원을 차례로 이겨 푸딩을 쌓는다",
+     "en": "the line of challengers goes right round the canteen and she has just pinned another thumb to the counter, a tower of won pudding cups rising at her elbow",
+     "world": "the next guard in line is doing finger stretches",
+     "exprs": [
+      "determined",
+      "laughing",
+      "smug"
+     ],
+     "places": [
+      "@guard_canteen"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "vl_shadow_puppet",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "discovery",
+     "from": "오버드라이브 — 짐승의 형상",
+     "ko": "텅 빈 경기장 조명 앞에서 손 그림자로 거대한 짐승을 만든다",
+     "en": "the arena has emptied and one floodlight is still on, and she has found that her two hands in front of it throw a gigantic snapping beast on the far wall",
+     "world": "a cleaner's broom has become its dinner",
+     "exprs": [
+      "playful",
+      "mischievous",
+      "amused"
+     ],
+     "places": [
+      "@arena_pit"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "vl_sunset_shift",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "stillness",
+     "from": "관문의 파수꾼",
+     "ko": "마지막 화물차를 들여보내고 난간에 턱을 괸다",
+     "en": "the last hauler is through and the great gate is grinding shut below, and she is leaning on the rail with her chin on her folded arms, giving the driver's fading tail lights a two-finger wave",
+     "world": "the canyon walls hold the last red of the day",
+     "exprs": [
+      "calm",
+      "nostalgic",
+      "soft_smile"
+     ],
+     "places": [
+      "@canyon_gate"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "environmental"
+     ],
+     "times": [
+      "commute_pm"
+     ]
+    },
+    {
+     "key": "vl_steam_bun_dock",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "prank",
+     "from": "무기 — 달아오르는 대검",
+     "ko": "대검 식히는 증기 위에 빵 찜통을 얹어 둔다",
+     "en": "the cooling trough is hissing at full steam and she has balanced a big lidded pan of bread rolls across it, lifting the lid a crack and breathing in with her whole chest",
+     "world": "two mechanics have appeared from nowhere holding plates",
+     "exprs": [
+      "smug",
+      "playful",
+      "laughing"
+     ],
+     "places": [
+      "@blade_dock"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "vl_spare_petal",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "celebration",
+     "from": "가문 — 꽃과 빛",
+     "ko": "종이 꽃비 속에서 난데없이 백 번째 손님이 된다",
+     "en": "she only came in for coffee, but bells have gone off and a shower of white paper petals is coming down on her, the hundredth customer of the day, one petal floating in her cup",
+     "world": "the whole counter crew is clapping",
+     "exprs": [
+      "surprised",
+      "soft_smile",
+      "flustered"
+     ],
+     "places": [
+      "wd_mecha_ring_cafe"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ]
+    }
+   ]
+  },
+  "jadbessel": {
+   "from": "본적 Tomere(북쪽 끝의 추운 초원과 침엽수 숲) · 헤르웨티오스 도읍 Hesaliel(열 겹 해자와 누각) · 가문 Rhieldor(오늘의 후계가 내일의 주인이다) · 갈래 군주 · 무기 Cantelwin(양날 창) · 능력 열 겹 해자의 누각 · 일화 흰 갈기의 물결 · 동문의 벗",
+   "worlds": {
+    "fantasy": {
+     "head": "white falcon feathers and a string of jade beads in her hair",
+     "worn": "a white wolf-fur mantle clasped with a jade brooch",
+     "alt": {
+      "head": "a jade coronet and a thin white veil",
+      "worn": "a white fur half-cloak and a jade belt"
+     },
+     "traits_label": "long folded white borzoi ears and a feathery white tail",
+     "hide": {
+      "conceal": "a tall fur hat with ear flaps hides her long white ears and a heavy riding coat falls over her feathery tail",
+      "giveaway": "a wisp of silky white tail fur showing at the slit of the coat"
+     },
+     "places": [
+      {
+       "key": "tenth_moat",
+       "ko": "Hesaliel 의 열 번째 해자",
+       "base": "canal_gondola",
+       "en": "the innermost of ten ringed moats around Hesaliel — a small ferry barge, lily pads, high white walls and a drawbridge overhead",
+       "seasons": [
+        "spring",
+        "summer",
+        "autumn"
+       ]
+      },
+      {
+       "key": "grain_tower",
+       "ko": "곡식이 가득한 높은 누각",
+       "base": "street_rooftop",
+       "en": "the top room of the great tower of Hesaliel — sacks of grain to the rafters, a narrow window over ten rings of water, a telescope and a daybed",
+       "indoor": true
+      },
+      {
+       "key": "white_paddock",
+       "ko": "흰 말만 모인 방목장",
+       "base": "pet_horse",
+       "en": "a wide frosty paddock in Tomere — a herd of pure white horses, split-rail fences, a hay sledge and dark firs behind",
+       "seasons": [
+        "winter"
+       ]
+      },
+      {
+       "key": "old_school_yard",
+       "ko": "스승의 옛 글방 마당",
+       "base": "campus_lawn",
+       "en": "the yard of an old hillside school — a spreading linden tree, stone benches carved by pupils, a cracked bell and a low wall"
+      },
+      {
+       "key": "fur_fair",
+       "ko": "Tomere 겨울 가죽 장터",
+       "base": "street_market",
+       "en": "a winter fair on the edge of the northern firs — sledges heaped with pelts, amber stalls, bonfires, hot cider and breath hanging in the cold",
+       "hide": true,
+       "seasons": [
+        "winter"
+       ]
+      }
+     ]
+    },
+    "mecha": {
+     "head": "a jade antenna crown",
+     "worn": "a high-collared white fur coat",
+     "alt": {
+      "head": "white ceramic headset antennas at both temples",
+      "worn": "a white command mantle fixed at one shoulder"
+     },
+     "traits_label": "long folded white borzoi ears and a feathery white tail",
+     "hide": {
+      "conceal": "a deep fur-trimmed parka hood hides her long white ears and the long parka covers her feathery tail",
+      "giveaway": "a jade signal light blinking through the white fur of the hood"
+     },
+     "places": [
+      {
+       "key": "white_deck",
+       "ko": "흰 고기동기 발진 갑판",
+       "base": "glider_launch",
+       "en": "a launch deck above the ten rings of Hesaliel — empty white high-mobility frames on their rails, jade guide lights, blowing snow and paint pots on a trolley",
+       "gear": true,
+       "seasons": [
+        "winter"
+       ]
+      },
+      {
+       "key": "ring_wall",
+       "ko": "열 겹 방벽 사이의 순찰로",
+       "base": "bike_riverside",
+       "en": "the patrol road between two rings of the ten-layer barrier — humming white pylons, frost on the asphalt, a still coolant moat and pale sky",
+       "seasons": [
+        "winter"
+       ]
+      },
+      {
+       "key": "command_loft",
+       "ko": "Hesaliel 고층 지휘 다락",
+       "base": "evening_penthouse",
+       "en": "the high command loft of Hesaliel — curved windows over ten glowing rings, a deep white sofa, a jade-lit map table without readable text",
+       "indoor": true
+      },
+      {
+       "key": "snow_depot",
+       "ko": "북쪽 끝 눈 덮인 보급소",
+       "base": "travel_lodge",
+       "en": "a snowbound supply depot in Tomere — an iron stove, drying gloves, crates of tinned fruit and hauliers waiting out the weather",
+       "indoor": true,
+       "hide": true,
+       "seasons": [
+        "winter"
+       ]
+      },
+      {
+       "key": "lance_bay",
+       "ko": "쌍두 창 정비 칸",
+       "base": "maintenance_shed",
+       "en": "a weapon bay for long twin-headed lances — padded racks, beam emitters under covers, a polishing wheel and cool white light",
+       "indoor": true,
+       "gear": true
+      }
+     ]
+    }
+   },
+   "events": [
+    {
+     "key": "jb_gray_horse",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "encounter",
+     "from": "일화 — 흰 말만 고르던 이",
+     "ko": "흰 말만 받는 울타리에 진흙투성이 당나귀가 줄을 선다",
+     "en": "only white horses are chosen for her company, and at the end of today's line stands a very small, very muddy donkey, chin up — she has bent down with her hands on her knees to consider the applicant",
+     "world": "the riders behind her are trying hard to keep straight faces",
+     "exprs": [
+      "flustered",
+      "gentle",
+      "amused"
+     ],
+     "places": [
+      "@white_paddock"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "jb_ten_bridges",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "mishap",
+     "from": "능력 — 열 겹 해자의 누각",
+     "ko": "깜빡 두고 온 장갑 때문에 다리 열 개를 다시 건넌다",
+     "en": "she has crossed all ten drawbridges and only now looked down at one bare hand and one glove, and she is staring back over the nine bridges behind her, shoulders sinking",
+     "world": "the last bridge-keeper is already lowering the chain again",
+     "exprs": [
+      "mildly_annoyed",
+      "exhausted",
+      "laughing"
+     ],
+     "places": [
+      "@tenth_moat"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "jb_school_initials",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "discovery",
+     "from": "관계 — 같은 스승 아래의 벗",
+     "ko": "글방 의자 밑에서 벗과 새긴 작은 그림을 다시 찾는다",
+     "en": "on her back beneath the stone bench of her old school she has found what she was looking for — two little horses scratched side by side by two pupils who should have been listening — and is tracing the clumsier one",
+     "world": "the cracked bell stirs in the wind",
+     "exprs": [
+      "nostalgic",
+      "soft_smile",
+      "wistful"
+     ],
+     "places": [
+      "@old_school_yard"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "jb_mantle_share",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "seasonal",
+     "from": "본적 — 북쪽 끝의 추위",
+     "ko": "가죽 더미에 앉았더니 그중 하나가 커다란 개였다",
+     "en": "she has sat down on a heap of furs to warm her hands and one of the furs has lifted its head, yawned and laid it in her lap — an enormous white sledge dog, now quite settled",
+     "world": "the fur seller has clearly seen this happen before",
+     "exprs": [
+      "surprised",
+      "amused",
+      "gentle"
+     ],
+     "places": [
+      "@fur_fair"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "jb_white_wave",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "rush",
+     "from": "궁극기 일화 — 흰 갈기의 물결",
+     "ko": "울타리 문을 열자 흰 말 떼가 그녀 양옆으로 갈라져 달린다",
+     "en": "she has swung the paddock gate wide and stayed standing in the gap with both arms out, and the whole white herd is parting around her at a gallop like a wave round a rock",
+     "world": "snow flies up as high as the rail",
+     "exprs": [
+      "proud",
+      "laughing_open",
+      "confident"
+     ],
+     "places": [
+      "@white_paddock"
+     ],
+     "frames": [
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "jb_far_music",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "stillness",
+     "from": "일화 — 곡식이 가득한 누각",
+     "ko": "높은 누각에서 망원경으로 먼 잔치를 보며 늦게 닿는 가락에 발을 맞춘다",
+     "en": "high above the ten moats she has swung the telescope down to the village dance on the far bank, and because the music takes so long to climb the tower her tapping foot is always one beat behind the dancers she is watching",
+     "world": "the sound of a drum arrives, very small, through the narrow window",
+     "exprs": [
+      "wistful",
+      "amused",
+      "calm"
+     ],
+     "places": [
+      "@grain_tower"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "jb_white_paint",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "work_moment",
+     "from": "일화 — 흰 말만 고르던 이",
+     "ko": "새하얀 기체에 묻은 얼룩 하나를 지우다 자기만 하얘진다",
+     "en": "she could not leave the one smudge on the white hull alone, and has rubbed it out with a pot of fresh paint — the hull is perfect and she has a broad white stripe across nose and cheek",
+     "world": "the deck crew are pretending not to notice",
+     "exprs": [
+      "focused",
+      "proud",
+      "pout"
+     ],
+     "places": [
+      "@white_deck"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "jb_barrier_fox",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "encounter",
+     "from": "능력 — 열 겹 방벽",
+     "ko": "열 겹 방벽을 다 뚫고 들어온 작은 눈토끼와 마주친다",
+     "en": "every alarm of the ten rings is quiet, and yet a small white hare is sitting in the middle of the patrol road washing its ears, and she has stopped short and slowly lowered herself to its level",
+     "world": "a patrol drone hovers overhead, blinking in confusion",
+     "exprs": [
+      "amused",
+      "surprised",
+      "soft_smile"
+     ],
+     "places": [
+      "@ring_wall"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "jb_old_channel",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "stillness",
+     "from": "관계 — 같은 스승 아래의 벗",
+     "ko": "밤늦은 회선으로 먼 벗과 말없이 창밖 눈을 함께 본다",
+     "en": "the line to an old schoolmate far in the south has been open for an hour and neither has said a word for most of it — she is curled on the sofa with the small glowing handset against her cheek, watching the snow come down over the rings",
+     "world": "on the table a second cup has been poured for the empty seat",
+     "exprs": [
+      "nostalgic",
+      "calm",
+      "soft_smile"
+     ],
+     "places": [
+      "@command_loft"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ],
+     "cseason": "winter",
+     "times": [
+      "night_out",
+      "past_midnight"
+     ]
+    },
+    {
+     "key": "jb_sledge_race",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "challenge",
+     "from": "본적 — 북쪽 끝의 눈",
+     "ko": "보급소 앞 화물 썰매 경주에서 몸을 낮춰 선두로 나선다",
+     "en": "the hauliers have started racing cargo sledges down the ramp outside the depot, and she has thrown herself flat on the last one and pulled ahead, chin an inch above the snow",
+     "world": "a stack of empty crates is waiting at the bottom",
+     "exprs": [
+      "determined",
+      "laughing",
+      "smug"
+     ],
+     "places": [
+      "@snow_depot"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "jb_lance_reach",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "mishap",
+     "from": "무기 — 쌍두 창",
+     "ko": "긴 창을 돌려 세우다 양끝이 두 문에 동시에 걸린다",
+     "en": "the lance is longer than the bay is wide, and in turning round with it she has managed to wedge one head in each doorway, and is now standing exactly in the middle holding on, considering her options",
+     "world": "mechanics gather politely on both sides",
+     "exprs": [
+      "flustered",
+      "surprised",
+      "amused"
+     ],
+     "places": [
+      "@lance_bay"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ],
+     "weapon": "item"
+    },
+    {
+     "key": "jb_too_high_kite",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "festival",
+     "from": "흰 기병대",
+     "ko": "아이처럼 띄운 흰 말 모양 연 풍선이 공원 천장에 닿는다",
+     "en": "she has let out every bit of the string and her white horse-shaped balloon has bumped the very top of the colony dome, and she is leaning back to look, the empty reel in her hand and enormously pleased",
+     "world": "other balloons nod far below it",
+     "exprs": [
+      "playful",
+      "proud",
+      "laughing"
+     ],
+     "places": [
+      "wd_mecha_colony_park"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    }
+   ]
+  },
+  "ingela": {
+   "from": "본적 Elgent(동쪽 바닷가의 오래된 숲) · 베린토르 도읍 Valtraidel(곳간과 시장과 대로) · 가문 Wimborne(이마가 마음을 말한다) · 갈래 선봉 · 무기 Brindalen(깃발 창) · 능력 웃음이 여는 앞줄 · 일화 나루에 선 깃발 · 친자매 같은 벗",
+   "worlds": {
+    "fantasy": {
+     "head": "small gold crescent ornaments beside her brow",
+     "worn": "long tasselled gold bands at her shoulders",
+     "alt": {
+      "head": "a gold circlet with a violet gem at the brow",
+      "worn": "a violet cape and gold shoulder guards"
+     },
+     "traits_label": "long pointed ears",
+     "hide": {
+      "conceal": "a wide velvet beret pulled low hides her long pointed ears and a travelling mantle hides her fine clothes",
+      "giveaway": "one long ear tip and a tiny gold earring escaping from under the beret"
+     },
+     "places": [
+      {
+       "key": "standard_ferry",
+       "ko": "깃발을 세운 나루터",
+       "base": "ferry_terminal",
+       "en": "a busy ferry landing on a broad river — tall flagpoles, a ticket hut, stacked barrels, geese and passengers under awnings",
+       "hide": true
+      },
+      {
+       "key": "valtraidel_avenue",
+       "ko": "Valtraidel 큰 대로의 행렬길",
+       "base": "amuse_parade",
+       "en": "the great avenue of Valtraidel — merchants' balconies hung with violet cloth, granaries like cathedrals, fountains and a constant stream of carts",
+       "hide": true
+      },
+      {
+       "key": "banner_loft",
+       "ko": "깃발 짓는 다락",
+       "base": "tailor_room",
+       "en": "a banner-makers' loft — violet and gold cloth hanging from the beams, a floor covered in half-sewn pennants, tall ladders and needle boxes",
+       "indoor": true
+      },
+      {
+       "key": "two_friends_room",
+       "ko": "두 벗이 함께 쓰는 하숙방",
+       "base": "home_bedroom",
+       "en": "an attic room shared by two friends above a Valtraidel bakery — two narrow beds with quilts, one washstand, boots everywhere and a round window over the chimneys",
+       "indoor": true
+      },
+      {
+       "key": "elgent_cove",
+       "ko": "Elgent 숲 끝의 작은 만",
+       "base": "travel_coast",
+       "en": "a small cove where the old forest of Elgent runs down to the sea — silver driftwood, tide-smoothed roots, foxgloves and gulls",
+       "seasons": [
+        "spring",
+        "summer"
+       ]
+      }
+     ]
+    },
+    "mecha": {
+     "head": "gold antenna pins at her side braids",
+     "worn": "violet armour with gold trim",
+     "alt": {
+      "head": "gold triangular earrings",
+      "worn": "white shoulder armour with gold edging"
+     },
+     "traits_label": "long pointed ears",
+     "hide": {
+      "conceal": "a chunky knitted flight cap hides her long pointed ears and a plain dock coat covers her gear",
+      "giveaway": "a gold antenna pin twinkling at the edge of the cap"
+     },
+     "places": [
+      {
+       "key": "parade_rig",
+       "ko": "퍼레이드 부양 무대",
+       "base": "amuse_parade",
+       "en": "a hovering parade float over the main avenue of Valtraidel — a round railed stage, confetti cannons, ribbon drones and cheering crowds below"
+      },
+      {
+       "key": "holo_flag_room",
+       "ko": "깃발 홀로그램 조정실",
+       "base": "studio_sound",
+       "en": "a control room for giant holographic standards — a circular projector pit, violet light, a stool on wheels and abstract sliders without readable text",
+       "indoor": true
+      },
+      {
+       "key": "beacon_dock",
+       "ko": "강 위 신호 부표 선착장",
+       "base": "harbour_jetty",
+       "en": "a floating beacon dock on a wide river — bobbing signal buoys, a tall mast, coiled mooring lines and barges sliding past"
+      },
+      {
+       "key": "grand_food_hall",
+       "ko": "Valtraidel 대형 먹자 회관",
+       "base": "theme_cafe",
+       "en": "a vast glittering food hall in Valtraidel — a hundred counters, ferns on brass-coloured rails, tray robots and crowds of shoppers",
+       "indoor": true,
+       "hide": true
+      },
+      {
+       "key": "bunk_for_two",
+       "ko": "두 벗의 이층 침대 숙소",
+       "base": "capsule_hotel",
+       "en": "a shared crew room in Valtraidel — one steel bunk bed, photo clips with blank backs, a string of small violet lamps and a porthole over the river",
+       "indoor": true
+      }
+     ]
+    }
+   },
+   "events": [
+    {
+     "key": "ig_laughing_line",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "encounter",
+     "from": "능력 — 웃음이 여는 앞줄",
+     "ko": "꽉 막힌 나루 줄이 그녀의 웃음 한 번에 스르르 열린다",
+     "en": "the line for the ferry has been jammed solid and bad-tempered all morning, and she has said something to the person in front and burst out laughing, and row by row the whole crowd has caught it and shuffled aside",
+     "world": "even the ticket keeper is wiping his eyes",
+     "exprs": [
+      "laughing_open",
+      "playful",
+      "confident"
+     ],
+     "places": [
+      "@standard_ferry"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "environmental"
+     ]
+    },
+    {
+     "key": "ig_giant_pennant",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "mishap",
+     "from": "무기 — 깃발",
+     "ko": "재던 깃발이 통째로 떨어져 천 더미에서 얼굴만 내민다",
+     "en": "the largest banner in the loft has come off its beam and buried her completely, and only her face and one waving hand have found the way out through the folds",
+     "world": "the seamstress on the ladder still holds the empty hook",
+     "exprs": [
+      "flustered",
+      "laughing",
+      "surprised"
+     ],
+     "places": [
+      "@banner_loft"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "ig_bed_swap",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "prank",
+     "from": "관계 — 친자매 같은 벗",
+     "ko": "벗의 베개를 깃털 말고 도토리로 채워 놓고 자는 척한다",
+     "en": "she has filled her best friend's pillowcase with acorns and dived under her own covers fully dressed, one eye open and lips pressed tight as the door handle turns",
+     "world": "a single acorn is rolling slowly toward the door",
+     "exprs": [
+      "mischievous",
+      "smug",
+      "playful"
+     ],
+     "places": [
+      "@two_friends_room"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "ig_brow_reader",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "festival",
+     "from": "가문 — 이마가 마음을 말한다",
+     "ko": "표정 맞히기 노점에서 첫눈에 속마음을 다 들킨다",
+     "en": "the fairground face-reader has taken one look at her forehead and told the whole crowd exactly which honey cake she wants and whom she means to share it with, and she has clapped both hands over her brow, far too late",
+     "world": "the queue behind her roars with delight",
+     "exprs": [
+      "flustered",
+      "surprised",
+      "laughing"
+     ],
+     "places": [
+      "@valtraidel_avenue"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "ig_stand_in_mast",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "challenge",
+     "from": "궁극기 일화 — 나루에 선 깃발",
+     "ko": "부러진 깃대 대신 제 팔로 깃발을 들고 배를 불러들인다",
+     "en": "the ferry landing's pole has snapped, so she has climbed on a barrel with the wet flag gripped in both hands above her head, and has been standing there as the mast until the last boat sees it",
+     "world": "a gull has settled on top of the flag",
+     "exprs": [
+      "determined",
+      "proud",
+      "laughing"
+     ],
+     "places": [
+      "@standard_ferry"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "ig_bottle_from_sea",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "discovery",
+     "from": "본적 — 바닷가의 오래된 숲",
+     "ko": "어릴 때 띄운 유리병이 같은 만으로 돌아와 있다",
+     "en": "among the driftwood she has found a green glass bottle, and it is the very one she threw into the sea here long, long ago — the pressed foxglove inside has kept its colour — and she has sat straight down in the sand",
+     "world": "the tide creeps up around her unnoticed",
+     "exprs": [
+      "curious",
+      "nostalgic",
+      "soft_smile"
+     ],
+     "places": [
+      "@elgent_cove"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "ig_confetti_early",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "mishap",
+     "from": "퍼레이드",
+     "ko": "손을 흔들다 단추를 짚어 종이 꽃가루가 한 시간 먼저 터진다",
+     "en": "she was only waving to the crowd, but her elbow has come down on the big round button, and every confetti cannon on the float has gone off an hour early, straight up, and is now falling on her",
+     "world": "the parade marshal lowers his clipboard",
+     "exprs": [
+      "surprised",
+      "laughing_open",
+      "flustered"
+     ],
+     "places": [
+      "@parade_rig"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "ig_flag_of_cat",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "breakdown",
+     "from": "무기 — 홀로그램 깃발",
+     "ko": "함대 위 거대한 깃발에 창가 고양이가 비친다",
+     "en": "a cat has strolled into the projector pit, and high over the whole river the great holographic standard now shows a giant sleepy cat washing one paw, and she is doubled over the console trying to reach the switch",
+     "world": "from outside comes the sound of a thousand people cheering",
+     "exprs": [
+      "laughing",
+      "playful",
+      "flustered"
+     ],
+     "places": [
+      "@holo_flag_room"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "ig_buoy_hop",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "rush",
+     "from": "일화 — 나루에 선 깃발",
+     "ko": "떠내려가는 신호 부표를 부표에서 부표로 뛰어 따라잡는다",
+     "en": "a signal buoy has slipped its line and she has gone after it across the others, leaping from one bobbing drum to the next with her arms wide, already in the air again",
+     "world": "a barge pilot sounds a long encouraging horn",
+     "exprs": [
+      "confident",
+      "playful",
+      "determined"
+     ],
+     "places": [
+      "@beacon_dock"
+     ],
+     "frames": [
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "ig_hundred_counters",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "celebration",
+     "from": "도읍 — 넘치는 곳간과 시장",
+     "ko": "시식 숟가락 백 개 도전을 마치고 마지막 숟가락을 든다",
+     "en": "she promised to try a free taste from every single counter in the hall, and here is spoon number one hundred, held up like a trophy, the other ninety-nine fanned out in her other fist",
+     "world": "a small procession of tray robots has been following her round",
+     "exprs": [
+      "laughing",
+      "playful",
+      "surprised"
+     ],
+     "places": [
+      "@grand_food_hall"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "ig_top_bunk",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "stillness",
+     "from": "관계 — 친자매 같은 벗",
+     "ko": "이층 침대에서 아래로 손을 내려 벗과 이어폰을 나눈다",
+     "en": "lights out was long ago, and she is lying on the top bunk with one arm hanging over the edge, a tiny speaker bead held between two fingers so that the friend below can hear the same song",
+     "world": "a hand from the lower bunk is tapping the beat on the frame",
+     "exprs": [
+      "soft_smile",
+      "sleepy",
+      "gentle"
+     ],
+     "places": [
+      "@bunk_for_two"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ],
+     "times": [
+      "night_out",
+      "past_midnight"
+     ]
+    },
+    {
+     "key": "ig_forehead_scan",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "encounter",
+     "from": "가문 — 이마가 마음을 말한다",
+     "ko": "이마 체온계가 자꾸 웃는 얼굴 표시만 띄운다",
+     "en": "the medical robot has pressed its scanner to her forehead three times and three times shown nothing but a big round smiling face, and she is trying her best to frown at it, the corners of her mouth giving way",
+     "world": "the medic makes a careful note",
+     "exprs": [
+      "flustered",
+      "amused",
+      "pout"
+     ],
+     "places": [
+      "wd_mecha_med_lounge"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ]
+    }
+   ]
+  },
+  "whitesong": {
+   "from": "본적 Arbir(강과 호수 사이의 가시나무 숲) · 베린토르 도읍 Valtraidel · 가문 Pernatt(모든 무늬에는 뜻이 있다) · 갈래 사수 · 무기 Brucastor(강궁) · 능력 취한 듯한 추격 · 일화 다리 너머의 추격 · 이름 술과 귀신(WINE · GHOST) · 친자매 같은 벗",
+   "worlds": {
+    "fantasy": {
+     "head": "a black-iron grapevine hair ornament",
+     "worn": "a violet half-mantle on one shoulder",
+     "alt": {
+      "head": "silver hair ornaments shaped like vine tendrils",
+      "worn": "a deep purple cape and black leather armour"
+     },
+     "traits_label": "a vine leaf and a tiny cluster of black grapes in her hair and faint woodgrain marks on the backs of her hands",
+     "hide": {
+      "conceal": "a deep hooded shawl hides the vine leaf and grapes in her hair and long wool mitts cover the woodgrain on her hands",
+      "giveaway": "one curling green tendril slipping out along her cheek"
+     },
+     "places": [
+      {
+       "key": "misty_bridge",
+       "ko": "안개 낀 긴 돌다리",
+       "base": "kayak_river",
+       "en": "a long stone bridge over a misty river — worn arches, a lantern at each end, moored punts and reeds below",
+       "times": [
+        "night_out",
+        "past_midnight",
+        "dawn"
+       ]
+      },
+      {
+       "key": "pernatt_vineyard",
+       "ko": "Pernatt 가문의 포도밭",
+       "base": "vineyard_rows",
+       "en": "the hillside vineyard of the Pernatt family — old twisted vines, baskets of black grapes, a stone press house and a lake below",
+       "seasons": [
+        "summer",
+        "autumn"
+       ]
+      },
+      {
+       "key": "pattern_room",
+       "ko": "무늬 직물이 가득한 방",
+       "base": "vintage_shop",
+       "en": "a narrow draper's room — bolts of patterned cloth to the ceiling, sample books without lettering, a rolling step and a round lamp",
+       "indoor": true
+      },
+      {
+       "key": "ghost_tavern",
+       "ko": "귀신 나온다는 주막",
+       "base": "night_jazz",
+       "en": "a crooked old tavern said to be haunted — low beams, purple candles, a fiddle on the wall, uneven stairs and laughing regulars",
+       "indoor": true,
+       "hide": true
+      },
+      {
+       "key": "thorn_hide",
+       "ko": "가시나무 숲의 사냥 움막",
+       "base": "glamping_tent",
+       "en": "a hunter's hide in the thornwood of Arbir — woven branches, a hammock, a string of dried herbs and a slit of light on the glade"
+      }
+     ]
+    },
+    "mecha": {
+     "head": "a pointed black-violet visor band",
+     "worn": "a cropped quilted jacket with violet wiring",
+     "alt": {
+      "head": "silver hoop earrings and a small ear comm",
+      "worn": "a long black-violet field coat"
+     },
+     "traits_label": "a vine leaf and tiny black grapes in her hair and faint woodgrain marks on the backs of her hands",
+     "hide": {
+      "conceal": "a large slouching work hood hides the vine leaf and grapes in her hair and grip gloves cover the woodgrain on her hands",
+      "giveaway": "one small black grape swinging from the edge of the hood"
+     },
+     "places": [
+      {
+       "key": "long_viaduct",
+       "ko": "강을 건너는 긴 고가교",
+       "base": "street_bike_path",
+       "en": "a long river viaduct at the edge of Valtraidel — a cycle lane behind a rail, amber lamps vanishing into fog and trains passing below",
+       "times": [
+        "night_out",
+        "past_midnight",
+        "dawn"
+       ]
+      },
+      {
+       "key": "ferment_lab",
+       "ko": "합성 포도주 발효실",
+       "base": "wine_cellar",
+       "en": "a synthetic wine cellar — rows of glowing violet tanks, glass tasting pipes, a steel ladder and a rubber mat floor",
+       "indoor": true
+      },
+      {
+       "key": "ghost_arcade",
+       "ko": "낡은 오락실 골목",
+       "base": "arcade_hall",
+       "en": "an old arcade in a back lane of Valtraidel — rows of game cabinets without lettering, a claw machine, flickering violet tubes and torn leather stools",
+       "indoor": true,
+       "hide": true
+      },
+      {
+       "key": "sway_track",
+       "ko": "비틀 기동 시험 트랙",
+       "base": "skate_park",
+       "en": "a test track for unpredictable movement — tilting plates, rubber bollards, violet guide lights and a padded wall"
+      },
+      {
+       "key": "bowstring_bay",
+       "ko": "전자 활 정비 칸",
+       "base": "maintenance_shed",
+       "en": "a tuning bay for electromagnetic bows — coil frames on stands, spools of glowing string, a tension gauge and a folding stool",
+       "indoor": true,
+       "gear": true
+      }
+     ]
+    }
+   },
+   "events": [
+    {
+     "key": "ws_grape_stomp",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "seasonal",
+     "from": "이름 — 술(WINE)",
+     "ko": "포도 밟기 통에서 미끄러지며 추던 춤이 그대로 유행한다",
+     "en": "she has slipped in the grape-treading vat, caught herself, slipped the other way and turned it into three wild spinning steps, juice up to her knees, and now everyone in the vat is trying to copy it",
+     "world": "the fiddler has sped up to keep pace",
+     "exprs": [
+      "laughing",
+      "playful",
+      "laughing_open"
+     ],
+     "places": [
+      "@pernatt_vineyard"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body"
+     ],
+     "cseason": "autumn"
+    },
+    {
+     "key": "ws_haunting_shift",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "prank",
+     "from": "이름 — 귀신(GHOST)",
+     "ko": "계단 밑에서 식탁보를 뒤집어쓴 가짜 귀신 둘이 서로 놀란다",
+     "en": "draped in a tablecloth she has crept out from under the stairs to haunt the regulars and come nose to nose with another tablecloth doing the same — she has just pulled hers back off her face",
+     "world": "the other ghost has dropped its candle and is still wailing",
+     "exprs": [
+      "mischievous",
+      "amused",
+      "wink"
+     ],
+     "places": [
+      "@ghost_tavern"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "ws_pattern_hidden",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "discovery",
+     "from": "가문 — 모든 무늬에는 뜻이 있다",
+     "ko": "흔한 덩굴무늬 천에서 고향 호수의 물길을 알아본다",
+     "en": "she has been turning a bolt of plain vine-patterned cloth this way and that and has suddenly gone still, one finger following a tendril — it is the exact line of the streams around her home lake",
+     "world": "the draper leans in, tilting his head the same way",
+     "exprs": [
+      "curious",
+      "surprised",
+      "pensive"
+     ],
+     "places": [
+      "@pattern_room"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "ws_bridge_ghost",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "encounter",
+     "from": "능력 — 취한 듯한 추격",
+     "ko": "안개 다리에서 앞사람을 따라 걷다 서로 귀신인 줄 안다",
+     "en": "two lanterns have been weaving along the misty bridge, one behind the other, each speeding up when the other did, and now both have stopped dead — she is leaning round hers with a slow grin",
+     "world": "the stranger ahead, seen only from behind, has raised a loaf of bread like a club",
+     "exprs": [
+      "playful",
+      "knowing_smirk",
+      "surprised"
+     ],
+     "places": [
+      "@misty_bridge"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "ws_hammock_knot",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "mishap",
+     "from": "가시 일족",
+     "ko": "낮잠 자는 새 덩굴이 그물 침대째 그녀를 꽁꽁 싸맨다",
+     "en": "while she napped the wild vines have grown fond of her and wrapped the hammock up around her like a parcel, and she is peering out from the top of it, wriggling the one arm that is still free",
+     "world": "a robin is adding a twig to the arrangement",
+     "exprs": [
+      "pout",
+      "flustered",
+      "sleepy"
+     ],
+     "places": [
+      "@thorn_hide"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "ws_one_more_step",
+     "worlds": [
+      "fantasy"
+     ],
+     "kind": "challenge",
+     "from": "능력 — 취한 듯한 추격",
+     "ko": "취한 척 비틀대며 가득 찬 쟁반을 한 방울도 안 흘리고 나른다",
+     "en": "the taproom has bet that she cannot cross the floor, and she is reeling and tilting between the tables on one foot, eyes half closed, with a loaded tray balanced perfectly level on her fingertips",
+     "world": "heads turn as one to follow the topmost mug",
+     "exprs": [
+      "confident",
+      "smug",
+      "laughing"
+     ],
+     "places": [
+      "wd_fantasy_tavern"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "full_body"
+     ]
+    },
+    {
+     "key": "ws_claw_ghost",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "challenge",
+     "from": "밤안개의 사수",
+     "ko": "백발백중인 그녀가 인형 뽑기만은 스무 판째 실패한다",
+     "en": "she can hit anything at any distance, and for the twentieth time the claw has let go of the little felt ghost one finger short of the chute — her forehead is resting against the glass",
+     "world": "a stranger beside her wins two at once",
+     "exprs": [
+      "focused",
+      "pout",
+      "determined"
+     ],
+     "places": [
+      "@ghost_arcade"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "ws_sober_scan",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "mishap",
+     "from": "능력 — 취한 듯한 추격",
+     "ko": "원래 걸음이 그런데 음주 감지 드론이 세 번째 따라붙는다",
+     "en": "a safety drone has decided from the way she walks that she must be tipsy, and for the third time tonight it is making her stand on one leg with her arms out, which she is doing flawlessly and with contempt",
+     "world": "its little lamp keeps switching from red to green and back",
+     "exprs": [
+      "unimpressed",
+      "amused",
+      "mildly_annoyed"
+     ],
+     "places": [
+      "@long_viaduct"
+     ],
+     "frames": [
+      "waist_up",
+      "three_quarter",
+      "environmental"
+     ]
+    },
+    {
+     "key": "ws_sway_partner",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "work_moment",
+     "from": "고유 시스템 — 비틀거리는 기동",
+     "ko": "시험 로봇에게 비틀 걸음을 가르치다 둘이 춤이 된다",
+     "en": "she is teaching a stiff little test robot how to stagger, leaning left so it leans left, stumbling so it stumbles, and somewhere along the tilting plates it has turned into a dance",
+     "world": "the engineers have stopped taking notes",
+     "exprs": [
+      "playful",
+      "focused",
+      "confident"
+     ],
+     "places": [
+      "@sway_track"
+     ],
+     "frames": [
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "ws_tank_choir",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "discovery",
+     "from": "이름 — 술(WINE)",
+     "ko": "발효 탱크마다 귀를 대고 거품 소리로 맛을 고른다",
+     "en": "she is going from tank to tank with an ear pressed to the glass, listening to the bubbles, and has stopped at the seventh with a slow smile, tapping it twice — this one",
+     "world": "the cellar keeper quietly turns over the hidden label, and nods",
+     "exprs": [
+      "curious",
+      "heavy_lidded",
+      "soft_smile"
+     ],
+     "places": [
+      "@ferment_lab"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ]
+    },
+    {
+     "key": "ws_fog_friend",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "stillness",
+     "from": "관계 — 친자매 같은 벗",
+     "ko": "안개 속 고가교 한가운데서 늦는 벗의 불빛을 기다린다",
+     "en": "halfway across the viaduct in the fog she has hopped up to sit on the wide rail with two hot paper cups beside her, one already finished, watching the far end for a particular wobbling light",
+     "world": "a small light has just appeared, far off, and it is wobbling",
+     "exprs": [
+      "wistful",
+      "calm",
+      "soft_smile"
+     ],
+     "places": [
+      "@long_viaduct"
+     ],
+     "frames": [
+      "three_quarter",
+      "full_body",
+      "environmental"
+     ]
+    },
+    {
+     "key": "ws_string_static",
+     "worlds": [
+      "mecha"
+     ],
+     "kind": "craft_fail",
+     "from": "무기 — 전자기 활",
+     "ko": "시위를 퉁겼더니 정전기로 온 방의 종이컵이 들러붙는다",
+     "en": "she has plucked the newly fitted glowing string just once to hear it, and every paper cup, wrapper and loose glove in the bay has flown over and stuck to her",
+     "world": "the mechanic at the bench holds on to the last cup",
+     "exprs": [
+      "surprised",
+      "laughing",
+      "flustered"
+     ],
+     "places": [
+      "@bowstring_bay"
+     ],
+     "frames": [
+      "chest_up",
+      "waist_up",
+      "three_quarter"
+     ]
+    }
+   ]
   }
  }
 }
